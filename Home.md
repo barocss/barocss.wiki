@@ -8,7 +8,7 @@ As of September 23, 2026, npm publishes version **0.0.3** of all three packages.
 
 ## Development status
 
-The 0.0.4 candidate was merged into `develop` through [PR #71](https://github.com/barocss/barocss/pull/71). [CI passed on the merge commit](https://github.com/barocss/barocss/actions/runs/35824907418). Version 0.0.4 is **not published**. Passing CI and merging to `develop` do not approve promotion to `main` or npm publication.
+The earlier 0.0.4 candidate was merged into `develop` through [PR #71](https://github.com/barocss/barocss/pull/71). [CI passed on the merge commit](https://github.com/barocss/barocss/actions/runs/35824907418). Version 0.0.4 was **not published**. The [current release target is 0.4.0 for all three packages](https://github.com/barocss/barocss/pull/81#issuecomment-5792323703); the synchronized `develop` manifests still say 0.0.4, so a validated version change is required. Neither target has been promoted to `main` or published to npm.
 
 ## Verified compatibility scope
 
