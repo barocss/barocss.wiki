@@ -4,7 +4,7 @@ BaroCSS generates utility CSS from class names. The project provides `@barocss/k
 
 ## Published version
 
-As of September 23, 2026, npm publishes version **0.0.3** of all three packages. Start with the [Quick Start](https://barocss.com/guide/quick-start) and [API documentation](https://barocss.com/api/).
+As of September 23, 2026, npm publishes version **0.0.3** of all three packages. See the [API documentation](https://barocss.com/api/). The live [Quick Start](https://barocss.com/guide/quick-start) has browser `bootStart` examples that [fail against the published bundles](https://github.com/barocss/barocss/pull/77#issuecomment-5790639403). Corrected source exists in `develop`, but its [Pages update remains on hold](https://github.com/barocss/barocss/pull/77#issuecomment-5790880188).
 
 ## Development status
 
@@ -13,5 +13,7 @@ The 0.0.4 candidate was merged into `develop` through [PR #71](https://github.co
 ## Verified compatibility scope
 
 The current comparison uses **Tailwind CSS 4.1.13** and 15 selected class fixtures. Eight CSS structures matched, seven differed, and none produced an empty BaroCSS rule. Four selected browser behaviors were checked in Chromium 153. These results do not measure overall Tailwind compatibility or other browsers. See [Mirror Issue #67](https://github.com/barocss/barocss/issues/67) and the [version policy decision](https://github.com/barocss/barocss/discussions/70#discussioncomment-18561456) for the measured scope.
+
+The [Compatibility Matrix](https://github.com/barocss/barocss/wiki/Compatibility-Matrix) lists each tested syntax, its CSS structure result, and the selected browser effect checks.
 
 The [Ship acceptance record](https://github.com/barocss/barocss/issues/68#issuecomment-5789949953) covers package and CI checks for the merged 0.0.4 development commit. It does not record an npm release.
