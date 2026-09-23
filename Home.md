@@ -1,0 +1,17 @@
+# BaroCSS
+
+BaroCSS generates utility CSS from class names. The project provides `@barocss/kit` for CSS generation, `@barocss/browser` for browser use, and `@barocss/server` for server use.
+
+## Published version
+
+As of September 23, 2026, npm publishes version **0.0.3** of all three packages. Start with the [Quick Start](https://barocss.com/guide/quick-start) and [API documentation](https://barocss.com/api/).
+
+## Development status
+
+The 0.0.4 candidate was merged into `develop` through [PR #71](https://github.com/barocss/barocss/pull/71). [CI passed on the merge commit](https://github.com/barocss/barocss/actions/runs/35824907418). Version 0.0.4 is **not published**. Passing CI and merging to `develop` do not approve promotion to `main` or npm publication.
+
+## Verified compatibility scope
+
+The current comparison uses **Tailwind CSS 4.1.13** and 15 selected class fixtures. Eight CSS structures matched, seven differed, and none produced an empty BaroCSS rule. Four selected browser behaviors were checked in Chromium 153. These results do not measure overall Tailwind compatibility or other browsers. See [Mirror Issue #67](https://github.com/barocss/barocss/issues/67) and the [version policy decision](https://github.com/barocss/barocss/discussions/70#discussioncomment-18561456) for the measured scope.
+
+The [Ship acceptance record](https://github.com/barocss/barocss/issues/68#issuecomment-5789949953) covers package and CI checks for the merged 0.0.4 development commit. It does not record an npm release.
