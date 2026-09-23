@@ -17,3 +17,5 @@ The current comparison uses **Tailwind CSS 4.1.13** and 15 selected class fixtur
 The [Compatibility Matrix](https://github.com/barocss/barocss/wiki/Compatibility-Matrix) lists each tested syntax, its CSS structure result, and the selected browser effect checks.
 
 The [Ship acceptance record](https://github.com/barocss/barocss/issues/68#issuecomment-5789949953) covers package and CI checks for the merged 0.0.4 development commit. It does not record an npm release.
+
+See [Release Status](https://github.com/barocss/barocss/wiki/Release-Status) for the current publication gates. [AI UI Research and PoC](https://github.com/barocss/barocss/wiki/AI-UI-Research-and-PoC) separates the proposed model-backed research from the measured deterministic mock PoC.
