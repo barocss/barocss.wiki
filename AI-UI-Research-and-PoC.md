@@ -47,3 +47,6 @@ In BaroCSS's best-fit scenario (model-emitted HTML in MCP Apps, spec default CSP
 
 ### Mobile (#202, 2026-09-26)
 BaroCSS's mobile role is **only via WebView** (MCP Apps inside mobile chat apps; #198 carries over unchanged). Native React Native is already covered by NativeWind, twrnc and Uniwind (≈28/30 of the top corpus classes each). Mapping BaroCSS output to RN would need a converter layer (oklch, calc line-height, logical properties, em, box-shadow), which is exactly what those libraries already are. No native follow-up.
+
+### Host CSP (#206, 2026-09-26)
+No real MCP Apps host found that blocks inline styles: ext-apps, Goose, VS Code, MCPJam and the MCP-UI proxy all allow `style-src 'unsafe-inline'`, so strict-CSP delivery (`adoptedStyleSheets`) stays hypothetical. Hosts do diverge on honouring declared resource/connect domains (VS Code once dropped resourceDomains; Claude drops frameDomains), so a runtime inlined into the resource is more portable than a CDN load, which is a small argument for BaroCSS's smaller size (37 KB vs 69 KB gz). Not checked: Cloudflare, Vercel, Postman, Nanobot.
