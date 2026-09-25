@@ -14,6 +14,6 @@ as progress.
 ## Stable findings
 - For generation, silent class → rule parity misses are a correctness gap: in E-007 the agent's own checks caught 1 of 8 and shipped "done" over the rest. Families: ring composition (fixed), preflight border style (fixed), single-axis translate, theme-var names (`leading-*`, bare `shadow`).
 - Per-family patching reaches exact Tailwind 4.1.13 parity (E-008, E-010).
-- A per-class resolution report shown to the agent removed first-try misses in one run (E-011); durability is open ([Discussion #180](https://github.com/barocss/barocss/discussions/180)).
+- A per-class resolution report shown to the agent removed first-try misses in one run (E-011); but a strong generator emits no genuinely invalid tokens (0/218, #181); every catch was a BaroCSS parity gap. For strong generators, first-try correctness = Tailwind 4.1.13 parity. Weaker generators are the open case ([Discussion #180](https://github.com/barocss/barocss/discussions/180), #184).
 
 Where work stands: Issues. What is being considered: Discussions. Workflow: `docs/autonomy-v3.md`.
