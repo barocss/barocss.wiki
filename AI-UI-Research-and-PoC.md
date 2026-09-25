@@ -32,3 +32,8 @@ Standing question: what does an AI UI system need that only BaroCSS can provide?
 | Can an agent explain an element's styling from the browser alone (O3)? | [#183](https://github.com/barocss/barocss/issues/183) |
 
 Established so far: strong generators emit valid Tailwind 4.1.13 (0/218 invalid, #181), so for them first-try correctness is parity; parity coverage on the AI-output corpus is tracked by `tests/compat/parity-corpus.test.ts` (#188).
+
+### Landscape (#192, 2026-09-26)
+- Code-gen tools (v0, Lovable, Bolt, shadcn) ship Tailwind v4 through a build → BaroCSS fit is parity at most. Bolt already runs a WASM Tailwind compiler in the browser.
+- Protocol runtimes keep class strings away from the model (A2UI: CSS vars and hints, rejects className; AI SDK and CopilotKit: host components) → no fit.
+- Unique fit only where a model emits HTML or classes with no build: MCP-UI `rawHtml` / MCP Apps HTML resources, and json-render catalogs if they expose className. Direct competitor: `@tailwindcss/browser` (measured in #198).
