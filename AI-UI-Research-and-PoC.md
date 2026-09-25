@@ -56,3 +56,6 @@ With a neutral MCP App prompt (no styling library named), opus and haiku emitted
 
 ### Built app + runtime classes (#182, 2026-09-26)
 A runtime **is** needed when a Tailwind-built app (shadcn / json-render) receives model-generated `className` at runtime: build-only parity is 0.82. `@tailwindcss/browser` reached 0.978 but injected a second preflight that visibly overrode the app's base layer (14 cells). BaroCSS reached 0.989 with pixels identical (pre-#204 default, no preflight), 37 KB vs 69 KB gz, and 0 ms mount→styled with PR #101's preload (vs ~180 ms). Gaps: injected rules are unlayered (#208) and re-inject classes the build already has (≈24 KB, #210). Direction candidate: Discussion (runtime companion to a Tailwind build).
+
+### MCP Apps asking for Tailwind (#209, 2026-09-26)
+The MCP Apps fit is real only when the server prompts for Tailwind or its renderer takes model classes. FastMCP/Prefab ships exactly that with `@tailwindcss/browser`, but it's a minority pattern (~1/10 surveyed). Prompted models write the v3 Play CDN (`cdn.tailwindcss.com` + inline `tailwind.config`) 10/10, which host CSPs block. BaroCSS 0.83–0.995 vs `@tailwindcss/browser` 1.000 (8/10). The biggest gap is the missing root font-family in preflight (serif text). Inline v3 config colours are lost in every arm (idea: Discussion).
