@@ -29,6 +29,10 @@ Standing question: what does an AI UI system need that only BaroCSS can provide?
 | Does streamed UI (partial tokens, first styled frame) need BaroCSS changes? | [#193](https://github.com/barocss/barocss/issues/193) |
 | Can untrusted model-generated classes make BaroCSS emit harmful CSS? | [#194](https://github.com/barocss/barocss/issues/194) |
 | Do weaker generators make a resolution report matter? | [#184](https://github.com/barocss/barocss/issues/184) |
+| Does BaroCSS have a role when AI UI targets a mobile app? | [#202](https://github.com/barocss/barocss/issues/202) |
+| AI UI beyond the web page (email, PDF, OG images, design tools) | [Discussion #203](https://github.com/barocss/barocss/discussions/203) |
+| BaroCSS vs `@tailwindcss/browser` for model-emitted no-build HTML | [#198](https://github.com/barocss/barocss/issues/198) |
+| What do real models emit for no-build MCP App HTML? | [#199](https://github.com/barocss/barocss/issues/199) |
 | Can an agent explain an element's styling from the browser alone (O3)? | [#183](https://github.com/barocss/barocss/issues/183) |
 
 Established so far: strong generators emit valid Tailwind 4.1.13 (0/218 invalid, #181), so for them first-try correctness is parity; parity coverage on the AI-output corpus is tracked by `tests/compat/parity-corpus.test.ts` (#188).
