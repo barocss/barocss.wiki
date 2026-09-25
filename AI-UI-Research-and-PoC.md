@@ -17,3 +17,18 @@ The [exact-head CI](https://github.com/barocss/barocss/actions/runs/35853241634)
 [PM's scope decision](https://github.com/barocss/barocss/pull/74#issuecomment-5796006997) keeps this PR on its existing `UiNode.classes[]` input and fixed fixture contract. The separate Pulse [PR #101](https://github.com/barocss/barocss/pull/101) adds synchronous preloading of literal `json-render` `Spec.elements[*].props.className` tokens before UI mount. Its [exact-head CI](https://github.com/barocss/barocss/actions/runs/35870831060) passed at `80ac708`, and [Guard's focused review](https://github.com/barocss/barocss/pull/101#issuecomment-5796245895) checked the jsdom pre-mount behavior and package exports. An [isolated combined-tree rehearsal](https://github.com/barocss/barocss/pull/101#issuecomment-5796539179) passed checks and packed-consumer tests but did not run a real browser. The host still must validate the Spec, size, class allowlist and support, and runtime state; the helper's `void` return does not prove CSS readiness. [PM holds #101 integration](https://github.com/barocss/barocss/pull/101#issuecomment-5796565125) because the final #85-combined base lacks the required real-browser evidence. The blocked local-file and Playwright attempts are test-execution limits, not product failures; 0.4.1 inclusion remains undecided. Neither PR is merged. A json-render adapter or example can be proposed after that API is verified and integrated; it is not part of #74's current evidence. These records do not authorize a model call, Pages deployment, or merge.
 
 This run did **not** measure model generation quality, streaming, network delay, or model cost. Its results cannot be used as those measurements. A model-backed PoC remains a separate decision and execution task.
+
+## Research agenda (V3 Planner, 2026-09-25)
+
+Standing question: what does an AI UI system need that only BaroCSS can provide? Each item is a measurement with a concrete output; an empty "gap" list is a valid answer.
+
+| question | Issue |
+|---|---|
+| Which AI UI systems exist, and how does each deliver styling? | [#192](https://github.com/barocss/barocss/issues/192) |
+| Does the runtime JSON spec flow need BaroCSS beyond the zero-build runtime? | [#182](https://github.com/barocss/barocss/issues/182) |
+| Does streamed UI (partial tokens, first styled frame) need BaroCSS changes? | [#193](https://github.com/barocss/barocss/issues/193) |
+| Can untrusted model-generated classes make BaroCSS emit harmful CSS? | [#194](https://github.com/barocss/barocss/issues/194) |
+| Do weaker generators make a resolution report matter? | [#184](https://github.com/barocss/barocss/issues/184) |
+| Can an agent explain an element's styling from the browser alone (O3)? | [#183](https://github.com/barocss/barocss/issues/183) |
+
+Established so far: strong generators emit valid Tailwind 4.1.13 (0/218 invalid, #181), so for them first-try correctness is parity; parity coverage on the AI-output corpus is tracked by `tests/compat/parity-corpus.test.ts` (#188).
