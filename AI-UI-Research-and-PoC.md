@@ -70,3 +70,6 @@ No BaroCSS change is needed for streamed UI: final parity 1.0 in every arm, and 
 
 ### Untrusted classes (#194, 2026-09-26)
 BaroCSS matched or beat Tailwind in 9/10 categories; a typical MCP CSP blocked all fetches in both runtimes. One BaroCSS-only weakness (selector escape via malformed arbitrary-variant values) is being fixed in #220. Details stay private until then.
+
+### Pre-generation vs runtime (#218, 2026-09-26)
+Pre-generation (`@source inline()`) replaces the runtime **only for bounded output**: a `families` set reaches spec parity 1.0 at 144 KB gz. For open-ended model output, even a `wide` set (6.5 MB raw, 342 KB gz) leaves about 12% of #209's class uses unstyled (long-tail roots, modifiers, arbitrary values, invented names), and a set built from the exact #188 corpus covers only 73%. This supports the positioning, with a boundary: fixed catalogs should pre-generate; the runtime is for open-ended classes.

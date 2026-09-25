@@ -7,7 +7,7 @@ provenance), and only once evidence shows it is needed. Finding that no new Baro
 as progress.
 
 ## Positioning (human decision, 2026-09-26)
-The production runtime companion to a Tailwind build, for UI classes that arrive from AI at runtime: small, layered, filling in only what the build lacks. Evidence: #182 (Discussion #211).
+The production runtime companion to a Tailwind build, for UI classes that arrive from AI at runtime: small, layered, filling in only what the build lacks. Evidence: #182 (Discussion #211). Boundary (#218): for bounded output (a fixed catalog, known families) pre-generating at build time beats the runtime (spec parity 1.0 at 144 KB gz); the runtime is for open-ended model classes, where even a 342 KB-gz pre-generated set leaves ~12% of uses unstyled.
 
 ## Outcomes
 - **O1 (done):** an agent modifies and verifies styling on a running BaroCSS page with no BaroCSS-specific help.
