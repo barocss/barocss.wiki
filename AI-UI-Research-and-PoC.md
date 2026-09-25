@@ -44,3 +44,6 @@ Established so far: strong generators emit valid Tailwind 4.1.13 (0/218 invalid,
 
 ### No-build HTML runtimes (#198, 2026-09-26)
 In BaroCSS's best-fit scenario (model-emitted HTML in MCP Apps, spec default CSP: inline styles allowed, no eval), BaroCSS's runtime is **not unique**. `@tailwindcss/browser` reaches 100% parity, handles classes added after load (~7 ms) and needs no eval. BaroCSS: 92.3% by default (the browser runtime ships no preflight, #204), 98.1% with preflight, 37 KB gz vs 69 KB. Under a strict CSP (no inline style) both fail; `adoptedStyleSheets` works, but no real host is known to require that (ChatGPT and Claude don't publish their CSP). Remaining candidate differentiators: size, strict-CSP delivery, class → rule provenance (O3, #183), built-app + runtime-class hybrid (#182), non-web targets (#202, Discussion #203).
+
+### Mobile (#202, 2026-09-26)
+BaroCSS's mobile role is **only via WebView** (MCP Apps inside mobile chat apps; #198 carries over unchanged). Native React Native is already covered by NativeWind, twrnc and Uniwind (≈28/30 of the top corpus classes each). Mapping BaroCSS output to RN would need a converter layer (oklch, calc line-height, logical properties, em, box-shadow), which is exactly what those libraries already are. No native follow-up.
