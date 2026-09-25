@@ -18,4 +18,6 @@ as progress.
 
 - First-try correctness is tracked as a number: frequency-weighted parity over a 334-class corpus of AI UI output (shadcn + E-007/E-011), `pnpm --filter @barocss/kit exec vitest run tests/compat/parity-corpus.test.ts`. Baseline 92.3% of 2743 uses (2026-09-25, #188); 96.5% after #176-#178. Tailwind 4.1.13 and 4.3.3 are equivalent on this corpus (#196).
 
+- As a no-build runtime, BaroCSS is not unique against `@tailwindcss/browser` in the MCP Apps HTML scenario (#198); being a runtime is not by itself the differentiator.
+
 Where work stands: Issues. What is being considered: Discussions. Workflow: `docs/autonomy-v3.md`.
