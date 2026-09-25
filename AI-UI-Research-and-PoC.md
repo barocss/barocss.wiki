@@ -73,3 +73,6 @@ BaroCSS matched or beat Tailwind in 9/10 categories; a typical MCP CSP blocked a
 
 ### Pre-generation vs runtime (#218, 2026-09-26)
 Pre-generation (`@source inline()`) replaces the runtime **only for bounded output**: a `families` set reaches spec parity 1.0 at 144 KB gz. For open-ended model output, even a `wide` set (6.5 MB raw, 342 KB gz) leaves about 12% of #209's class uses unstyled (long-tail roots, modifiers, arbitrary values, invented names), and a set built from the exact #188 corpus covers only 73%. This supports the positioning, with a boundary: fixed catalogs should pre-generate; the runtime is for open-ended classes.
+
+### App theme at runtime (#219, 2026-09-26)
+Runtime classes match a shadcn app's theme **only via config**: pointing `theme.extend` at the raw `:root` vars gets 28/28, the default gets 3/28. `var(--color-*)` fails because `@theme inline` never emits `--color-*`. `@tailwindcss/browser` needs a duplicated `<style type="text/tailwindcss">` @theme too. Mixed build (`--tw-*`) + runtime (`--baro-*`) composites don't compose (#222). A preset to remove the duplication: #223.
