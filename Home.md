@@ -1,5 +1,6 @@
 # BaroCSS
 
+Direction: [Vision](Vision).
 BaroCSS generates utility CSS from class names. The project provides `@barocss/kit` for CSS generation, `@barocss/browser` for browser use, and `@barocss/server` for server use.
 
 ## Published version
