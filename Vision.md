@@ -6,10 +6,13 @@ only what it alone knows or does (class → rule resolution, theme/config semant
 provenance), and only once evidence shows it is needed. Finding that no new BaroCSS code is needed counts
 as progress.
 
+## Positioning (human decision, 2026-09-26)
+The production runtime companion to a Tailwind build, for UI classes that arrive from AI at runtime: small, layered, filling in only what the build lacks. Evidence: #182 (Discussion #211).
+
 ## Outcomes
 - **O1 (done):** an agent modifies and verifies styling on a running BaroCSS page with no BaroCSS-specific help.
 - **O2 (active):** an AI generates new UI with BaroCSS classes that renders as intended on the first try.
-- **O3 (candidate):** an AI explains why an element looks the way it does (styling provenance).
+- **O3 (not needed for now):** an AI explains why an element looks the way it does. #183: the browser plus CDP already answers what BaroCSS's APIs answer; no BaroCSS-specific surface needed.
 
 ## Stable findings
 - For generation, silent class → rule parity misses are a correctness gap: in E-007 the agent's own checks caught 1 of 8 and shipped "done" over the rest. Families: ring composition (fixed), preflight border style (fixed), single-axis translate, theme-var names (`leading-*`, bare `shadow`).
