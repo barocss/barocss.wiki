@@ -76,3 +76,6 @@ Pre-generation (`@source inline()`) replaces the runtime **only for bounded outp
 
 ### App theme at runtime (#219, 2026-09-26)
 Runtime classes match a shadcn app's theme **only via config**: pointing `theme.extend` at the raw `:root` vars gets 28/28, the default gets 3/28. `var(--color-*)` fails because `@theme inline` never emits `--color-*`. `@tailwindcss/browser` needs a duplicated `<style type="text/tailwindcss">` @theme too. Mixed build (`--tw-*`) + runtime (`--baro-*`) composites don't compose (#222). A preset to remove the duplication: #223.
+
+### Companion mode today (2026-09-26, local develop)
+Next to a Tailwind build, the runtime is configured with: `cssVarPrefix: 'tw'`, so build and runtime composites share variable names (#222: box-shadow, transform and border-style compose 8/8, 10/10, 8/8; filter and gradients still wait on #229); `skipExisting`, so it injects only what the build lacks (#210: duplicates 47 → 0); the `shadcnTheme` preset, so runtime classes use the app's tokens (#223: 28/28); `preloadJsonRenderClasses`, for 0 ms mount→styled (#212); and a layered preflight, so the app's base wins (#208). Known remaining gap: BaroCSS's untyped `@property` registrations win over the build's typed ones under the `tw` prefix, which affects only transitions on those vars.
