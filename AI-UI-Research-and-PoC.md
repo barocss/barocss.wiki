@@ -50,3 +50,6 @@ BaroCSS's mobile role is **only via WebView** (MCP Apps inside mobile chat apps;
 
 ### Host CSP (#206, 2026-09-26)
 No real MCP Apps host found that blocks inline styles: ext-apps, Goose, VS Code, MCPJam and the MCP-UI proxy all allow `style-src 'unsafe-inline'`, so strict-CSP delivery (`adoptedStyleSheets`) stays hypothetical. Hosts do diverge on honouring declared resource/connect domains (VS Code once dropped resourceDomains; Claude drops frameDomains), so a runtime inlined into the resource is more portable than a CDN load, which is a small argument for BaroCSS's smaller size (37 KB vs 69 KB gz). Not checked: Cloudflare, Vercel, Postman, Nanobot.
+
+### What models emit for MCP App HTML (#199, 2026-09-26)
+With a neutral MCP App prompt (no styling library named), opus and haiku emitted utility classes **0 of 10** times: every output was a self-contained `<style>` with semantic class names, and none used a CDN. A class runtime adds nothing there except preflight side effects (BaroCSS's unlayered preflight broke 2/10 layouts, #208; semantic names like `container`/`grid`/`hidden` collide with utilities in 3/10). BaroCSS's MCP Apps fit is therefore conditional on the server asking for Tailwind classes, measured in #209.
