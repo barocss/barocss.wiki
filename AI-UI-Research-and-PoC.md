@@ -53,3 +53,6 @@ No real MCP Apps host found that blocks inline styles: ext-apps, Goose, VS Code,
 
 ### What models emit for MCP App HTML (#199, 2026-09-26)
 With a neutral MCP App prompt (no styling library named), opus and haiku emitted utility classes **0 of 10** times: every output was a self-contained `<style>` with semantic class names, and none used a CDN. A class runtime adds nothing there except preflight side effects (BaroCSS's unlayered preflight broke 2/10 layouts, #208; semantic names like `container`/`grid`/`hidden` collide with utilities in 3/10). BaroCSS's MCP Apps fit is therefore conditional on the server asking for Tailwind classes, measured in #209.
+
+### Built app + runtime classes (#182, 2026-09-26)
+A runtime **is** needed when a Tailwind-built app (shadcn / json-render) receives model-generated `className` at runtime: build-only parity is 0.82. `@tailwindcss/browser` reached 0.978 but injected a second preflight that visibly overrode the app's base layer (14 cells). BaroCSS reached 0.989 with pixels identical (pre-#204 default, no preflight), 37 KB vs 69 KB gz, and 0 ms mount→styled with PR #101's preload (vs ~180 ms). Gaps: injected rules are unlayered (#208) and re-inject classes the build already has (≈24 KB, #210). Direction candidate: Discussion (runtime companion to a Tailwind build).
