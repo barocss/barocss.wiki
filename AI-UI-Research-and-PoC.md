@@ -64,3 +64,9 @@ The MCP Apps fit is real only when the server prompts for Tailwind or its render
 Positioning (human decision, Discussion #211): production runtime companion to a Tailwind build. The next research tries to disprove it:
 - [#218](https://github.com/barocss/barocss/issues/218): can the build pre-generate AI classes (`@source inline()`) and make the runtime unnecessary?
 - [#219](https://github.com/barocss/barocss/issues/219): do runtime classes use the app's own theme (shadcn tokens) like the build does?
+
+### Streaming (#193, 2026-09-26)
+No BaroCSS change is needed for streamed UI: final parity 1.0 in every arm, and styling lands in ≈1 frame at 30–300 tok/s. Plain `innerHTML` streaming never exposes partial class tokens. The one BaroCSS-specific cost: with "repaired-prefix" renderers it keeps rules for invalid partial tokens (+14% bytes, ~60 rules), which #213's rejection of unknown values likely reduces. Unstyled frames in json-render-style streams come from delivery order (APP-owned) and are identical across runtimes. Preload helps batch mounts (#182), not streaming.
+
+### Untrusted classes (#194, 2026-09-26)
+BaroCSS matched or beat Tailwind in 9/10 categories; a typical MCP CSP blocked all fetches in both runtimes. One BaroCSS-only weakness (selector escape via malformed arbitrary-variant values) is being fixed in #220. Details stay private until then.
