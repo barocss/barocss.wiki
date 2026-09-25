@@ -59,3 +59,8 @@ A runtime **is** needed when a Tailwind-built app (shadcn / json-render) receive
 
 ### MCP Apps asking for Tailwind (#209, 2026-09-26)
 The MCP Apps fit is real only when the server prompts for Tailwind or its renderer takes model classes. FastMCP/Prefab ships exactly that with `@tailwindcss/browser`, but it's a minority pattern (~1/10 surveyed). Prompted models write the v3 Play CDN (`cdn.tailwindcss.com` + inline `tailwind.config`) 10/10, which host CSPs block. BaroCSS 0.83–0.995 vs `@tailwindcss/browser` 1.000 (8/10). The biggest gap is the missing root font-family in preflight (serif text). Inline v3 config colours are lost in every arm (idea: Discussion).
+
+### Testing the positioning (from 2026-09-26)
+Positioning (human decision, Discussion #211): production runtime companion to a Tailwind build. The next research tries to disprove it:
+- [#218](https://github.com/barocss/barocss/issues/218): can the build pre-generate AI classes (`@source inline()`) and make the runtime unnecessary?
+- [#219](https://github.com/barocss/barocss/issues/219): do runtime classes use the app's own theme (shadcn tokens) like the build does?
