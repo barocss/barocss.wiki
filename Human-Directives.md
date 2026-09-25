@@ -1,0 +1,8 @@
+# Human directives (standing)
+
+Product-level instructions from the human that still apply under V3. Each came from a `directive` Issue, closed on 2026-09-26 when this page took over. Process-level V1 directives (contracts, draft PRs, lanes) were retired with V1.
+
+- **Both target flows.** Target code generation (AI writes React + Tailwind, v0/Lovable) *and* runtime JSON/HTML specs rendered at runtime (json-render, A2UI, MCP Apps). A claim holds for both only when both were measured. (#170)
+- **Rank parity by what AI UI platforms emit.** Parity fixes are ordered by frequency in v0/shadcn-style output, today via the corpus coverage test (`tests/compat/parity-corpus.test.ts`). Keep O3 (styling provenance) separate from O2. (#169)
+- **Product code reaches GitHub only with human approval.** In V3 that means the human approves merging each checkpoint PR into `develop`. (#162)
+- **New:** the Planner keeps creating Issues for new directions, especially research on AI-based UI systems (2026-09-25/26, in conversation).
