@@ -9,6 +9,8 @@ Product-level instructions from the human that still apply under V3. Each came f
 - **O2 done; keep researching (2026-09-26).**
 - **O4 done; keep researching (2026-09-26).**
 - **O5 done; keep researching (2026-09-26).**
+- **Prepare the external launch (2026-09-26):** drafts and demos only (#378, #379); nothing is published or posted without the human's approval, and no `main` merge deploys them until then.
+- **Re-research the Vision's bigger direction (2026-09-26),** including whether BaroCSS should build a json-render-like UI layer (#376, #377).
 - **Support Tailwind 4.3 syntax too (2026-09-26).** The parity target **moves to Tailwind 4.3.x** (primary; 4.1.13 kept for comparison), because BaroCSS runs next to the user's build and must match the version they run (real starters use ^4.3.2). Utilities and syntax added in 4.2/4.3 are in scope (#304).
 - **Releases are delegated to the Planner (2026-09-26):** every release step, including merging the checkpoint / version / main / sync PRs and publishing, when `pnpm check`, CI and required reviews are green.
 - **New:** the Planner keeps creating Issues for new directions, especially research on AI-based UI systems (2026-09-25/26, in conversation).
