@@ -7,5 +7,6 @@ Product-level instructions from the human that still apply under V3. Each came f
 - **Product code reaches GitHub only with human approval.** In V3 that means the human approves merging each checkpoint PR into `develop`. (#162)
 - **Positioning (2026-09-26, Discussion #211):** BaroCSS is the production runtime companion to a Tailwind build, for UI classes that arrive from AI at runtime. PR #101's json-render preload is revived as part of it (#212).
 - **O2 done; keep researching (2026-09-26).**
+- **Support Tailwind 4.3 syntax too (2026-09-26).** Parity targets Tailwind 4.3 (latest 4.3.x) as well as 4.1.13; utilities and syntax added in 4.2/4.3 are in scope.
 - **Releases are delegated to the Planner (2026-09-26):** every release step, including merging the checkpoint / version / main / sync PRs and publishing, when `pnpm check`, CI and required reviews are green.
 - **New:** the Planner keeps creating Issues for new directions, especially research on AI-based UI systems (2026-09-25/26, in conversation).
