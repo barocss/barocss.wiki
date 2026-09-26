@@ -1,6 +1,10 @@
 # Release Status
 
-## Published: 0.10.3 (2026-09-26, security patch)
+## Published: 0.11.0 (2026-09-27)
+
+`@barocss/*` **0.11.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36253845888), PR #410). Minor because output order changed: rules now follow Tailwind 4.3.3's property order (#401), so for overlapping utilities on one element the winning class matches Tailwind and can differ from 0.10.x; `RuleKey` widens to `(number | string)[]`. Also: opacity modifiers on arbitrary/custom-property colours match 4.3.3 (#393); `!important` is no longer added inside `@property`/`@font-face`/`@keyframes`/`@counter-style`, and the runtime inserts root rules one by one (#406). Browser fuzz (#406): no real scope escape; a local multi-seed browser ratchet (`scripts/fuzz/browser-ratchet.mjs`) is now part of the pre-release checklist.
+
+## Previous: 0.10.3 (2026-09-26, security patch)
 
 `@barocss/*` **0.10.3** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36249946193), PR #399). Security (#392): class input with unusual separator characters can no longer produce a rule that applies outside its element; the fuzz CI ratchet now runs several seeds. Also `bg-[var(--x)]` / `ring-[var(--x)]` as colours (#386) and cross-partition rule order (#387). Upgrading is recommended.
 
