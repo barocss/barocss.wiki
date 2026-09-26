@@ -1,6 +1,14 @@
 # Release Status
 
-## Published: 0.6.0 (2026-09-26)
+## Published: 0.7.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.7.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36227497769), `main` `384ea03`, PR #298), with tags and GitHub Releases. Released by the Planner under the owner's release delegation.
+
+Contents: the server companion API `generateCssForHtml` with the client handoff (SSR), static custom utilities, `config.prefix` parsing, `animate-*` keyframes, and docs for dark-mode mapping and an Astro/SSR recipe.
+
+Process note: the first two `main` merges failed the release workflow's test job on a wall-clock linearity test (52 ms against < 50, then a 33× ratio against < 30). The extractor was verified linear, and the test now counts regex calls deterministically (#295, #297). Keep release-gating tests free of wall-clock budgets.
+
+## Previous: 0.6.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.6.0** are on npm as `latest`, published by the `npm-release` workflow ([run](https://github.com/barocss/barocss/actions/runs/36220255358)) from `main` `2035fe6` (PR #278), with tags and GitHub Releases. Release tracking: [#276](https://github.com/barocss/barocss/issues/276).
 
