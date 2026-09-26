@@ -1,6 +1,14 @@
 # Release Status
 
-## Published: 0.5.0 (2026-09-26)
+## Published: 0.6.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.6.0** are on npm as `latest`, published by the `npm-release` workflow ([run](https://github.com/barocss/barocss/actions/runs/36220255358)) from `main` `2035fe6` (PR #278), with tags and GitHub Releases. Release tracking: [#276](https://github.com/barocss/barocss/issues/276).
+
+Contents: a security fix for 0.5.0 (upgrade recommended), SSR server output and per-class caching (first paint 1.000, ~0.1 ms per request warm), browser rule GC on by default, and theme/companion fixes. See each package's `CHANGELOG.md`.
+
+Release process note: after each publish, merge `main` back into `develop` (the provenance check requires the next candidate to contain the previous `main`).
+
+## Previous: 0.5.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.5.0** are on npm as `latest`, published by the `npm-release` workflow ([run](https://github.com/barocss/barocss/actions/runs/36214488458)) from `main` `b4dac33` (PR #262), with tags and GitHub Releases. Release tracking: [#256](https://github.com/barocss/barocss/issues/256).
 
