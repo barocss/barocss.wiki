@@ -1,6 +1,18 @@
 # Release Status
 
-## Published: 0.8.1 (2026-09-26, security patch)
+## Published: 0.8.2 (2026-09-26, security + availability patch)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.2** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36235405184), PR #342). Released by the Planner under the owner's release delegation. Found by the #319 fuzz campaign and triaged by the BaroCSS Review session:
+- security (#332): no class input can produce an unbalanced selector or prelude that disables the rules following it in concatenated CSS
+- availability (#333): generation never throws; one bad class no longer fails a server sheet
+- #334: digit-leading classes (every `2xl:`) are escaped and apply
+- #337: the browser runtime is silent unless debug is on
+
+Also: logical radius (#321), CJS `require` exports (#322), vite 8.3.1 (#305; CDN build 63.4 → 47.9 KB gz). **Upgrading is recommended for all 0.x users.**
+
+Process note: the checkpoint CI failed at "Check packed package exports", a CI-only step, because #322's nested export conditions broke the check script; fixed in a00dc15. Integration checks now also run `node .github/scripts/check-packages.mjs`.
+
+## Previous: 0.8.1 (2026-09-26, security patch)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.1** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36233192071), `main` `7a123a1`, PR #330), with tags and GitHub Releases. Released by the Planner under the owner's release delegation; post-release sync #331 merged.
 
