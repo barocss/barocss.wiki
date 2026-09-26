@@ -88,3 +88,6 @@ Var-only classes are now judged by their effective partner value. Tuned corpus: 
 
 ### HTML email (#250, 2026-09-26)
 No BaroCSS role: 0/10 neutral email outputs used utility classes. With explicit Tailwind, BaroCSS server output fails 7/8 static email-compat rules (vars, oklch, @property). A resolved-literal mode would be needed, and it isn't small. Existing inliners were compared from docs only. Same pattern as #199/#249: no ecosystem pull, no utility classes.
+
+### Where runtime classes reach production (#252, 2026-09-26; desk, L0/L1)
+Runtime classes reach production **wherever content or design is loaded as data after the build**. The top leads: Plasmic Loader + Tailwind (the vendor tells users to safelist by hand), and CMS HTML / rich text with editor- or AI-written utilities (Hyvä, Payload, Sanity, HubSpot; several workarounds, including Hyvä's documented in-browser compile). Not a fit: v0, Lovable and shadcn MCP, which rebuild on publish.
