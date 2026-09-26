@@ -1,6 +1,10 @@
 # Release Status
 
-## Published: 0.10.1 (2026-09-26, patch)
+## Published: 0.10.2 (2026-09-26, patch)
+
+`@barocss/*` **0.10.2** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36248177791), PR #390). The Shadow DOM fix (#384): `@property`-backed utilities (gradients, `shadow-*`, `ring-*`, `translate-*`) now work in `root` mode; a full-corpus shadow-mode test in Chromium, Firefox and WebKit went from 20/338 + 41/567 differences to 0/0. Upgrade recommended for Shadow DOM users (0.9.0–0.10.1).
+
+## Previous: 0.10.1 (2026-09-26, patch)
 
 `@barocss/*` **0.10.1** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36242398540), PR #368). Variant parity (#354, #360) and border parity (#344: `border-x/y` use logical `inline` / `block`), plus `bg-(…:--x)` type hints and `stroke-[<length>]` (#303).
 
