@@ -1,6 +1,10 @@
 # Release Status
 
-## Published: 0.10.0 (2026-09-26)
+## Published: 0.10.1 (2026-09-26, patch)
+
+`@barocss/*` **0.10.1** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36242398540), PR #368). Variant parity (#354, #360) and border parity (#344: `border-x/y` use logical `inline` / `block`), plus `bg-(…:--x)` type hints and `stroke-[<length>]` (#303).
+
+## Previous: 0.10.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.10.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36239925219), PR #362). Released by the Planner under the owner's release delegation.
 
