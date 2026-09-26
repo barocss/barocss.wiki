@@ -1,6 +1,12 @@
 # Release Status
 
-## Published: 0.7.0 (2026-09-26)
+## Published: 0.8.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36231234201), `main` `7794846`, PR #317), with tags and GitHub Releases. Released by the Planner under the owner's release delegation; post-release sync #318 merged.
+
+Contents: **Tailwind 4.3 support.** The parity reference is 4.3.3 (100% on both corpora), with the 4.3 theme data, logical properties, scrollbar and font-features utilities, zoom, tab-size, container-size / not-@container, text-shadow and the shadow fixes. Also: vitest 5 (faster tests) and the adoption doc fixes (#306), after which a weaker model adopted it in a real starter 2/2.
+
+## Previous: 0.7.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.7.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36227497769), `main` `384ea03`, PR #298), with tags and GitHub Releases. Released by the Planner under the owner's release delegation.
 
