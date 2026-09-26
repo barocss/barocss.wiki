@@ -97,3 +97,7 @@ Server-rendered pages with runtime classes **need a server companion**. The clie
 
 ### Runtime cost at scale (#265, 2026-09-26)
 Insertion is production-ready at scale: ~45 ms to styled at every scale up to 20k classes, 0 long tasks, lower heap than `@tailwindcss/browser` (which blocks at 20k: TBT 668 ms, a 105 ms long task). But rules are never reclaimed: 5 minutes of churn grew BaroCSS from 6.1k to 289k rules (19 MB CSS, 144 MB heap), and `@tailwindcss/browser` leaks the same way. Rule GC: #269. The fixed ~45 ms delay: #270.
+
+### Real-world demand (#264, 2026-09-26; desk, low-medium confidence)
+Public reports concentrate in **Tailwind v4 apps with database/CMS-driven classes** (v4 dropped the `safelist` config) and in Magento/Hyvä, whose vendor built its own CMS JIT. Page builders and AI UI show ~0 public bug reports. Workarounds: ~55% safelist, ~22% compile on save, ~11% vars/inline styles, ~11% Play CDN / sandbox, 0% gave up.
+**Planner decision:** O4's primary scenario is a Tailwind v4 site with CMS/DB-driven classes, server-rendered, which is exactly the #266 → #267 / #268 path. AI-written content is one source of those classes. A deeper demand pass isn't needed to pick this; revisit if adoption stalls.
