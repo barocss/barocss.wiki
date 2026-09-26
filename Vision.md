@@ -25,4 +25,6 @@ The production runtime companion to a Tailwind build, for UI classes that arrive
 
 - **L3 evidence for the positioning (#231):** real opus and haiku json-render specs in a built shadcn app. Share of elements matching the reference: build only 0.16, `@tailwindcss/browser` 0.00 (it alters the app shell), BaroCSS companion mode 0.86 with the shell untouched and mount→styled 0.5 ms. 0 invented classes, 0 theme misses. The remaining misses are the model overriding component classes, as tailwind-merge intends (not counted as gaps), plus `space-*` (#238).
 
+- Browser support floor (#237): Chrome 85+, Safari/iOS 16.4+, Firefox 128+, the engines with `@property`. No `@property` fallback block (Tailwind's is 327 B gz); document the floor instead.
+
 Where work stands: Issues. What is being considered: Discussions. Workflow: `docs/autonomy-v3.md`.
