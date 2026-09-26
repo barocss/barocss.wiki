@@ -1,6 +1,12 @@
 # Release Status
 
-## Published: 0.8.0 (2026-09-26)
+## Published: 0.8.1 (2026-09-26, security patch)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.1** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36233192071), `main` `7a123a1`, PR #330), with tags and GitHub Releases. Released by the Planner under the owner's release delegation; post-release sync #331 merged.
+
+Security fixes (#323, reviewed by the BaroCSS Review session): generated CSS can't end an enclosing HTML `<style>` element, whatever the input, and theme configuration can't change the structure of the `:root` variable block. Docs: server examples use `ssrStyleTag` (#326). **Upgrading is recommended for all 0.x users.**
+
+## Previous: 0.8.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36231234201), `main` `7794846`, PR #317), with tags and GitHub Releases. Released by the Planner under the owner's release delegation; post-release sync #318 merged.
 
