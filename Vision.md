@@ -19,12 +19,14 @@ The production runtime companion to a Tailwind build, for UI classes that arrive
 - Per-family patching reaches exact Tailwind 4.1.13 parity (E-008, E-010).
 - A per-class resolution report shown to the agent removed first-try misses in one run (E-011); but a strong generator emits no genuinely invalid tokens (0/218, #181); every catch was a BaroCSS parity gap. For strong generators, first-try correctness = Tailwind 4.1.13 parity. Weaker generators are the open case ([Discussion #180](https://github.com/barocss/barocss/discussions/180), #184).
 
-- First-try correctness is tracked as a number: frequency-weighted parity over a 334-class corpus of AI UI output (shadcn + E-007/E-011), `pnpm --filter @barocss/kit exec vitest run tests/compat/parity-corpus.test.ts`. Baseline 92.3% of 2743 uses (2026-09-25, #188); 96.5% after #176-#178. Tailwind 4.1.13 and 4.3.3 are equivalent on this corpus (#196). **100% (338/338) on 2026-09-26 (#241)**: KNOWN_FAILURES is empty.
+- First-try correctness is tracked as a number: frequency-weighted parity over a 334-class corpus of AI UI output (shadcn + E-007/E-011), `pnpm --filter @barocss/kit exec vitest run tests/compat/parity-corpus.test.ts`. Baseline 92.3% of 2743 uses (2026-09-25, #188); 96.5% after #176-#178. Tailwind 4.1.13 and 4.3.3 are equivalent on this corpus (#196). **100% (338/338) on 2026-09-26 (#241)**: KNOWN_FAILURES is empty. The held-out corpus of real model output plus fresh shadcn is also **100% (567/567)** (#243 → #247).
 
 - As a no-build runtime, BaroCSS is not unique against `@tailwindcss/browser` in the MCP Apps HTML scenario (#198); being a runtime is not by itself the differentiator.
 
 - **L3 evidence for the positioning (#231):** real opus and haiku json-render specs in a built shadcn app. Share of elements matching the reference: build only 0.16, `@tailwindcss/browser` 0.00 (it alters the app shell), BaroCSS companion mode 0.86 with the shell untouched and mount→styled 0.5 ms. 0 invented classes, 0 theme misses. The remaining misses are the model overriding component classes, as tailwind-merge intends (not counted as gaps), plus `space-*` (#238).
 
 - Browser support floor (#237): Chrome 85+, Safari/iOS 16.4+, Firefox 128+, the engines with `@property`. No `@property` fallback block (Tailwind's is 327 B gz); document the floor instead.
+
+- Second companion scenario (#253, AI-written CMS content in a built site): BaroCSS 0.938 (haiku 1.000) vs safelist 0.695, `@tailwindcss/browser` 1.000 with 2 site elements changed; BaroCSS damaged 0. The one miss cause is runtime breakpoint order (#254).
 
 Where work stands: Issues. What is being considered: Discussions. Workflow: `docs/autonomy-v3.md`.
