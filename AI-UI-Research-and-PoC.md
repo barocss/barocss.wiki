@@ -85,3 +85,6 @@ Unprompted, models use plain `<style>`: 16/16 single-file outputs (landing pages
 
 ### Parity comparator (#245)
 Var-only classes are now judged by their effective partner value. Tuned corpus: still 100% (it had no var-only classes). Held-out: 94.5% → 97.7%; 21/22 var-only classes match. Remaining held-out gaps: #246 / #247 / #248.
+
+### HTML email (#250, 2026-09-26)
+No BaroCSS role: 0/10 neutral email outputs used utility classes. With explicit Tailwind, BaroCSS server output fails 7/8 static email-compat rules (vars, oklch, @property). A resolved-literal mode would be needed, and it isn't small. Existing inliners were compared from docs only. Same pattern as #199/#249: no ecosystem pull, no utility classes.
