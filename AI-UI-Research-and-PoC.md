@@ -94,3 +94,6 @@ Runtime classes reach production **wherever content or design is loaded as data 
 
 ### SSR (#266, 2026-09-26)
 Server-rendered pages with runtime classes **need a server companion**. The client runtime alone leaves 270–340 ms of unstyled CMS blocks (4× CPU slowdown, Fast 3G). `@barocss/server` as-is reaches 0.80 at first paint, and 1.0 with app-side fixes, at 7–10 ms per request. Gaps: only `--color-*` vars defined, repeated root/@property blocks, no variant ordering, no dedupe against the build (#267), plus no API for "CSS for this HTML minus the build" and no client handoff (#268).
+
+### Runtime cost at scale (#265, 2026-09-26)
+Insertion is production-ready at scale: ~45 ms to styled at every scale up to 20k classes, 0 long tasks, lower heap than `@tailwindcss/browser` (which blocks at 20k: TBT 668 ms, a 105 ms long task). But rules are never reclaimed: 5 minutes of churn grew BaroCSS from 6.1k to 289k rules (19 MB CSS, 144 MB heap), and `@tailwindcss/browser` leaks the same way. Rule GC: #269. The fixed ~45 ms delay: #270.
