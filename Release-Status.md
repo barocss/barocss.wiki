@@ -1,6 +1,12 @@
 # Release Status
 
-## Published: 0.8.2 (2026-09-26, security + availability patch)
+## Published: 0.9.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.9.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36237333184), PR #350). Released by the Planner under the owner's release delegation.
+
+Contents: **Shadow DOM widgets** (#327: a `root` option, root-scoped preflight, shared constructable sheets, 20 widgets 664 KB → 38 KB, embed parity 1.0); **new theme keys** create utilities (#300), with Tailwind's per-root precedence for custom keys (#338); **preflight and `rounded-full` match Tailwind 4.3.3** (#336, with a comparison fixture); `content-["x"]` quoting (#325); a wider fuzz ratchet (#339); a **security guide** for untrusted class input (#345).
+
+## Previous: 0.8.2 (2026-09-26, security + availability patch)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.8.2** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36235405184), PR #342). Released by the Planner under the owner's release delegation. Found by the #319 fuzz campaign and triaged by the BaroCSS Review session:
 - security (#332): no class input can produce an unbalanced selector or prelude that disables the rules following it in concatenated CSS
