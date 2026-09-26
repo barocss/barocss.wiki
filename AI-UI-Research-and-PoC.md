@@ -79,3 +79,9 @@ Runtime classes match a shadcn app's theme **only via config**: pointing `theme.
 
 ### Companion mode today (2026-09-26, local develop)
 Next to a Tailwind build, the runtime is configured with: `cssVarPrefix: 'tw'`, so build and runtime composites share variable names (#222: box-shadow, transform and border-style compose 8/8, 10/10, 8/8; filter and gradients still wait on #229); `skipExisting`, so it injects only what the build lacks (#210: duplicates 47 → 0); the `shadcnTheme` preset, so runtime classes use the app's tokens (#223: 28/28); `preloadJsonRenderClasses`, for 0 ms mount→styled (#212); and a layered preflight, so the app's base wins (#208). Known remaining gap: BaroCSS's untyped `@property` registrations win over the build's typed ones under the `tw` prefix, which affects only transitions on those vars.
+
+### What models write for single-file HTML (#249, 2026-09-26)
+Unprompted, models use plain `<style>`: 16/16 single-file outputs (landing pages, prototypes), 0 used the Tailwind Play CDN. Together with #199 (MCP Apps 0/10 utilities), the pattern is consistent: **models write utility classes only when the surrounding ecosystem asks for them** (shadcn, json-render, a prompt or template that says Tailwind). BaroCSS's relevance follows those ecosystems, which is why the build-companion positioning (#182, #231) is where the evidence is.
+
+### Parity comparator (#245)
+Var-only classes are now judged by their effective partner value. Tuned corpus: still 100% (it had no var-only classes). Held-out: 94.5% → 97.7%; 21/22 var-only classes match. Remaining held-out gaps: #246 / #247 / #248.
