@@ -1,6 +1,10 @@
 # Release Status
 
-## Published: 0.10.2 (2026-09-26, patch)
+## Published: 0.10.3 (2026-09-26, security patch)
+
+`@barocss/*` **0.10.3** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36249946193), PR #399). Security (#392): class input with unusual separator characters can no longer produce a rule that applies outside its element; the fuzz CI ratchet now runs several seeds. Also `bg-[var(--x)]` / `ring-[var(--x)]` as colours (#386) and cross-partition rule order (#387). Upgrading is recommended.
+
+## Previous: 0.10.2 (2026-09-26, patch)
 
 `@barocss/*` **0.10.2** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36248177791), PR #390). The Shadow DOM fix (#384): `@property`-backed utilities (gradients, `shadow-*`, `ring-*`, `translate-*`) now work in `root` mode; a full-corpus shadow-mode test in Chromium, Firefox and WebKit went from 20/338 + 41/567 differences to 0/0. Upgrade recommended for Shadow DOM users (0.9.0–0.10.1).
 
