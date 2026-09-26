@@ -1,5 +1,18 @@
 # Release Status
 
+## Published: 0.5.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.5.0** are on npm as `latest`, published by the `npm-release` workflow ([run](https://github.com/barocss/barocss/actions/runs/36214488458)) from `main` `b4dac33` (PR #262), with tags and GitHub Releases. Release tracking: [#256](https://github.com/barocss/barocss/issues/256).
+
+Highlights: Tailwind 4.1.13 parity on AI-generated UI (100% on a tuned and a held-out corpus), security hardening for untrusted class strings, and the production runtime companion for Tailwind-built apps. Behaviour changes and migration notes are in each package's `CHANGELOG.md`.
+
+Known limitations fixed after 0.5.0 (next patch): self-referencing theme root vars (#260). Named custom spacing (#261) is in progress.
+
+---
+
+## Earlier history
+
+
 Last verified: September 23, 2026.
 
 | Track | Status | Evidence |
