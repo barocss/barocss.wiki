@@ -1,6 +1,14 @@
 # Release Status
 
-## Published: 0.9.0 (2026-09-26)
+## Published: 0.10.0 (2026-09-26)
+
+`@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.10.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36239925219), PR #362). Released by the Planner under the owner's release delegation.
+
+Contents: **strict CSP** (#347: a `nonce` option and constructable-sheet mode; on a strict-CSP page parity goes from 0.02 with 572 violations to 1.0 with 0 violations; `ssrStyleTag` takes a nonce; #356 warns on a mismatched later call); **negated variants** and `group-aria-*` (#352); fuzz tidy-ups (#335); security-guide additions (#353: url() CSP and pre-filter; #355: Shadow DOM limits).
+
+Process note: the first `main` merge (#359) failed the release test job on a timing ratio (49–56×). Extraction was re-measured as linear on develop and on 0.8.0; the test now counts bytes scanned deterministically (#361). A test-only changeset had to be dropped, because the publish check rejects pending changesets. **No release-gating test measures wall-clock time any more.**
+
+## Previous: 0.9.0 (2026-09-26)
 
 `@barocss/kit`, `@barocss/browser` and `@barocss/server` **0.9.0** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36237333184), PR #350). Released by the Planner under the owner's release delegation.
 
