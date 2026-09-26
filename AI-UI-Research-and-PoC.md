@@ -91,3 +91,6 @@ No BaroCSS role: 0/10 neutral email outputs used utility classes. With explicit 
 
 ### Where runtime classes reach production (#252, 2026-09-26; desk, L0/L1)
 Runtime classes reach production **wherever content or design is loaded as data after the build**. The top leads: Plasmic Loader + Tailwind (the vendor tells users to safelist by hand), and CMS HTML / rich text with editor- or AI-written utilities (Hyvä, Payload, Sanity, HubSpot; several workarounds, including Hyvä's documented in-browser compile). Not a fit: v0, Lovable and shadcn MCP, which rebuild on publish.
+
+### SSR (#266, 2026-09-26)
+Server-rendered pages with runtime classes **need a server companion**. The client runtime alone leaves 270–340 ms of unstyled CMS blocks (4× CPU slowdown, Fast 3G). `@barocss/server` as-is reaches 0.80 at first paint, and 1.0 with app-side fixes, at 7–10 ms per request. Gaps: only `--color-*` vars defined, repeated root/@property blocks, no variant ordering, no dedupe against the build (#267), plus no API for "CSS for this HTML minus the build" and no client handoff (#268).
