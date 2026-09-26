@@ -6,4 +6,5 @@ Product-level instructions from the human that still apply under V3. Each came f
 - **Rank parity by what AI UI platforms emit.** Parity fixes are ordered by frequency in v0/shadcn-style output, today via the corpus coverage test (`tests/compat/parity-corpus.test.ts`). Keep O3 (styling provenance) separate from O2. (#169)
 - **Product code reaches GitHub only with human approval.** In V3 that means the human approves merging each checkpoint PR into `develop`. (#162)
 - **Positioning (2026-09-26, Discussion #211):** BaroCSS is the production runtime companion to a Tailwind build, for UI classes that arrive from AI at runtime. PR #101's json-render preload is revived as part of it (#212).
+- **O2 done; keep researching (2026-09-26).**
 - **New:** the Planner keeps creating Issues for new directions, especially research on AI-based UI systems (2026-09-25/26, in conversation).

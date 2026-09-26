@@ -11,7 +11,8 @@ The production runtime companion to a Tailwind build, for UI classes that arrive
 
 ## Outcomes
 - **O1 (done):** an agent modifies and verifies styling on a running BaroCSS page with no BaroCSS-specific help.
-- **O2 (active):** an AI generates new UI with BaroCSS classes that renders as intended on the first try.
+- **O2 (done, 2026-09-26, human decision):** an AI generates new UI with BaroCSS classes that renders as intended on the first try. Evidence: parity 100% on a tuned and a held-out corpus (#241, #247); real-model end-to-end runs in built apps (json-render #231: 0.904; CMS content #253/#254: 1.000); an agent sets it up from the docs (#242); released as 0.5.0.
+- **O4 (active):** the BaroCSS companion runtime is production-ready and reaches real apps where Tailwind classes arrive after the build (page builders, CMS content, json-render). Open questions: real-world demand, runtime cost at scale, adoption.
 - **O3 (not needed for now):** an AI explains why an element looks the way it does. #183: the browser plus CDP already answers what BaroCSS's APIs answer; no BaroCSS-specific surface needed.
 
 ## Stable findings
