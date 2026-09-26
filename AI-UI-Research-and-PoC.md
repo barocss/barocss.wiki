@@ -101,3 +101,6 @@ Insertion is production-ready at scale (the ~45 ms to styled first reported was 
 ### Real-world demand (#264, 2026-09-26; desk, low-medium confidence)
 Public reports concentrate in **Tailwind v4 apps with database/CMS-driven classes** (v4 dropped the `safelist` config) and in Magento/Hyvä, whose vendor built its own CMS JIT. Page builders and AI UI show ~0 public bug reports. Workarounds: ~55% safelist, ~22% compile on save, ~11% vars/inline styles, ~11% Play CDN / sandbox, 0% gave up.
 **Planner decision:** O4's primary scenario is a Tailwind v4 site with CMS/DB-driven classes, server-rendered, which is exactly the #266 → #267 / #268 path. AI-written content is one source of those classes. A deeper demand pass isn't needed to pick this; revisit if adoption stalls.
+
+### Embedded AI widgets / Shadow DOM (#320, 2026-09-26)
+Embedded widgets work **partly** today: a runtime with `insertionPoint` inside the shadow root, `preflight: false` and `observe(wrapper)` styles utilities and dynamic classes inside the root with 0/9 host damage. Gaps: preflight always goes to `document.head` (useless in the root, and it restyles the host 8/9); no sheet sharing across roots (20 widgets = 664 KB / 743 ms); host font and colour leak in. `@tailwindcss/browser` has no root option at all, so this is a differentiator (#327).
