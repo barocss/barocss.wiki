@@ -1,6 +1,18 @@
 # Release Status
 
-## Published: 0.11.1 (2026-09-27)
+## Published: 0.11.2 (2026-09-27 UTC)
+
+All three packages (`@barocss/kit`, `@barocss/browser`, `@barocss/server`) are npm `latest` **0.11.2**. [Release PR #451](https://github.com/barocss/barocss/pull/451) merged to `main@0f3560a3c3a6ddfb87a83ff9ed3470749c84e1f0`. The single [manual OIDC publish run](https://github.com/barocss/barocss/actions/runs/36321835125) succeeded. [Independent postflight](https://github.com/barocss/barocss/pull/451#issuecomment-5856240655) confirmed exact npm versions, dependencies, three tags at the release SHA and three published Releases. [Fresh consumer checks](https://github.com/barocss/barocss/pull/451#issuecomment-5856245732) passed installation, ESM, CommonJS, theme/CDN imports and CSS generation. Do not republish this version.
+
+Fixes: empty runtime style segment collection (#440), Shadow DOM property registration under strict CSP (#442), transparent gradient via fallback (#445), and dark variant ordering with arbitrary-value parsing (#448). The release also includes accepted example/research updates. Synthetic json-render and authored visual fixtures do not establish live model output quality. Four deferred rendering gaps from #438 remain; corrected fallback coverage was Chromium-only.
+
+The [Docs staging correction #452](https://github.com/barocss/barocss/pull/452) separated the published Docs version from source package versions. [Release Pages deployment](https://github.com/barocss/barocss/actions/runs/36321706680) and live HTTP checks passed with install links intentionally on published 0.11.1 before npm publication. A separate Docs-only update will point these links at 0.11.2 after the post-release ancestry sync; it does not publish npm again.
+
+## Current release ownership
+
+The owner delegated release work to Planner on September 26 and explicitly requested autonomous release completion on September 27. Planner may merge reviewed checkpoint/version/main/sync PRs and run the explicit OIDC publication when required checks pass. See [Human Directives](Human-Directives). Main stays protected; there is no automatic main-to-npm publication or branch-protection bypass. The manual-owner-merge wording in the September 23 history below is historical.
+
+## Previous: 0.11.1 (2026-09-27)
 
 `@barocss/*` **0.11.1** are on npm as `latest` (publish [run](https://github.com/barocss/barocss/actions/runs/36259515258), PR #418). Fixes the boot-time FOUC race where `transition` utilities animated from unstyled values on about 1 in 20 to 1 in 3 first paints (#405/#407; app transitions are untouched), and hardens the scope guard against class matches inside attribute values (#396).
 
