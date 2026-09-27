@@ -118,3 +118,13 @@ Unique class tokens that generate no CSS in five committed corpora: #182 0/93, #
 ## #415 streaming (provisional)
 
 0 junk rules; final style <1 ms after the last token; <1% wrong intermediate samples (APP-owned: set classes when a tag closes). N=3–7 over 2 runs; a confirming run waits for a quiet host.
+
+### Multi-turn json-render deterministic replay (#446, 2026-09-27)
+
+Owner-directed AI UI research continues beyond #376. [Accepted evidence](https://github.com/barocss/barocss/issues/446#issuecomment-5853522675): Review ACCEPT on `58a26be0ca50533aff6b4567bb7e9fc0eed83cf7`; local develop integration `bac630545effe919c745ca0b3543870a96cd4830`. Official json-render 0.21.0 and Chromium 148 replayed hand-authored settings, dashboard and kiosk specs through four stages, four styling arms and two repeats (96 rows; 48 screenshots).
+
+Fixed catalog, bounded props and utility classes with existing BaroCSS preload each passed measured layout checks in 24/24 rows. The matched initial-build-only utility control passed 6/24; later tokens lacked CSS persistently. All arms passed the measured DOM, input, focus, action, theme and host checks. Review reproduced results and screenshots. Bundle hashes vary across checkout paths because of esbuild source labels; measurement and screenshot equality does not imply cross-path bundle equality.
+
+Planner adopts the narrow conclusion: existing preload handles new utility tokens absent from build CSS. No advantage over fully compiled fixed/bounded variants, new UI layer/API need, or live-model reliability was established. State preservation is renderer/store/host behavior. Coverage is limited to hand-authored specs, selected style/host properties, one browser and synchronous preload; it does not establish arbitrary streaming, accessibility or model-generation quality.
+
+NEXT research decision: evaluate whether real model-generated repeated edits benefit from extra styling freedom, using the frozen comparison and independent scoring. Before paid execution, prepare verified provider/model availability, billing route, full-context token budget and enforceable cost limit for owner approval. The report's $5.20 is provisional planning only, not an approved budget. An existing-helper example is a possible follow-up, not a reason to add a package. No timers, paid generation or release are authorized by this record.
