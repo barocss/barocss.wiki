@@ -127,7 +127,7 @@ Fixed catalog, bounded props and utility classes with existing BaroCSS preload e
 
 Planner adopts the narrow conclusion: existing preload handles new utility tokens absent from build CSS. No advantage over fully compiled fixed/bounded variants, new UI layer/API need, or live-model reliability was established. State preservation is renderer/store/host behavior. Coverage is limited to hand-authored specs, selected style/host properties, one browser and synchronous preload; it does not establish arbitrary streaming, accessibility or model-generation quality.
 
-NEXT research decision: evaluate whether real model-generated repeated edits benefit from extra styling freedom, using the frozen comparison and independent scoring. Before paid execution, prepare verified provider/model availability, billing route, full-context token budget and enforceable cost limit for owner approval. The report's $5.20 is provisional planning only, not an approved budget. An existing-helper example is a possible follow-up, not a reason to add a package. No timers, paid generation or release are authorized by this record.
+Earlier research decision after #446: evaluate whether real model-generated repeated edits benefit from extra styling freedom, using the frozen comparison and independent scoring. Before paid execution, prepare verified provider/model availability, billing route, full-context token budget and enforceable cost limit for owner approval. The report's $5.20 is provisional planning only, not an approved budget. An existing-helper example is a possible follow-up, not a reason to add a package. No timers, paid generation or release are authorized by this record.
 
 ### Long-lived chat after style-segment reclamation (#431, 2026-09-27)
 
@@ -142,3 +142,12 @@ Planner adopts observed bounded rule/style counts for this workload with virtual
 The five visual findings cover missing gradient interpolation, invalid multi-layer arbitrary background composition, missing linear/radial mask stop utilities, and dark text rule ordering. Planner prioritizes [#448 dark text precedence](https://github.com/barocss/barocss/issues/448) as the first bounded product fix. Other gaps remain documented findings; do not infer they were repaired by research closure. The transition-property namespace difference is not a demonstrated visual defect.
 
 Independent review corrected inactive aspect-ratio/line-clamp controls before acceptance. The final evidence demonstrates those effects are active. Scope is hand-authored static rendering in one browser and fixed environments, not AI generation success, responsive/cross-browser equivalence or production performance. Nested transform-3d depth remains untested. No new UI layer or API is justified by this comparison alone.
+
+
+### NOW: bounded CSS variables versus runtime classes (#457, 2026-09-27)
+
+The owner requested the next research after the verified 0.11.2 release. [Issue #457](https://github.com/barocss/barocss/issues/457) compares existing bounded presets, typed/range-validated CSS variables with precompiled utilities, utility classes with BaroCSS preload, and the matching frozen-build control. At least 12 transparent authored edits across three scenarios will run in two viewports and two repeats. All unsupported cells remain in the matrix. The study must distinguish changing values from new styling rules and app/catalog responsibilities from runtime behavior. It may conclude that no BaroCSS code is needed.
+
+This is deterministic representability research using the existing approved #446 renderer/browser installation. It does not measure live-model quality, population frequency or general performance. Execute owns the isolated research and serial integration; Review independently checks the frozen comparison and final evidence. No new dependency downloads or paid calls are part of this work. No results are claimed yet.
+
+The completed #447 preparation remains separate: its harness/synthetic checks do not establish model performance, and its direct-API route/account/billing are not approved. The old $5.20 preliminary estimate from #446 is not an approved budget. The reviewed #447 approval packet is the detailed source for any future live-study decision; #457 does not authorize or substitute for that study.
