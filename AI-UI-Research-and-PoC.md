@@ -144,10 +144,25 @@ The five visual findings cover missing gradient interpolation, invalid multi-lay
 Independent review corrected inactive aspect-ratio/line-clamp controls before acceptance. The final evidence demonstrates those effects are active. Scope is hand-authored static rendering in one browser and fixed environments, not AI generation success, responsive/cross-browser equivalence or production performance. Nested transform-3d depth remains untested. No new UI layer or API is justified by this comparison alone.
 
 
-### NOW: bounded CSS variables versus runtime classes (#457, 2026-09-27)
+### Accepted: bounded CSS variables versus runtime classes (#457, 2026-09-27)
 
-The owner requested the next research after the verified 0.11.2 release. [Issue #457](https://github.com/barocss/barocss/issues/457) compares existing bounded presets, typed/range-validated CSS variables with precompiled utilities, utility classes with BaroCSS preload, and the matching frozen-build control. At least 12 transparent authored edits across three scenarios will run in two viewports and two repeats. All unsupported cells remain in the matrix. The study must distinguish changing values from new styling rules and app/catalog responsibilities from runtime behavior. It may conclude that no BaroCSS code is needed.
+[Issue #457](https://github.com/barocss/barocss/issues/457) compares bounded presets, typed/range-validated CSS variables with precompiled utilities, utility classes with existing BaroCSS preload, and the matching frozen-build control. [Independent Review ACCEPT](https://github.com/barocss/barocss/issues/457#issuecomment-5856697701) applies to exact task commit `15260623bef5d6b4a311d5238958bf16ae141f5f`. Local develop integration is `904d38a8efe7098c23e968e09a2940b0297b6e61`. The corrected manifest is `b5c47fbda88ff4063728dccea902f05f262b50daf2d9eab30df9c251ae8fc4ef`.
 
-This is deterministic representability research using the existing approved #446 renderer/browser installation. It does not measure live-model quality, population frequency or general performance. Execute owns the isolated research and serial integration; Review independently checks the frozen comparison and final evidence. No new dependency downloads or paid calls are part of this work. No results are claimed yet.
+Twelve authored requirements across settings, dashboard and kiosk were tested in two viewports and two repeats: 192 cells and screenshots, plus eight equal initial baseline cells. Review independently replayed all 192 cells; rows, policy probes, hashes and summaries matched, and all screenshots were byte-identical. All cells preserved DOM, state, focus, actions, theme and host styles. Six invalid variable-prop probes were rejected before mutation.
 
-The completed #447 preparation remains separate: its harness/synthetic checks do not establish model performance, and its direct-API route/account/billing are not approved. The old $5.20 preliminary estimate from #446 is not an approved budget. The reviewed #447 approval packet is the detailed source for any future live-study decision; #457 does not authorize or substitute for that study.
+| Arm | Frozen-rule supported passes / 48 | Observed requirement matches / 48 |
+| --- | ---: | ---: |
+| Bounded presets | 20 | 20 |
+| Presets plus typed CSS variables | 36 | 36 |
+| Classes plus BaroCSS preload | 48 | 48 |
+| Matched frozen utility build | 0 | 4 |
+
+The build control's four observed matches are dashboard one-column results: removing the compiled two-column rule exposes the browser's one-column default. The requested new class was absent. This distinction remains explicit; the visual requirement succeeded in those cells without a generated rule. Unsupported cells remain in all denominators.
+
+**Planner decision:** No new BaroCSS API or UI package is justified. An application with known edits can use named layout choices, finite numeric padding/gap/radius props in closed ranges, and precompiled state templates. The renderer formats validated values as CSS variables. Four fractional-value requirements passed with no generated CSS. When a new rule arrives after the build, the app can add a reviewed catalog/build rule or use existing BaroCSS preload with controlled class inputs. Preload added 1–3 rules / 35–152 serialized CSSOM bytes per authored edit. These are incremental rule bytes, not total payload or timing measurements.
+
+Hover italic, three columns and uppercase button were absent from the bounded vocabulary but worked with preload. These could also be compiled into a future catalog; the result does not establish runtime uniqueness. The narrow three-column title overflow shows that representability is not a UI-quality verdict. Variable-policy probes are not a general arbitrary-class/spec security audit.
+
+This is deterministic representability of 12 selected requirements, not live-model accuracy, population frequency, performance or cross-browser evidence. The first diagnostic run's rows/screenshots were overwritten; only actual summary/probe/row-ID remnants survive. They are disclosed and excluded from final conclusions. The corrected authoritative dataset is complete and independently reproduced. Freeze/case/radius/schema-boundary corrections are documented in the research RUN-LOG and BASELINE files.
+
+The completed #447 preparation remains separate: synthetic checks do not establish model performance, and its paid direct-API route/account/billing remain unapproved. The old $5.20 preliminary estimate is not an approved budget. #457 used existing approved dependencies, made no paid model calls, and requires no package release.
