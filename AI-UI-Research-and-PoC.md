@@ -202,3 +202,12 @@ The owner requested a local `@barocss/render` prototype and clarified the full o
 - **Open limitation:** #458 has not established successful real Codex JSON generation. Preserve its historical captures and do not reuse consumed single-invocation authority. #460 uses a concrete bounded two-generation packet, not the old 24-slot study. Its technical preparation can follow #459 without waiting for that whole study.
 
 The earlier research conclusions remain valid within their measured scope. The new package is an owner-directed experiment, not a claim that prior comparisons proved a missing renderer capability or a market advantage.
+
+
+### #459 accepted and locally integrated (2026-09-28)
+
+[Independent ACCEPT](https://github.com/barocss/barocss/issues/459#issuecomment-5862016673) binds task commit `a3b8fa8d81dba31a6d036ff14531584d4b3a82c3`. [Post-merge evidence](https://github.com/barocss/barocss/issues/459#issuecomment-5862042226) records local develop `2066ac677bfd8213127bc846efab861132a2a33c`: 15 contract/browser checks passed, library build and type-check passed, lint had zero errors, and existing published-package checks passed. Review found and verified a fix for repeated saved-JSON replay. The package README now explains validation, registry, React identity, host state/actions, CSS ownership and the planned AI loop, with checked JSON and JSX examples.
+
+The authored one-screen comparison preserved input/focus and produced byte-identical paired screenshots for initial, edited and narrow views in its recorded environment. App adapter counts are 18 lines for the prototype and 40 for json-render; these exclude renderer and shared policy/harness work and do not establish total effort or product superiority. Current shared harness is 147 lines and verification is 230; the checked-in older accounting snapshot is historical. The bounded comparison recommends the existing thin adapter for that screen. Planner retains the owner-directed private renderer as the #460 candidate to test the actual interaction goal; this is not a claim that #459 proved a general library advantage.
+
+No live AI success or release follows from #459. NEXT implementation is #460 after the verified local integration, using the direct independent Review route and a concrete new two-generation launch packet. Existing #458 capture authority is not reused.
