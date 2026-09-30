@@ -244,3 +244,12 @@ Planner recorded this bounded follow-up as [#461](https://github.com/barocss/bar
 The supported samples preserved input, action and next-screen names in both renderers, with equal paired screenshots/layout/state. This supports the local interaction route within the five-component profile contract. It does not establish a unique new renderer advantage or a completed realtime product. Median initial/next generation times were 10,095/8,058 ms (nine observations per stage); full UI still waits for a complete response.
 
 **NOW:** #461 preparation was assigned to Execute after the dependency resolved. Reuse installed stream helpers, distinguish synthetic delivery from actual model streams, preserve validated state/action boundaries, and prepare a concrete separately reviewed live packet. No new model dispatch is authorized by this preparation; the #458 allowance is exhausted.
+
+
+### #461 corrected preparation accepted; executable experiment next (2026-09-30)
+
+[Independent ACCEPT](https://github.com/barocss/barocss/issues/461#issuecomment-5902436128) covers exact preparation `4cc298252fde3426361991ec956c1448db387ded` and plan SHA-256 `ff9df0ba9c16c08e13a087978009ab4d3dbb6ed031620a6461d9d27493684141`. The durable allowance, duplicate terminal event and authoritative final-item defects are fixed. Review passed 13 focused tests, additional concurrency/final-item probes and all 144 synthetic screenshot hashes. Observed local develop merge is `501d6a11326179005371a286444b7e7979b37f70`; Execute owns final post-merge checks and closure.
+
+The current complete specJson envelope yields no SpecStream patches. Preview requires a complete valid candidate. These synthetic checks establish correctness only; actual early-screen delivery and latency remain unproven.
+
+**NEXT:** [#462](https://github.com/barocss/barocss/issues/462) prepares the executable local app-server launcher with fake stdio tests and exact independent Review. Its fixed proposal uses `gpt-6.1-sol` with `high` reasoning, two sessions and at most four new turns. No live dispatch during preparation. A fresh explicit owner GO is required after the runnable launcher is reviewed. #458's allowance remains exhausted; its historical model labels and evidence remain intact. No API, downloads, release or deployment. The realtime UI objective stays open.
