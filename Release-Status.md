@@ -8,6 +8,8 @@ Planned coordinated version: **0.12.0** for kit/browser/server/render. Render re
 
 **Publication NO-GO until prepared and verified.** September 30 registry reads show existing three npm latest versions at 0.11.2 and render HTTP404. Main remains `0648a2b25918faba62438c93ca7124fed935d650`; strict build/test protection, enforce_admins=true and zero required approving reviews remain active. Remote develop remains `9ef236cafe618add8848aa94a0d58798958b3c91`; local integration contains reviewed tasks through #470 at `eb6b3d96a0d9126c54577377e46442d805592028`.
 
+**Checkpoint HOLD:** preliminary independent Review found two retained actual raw-response digest literals in the local research history. #471 now includes a sanitized current-tree/private-provenance correction. Publish the reviewed tree as a new normal snapshot commit based on remote develop, with fresh exact Review and full gates. Do not push the accumulated private local history containing those literals; preserve it and all historical evidence locally, without rewrite or force push.
+
 First-publication authentication is unresolved: local npm whoami returned401. [npm trust prerequisites](https://docs.npmjs.com/cli/v11/commands/npm-trust/#prerequisites) require an existing package. Prepare exact artifacts and reviews before asking the owner for the smallest necessary authenticated setup. Do not publish the other packages first, weaken partial-publication guards, switch to a token, republish existing versions or bypass owner authentication. Docs install references stay on published versions until registry publication is verified; render docs remain visibly staged until promotion.
 
 ## Published: 0.11.2 (2026-09-27 UTC)
