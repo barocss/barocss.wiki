@@ -2,7 +2,7 @@
 
 ## Current product boundary
 
-`@barocss/render` is a private React prototype. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
+`@barocss/render` is a private local React library prototype with built ESM exports and type declarations. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
 The current contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes, fixed reviewed styles, `/name` state binding and the named `save` action. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. The public package/API/release decision remains separate from this local prototype.
 
@@ -56,12 +56,13 @@ Raw bytes and the derived JSON are separate evidence. Derived screen data remove
 | Work | Actual data retained | What it establishes |
 |---|---|---|
 | #458 | 18 verified real responses, nine initial/next pairs, private corpus and paired browser replay | Complete-JSON generation and repeatable same-data renderer comparison |
-| #460 | One real two-turn CLI form-to-confirmation session | Host-controlled interaction with complete responses |
+| #460 | One real two-turn CLI form-to-confirmation calibration session, included in the #458 corpus | Host-controlled interaction with complete responses; do not add this pair twice |
 | #461 | Saved #458 response replay; 144 synthetic stage/viewport screens | Deterministic delivery correctness; no genuine model-stream timing |
 | #464 | One real failed native startup, original bytes and consumed reservation | Configuration startup failure; zero model/UI samples |
 | #466 | Real initialize response and attempted session start, three saved frames and consumed reservation | Initialization success; session creation uncertain; zero model turns/UI samples |
 | #465/#467/#468 | Pinned source/schema fixtures, targeted tests and unchanged saved-byte replay | Corrected host preparation; no new native/model samples |
 | #469 | Fresh approved actual launch; final aggregate failed, one consumed reservation, initialization and native thread/start responses, zero model requests/accepted profile sessions/completed UI turns | No new model/UI timing sample; profile mismatches and lineage independently accepted; integrated and closed |
+| #470 | Three independent and post-merge built-package consumer checks, authored form-compatible data, zero model calls | Local package imports/types/browser state and actions; no new actual model sample |
 
 Do not combine these rows into one timing sample. #458 used an earlier model/profile; saved/synthetic/source-shaped data cannot be counted as new gpt-6.1-sol/high model output.
 
@@ -84,4 +85,9 @@ Only `initialize` and `thread/start` were requested; no `turn/start` was sent. O
 
 ## Next delivery work: local library consumer
 
-Planner selected [#470](https://github.com/barocss/barocss/issues/470). #469 is independently reviewed, integrated and closed; Execute has claimed #470 as v3:running. The deliverable is an existing-contract local package build, explicit exports/types, a small usage example and a separate consumer that does not import research-only source JSX. Package privacy and current five-component/state/action boundaries remain intact. This is a concrete consumer milestone rather than another model experiment. No new model call, external download, public publication or progressive transport expansion is authorized. Execute owns implementation and integration; Review owns the exact API/build/consumer verdict.
+[#470](https://github.com/barocss/barocss/issues/470) is independently accepted, locally integrated and closed after #469. [Exact Review](https://github.com/barocss/barocss/issues/470#issuecomment-5907282193) covers `9ef4cc17723e2908e17a578c3f3f4195eaff0c66`; [closure](https://github.com/barocss/barocss/issues/470#issuecomment-5907347535) records merge `eb6b3d96a0d9126c54577377e46442d805592028`. The deliverable is an existing-contract local package build, explicit exports/types, a small usage example and a separate consumer that does not import research-only source JSX. Package privacy and current five-component/state/action boundaries remain intact. This is a concrete consumer milestone rather than another model experiment. No new model call, external download, public publication or progressive transport expansion is authorized. Execute owns implementation and integration; Review owns the exact API/build/consumer verdict.
+
+
+The package root now exports Renderer, validateSpec and classesFor; type declarations include ScreenSpec, ComponentRegistry and FormState. Output files are dist/index.js and dist/index.d.ts. The local example imports only the package root and React. The host still parses the outer specJson envelope and inner JSON, runs validateSpec, manages the last valid screen/state/actions and starts the BaroCSS browser runtime. Renderer revalidates and throws on invalid data; it does not store a previous screen. Types do not replace runtime graph/ID/text validation.
+
+Independent and post-integration consumer suites each pass 3/3 with no skips. Checks cover strict types, isolated built package/browser input/save/invalid-screen retention/complete updates and a standalone Node import. Page errors and external requests are zero. New evidence uses authored data with zero model calls. Package remains private, ESM-only and prototype-only; no publication/stable API is claimed. Historical README checksum changes are explicit, with original frozen plans/corpus and the retained 18-valid-output baseline preserved. New consumer evidence is bound to this new candidate/merge, not an inherited live-run allowance.
