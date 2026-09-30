@@ -1,0 +1,77 @@
+# AI UI data flow and stage exit
+
+## Current product boundary
+
+`@barocss/render` is a private React prototype. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
+
+The current contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes, fixed reviewed styles, `/name` state binding and the named `save` action. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. The public package/API/release decision remains separate from this local prototype.
+
+## End-to-end flow
+
+```mermaid
+flowchart TD
+    A[Frozen scenario, prompt, schema and run profile] --> B[Host sends Codex JSON-RPC requests]
+    B --> C[Private original stdout and stderr bytes]
+    C --> D[UTF-8 and JSON-RPC parsing; response and identity checks]
+    D --> E[Accumulate owned agent message text]
+    E --> F[Parse outer response: specJson string]
+    F --> G[Parse inner screen: root and elements]
+    G --> H[Validate component, style, binding and graph contract]
+    H --> I[Registered React components and fixed BaroCSS classes]
+    I --> J[Browser measurements, screenshots and action checks]
+    J --> K[Host retains input; one save action; next turn in same session]
+    K --> B
+    D --> L[Reject: preserve original evidence and last committed screen]
+    H --> L
+```
+
+The JSON response uses two parse steps: an outer object containing a `specJson` string, then the inner screen object. This is an explicit serialization envelope. It does not translate unrestricted prose or generated code into safe UI.
+
+The progressive host has three screen stages. A complete valid accumulated candidate can be previewed. An identical authoritative completed agent item becomes action-ready. Only a successful final turn with matching authoritative items commits the screen and permits the queued action. Incomplete or rejected completion keeps the last committed screen. The host owns input and actions throughout.
+
+The current prompt requests a complete response, not JSON patches. Its partial byte prefixes do not produce json-render SpecStream patches. Preview may therefore arrive too late to offer useful earlier display. That is a measured question, not an assumed benefit.
+
+## Retained data and transformations
+
+Files below refer to the bounded progressive launcher. They are created only when the corresponding stage is reached. A failed startup does not produce a successful turn record.
+
+| Stage | Retained data | Transformation or check | Boundary |
+|---|---|---|---|
+| Plan | Frozen scenario/prompt hashes, schema, model/effort, candidate/plan/profile hashes | Match reviewed code and exact approved bounds | A plan is not an observed result |
+| Authority | Private immutable GO and durable launch/turn reservations | Bind direct human authority and charge failed/uncertain starts | A spent launch cannot be reused |
+| Request | `requests.jsonl`, scratch schema copy | Record actual JSON-RPC request text/order and dispatch context | Private; model dispatch is distinct from initialization/session start |
+| Transport | Original `stdout.bin`, `stderr.bin`; `chunks.jsonl` with receipt time, byte length and cumulative offset | Fatal UTF-8, newline JSON-RPC parsing and bounded buffers | Bytes are preserved; malformed data is not repaired into a sample |
+| Protocol | Raw wire frames, session/turn identity and status in private result evidence | Route validated passive metadata separately; only owned model notifications reach delivery | Account/rate metadata cannot advance UI or grant dispatch |
+| Candidate | Accumulated agent text and authoritative final message | Parse outer `specJson`, parse inner `root`/`elements`, run `validateSpec` | Invalid/incomplete candidates never count as accepted UI |
+| Screen | Successful `turn-N.json`: ordinal, rowId, kind, timing stages, final items, observations, baseline and spec digest | Verify identical completed text and final turn items; commit one revision | This artifact is absent when a turn does not complete successfully |
+| Interaction | Host state/action snapshots and browser checks | Preserve supplied name, queue/release one save, verify next confirmation | Model output does not execute arbitrary actions |
+| Visual result | Private browser artifacts/screenshots, viewport/layout/state/action/error checks | Compare renderer and same-session static baseline with the identical valid screen | Saved replay measures reproducibility; synthetic timing is not model timing |
+| Aggregate | `report.json`: status, sessions, completed turns, reservations, byte totals, elapsed time, failure and supported statistics | Distinguish attempted, accepted, completed and useful early paint counts | N=0 has no UI latency median/range |
+| Public record | English Issue result, accepted commit/integration SHAs, Review verdict and this Wiki | Publish aggregate counts, conclusions, data lineage and limitations | Actual private identities/account values and low-entropy raw digests stay private |
+
+Raw bytes and the derived JSON are separate evidence. Derived screen data removes transport metadata from the UI path; it does not replace the original bytes. Each transform has a validation boundary. Public documentation uses generic shapes, not private model output or account identity.
+
+## Evidence inventory
+
+| Work | Actual data retained | What it establishes |
+|---|---|---|
+| #458 | 18 verified real responses, nine initial/next pairs, private corpus and paired browser replay | Complete-JSON generation and repeatable same-data renderer comparison |
+| #460 | One real two-turn CLI form-to-confirmation session | Host-controlled interaction with complete responses |
+| #461 | Saved #458 response replay; 144 synthetic stage/viewport screens | Deterministic delivery correctness; no genuine model-stream timing |
+| #464 | One real failed native startup, original bytes and consumed reservation | Configuration startup failure; zero model/UI samples |
+| #466 | Real initialize response and attempted session start, three saved frames and consumed reservation | Initialization success; session creation uncertain; zero model turns/UI samples |
+| #465/#467/#468 | Pinned source/schema fixtures, targeted tests and unchanged saved-byte replay | Corrected host preparation; no new native/model samples |
+| #469 | Fresh owner-approved one-launch experiment; result pending | Actual new counts/outcome must be added after observation |
+
+Do not combine these rows into one timing sample. #458 used an earlier model/profile; saved/synthetic/source-shaped data cannot be counted as new gpt-6.1-sol/high model output.
+
+## Exit from the current experiment stage
+
+The owner approved [#469](https://github.com/barocss/barocss/issues/469) after the [exact runtime Review](https://github.com/barocss/barocss/issues/468#issuecomment-5905476770). Bounds are one launch, two sessions, at most four NEW reservations including failed/uncertain starts, 180 seconds per turn and 720 seconds total, with no retry/fallback. This closes the present measurement stage after the bounded outcome and exact evidence/documentation Review, even if the outcome is negative.
+
+- If real valid outputs and useful earlier paints are observed, record N and same-session timing. A four-turn result supports only this small profile; it does not establish general UI coverage.
+- If outputs complete but useful early display is absent, use complete validated JSON for the next demo scope. Do not add patch streaming just to continue experiments.
+- If native data remains insufficient or the launch fails, preserve the failure, record one concrete remaining integration gap and verify the next deterministic demo with the existing valid corpus. Do not claim live completion or launch another paid run under this approval.
+- A demo stage should replay retained valid JSON, show the resulting form, accept host-owned input/save, and show the confirmation while preserving the last valid screen on a rejected candidate. This makes the present capability reviewable without a new model call.
+
+Planner owns the delivery decision and durable Wiki. Execute owns actual dispatch, data manifest, repository README/results, integration and Issue closure. Review checks exact evidence and data lineage. No automatic larger corpus run, public package release or deployment is authorized by this stage.
