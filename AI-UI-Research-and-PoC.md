@@ -1,5 +1,7 @@
 # AI UI Research and PoC
 
+See [AI UI Data Flow](AI-UI-Data-Flow) for the current data-lineage map, evidence inventory and stage exit.
+
 Last verified: September 23, 2026. This page records the proposed research path and the measured mock run separately.
 
 ## Research direction
