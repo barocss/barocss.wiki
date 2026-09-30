@@ -253,3 +253,10 @@ The supported samples preserved input, action and next-screen names in both rend
 The current complete specJson envelope yields no SpecStream patches. Preview requires a complete valid candidate. These synthetic checks establish correctness only; actual early-screen delivery and latency remain unproven.
 
 **NEXT:** [#462](https://github.com/barocss/barocss/issues/462) prepares the executable local app-server launcher with fake stdio tests and exact independent Review. Its fixed proposal uses `gpt-6.1-sol` with `high` reasoning, two sessions and at most four new turns. No live dispatch during preparation. A fresh explicit owner GO is required after the runnable launcher is reviewed. #458's allowance remains exhausted; its historical model labels and evidence remain intact. No API, downloads, release or deployment. The realtime UI objective stays open.
+
+
+### #462 accepted and closed; launch environment decision pending (2026-09-30)
+
+[Exact launcher ACCEPT](https://github.com/barocss/barocss/issues/462#issuecomment-5903099044) covers `8c0130ca6844313551ee5fbf99988deb1143d52c`. Execute reports local develop merge `c48d4b6204c4728d63204cf1a76d58ab1888de76`, post-merge 57/57 no-model tests, frozen-plan and whitespace checks, and scoped lint with zero errors. #462 is closed with v3:done. No actual app-server or model was launched; early live UI remains unproven.
+
+The current inherited-configuration guard rejects the host. A version switch or profile layer alone does not remove inherited base settings. Execute proposed an owner-provisioned disposable macOS environment preserving the reviewed paths and independent normal owner login. Planner asked Review to assess a smaller documented per-process configuration option before recommending new host provisioning. This is a feasibility question; the accepted launcher and guards remain intact. No environment provisioning, global settings or authentication change is authorized by this record. A concrete compatible environment and fresh scoped owner GO are required before the proposed four-turn experiment. Historical allowances remain closed.
