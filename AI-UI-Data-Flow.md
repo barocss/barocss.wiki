@@ -39,7 +39,7 @@ Files below refer to the bounded progressive launcher. They are created only whe
 |---|---|---|---|
 | Plan | Frozen scenario/prompt hashes, schema, model/effort, candidate/plan/profile hashes | Match reviewed code and exact approved bounds | A plan is not an observed result |
 | Authority | Private immutable GO and durable launch/turn reservations | Bind direct human authority and charge failed/uncertain starts | A spent launch cannot be reused |
-| Request | `requests.jsonl`, scratch schema copy | Record actual JSON-RPC request text/order and dispatch context | Private; model dispatch is distinct from initialization/session start |
+| Request | `requests.jsonl` with request ID, method and host-send time; scratch schema copy | Record request order; reconstruct prompts and params from frozen contracts and exact reviewed code | Outbound request bodies are not captured in this log; model dispatch is distinct from initialization/session start |
 | Transport | Original `stdout.bin`, `stderr.bin`; `chunks.jsonl` with receipt time, byte length and cumulative offset | Fatal UTF-8, newline JSON-RPC parsing and bounded buffers | Bytes are preserved; malformed data is not repaired into a sample |
 | Protocol | Raw wire frames, session/turn identity and status in private result evidence | Route validated passive metadata separately; only owned model notifications reach delivery | Account/rate metadata cannot advance UI or grant dispatch |
 | Candidate | Accumulated agent text and authoritative final message | Parse outer `specJson`, parse inner `root`/`elements`, run `validateSpec` | Invalid/incomplete candidates never count as accepted UI |
