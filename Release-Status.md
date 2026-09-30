@@ -1,5 +1,15 @@
 # Release Status
 
+## Preparing: 0.12.0 including render (2026-09-30)
+
+The owner explicitly requested the next release including `@barocss/render` and the documentation website. [#471](https://github.com/barocss/barocss/issues/471) owns publishable render metadata, four-package release guards and staged public documentation. Execute implements and integrates only after fresh exact Review ACCEPT; Planner owns protected release promotion under the existing delegation.
+
+Planned coordinated version: **0.12.0** for kit/browser/server/render. Render remains an experimental five-component React renderer, ESM-only with an external React peer; the host supplies state/actions/components, BaroCSS startup and any model transport. It makes no model-performance or broad UI-catalog claim. No additional model run is authorized or needed for this release.
+
+**Publication NO-GO until prepared and verified.** September 30 registry reads show existing three npm latest versions at 0.11.2 and render HTTP404. Main remains `0648a2b25918faba62438c93ca7124fed935d650`; strict build/test protection, enforce_admins=true and zero required approving reviews remain active. Remote develop remains `9ef236cafe618add8848aa94a0d58798958b3c91`; local integration contains reviewed tasks through #470 at `eb6b3d96a0d9126c54577377e46442d805592028`.
+
+First-publication authentication is unresolved: local npm whoami returned401. [npm trust prerequisites](https://docs.npmjs.com/cli/v11/commands/npm-trust/#prerequisites) require an existing package. Prepare exact artifacts and reviews before asking the owner for the smallest necessary authenticated setup. Do not publish the other packages first, weaken partial-publication guards, switch to a token, republish existing versions or bypass owner authentication. Docs install references stay on published versions until registry publication is verified; render docs remain visibly staged until promotion.
+
 ## Published: 0.11.2 (2026-09-27 UTC)
 
 All three packages (`@barocss/kit`, `@barocss/browser`, `@barocss/server`) are npm `latest` **0.11.2**. [Release PR #451](https://github.com/barocss/barocss/pull/451) merged to `main@0f3560a3c3a6ddfb87a83ff9ed3470749c84e1f0`. The single [manual OIDC publish run](https://github.com/barocss/barocss/actions/runs/36321835125) succeeded. [Independent postflight](https://github.com/barocss/barocss/pull/451#issuecomment-5856240655) confirmed exact npm versions, dependencies, three tags at the release SHA and three published Releases. [Fresh consumer checks](https://github.com/barocss/barocss/pull/451#issuecomment-5856245732) passed installation, ESM, CommonJS, theme/CDN imports and CSS generation. Do not republish this version.

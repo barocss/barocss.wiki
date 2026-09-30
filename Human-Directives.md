@@ -15,3 +15,5 @@ Product-level instructions from the human that still apply under V3. Each came f
 - **Support Tailwind 4.3 syntax too (2026-09-26).** The parity target **moves to Tailwind 4.3.x** (primary; 4.1.13 kept for comparison), because BaroCSS runs next to the user's build and must match the version they run (real starters use ^4.3.2). Utilities and syntax added in 4.2/4.3 are in scope (#304).
 - **Releases are delegated to the Planner (2026-09-26):** every release step, including merging the checkpoint / version / main / sync PRs and publishing, when `pnpm check`, CI and required reviews are green.
 - **New:** the Planner keeps creating Issues for new directions, especially research on AI-based UI systems (2026-09-25/26, in conversation).
+
+- **Public render release and Docs (2026-09-30, owner conversation):** prepare and complete the next release including `@barocss/render` and update the documentation website. The existing delegated release gates apply; additional live model calls are not implied.
