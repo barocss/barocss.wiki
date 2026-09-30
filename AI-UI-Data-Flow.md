@@ -61,7 +61,7 @@ Raw bytes and the derived JSON are separate evidence. Derived screen data remove
 | #464 | One real failed native startup, original bytes and consumed reservation | Configuration startup failure; zero model/UI samples |
 | #466 | Real initialize response and attempted session start, three saved frames and consumed reservation | Initialization success; session creation uncertain; zero model turns/UI samples |
 | #465/#467/#468 | Pinned source/schema fixtures, targeted tests and unchanged saved-byte replay | Corrected host preparation; no new native/model samples |
-| #469 | Fresh owner-approved one-launch experiment; result pending | Actual new counts/outcome must be added after observation |
+| #469 | Fresh approved actual launch; final aggregate failed, one consumed reservation, initialization and thread/start requests, zero model requests/accepted sessions/completed UI turns | No new model/UI timing sample; cause classification and final exact evidence Review pending |
 
 Do not combine these rows into one timing sample. #458 used an earlier model/profile; saved/synthetic/source-shaped data cannot be counted as new gpt-6.1-sol/high model output.
 
@@ -75,3 +75,7 @@ The owner approved [#469](https://github.com/barocss/barocss/issues/469) after t
 - A demo stage should replay retained valid JSON, show the resulting form, accept host-owned input/save, and show the confirmation while preserving the last valid screen on a rejected candidate. This makes the present capability reviewable without a new model call.
 
 Planner owns the delivery decision and durable Wiki. Execute owns actual dispatch, data manifest, repository README/results, integration and Issue closure. Review checks exact evidence and data lineage. No automatic larger corpus run, public package release or deployment is authorized by this stage.
+
+## Latest observation: #469
+
+Planner read the final aggregate and request-method metadata without altering the run. The sole launch failed after `initialize` and `thread/start`; no `turn/start` was sent. One reservation was consumed, accepted sessions and completed UI turns are zero. Native session creation must not be inferred absent from the accepted count. Original bytes and private claim remain preserved. Execute owns the actual cause classification, lineage manifest and result documentation; final independent evidence Review and local integration/closure remain pending. No retry or further paid/protocol-preparation loop is selected. The current measurement stage will close with this bounded negative outcome. Existing complete-response/corpus evidence remains available for the next deterministic demo.
