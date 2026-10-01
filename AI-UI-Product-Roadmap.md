@@ -57,6 +57,10 @@ host controller additionally permits only an initial response and one next respo
 those two boundaries configurable is the next concrete product change. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
+Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
+transport bytes, a valid candidate, useful presentation and authoritative action release.
+This adds observation requirements to #491; it does not authorize streaming implementation.
+
 ## Execution queue
 
 | Position | Issue | Outcome | Dependency / readiness |
