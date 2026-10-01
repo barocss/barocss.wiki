@@ -1,5 +1,15 @@
 # AG-UI and the BaroCSS AI UI host
 
+## Final owner decision — research ended (2026-10-01)
+
+The owner decided that the current findings are sufficient and no further AG-UI research is needed.
+#497 remains complete and closed. Preserve the source audit as reference. The earlier adapter
+recommendation and fixed-event experiment below are historical, deferred candidates, not active work.
+Do not investigate AG-UI further, implement an adapter or separate package, run reproduction/integration
+experiments, or assign follow-up work automatically. A future explicit owner decision is required to
+reopen this direction. Unrelated BaroCSS development continues. The transient AG-UI source helper
+had already completed; its result is preserved.
+
 ## Core summary
 
 Research [#497](https://github.com/barocss/barocss/issues/497), 2026-10-01. Official source was read,
@@ -16,7 +26,7 @@ SSE response. Events can carry streaming text, tool proposals, state snapshots/d
 A BaroCSS screen could travel in a bounded custom event, but that mapping is a proposed application
 adapter, not an upstream standard or tested integration.
 
-**Recommendation: investigate a partial adapter at the example host boundary; defer product adoption.**
+**Historical research recommendation (superseded by the final owner decision): investigate a partial adapter; defer product adoption.**
 Keep screen validation, host input, action permissions, revisions and owned runtime unchanged.
 A fixed-event comparison can establish compatibility before any dependency or model experiment is
 considered. AG-UI can reduce bespoke transport formats and allow backend interchange. It does not
@@ -94,7 +104,7 @@ records compatibility translation expiry; do not rely indefinitely on 0.x shims.
 [MIT license](https://github.com/ag-ui-protocol/ag-ui/blob/015baf5dc1504898193f86943b6d85950bacb86d/LICENSE)
 and source versions were read; installed package integrity and runtime behavior remain untested.
 
-## Small fixed-event experiment candidate — not dispatched
+## Historical fixed-event experiment candidate — deferred; do not dispatch
 
 Use an isolated research example and already available dependencies/browser only. A synthetic local
 producer emits fixed AG-UI 1.0 events into a bounded adapter for the existing #489–494 host. An inert

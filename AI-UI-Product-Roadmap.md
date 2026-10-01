@@ -284,8 +284,8 @@ compatibility controls and record the new explicitly configured behavior separat
 
 [#497](https://github.com/barocss/barocss/issues/497) independently audits official AG-UI 1.0 and
 pinned TypeScript 1.0.1 source, reusing #446 and #489–496 rather than duplicating host work.
-[Findings and comparison](AG-UI-Research) recommend investigating a partial example-host adapter,
-while deferring product adoption. The fixed-event experiment is a candidate only, not ready or
-dispatched. Default SSE cannot resume a broken stream; Spec validation, host data/action authority,
+[Findings and comparison](AG-UI-Research) are complete; #497 remains closed. The final owner
+decision ends AG-UI research at these findings. Adapter/package work and fixed-event experiments
+are deferred: no further investigation, implementation, experiment or automatic follow-up assignment. Default SSE cannot resume a broken stream; Spec validation, host data/action authority,
 request/revision checks and cancellation continuity remain application responsibilities.
 No new dependencies, model calls, product integration or release changes occurred.

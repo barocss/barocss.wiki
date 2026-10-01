@@ -2,8 +2,8 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
-Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — source audit and a held
-fixed-event experiment candidate ([#497](https://github.com/barocss/barocss/issues/497)); no product integration.
+Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
+([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.
 
 Current design scope and sample accumulation: [Render Design Gallery](Render-Design-Gallery).
 [#496](https://github.com/barocss/barocss/issues/496) delivered a local gallery with 13 authored
