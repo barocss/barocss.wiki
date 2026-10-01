@@ -36,6 +36,16 @@ The progressive host has three screen stages. A complete valid accumulated candi
 
 The current prompt requests a complete response, not JSON patches. Its partial byte prefixes do not produce json-render SpecStream patches. Preview may therefore arrive too late to offer useful earlier display. That is a measured question, not an assumed benefit.
 
+## Host contract and generation prompt
+
+The inspected complete-response CLI host already sends its screen contract to Codex. `scripts/barocss-render-loop/cli-profile.mjs` puts the allowed five component types, exact properties, styles, `/name` binding and `save` action into `buildCliPrompt`. Initial requests include the user request; resumed requests include the current revision, action and bounded input. This is the frozen two-screen research profile, not a general application contract.
+
+`scripts/barocss-render-loop/output.schema.json` checks only the outer object and its `specJson` string. It does not validate the screen inside that string. The controller parses the inner JSON and calls `validateSpec`; runtime rendering validates again. Prompt instructions help generation, but host validation determines whether a screen can be used. These are source observations, not new model-run results.
+
+The configured application in [#488](https://github.com/barocss/barocss/issues/488) through [#491](https://github.com/barocss/barocss/issues/491) must derive the generation prompt and validation inputs from the same host-owned contract. Each request records the contract version or digest, current revision, bounded input and permitted action. App-defined bindings/actions must be presented consistently to the model and validator. Model output cannot add a binding, handler or transition that the host did not approve.
+
+Preparation tests in #491 must reject a valid outer envelope containing malformed or disallowed inner UI, and must prove that configured prompt declarations match runtime validation. A rejected candidate preserves the last valid screen and input. This requirement does not authorize a new live model run or change the historical frozen experiment packets.
+
 ## Retained data and transformations
 
 Files below refer to the bounded progressive launcher. They are created only when the corresponding stage is reached. A failed startup does not produce a successful turn record.
