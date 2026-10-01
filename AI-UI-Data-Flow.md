@@ -4,7 +4,7 @@
 
 `@barocss/render` is an experimental React library with built ESM exports and type declarations. The [0.12.0 public-package postflight](https://github.com/barocss/barocss/pull/477#issuecomment-5912848789) verifies publication and consumers. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
-The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. Closed #490 at local merge `96fa880f` adds the runnable browser application and bounded user screen request. #491 Codex adapter preparation is closed at local merge `64053846`; #494 prepares the runnable experiment command. Actual generation remains unproven. None of these authored checks is a new live-model observation.
+The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. Closed #490 at local merge `96fa880f` adds the runnable browser application and bounded user screen request. #491 Codex adapter preparation is closed at local merge `64053846`; #494 provides the runnable experiment command; #495 awaits direct live authority. Actual generation remains unproven. None of these authored checks is a new live-model observation.
 
 The experiment and Review procedures below are historical records of their respective runs.
 Current 2026-10-01 development uses independent Planner/Execute ownership and mandatory local
@@ -76,11 +76,13 @@ Closed [#491](https://github.com/barocss/barocss/issues/491#issuecomment-5923981
 `640538462e10a8fb95cd286f34c7504d5c3bc240`, implements the Codex adapter, imported packet-controlled
 app entry and browser mode labels. buildPrompt sends host declarations, accepted request,
 current input/action/stage and a stage template. The same contract and stage rules validate the
-inner generated screen. The native entry still needs a runnable command and browser evidence
-collector; [#494](https://github.com/barocss/barocss/issues/494) prepares those without model calls.
+inner generated screen. Closed [#494](https://github.com/barocss/barocss/issues/494#issuecomment-5924164317),
+local merge `a8cf436634ef5946349ee5ff12985942ba3a06ba`, adds the executable runner and browser evidence
+collector with zero model calls. Its private preparation freezes the same committed command,
+candidate/digests and request/input edits; --run requires fresh exact direct-owner authority.
 No live call is authorized by preparation. Public results must distinguish request transmission,
 model generation, validation and useful presentation. The browser timestamp is a navigation-relative
-rAF/content/style-check proxy, not physical paint. #494 must correlate a separate browser action
+rAF/content/style-check proxy, not physical paint. #494 correlates a separate browser action
 send point with useful presentation in the same navigation to report action-to-screen duration.
 
 ## Browser CSS lifecycle in the application

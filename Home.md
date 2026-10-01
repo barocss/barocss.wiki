@@ -3,9 +3,9 @@
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
 Current product planning (2026-10-01): [Interactive AI UI product research](AI-UI-Product-Roadmap).
-[#488–#491](AI-UI-Product-Roadmap) are closed and locally integrated. #491 passed 41 preparation
-tests with zero actual model calls. Execute can select [#494](https://github.com/barocss/barocss/issues/494)
-to prepare the runnable five-display browser/evidence command before a fresh live owner decision.
+[#488–#494](AI-UI-Product-Roadmap) preparation is closed and locally integrated. #494 passed 47
+checks with zero actual model calls. [#495](https://github.com/barocss/barocss/issues/495) holds the
+exact five-display actual experiment, blocked until a fresh direct owner's decision.
 This queue expands the existing profile-only flow into repeated host-controlled
 interactions. Current development uses Planner and Execute, local commits/integration and
 mandatory scripted validation; Review is inactive. Final publication belongs to Release Work.

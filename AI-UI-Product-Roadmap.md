@@ -110,7 +110,7 @@ and named actions while retaining those defaults. The historical host controller
 permits only an initial response and one next response. Closed #489 adds a separate repeated
 application session without changing that historical runner. Closed #490 adds runnable
 browser integration and the user screen-request path. Closed #491 prepares the Codex adapter;
-#494 prepares its runnable browser/evidence command before a fresh direct live decision. New component families,
+#494 provides its runnable browser/evidence command; #495 awaits a fresh direct live decision. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
 Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
@@ -162,8 +162,34 @@ specJson string is parsed and checked against renderer and stage rules before co
 The private finite packet permits at most five future reservations, 180 seconds each and
 900 seconds total, with zero retries; help/version checks establish syntax only. Native
 account/model/profile execution, actual generated screens and model latency remain unproven.
-`CODEX-PACKET.md` supplies an imported app entry, not a live CLI launcher. #494 closes that
-remaining command/evidence preparation gap. No approval or live result is implied by this record.
+At #491, `CODEX-PACKET.md` supplied an imported app entry without a live CLI launcher. Closed #494
+now supplies that command and browser evidence collection. No approval or live result is implied.
+
+## Executable browser experiment preparation (#494)
+
+[#494 completion evidence](https://github.com/barocss/barocss/issues/494#issuecomment-5924164317)
+binds task `18b9b7019628a42d0fc89f204fbc66d4eb69ea69` and local merge/candidate
+`a8cf436634ef5946349ee5ff12985942ba3a06ba`. Planner inspected the committed runner, final
+post-merge log, five-display private browser artifact and prepared packet provenance. Library
+build, 6 runner, 18 adapter/packet and 23 session/server/browser tests passed before/after integration.
+The injected-process browser run reports 5/5/5/5/5 reserved/attempted/completed/accepted/useful
+displays, both edits, and zero page/CSP/external errors. Invalid second output and cancellation
+produce terminal partial reports without retry. The comparison ignores JSON object key order;
+ID-only renames are separate identity differences. These are fake-process results, not model data.
+
+`node examples/ai-ui/run-packet.mjs --prepare PRIVATE_ROOT` freezes a clean committed candidate,
+runner/packet/declaration/experiment digests, synthetic request/input edits, run UUID and absolute
+future command. The same runner's --run branch requires a fresh direct owner's decision and its
+exact private record. The inspected private preparation contains only packet.json, experiment.json
+and request.txt, with no authentication, authority, run lock or model turn. Actual model calls: zero.
+The bounded next experiment remains at most five reservations, 180 seconds per turn, 900 seconds
+total and zero retries. Existing ChatGPT authentication is a private prerequisite; no API key route.
+
+Browser-only action-to-useful-screen observations have four possible samples and preserve six
+server/browser fields separately. rAF/content/style checks are a presentation proxy, not physical
+paint. Missing observations and zero-sample/failed startup cannot establish live latency. The next
+decision is the exact actual experiment in #495; completion of preparation does not satisfy the
+full product objective or establish real-time suitability.
 
 ## Execution queue
 
@@ -173,7 +199,8 @@ remaining command/evidence preparation gap. No approval or live result is implie
 | DONE, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Closed v3:done; local merge `37d67b5e`; pre/post-merge verification passed |
 | DONE, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | Built-package browser app and unchanged user request through the server boundary | Closed v3:done; local merge `96fa880f`; 22 tests and post-merge package checks passed |
 | DONE, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Same-contract CLI adapter/app entry, finite packet and private lineage | Closed v3:done; local merge `64053846`; 41 tests and pre/post checks passed; zero actual model calls |
-| NOW, priority45 | [#494 runnable experiment and evidence](https://github.com/barocss/barocss/issues/494) | Concrete five-display host/browser command, correlated data and same-clock latency/variation report | #491 integrated; preparation only; fresh live owner authority remains a later boundary |
+| DONE, priority45 | [#494 runnable experiment and evidence](https://github.com/barocss/barocss/issues/494) | Concrete five-display host/browser command, correlated data and same-clock latency/variation report | Closed v3:done; local merge `a8cf4366`; 47 tests and pre/post checks passed; zero actual model calls |
+| BLOCKED, priority50 | [#495 actual Codex observation](https://github.com/barocss/barocss/issues/495) | One exact five-display native Codex/browser run and bounded findings | Prepared exact candidate; fresh direct owner authority is required before dispatch |
 
 Every Issue body specifies scope, acceptance, relevant paths, risk, integer priority,
 dependencies and executable verification commands. Proposed test files must be implemented;
