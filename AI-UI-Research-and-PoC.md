@@ -2,6 +2,14 @@
 
 See [AI UI Data Flow](AI-UI-Data-Flow) for the current data-lineage map, evidence inventory and stage exit.
 
+**Current product checkpoint, 2026-10-01:** [Interactive AI UI product research](AI-UI-Product-Roadmap)
+supersedes the historical NOW/NEXT assignments and role gates below. Source inspection and
+authored probes show that `/name`, `save` and the two-response host ceiling are current limits.
+[#488](https://github.com/barocss/barocss/issues/488) prepares host-declared bindings/actions;
+#489–#491 cover repeated sessions, a runnable package consumer and a bounded future Codex packet.
+Review is inactive; local scripted validation remains required. Historical measured results
+retain their original scope and must not be reported as new model observations.
+
 Last verified: September 23, 2026. This page records the proposed research path and the measured mock run separately.
 
 ## Research direction

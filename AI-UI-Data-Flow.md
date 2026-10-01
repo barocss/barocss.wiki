@@ -2,9 +2,14 @@
 
 ## Current product boundary
 
-`@barocss/render` is a private local React library prototype with built ESM exports and type declarations. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
+`@barocss/render` is an experimental React library with built ESM exports and type declarations. The [0.12.0 public-package postflight](https://github.com/barocss/barocss/pull/477#issuecomment-5912848789) verifies publication and consumers. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
-The current contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes, fixed reviewed styles, `/name` state binding and the named `save` action. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. The public package/API/release decision remains separate from this local prototype.
+The currently inspected contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes, fixed styles, `/name` state binding and the named `save` action. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records verified limitations and the #488–#491 queue for host-declared bindings/actions and repeated interaction. Those changes are planned, not implemented results.
+
+The experiment and Review procedures below are historical records of their respective runs.
+Current 2026-10-01 development uses independent Planner/Execute ownership and mandatory local
+script verification; Review is inactive. Existing raw evidence and spent live allowances remain
+unchanged. A new actual-model experiment needs a concrete fresh packet and direct authority.
 
 ## End-to-end flow
 

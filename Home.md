@@ -2,6 +2,12 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
+Current product planning (2026-10-01): [Interactive AI UI product research](AI-UI-Product-Roadmap).
+Execute can select [#488](https://github.com/barocss/barocss/issues/488); the ordered follow-ups
+are #489–#491. This queue expands the existing profile-only flow into repeated host-controlled
+interactions. Current development uses Planner and Execute, local commits/integration and
+mandatory scripted validation; Review is inactive. Final publication belongs to Release Work.
+
 BaroCSS generates utility CSS from class names. The project provides `@barocss/kit` for CSS generation, `@barocss/browser` for browser use, and `@barocss/server` for server use.
 
 ## Published version
