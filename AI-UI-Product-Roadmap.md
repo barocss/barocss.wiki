@@ -41,6 +41,23 @@ Historical private raw output and corpus identities remain private. Do not add t
 calibration pair to #458's count a second time. A replay or authored fixture never becomes a
 new live observation. Existing paid allowances are spent.
 
+## Integrated product result: #488
+
+[#488 completion evidence](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853)
+binds task `9ecc4fe0f4c6fc5486efd44a278a66b709827953` and local develop merge
+`0741e4869337234fb3ecdb90482246cf3d6cf7af`. Planner inspected the integrated source and tests.
+The contract is `{ textBindings: ['/draft/name', '/draft/topic'], actions: ['review', 'edit', 'confirm'] }`.
+Call `validateSpec(candidate, contract)` and pass that same contract to `Renderer`. Generic
+`RenderContract`, `ScreenSpec` and `ComponentRegistry` types support the configured consumer.
+The host still owns binding access, current state and transitions.
+
+Required pre/post-merge verification passed: 42 runtime-contract tests, 6 built-package
+consumer tests, 13 legacy tests and the package build/exports/types/CDN guard. The authored
+browser consumer checks independent fields and each callback's current state; page errors
+and external requests are zero. Own function handlers are required before rendering.
+This closes the binding/action capability gap and enables #489. It does not prove repeated
+AI interactions, a new actual-model run, early useful display or publication of these changes.
+
 ## Source research and product decision
 
 The inspected upstream json-render snapshot is
@@ -51,10 +68,11 @@ pattern. It does not establish a BaroCSS performance advantage or require reprod
 framework. Earlier local comparisons used pinned json-render 0.21.0; no dependency upgrade or
 new upstream benchmark was performed in this checkpoint.
 
-Current `@barocss/render` has five component types and fixed style choices. `validateSpec`
-accepts only `/name` and `save`; its TypeScript declarations reflect that restriction. The
-host controller additionally permits only an initial response and one next response. Making
-those two boundaries configurable is the next concrete product change. New component families,
+At the initial inspected baseline, `@barocss/render` had five component types, fixed style
+choices and only `/name` and `save`. Integrated #488 now permits host-declared text bindings
+and named actions while retaining those defaults. The historical host controller still
+permits only an initial response and one next response. Repeated application sessions are
+the next concrete product change. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
 Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
@@ -65,8 +83,8 @@ This adds observation requirements to #491; it does not authorize streaming impl
 
 | Position | Issue | Outcome | Dependency / readiness |
 |---|---|---|---|
-| NOW, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Prepared for Execute; no dependency |
-| NEXT, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Blocked on #488 integration |
+| DONE, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Closed v3:done; local merge `0741e486`; mandatory pre/post-merge checks passed |
+| NOW, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Ready against the integrated #488 API |
 | NEXT, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | One documented local server/browser application consuming built package exports | Blocked on #489 integration |
 | NEXT, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Exact CLI adapter, finite launch packet, private data lineage and no-model process checks | Blocked on #490; preparation makes no paid call |
 
