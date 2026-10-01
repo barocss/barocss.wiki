@@ -4,7 +4,7 @@
 
 `@barocss/render` is an experimental React library with built ESM exports and type declarations. The [0.12.0 public-package postflight](https://github.com/barocss/barocss/pull/477#issuecomment-5912848789) verifies publication and consumers. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
-The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. Closed #490 at local merge `96fa880f` adds the runnable browser application and bounded user screen request. #491 Codex adapter preparation is ready; actual generation remains unproven. None of these authored checks is a new live-model observation.
+The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. Closed #490 at local merge `96fa880f` adds the runnable browser application and bounded user screen request. #491 Codex adapter preparation is closed at local merge `64053846`; #494 prepares the runnable experiment command. Actual generation remains unproven. None of these authored checks is a new live-model observation.
 
 The experiment and Review procedures below are historical records of their respective runs.
 Current 2026-10-01 development uses independent Planner/Execute ownership and mandatory local
@@ -44,7 +44,7 @@ The inspected complete-response CLI host already sends its screen contract to Co
 
 The configured application in [#488](https://github.com/barocss/barocss/issues/488) through [#491](https://github.com/barocss/barocss/issues/491) must derive the generation prompt and validation inputs from the same host-owned contract. Each request records the contract version or digest, current revision, bounded input and permitted action. App-defined bindings/actions must be presented consistently to the model and validator. Model output cannot add a binding, handler or transition that the host did not approve.
 
-Preparation tests in #491 must reject a valid outer envelope containing malformed or disallowed inner UI, and must prove that configured prompt declarations match runtime validation. A rejected candidate preserves the last valid screen and input. This requirement does not authorize a new live model run or change the historical frozen experiment packets.
+Integrated preparation tests in #491 reject a valid outer envelope containing malformed or disallowed inner UI and check that configured prompt declarations match runtime validation. A rejected candidate preserves the last valid screen and input. This requirement does not authorize a new live model run or change the historical frozen experiment packets.
 
 ## Repeated-session request and result boundary
 
@@ -72,11 +72,16 @@ flowchart TD
     F --> J[Reject and retain last valid screen]
 ```
 
-#491 must prepare the Codex adapter, explicit packet-controlled app mode and browser labels.
-It must use the accepted request and current stage/input together with the same declared contract.
+Closed [#491](https://github.com/barocss/barocss/issues/491#issuecomment-5923981595), local merge
+`640538462e10a8fb95cd286f34c7504d5c3bc240`, implements the Codex adapter, imported packet-controlled
+app entry and browser mode labels. buildPrompt sends host declarations, accepted request,
+current input/action/stage and a stage template. The same contract and stage rules validate the
+inner generated screen. The native entry still needs a runnable command and browser evidence
+collector; [#494](https://github.com/barocss/barocss/issues/494) prepares those without model calls.
 No live call is authorized by preparation. Public results must distinguish request transmission,
-model generation, validation and useful presentation. The existing browser timestamp is a
-navigation-relative rAF/style-check proxy, not physical paint or action-to-next-screen latency.
+model generation, validation and useful presentation. The browser timestamp is a navigation-relative
+rAF/content/style-check proxy, not physical paint. #494 must correlate a separate browser action
+send point with useful presentation in the same navigation to report action-to-screen duration.
 
 ## Browser CSS lifecycle in the application
 
@@ -97,7 +102,7 @@ On 2026-10-01, Planner ran only `codex --version`, `codex exec --help` and `code
 
 The [official non-interactive documentation](https://learn.chatgpt.com/docs/non-interactive-mode) describes JSONL thread/turn events, schema-constrained final output and resuming a specific session ID. A stream of CLI events is not, by itself, a stream of valid visible UI.
 
-The existing complete-response `cli-transport.mjs` reads the Codex UUID from `thread.started.thread_id` and verifies that resumed results retain it. In contrast, #489's `createRequestSession` generates its own host UUID and owns revision/request IDs. Those identity domains are separate. #491 must record a private host-to-Codex mapping, resume that exact validated Codex ID and construct the host correlation envelope independently of generated screen content. It must never use `--last`, infer equality between the two UUIDs or attach restarted/cancelled host work to an obsolete Codex session. Fake-process tests must use distinct IDs and reject missing/drifting lineage before any new live run is requested.
+The existing complete-response `cli-transport.mjs` reads the Codex UUID from `thread.started.thread_id` and verifies that resumed results retain it. In contrast, #489's `createRequestSession` generates its own host UUID and owns revision/request IDs. Those identity domains are separate. #491 records a private host-to-Codex mapping, resumes that exact validated Codex ID and constructs the host correlation envelope independently of generated screen content. It must never use `--last`, infer equality between the two UUIDs or attach restarted/cancelled host work to an obsolete Codex session. Fake-process tests must use distinct IDs and reject missing/drifting lineage before any new live run is requested.
 
 ## Retained data and transformations
 

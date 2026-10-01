@@ -88,9 +88,9 @@ boundary together with contract, input and session/revision/request IDs. HTTP re
 request text; legacy `start({ input })` remains compatible. Restart clears obsolete context.
 
 This is an authored application result: default output is the fixed request-form scenario,
-not proof of AI understanding. Actual CLI mode is currently rejected. #491 must connect its
-prepared adapter through an explicit packet-controlled server entry and truthful browser mode
-labels; an unused adapter cannot complete that Issue. Its dependency is now satisfied.
+not proof of AI understanding. Closed #491 now provides an explicit packet-controlled server
+entry and truthful CLI/fake browser labels. Ordinary startup remains authored. The imported
+entry is prepared; a reproducible five-display launch/evidence command is the next gap in #494.
 The observed firstVisibleStyledMs is a navigation-relative rAF/style-check proxy, not physical
 paint or action-to-screen latency. Actual generation and useful-presentation evidence remain open.
 
@@ -109,7 +109,8 @@ choices and only `/name` and `save`. Integrated #488 now permits host-declared t
 and named actions while retaining those defaults. The historical host controller still
 permits only an initial response and one next response. Closed #489 adds a separate repeated
 application session without changing that historical runner. Closed #490 adds runnable
-browser integration and the user screen-request path. The next step is #491 Codex adapter preparation. New component families,
+browser integration and the user screen-request path. Closed #491 prepares the Codex adapter;
+#494 prepares its runnable browser/evidence command before a fresh direct live decision. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
 Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
@@ -141,9 +142,28 @@ It does not prove a model will follow such a request or produce a useful visual 
 For the later approved five-screen packet, record differences between each emitted spec and its
 stage fixture. Report structure/order/style/label differences without requiring a positive result
 or adding dispatches. Successful transitions alone establish continuity, not visual variation.
-The open #491 measurement criteria also require accepted variants to be measured from spec.root
-and declared containers, rather than hard-coded fixture IDs. Browser clicks and server action
-dispatch are separate observations; the linked timing definition retains that distinction.
+Closed #491 covers accepted variants measured from spec.root and declared containers, including
+renamed non-Text IDs and a no-Card layout. Browser clicks and server action dispatch are separate
+observations; the linked timing definition retains that distinction.
+
+## Integrated Codex preparation result (#491)
+
+[#491 completion evidence](https://github.com/barocss/barocss/issues/491#issuecomment-5923981595)
+binds task `c021b154a9d45850f2be821875e00797d8fb916e` and local develop merge
+`640538462e10a8fb95cd286f34c7504d5c3bc240`. Planner inspected the committed prompt/packet/app
+entry and post-merge verifier log. Library build, 18 transport/packet tests and 23
+session/server/actual-browser tests passed, with zero actual model calls. The browser fake
+path covers all five displays, edited input, explicit Codex identity, declared styles and
+zero page/CSP/external-request errors. It distinguishes server actionReleased from browser
+userActionSent. A theme measurement defect was fixed before passing the final checks.
+
+The same host declarations feed the generation prompt and runtime validation. The outer
+specJson string is parsed and checked against renderer and stage rules before commitment.
+The private finite packet permits at most five future reservations, 180 seconds each and
+900 seconds total, with zero retries; help/version checks establish syntax only. Native
+account/model/profile execution, actual generated screens and model latency remain unproven.
+`CODEX-PACKET.md` supplies an imported app entry, not a live CLI launcher. #494 closes that
+remaining command/evidence preparation gap. No approval or live result is implied by this record.
 
 ## Execution queue
 
@@ -152,7 +172,8 @@ dispatch are separate observations; the linked timing definition retains that di
 | DONE, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Closed v3:done; local merge `0741e486`; mandatory pre/post-merge checks passed |
 | DONE, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Closed v3:done; local merge `37d67b5e`; pre/post-merge verification passed |
 | DONE, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | Built-package browser app and unchanged user request through the server boundary | Closed v3:done; local merge `96fa880f`; 22 tests and post-merge package checks passed |
-| NOW, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Exact CLI adapter and explicit app wiring, finite launch packet, private data lineage and no-model checks | #490 dependency satisfied; v3:ready at Planner handoff; preparation makes no paid call |
+| DONE, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Same-contract CLI adapter/app entry, finite packet and private lineage | Closed v3:done; local merge `64053846`; 41 tests and pre/post checks passed; zero actual model calls |
+| NOW, priority45 | [#494 runnable experiment and evidence](https://github.com/barocss/barocss/issues/494) | Concrete five-display host/browser command, correlated data and same-clock latency/variation report | #491 integrated; preparation only; fresh live owner authority remains a later boundary |
 
 Every Issue body specifies scope, acceptance, relevant paths, risk, integer priority,
 dependencies and executable verification commands. Proposed test files must be implemented;
