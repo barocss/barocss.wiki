@@ -69,12 +69,30 @@ The session validates declared actions, screen exposure and destination transiti
 Detached host state and session/revision/request IDs control commits; cancellation/restart invalidate
 late results. The source and tests support this scoped protocol result, not live AI quality or latency.
 
-The next application consumes `createRequestSession({ generate })`, `session.contract`, snapshots,
-input updates and named actions. Its `start({ input })` currently accepts only name/topic. A user
-screen request is absent from the generation payload. #490 therefore adds a bounded request-text
-path through the server generation boundary and tests that it reaches the transport unchanged.
-Authored mode must remain explicit: carrying request text is not evidence that AI understood it.
-Actual initial/resumed generation, a useful styled browser screen and its timing remain unproven.
+## Integrated browser application result: #490
+
+[#490 completion evidence](https://github.com/barocss/barocss/issues/490#issuecomment-5923626321)
+binds task `687bc1e74ab652a10226bbc69949f9e970355f19` and local develop merge
+`96fa880f56c7c8c14411f7b37b4ba6c8c156ed9f`. Planner inspected the integrated source,
+post-merge verifier log and browser result. All 22 tests passed: 16 session, 3 server and
+3 actual-browser tests, plus the library build and four-package exports/types/CDN/import guard.
+The five authored displays worked at 1200px and 390px under the actual restrictive CSP,
+with Korean/English input continuity, keyboard focus, initial/later computed styles,
+zero CSP violations/page errors/external requests, cancellation/stale-response rejection,
+and disposal/remount that leaves a foreign runtime intact.
+
+The prepared command is `node examples/ai-ui/serve.mjs` after dependencies and library build.
+The application uses the built render export and a dedicated nonce-configured BrowserRuntime.
+`start({ input, screenRequest })` retains bounded request text unchanged across the generation
+boundary together with contract, input and session/revision/request IDs. HTTP requires explicit
+request text; legacy `start({ input })` remains compatible. Restart clears obsolete context.
+
+This is an authored application result: default output is the fixed request-form scenario,
+not proof of AI understanding. Actual CLI mode is currently rejected. #491 must connect its
+prepared adapter through an explicit packet-controlled server entry and truthful browser mode
+labels; an unused adapter cannot complete that Issue. Its dependency is now satisfied.
+The observed firstVisibleStyledMs is a navigation-relative rAF/style-check proxy, not physical
+paint or action-to-screen latency. Actual generation and useful-presentation evidence remain open.
 
 ## Source research and product decision
 
@@ -90,8 +108,8 @@ At the initial inspected baseline, `@barocss/render` had five component types, f
 choices and only `/name` and `save`. Integrated #488 now permits host-declared text bindings
 and named actions while retaining those defaults. The historical host controller still
 permits only an initial response and one next response. Closed #489 adds a separate repeated
-application session without changing that historical runner. The next product step is its runnable
-browser integration and user screen-request path. New component families,
+application session without changing that historical runner. Closed #490 adds runnable
+browser integration and the user screen-request path. The next step is #491 Codex adapter preparation. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
 Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
@@ -104,8 +122,8 @@ This adds observation requirements to #491; it does not authorize streaming impl
 |---|---|---|---|
 | DONE, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Closed v3:done; local merge `0741e486`; mandatory pre/post-merge checks passed |
 | DONE, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Closed v3:done; local merge `37d67b5e`; pre/post-merge verification passed |
-| NOW, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | One documented local server/browser application consuming built package exports and preserving the user screen request | Ready against the integrated #489 session protocol |
-| NEXT, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Exact CLI adapter, finite launch packet, private data lineage and no-model process checks | Blocked on #490; preparation makes no paid call |
+| DONE, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | Built-package browser app and unchanged user request through the server boundary | Closed v3:done; local merge `96fa880f`; 22 tests and post-merge package checks passed |
+| NOW, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Exact CLI adapter and explicit app wiring, finite launch packet, private data lineage and no-model checks | #490 dependency satisfied; v3:ready at Planner handoff; preparation makes no paid call |
 
 Every Issue body specifies scope, acceptance, relevant paths, risk, integer priority,
 dependencies and executable verification commands. Proposed test files must be implemented;

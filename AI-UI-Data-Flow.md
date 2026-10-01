@@ -4,14 +4,14 @@
 
 `@barocss/render` is an experimental React library with built ESM exports and type declarations. The [0.12.0 public-package postflight](https://github.com/barocss/barocss/pull/477#issuecomment-5912848789) verifies publication and consumers. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
-The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. #490 browser integration and #491 actual Codex preparation remain incomplete. None of these authored checks is a new live-model observation.
+The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. Closed #490 at local merge `96fa880f` adds the runnable browser application and bounded user screen request. #491 Codex adapter preparation is ready; actual generation remains unproven. None of these authored checks is a new live-model observation.
 
 The experiment and Review procedures below are historical records of their respective runs.
 Current 2026-10-01 development uses independent Planner/Execute ownership and mandatory local
 script verification; Review is inactive. Existing raw evidence and spent live allowances remain
 unchanged. A new actual-model experiment needs a concrete fresh packet and direct authority.
 
-## End-to-end flow
+## Historical progressive experiment flow
 
 ```mermaid
 flowchart TD
@@ -48,9 +48,35 @@ Preparation tests in #491 must reject a valid outer envelope containing malforme
 
 ## Repeated-session request and result boundary
 
-Integrated #489 receives `{ kind, sessionId, revision, requestId, action, target, input, signal, contract }` at its injected transport. Results must echo sessionId, revision and requestId and contain one bounded `specJson` string. The host parses/validates that string and checks the destination stage's fields/actions and exact host-owned summaries before committing. `snapshot()` returns detached data. Input updates do not dispatch generation; accepted actions dispatch once. Failed/cancelled updates preserve the previous screen/draft and advance revision; restart invalidates the old session and pending results.
+The integrated #489/#490 application receives `{ kind, sessionId, revision, requestId, action, target, input, screenRequest, signal, contract }` at its injected transport. Results must echo sessionId, revision and requestId and contain one bounded `specJson` string. The host parses/validates that string and checks the destination stage's fields/actions and exact host-owned summaries before committing. `snapshot()` returns detached data. Input updates do not dispatch generation; accepted actions dispatch once. Failed/cancelled updates preserve the previous screen/draft and advance revision; restart invalidates the old session and pending results.
 
-The authored five-display test is reproducible from `examples/ai-ui/session.test.mjs`. It is not an actual model or browser result. The initial API currently accepts only the draft input. #490 must carry an additional bounded user screen request through the application generation boundary, with no permission to override host declarations or executable options. #491 must use that accepted request together with the same host contract to prepare its generation prompt. Public results must distinguish request transmission, model generation, screen validation and useful presentation.
+The authored session and actual browser tests are reproducible from `examples/ai-ui/`.
+Closed #490 forwards accepted 1–300 UTF-16-code-unit screenRequest text unchanged on initial
+and resumed calls; restart clears it. The server validates host/origin/token, bounded bodies
+and process-option rejection before dispatch. These tests prove transport/state behavior,
+not that a model understood the request. The default generator returns authored fixtures.
+
+The present application flow is:
+
+```mermaid
+flowchart TD
+    A[Bounded user request and draft] --> B[Loopback server checks]
+    B --> C[Host session: contract, action, revision and input]
+    C --> D[Injected generator: authored by default]
+    D --> E[Correlated envelope and inner JSON parsing]
+    E --> F[Renderer contract and host stage validation]
+    F --> G[Commit host snapshot]
+    G --> H[React Renderer and owned BaroCSS runtime]
+    H --> I[User input and allowed action]
+    I --> C
+    F --> J[Reject and retain last valid screen]
+```
+
+#491 must prepare the Codex adapter, explicit packet-controlled app mode and browser labels.
+It must use the accepted request and current stage/input together with the same declared contract.
+No live call is authorized by preparation. Public results must distinguish request transmission,
+model generation, validation and useful presentation. The existing browser timestamp is a
+navigation-relative rAF/style-check proxy, not physical paint or action-to-next-screen latency.
 
 ## Browser CSS lifecycle in the application
 
@@ -58,7 +84,12 @@ Planner inspected committed local develop `0741e4869337234fb3ecdb90482246cf3d6cf
 
 `BrowserRuntime.destroy()` disconnects change detection, cancels its owned garbage-collection work, cleans styles/caches and sets `getStats().isDestroyed`. This is existing runtime behavior. No CSS-core change is selected from this inspection.
 
-[#490](https://github.com/barocss/barocss/issues/490) must exercise its actual restrictive CSP, expected computed styles on initial and subsequent screens, zero CSP violations and disposal/remount of its own runtime and listeners. The application must configure the initial runtime before class preload, use a supported nonce/constructable path and preserve a nonce when a style-element fallback is used. It must not destroy another host's runtime. These are prepared integration criteria, not newly observed browser results or model-latency evidence.
+[#490 completion evidence](https://github.com/barocss/barocss/issues/490#issuecomment-5923626321)
+records actual-browser checks at 1200px and 390px. Planner inspected the integrated tests and
+post-merge results: initial/later computed styles, zero CSP violations, disposal/remount and
+foreign-runtime preservation passed. The app uses a dedicated BrowserRuntime configured with
+nonce and constructable=false at first creation, rather than owning the shared singleton.
+This is browser/runtime integration evidence with authored data; it is not model-latency evidence.
 
 ## Codex CLI adapter checkpoint
 
