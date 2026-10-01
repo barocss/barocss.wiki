@@ -108,13 +108,13 @@ should be selected from observed gallery gaps and actual user scenarios, rather 
 components to make screenshots appear broader.
 
 
-## Relational workflow improvement — active, first composite screen pending
+## Relational workflow improvement — first Orders milestone captured
 
 Owner request (2026-10-01): improve the simple gallery using complex related data and working
 operations. [#498](https://github.com/barocss/barocss/issues/498) is claimed by existing Execute
 (`v3:running`, PRIORITY 55). The authoritative body now includes the owner’s composite business UI
 clarification. Scope was forwarded to the same Execute Work; the first screen/capture result is
-still pending.
+now recorded as preliminary working-tree evidence below.
 
 The bounded scope is two authored workspaces: Orders joins customers/products and implements
 search, status/customer filters, date/total sort, selected detail and allowed local status changes;
@@ -145,3 +145,30 @@ Library screenshot transfer is reported when available and does not block implem
 The authoritative Issue contains full acceptance and
 mandatory pre/post verification. No new public renderer/API, models, dependencies, remote product
 push/PR/deployment/release or AG-UI follow-up is authorized by this improvement.
+
+
+### First composite Orders checkpoint (implementation still active)
+
+Execute recorded the first Orders workspace at `http://127.0.0.1:5176` in
+[#498 milestone evidence](https://github.com/barocss/barocss/issues/498#issuecomment-5926249597).
+Planner independently received HTTP 200 from both 5176 and preserved baseline 5175, inspected the
+actual desktop/mobile images, and checked all eight PNG and canonical JSON association hashes.
+The separate artifact validator also passed. This does not replace final implementation tests.
+
+Durable artifacts: `~/.barocss-ai/v3/render-workflows-498-orders-composite/`.
+`workflow-index.json` associates eight PNG/JSON pairs for normal, rejected transition, mutated and
+empty-search states. `orders-normal-1200.png` and `orders-normal-390.png` show the composite
+workspace; these are full-page screenshots taken with 1200×900 and 390×900 viewports, so PNG height
+can exceed 900. Records include state, current projected Specs/contracts, fixture/build/preset
+digests, browser observations and operation traces. The observed panels contain 7–12 nodes each.
+
+The data includes 48 fictional orders, 12 customers and 16 products. Execute reports actual
+related-name filtering, selected line details/totals, rejected transitions, status/count/list/detail
+updates, atomic valid bulk changes and view-state preservation. Recorded before/after counts change
+from 24 queued / 12 packed / 12 dispatched to 23 / 13 / 12 after one permitted mutation.
+All eight records report no horizontal overflow and zero page/CSP/external-request errors.
+
+These captures come from the working tree based on `67f76a62`, bound to bundle hashes; they do not
+claim that the new implementation is already committed or integrated at that base SHA. Projects,
+mixed-status bulk rejection, density refinements, final committed captures and mandatory pre/post
+integration gates remain unfinished. No actual model generation or public deployment occurred.
