@@ -278,3 +278,14 @@ Observed at this checkpoint: legacy ok=true; alternateBinding and alternateActio
 The controller's literal `state.turn !== 1` condition explains the separately observed second
 action rejection. These are baseline observations; after #488/#489, preserve their default
 compatibility controls and record the new explicitly configured behavior separately.
+
+
+## AG-UI transport research (2026-10-01)
+
+[#497](https://github.com/barocss/barocss/issues/497) independently audits official AG-UI 1.0 and
+pinned TypeScript 1.0.1 source, reusing #446 and #489–496 rather than duplicating host work.
+[Findings and comparison](AG-UI-Research) recommend investigating a partial example-host adapter,
+while deferring product adoption. The fixed-event experiment is a candidate only, not ready or
+dispatched. Default SSE cannot resume a broken stream; Spec validation, host data/action authority,
+request/revision checks and cancellation continuity remain application responsibilities.
+No new dependencies, model calls, product integration or release changes occurred.
