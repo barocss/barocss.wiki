@@ -58,6 +58,24 @@ and external requests are zero. Own function handlers are required before render
 This closes the binding/action capability gap and enables #489. It does not prove repeated
 AI interactions, a new actual-model run, early useful display or publication of these changes.
 
+## Integrated repeated-session result: #489
+
+[#489 completion evidence](https://github.com/barocss/barocss/issues/489#issuecomment-5923420517)
+binds task `1210a70772cfa1b5caf49166d7b80fb7e73fe1ba` and local merge
+`37d67b5e2ba7bafe9fc989e9b5118c6adfc11332`. Mandatory pre/post-merge logs show 16 session
+tests and 5 unchanged historical controller tests passing, with no failures/skips. The authored
+five-display path retains Korean name 민지 and changed topic 차 두 잔 through review/edit/review/confirm.
+The session validates declared actions, screen exposure and destination transitions separately.
+Detached host state and session/revision/request IDs control commits; cancellation/restart invalidate
+late results. The source and tests support this scoped protocol result, not live AI quality or latency.
+
+The next application consumes `createRequestSession({ generate })`, `session.contract`, snapshots,
+input updates and named actions. Its `start({ input })` currently accepts only name/topic. A user
+screen request is absent from the generation payload. #490 therefore adds a bounded request-text
+path through the server generation boundary and tests that it reaches the transport unchanged.
+Authored mode must remain explicit: carrying request text is not evidence that AI understood it.
+Actual initial/resumed generation, a useful styled browser screen and its timing remain unproven.
+
 ## Source research and product decision
 
 The inspected upstream json-render snapshot is
@@ -71,8 +89,9 @@ new upstream benchmark was performed in this checkpoint.
 At the initial inspected baseline, `@barocss/render` had five component types, fixed style
 choices and only `/name` and `save`. Integrated #488 now permits host-declared text bindings
 and named actions while retaining those defaults. The historical host controller still
-permits only an initial response and one next response. Repeated application sessions are
-the next concrete product change. New component families,
+permits only an initial response and one next response. Closed #489 adds a separate repeated
+application session without changing that historical runner. The next product step is its runnable
+browser integration and user screen-request path. New component families,
 general expressions, unrestricted generated CSS and streaming remain separate research decisions.
 
 Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) distinguishes
@@ -84,8 +103,8 @@ This adds observation requirements to #491; it does not authorize streaming impl
 | Position | Issue | Outcome | Dependency / readiness |
 |---|---|---|---|
 | DONE, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Closed v3:done; local merge `0741e486`; mandatory pre/post-merge checks passed |
-| NOW, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Ready against the integrated #488 API |
-| NEXT, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | One documented local server/browser application consuming built package exports | Blocked on #489 integration |
+| DONE, priority20 | [#489 repeated sessions](https://github.com/barocss/barocss/issues/489) | Form -> review -> edit -> revised review -> confirmation, with authoritative state/revisions | Closed v3:done; local merge `37d67b5e`; pre/post-merge verification passed |
+| NOW, priority30 | [#490 runnable application](https://github.com/barocss/barocss/issues/490) | One documented local server/browser application consuming built package exports and preserving the user screen request | Ready against the integrated #489 session protocol |
 | NEXT, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Exact CLI adapter, finite launch packet, private data lineage and no-model process checks | Blocked on #490; preparation makes no paid call |
 
 Every Issue body specifies scope, acceptance, relevant paths, risk, integer priority,

@@ -4,7 +4,7 @@
 
 `@barocss/render` is an experimental React library with built ESM exports and type declarations. The [0.12.0 public-package postflight](https://github.com/barocss/barocss/pull/477#issuecomment-5912848789) verifies publication and consumers. It accepts a validated screen specification and a host-supplied component registry, state and actions. It does not call a model. The research host calls the local Codex CLI using the existing ChatGPT login; no OpenAI API key is required for this selected route.
 
-The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored, locally verified result and the remaining #489–#491 queue for repeated interaction and actual Codex preparation. Those follow-ups are not completed results.
+The integrated local contract supports only Layout, Card, Text, Input and Button, with 2–32 reachable nodes and fixed styles. Closed [#488](https://github.com/barocss/barocss/issues/488#issuecomment-5923325853), local merge `0741e486`, adds host-declared text bindings and named actions while retaining `/name` and `save` as defaults. Arbitrary generated HTML, scripts, class strings and CSS are not accepted. [Current product research](AI-UI-Product-Roadmap) records this authored result and closed #489 at local merge `37d67b5e`, which adds the repeated application session protocol. #490 browser integration and #491 actual Codex preparation remain incomplete. None of these authored checks is a new live-model observation.
 
 The experiment and Review procedures below are historical records of their respective runs.
 Current 2026-10-01 development uses independent Planner/Execute ownership and mandatory local
@@ -45,6 +45,12 @@ The inspected complete-response CLI host already sends its screen contract to Co
 The configured application in [#488](https://github.com/barocss/barocss/issues/488) through [#491](https://github.com/barocss/barocss/issues/491) must derive the generation prompt and validation inputs from the same host-owned contract. Each request records the contract version or digest, current revision, bounded input and permitted action. App-defined bindings/actions must be presented consistently to the model and validator. Model output cannot add a binding, handler or transition that the host did not approve.
 
 Preparation tests in #491 must reject a valid outer envelope containing malformed or disallowed inner UI, and must prove that configured prompt declarations match runtime validation. A rejected candidate preserves the last valid screen and input. This requirement does not authorize a new live model run or change the historical frozen experiment packets.
+
+## Repeated-session request and result boundary
+
+Integrated #489 receives `{ kind, sessionId, revision, requestId, action, target, input, signal, contract }` at its injected transport. Results must echo sessionId, revision and requestId and contain one bounded `specJson` string. The host parses/validates that string and checks the destination stage's fields/actions and exact host-owned summaries before committing. `snapshot()` returns detached data. Input updates do not dispatch generation; accepted actions dispatch once. Failed/cancelled updates preserve the previous screen/draft and advance revision; restart invalidates the old session and pending results.
+
+The authored five-display test is reproducible from `examples/ai-ui/session.test.mjs`. It is not an actual model or browser result. The initial API currently accepts only the draft input. #490 must carry an additional bounded user screen request through the application generation boundary, with no permission to override host declarations or executable options. #491 must use that accepted request together with the same host contract to prepare its generation prompt. Public results must distinguish request transmission, model generation, screen validation and useful presentation.
 
 ## Browser CSS lifecycle in the application
 
