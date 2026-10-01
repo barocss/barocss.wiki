@@ -60,6 +60,14 @@ Planner inspected committed local develop `0741e4869337234fb3ecdb90482246cf3d6cf
 
 [#490](https://github.com/barocss/barocss/issues/490) must exercise its actual restrictive CSP, expected computed styles on initial and subsequent screens, zero CSP violations and disposal/remount of its own runtime and listeners. The application must configure the initial runtime before class preload, use a supported nonce/constructable path and preserve a nonce when a style-element fallback is used. It must not destroy another host's runtime. These are prepared integration criteria, not newly observed browser results or model-latency evidence.
 
+## Codex CLI adapter checkpoint
+
+On 2026-10-01, Planner ran only `codex --version`, `codex exec --help` and `codex exec resume --help`. The installed version was **0.156.1**. Both command help pages advertise stdin prompt input (`-`), JSONL events (`--json`), a final-response schema (`--output-schema`) and a final-message file (`--output-last-message`). Resume accepts an explicit session ID. These observations prove local syntax only; no model was started and no new account/model acceptance was established. Recheck the installed version when #491 freezes its exact packet.
+
+The [official non-interactive documentation](https://learn.chatgpt.com/docs/non-interactive-mode) describes JSONL thread/turn events, schema-constrained final output and resuming a specific session ID. A stream of CLI events is not, by itself, a stream of valid visible UI.
+
+The existing complete-response `cli-transport.mjs` reads the Codex UUID from `thread.started.thread_id` and verifies that resumed results retain it. In contrast, #489's `createRequestSession` generates its own host UUID and owns revision/request IDs. Those identity domains are separate. #491 must record a private host-to-Codex mapping, resume that exact validated Codex ID and construct the host correlation envelope independently of generated screen content. It must never use `--last`, infer equality between the two UUIDs or attach restarted/cancelled host work to an obsolete Codex session. Fake-process tests must use distinct IDs and reject missing/drifting lineage before any new live run is requested.
+
 ## Retained data and transformations
 
 Files below refer to the bounded progressive launcher. They are created only when the corresponding stage is reached. A failed startup does not produce a successful turn record.
