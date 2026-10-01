@@ -3,14 +3,16 @@
 ## Purpose and current evidence
 
 The owner requested a cumulative gallery of screen JSON and rendered images on 2026-10-01.
-[#496](https://github.com/barocss/barocss/issues/496) prepares a local implementation; this page
-does not claim that the gallery or its initial captures already exist.
+[#496](https://github.com/barocss/barocss/issues/496) is complete and locally integrated at
+`67f76a623bcf420491cf06e727a909a5b768b59d`. The local gallery is available at
+`http://127.0.0.1:5175`; it has not been deployed to the public Docs site.
 
 Planner inspected local develop `a8cf436634ef5946349ee5ff12985942ba3a06ba`:
 `packages/barocss-render/src/contract.mjs`, package README, authored examples and current request host.
 A read-only helper validated six existing authored specimens against the current contract: profile
 initial/edited/saved and request form/review/confirmed. This establishes schema compatibility only;
-new gallery browser captures are still required.
+this earlier inspection did not establish browser appearance. The completed gallery now has fresh
+browser captures from its exact merged build, described below.
 
 ## Current design boundary
 
@@ -33,7 +35,7 @@ style tokens are not part of the current package contract.
 
 ## Accumulated sample record
 
-Each durable gallery record should pair:
+Each durable gallery record pairs:
 
 - Stable sample/revision ID, category, feature tags, title and known limitations.
 - Exact screen Spec, explicit host contract and synthetic initial state.
@@ -61,9 +63,40 @@ model screens and 72 private screenshots. Those files remain private and are not
 into this gallery. Upstream json-render comparison shots, general BaroCSS HTML design-ceiling shots and
 kiosk recordings must not be represented as this renderer's supported output.
 
+## Completed gallery and verification
+
+The gallery supports search, category filters, live replay and inspection of exact Spec, contract,
+synthetic state, current input, named local actions, source and desktop/mobile captures.
+Its one authored `gallery-v1` preset supplies typography and control appearance. Action labels do
+not implement application persistence or business operations; the example records values locally.
+
+The durable dataset lives at `~/.barocss-ai/v3/render-gallery-496-67f76a62/`:
+
+- `index.json` associates versioned sample records with immutable capture batches.
+- `samples/ID-rREVISION.json` stores the complete screen record.
+- `captures/BATCH/batch.json` stores exact candidate/build/browser/viewport provenance and digests.
+- Each capture batch stores paired PNGs at 1200×900 and 390×900 viewports.
+
+Original sample and image bytes are preserved when records are appended. Conflicts, missing images,
+corrupt images, mismatched state and incomplete viewport pairs fail validation. A claimed
+`model-derived` source remains unverified and cannot replay or produce a successful capture.
+All 13 retained records are authored synthetic data; this dataset is not actual model output.
+
+Execute recorded pre/post integration library builds, the three-file gallery suite (6/6 pass),
+and `git diff --check`. Tests include actual browser capture, immutable append, filtering, input and
+current action values, overflow/CSP/external-request checks and owned-runtime cleanup. Planner
+independently reloaded the retained dataset through its digest/provenance validator, confirmed
+13 records / 26 images / two batches, opened the live gallery and inspected an actual capture.
+
+Reproduction commands are in `examples/render-gallery/README.md` on local develop. The live server
+uses the clean exact checkout `~/.barocss-ai/v3/wt/verify-496`. Completion evidence:
+[#496 result](https://github.com/barocss/barocss/issues/496#issuecomment-5924774014).
+
 ## Execution and decision boundary
 
-#496 starts with at least 12 authored specimens across six categories and 24 actual-browser images.
+#496 delivered 12 authored specimens across six categories and 24 actual Chromium images.
+The retained append adds one specimen and two images: **13 samples, 26 images and two immutable
+batches**. Both batches use capture SHA `67f76a623bcf420491cf06e727a909a5b768b59d`.
 It adds local start/append/capture commands, live replay and durable provenance, with no model calls,
 new renderer API or publication. Future curated model-derived records may be accumulated only with
 explicit source/privacy review; a caller's model label alone is not proof of actual generation.

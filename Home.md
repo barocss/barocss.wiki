@@ -3,7 +3,8 @@
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
 Current design scope and sample accumulation: [Render Design Gallery](Render-Design-Gallery).
-[#496](https://github.com/barocss/barocss/issues/496) prepares a local gallery independently of
+[#496](https://github.com/barocss/barocss/issues/496) delivered a local gallery with 13 authored
+samples and 26 actual desktop/mobile captures at local merge `67f76a62`. It is independent of
 the pending live-model experiment. The current Spec supports five component types and fixed styles.
 
 Current product planning (2026-10-01): [Interactive AI UI product research](AI-UI-Product-Roadmap).
