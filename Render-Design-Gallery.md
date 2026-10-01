@@ -106,3 +106,29 @@ needs the direct owner's pending approval. Gallery work does not grant it or cha
 candidate. Public gallery/Docs deployment belongs to a later release scope. Missing design primitives
 should be selected from observed gallery gaps and actual user scenarios, rather than silently adding
 components to make screenshots appear broader.
+
+
+## Relational workflow improvement — authorized, implementation pending
+
+Owner request (2026-10-01): improve the simple gallery using complex related data and working
+operations, not more static samples. [#498](https://github.com/barocss/barocss/issues/498) is ready
+(PRIORITY 55) and was handed once to the existing Execute Work. This is a preparation/handoff
+record, not a claim that the improved UI or new captures exist yet.
+
+The bounded scope is two authored workspaces: Orders joins customers/products and implements
+search, status/customer filters, date/total sort, selected detail and allowed local status changes;
+Projects joins assignees/subtasks and implements grouped task views, due-date sort, search/filter,
+selection and guarded task/subtask changes. Fixtures contain 40–64 orders and 20–32 tasks plus
+linked entities, long bilingual text, optional values, missing dates/assignees and empty/error cases.
+Per-workspace views and mutations survive workspace/specimen changes within a browser session.
+
+Existing five-type Specs remain unchanged. Windowed business list/detail panels are each validated
+and bounded to 32 nodes/declarations. Navigation, filtering, sorting and typography may use a small
+authored host shell/preset with explicit attribution. Domain data and projected workflow evidence
+are separately versioned; original JSON/image bytes and initial capture invariants stay intact.
+The baseline gallery remains on 5175; a new loopback host defaults to 5176 and does not stop it.
+
+First milestone: one working Orders screen, desktop/mobile captures, actual operation results and
+state-preservation checks at a new URL. The authoritative Issue contains full acceptance and
+mandatory pre/post verification. No new public renderer/API, models, dependencies, remote product
+push/PR/deployment/release or AG-UI follow-up is authorized by this improvement.
