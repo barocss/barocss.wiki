@@ -116,6 +116,35 @@ Detailed delivery research: [Useful screen latency](AI-UI-Latency-and-Delivery) 
 transport bytes, a valid candidate, useful presentation and authoritative action release.
 This adds observation requirements to #491; it does not authorize streaming implementation.
 
+## Request-driven variation within the current contract
+
+A read-only Planner helper inspected committed local develop
+`98c25894f1eb8f4f1bc2d0b1a233cfacd6eb201d`, independently of #491 implementation.
+The renderer accepts valid 2–32-node trees using the existing five component types.
+The request host fixes business fields and stage actions, not the complete container tree.
+
+| Choice | Current library/host boundary |
+|---|---|
+| Container structure and ordering | Valid nesting/reordering and renamed non-Text IDs are permitted; a Card is optional |
+| Presentation | Declared Layout columns/gaps and Card padding/tone choices remain permitted |
+| Input/Button labels | May change within the existing text limit, including Korean labels |
+| Form fields | Exactly one name and one topic binding in the form; no Inputs in later stages |
+| Actions | Form: review; review: edit and confirm; confirmed: no Buttons |
+| Text content | Host requires exact stage heading and, where applicable, exact name/topic summaries |
+
+Source basis: `packages/barocss-render/src/contract.mjs` and committed
+`examples/ai-ui/scenario.mjs` / `session.mjs`. Stable fixture IDs such as layout/card/name/topic
+are example choices; the host requires the heading and summary Text IDs/content specifically.
+This supports observing request-driven structure/style/label variation without a new renderer API.
+It does not prove a model will follow such a request or produce a useful visual result.
+
+For the later approved five-screen packet, record differences between each emitted spec and its
+stage fixture. Report structure/order/style/label differences without requiring a positive result
+or adding dispatches. Successful transitions alone establish continuity, not visual variation.
+The open #491 measurement criteria also require accepted variants to be measured from spec.root
+and declared containers, rather than hard-coded fixture IDs. Browser clicks and server action
+dispatch are separate observations; the linked timing definition retains that distinction.
+
 ## Execution queue
 
 | Position | Issue | Outcome | Dependency / readiness |

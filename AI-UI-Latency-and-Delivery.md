@@ -42,6 +42,14 @@ separately. Do not subtract server/browser clocks without a measured mapping. Re
 within one clock domain or document the correlation method. A requestAnimationFrame callback
 alone is a presentation proxy; it does not prove compositor paint, correct CSS or useful content.
 
+Current #491 preparation must measure valid generated structures using the accepted spec root
+and declared Layout/Card nodes. Literal fixture layout/card IDs and the presence of a Card are
+not host requirements. A supported structural variant must not silently lose presentation data.
+The browser userActionSent timestamp, if recorded, is distinct from server actionReleased.
+Initial generation, rejected actions and cancellation before dispatch have no released action;
+restart must not carry an obsolete click or action timestamp into a new lineage.
+These are open preparation criteria, not claims that the adapter has passed them.
+
 Predeclare scenario requirements: meaningful text, required input/choices, expected styles
 and clear pending/ready state. An empty root, spinner, raw token or merely parseable fragment
 does not satisfy useful first screen. Initial/action-triggered screens need separate samples.
