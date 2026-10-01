@@ -38,3 +38,7 @@ The [Compatibility Matrix](Compatibility-Matrix) reports selected, version-speci
 [AI UI Research and PoC](AI-UI-Research-and-PoC) separates measured runtime and model-output evidence from proposed work. [Discussion #69](https://github.com/barocss/barocss/discussions/69) tracks the original research question.
 
 [AI UI Data Flow](AI-UI-Data-Flow) maps retained raw bytes, validated JSON, host state/actions and browser artifacts. It also defines the bounded experiment exit and next demo decision.
+
+[Lism CSS Research](Lism-CSS-Research) records the owner-supplied framework’s property/variable
+syntax, layout intent and AI documentation channel. Findings are source-based; adoption and
+renderer contract changes are not implied.
