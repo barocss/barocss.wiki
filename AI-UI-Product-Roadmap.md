@@ -193,6 +193,9 @@ full product objective or establish real-time suitability.
 
 ## Execution queue
 
+The owner's 2026-10-01 [design gallery request](Render-Design-Gallery) adds an independent local
+sample/capture lane. It does not unlock live authority, introduce renderer primitives or publish a site.
+
 | Position | Issue | Outcome | Dependency / readiness |
 |---|---|---|---|
 | DONE, priority10 | [#488 host-approved bindings/actions](https://github.com/barocss/barocss/issues/488) | Two declared text bindings and distinct callbacks, with legacy compatibility and rejection tests | Closed v3:done; local merge `0741e486`; mandatory pre/post-merge checks passed |
@@ -201,6 +204,7 @@ full product objective or establish real-time suitability.
 | DONE, priority40 | [#491 Codex validation packet](https://github.com/barocss/barocss/issues/491) | Same-contract CLI adapter/app entry, finite packet and private lineage | Closed v3:done; local merge `64053846`; 41 tests and pre/post checks passed; zero actual model calls |
 | DONE, priority45 | [#494 runnable experiment and evidence](https://github.com/barocss/barocss/issues/494) | Concrete five-display host/browser command, correlated data and same-clock latency/variation report | Closed v3:done; local merge `a8cf4366`; 47 tests and pre/post checks passed; zero actual model calls |
 | BLOCKED, priority50 | [#495 actual Codex observation](https://github.com/barocss/barocss/issues/495) | One exact five-display native Codex/browser run and bounded findings | Prepared exact candidate; fresh direct owner authority is required before dispatch |
+| NOW, priority55 | [#496 cumulative design gallery](https://github.com/barocss/barocss/issues/496) | Current renderer JSON/contract/state, 12 authored samples and 24 paired browser images with durable provenance | Independent of #495; local preparation/implementation only, no model call or publication |
 
 Every Issue body specifies scope, acceptance, relevant paths, risk, integer priority,
 dependencies and executable verification commands. Proposed test files must be implemented;
