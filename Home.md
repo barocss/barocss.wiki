@@ -9,10 +9,11 @@ Current design scope and sample accumulation: [Render Design Gallery](Render-Des
 [#496](https://github.com/barocss/barocss/issues/496) delivered a local gallery with 13 authored
 samples and 26 actual desktop/mobile captures at local merge `67f76a62`. It is independent of
 the pending live-model experiment. The current Spec supports five component types and fixed styles.
-[#498](https://github.com/barocss/barocss/issues/498) is active in Execute. It builds the owner-requested
-composite Orders workspace and Projects workflow. First Orders URL and eight desktop/mobile state
-captures are recorded as preliminary working-tree evidence; Projects and final gates remain pending.
-Host table/navigation/tabs remain distinct from validated Renderer panels.
+[#498](https://github.com/barocss/barocss/issues/498) is complete at local merge `0c1d3c82`.
+The composite Orders and Projects workflows run on local port 5176 with 18 committed-head
+desktop/mobile PNG/JSON pairs. Pre/post builds and 12 workflow + six baseline tests passed.
+Host table/navigation/tabs remain distinct from validated Renderer panels; public deployment is
+not claimed. Original 5175 gallery and 13/26 records remain unchanged.
 
 Current product planning (2026-10-01): [Interactive AI UI product research](AI-UI-Product-Roadmap).
 [#488–#494](AI-UI-Product-Roadmap) preparation is closed and locally integrated. #494 passed 47

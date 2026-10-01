@@ -108,13 +108,13 @@ should be selected from observed gallery gaps and actual user scenarios, rather 
 components to make screenshots appear broader.
 
 
-## Relational workflow improvement — first Orders milestone captured
+## Relational workflow improvement — completed locally
 
 Owner request (2026-10-01): improve the simple gallery using complex related data and working
-operations. [#498](https://github.com/barocss/barocss/issues/498) is claimed by existing Execute
-(`v3:running`, PRIORITY 55). The authoritative body now includes the owner’s composite business UI
-clarification. Scope was forwarded to the same Execute Work; the first screen/capture result is
-now recorded as preliminary working-tree evidence below.
+operations. [#498](https://github.com/barocss/barocss/issues/498) is closed (`v3:done`) and locally
+integrated at `0c1d3c828e2e58e3b6035a85b107b94bef0e34a0`. The owner’s composite business UI
+clarification was delivered within the same Issue. Historical first-milestone captures remain
+preserved; final committed-head results are recorded below.
 
 The bounded scope is two authored workspaces: Orders joins customers/products and implements
 search, status/customer filters, date/total sort, selected detail and allowed local status changes;
@@ -147,7 +147,7 @@ mandatory pre/post verification. No new public renderer/API, models, dependencie
 push/PR/deployment/release or AG-UI follow-up is authorized by this improvement.
 
 
-### First composite Orders checkpoint (implementation still active)
+### Historical first composite Orders checkpoint
 
 Execute recorded the first Orders workspace at `http://127.0.0.1:5176` in
 [#498 milestone evidence](https://github.com/barocss/barocss/issues/498#issuecomment-5926249597).
@@ -168,7 +168,44 @@ updates, atomic valid bulk changes and view-state preservation. Recorded before/
 from 24 queued / 12 packed / 12 dispatched to 23 / 13 / 12 after one permitted mutation.
 All eight records report no horizontal overflow and zero page/CSP/external-request errors.
 
-These captures come from the working tree based on `67f76a62`, bound to bundle hashes; they do not
-claim that the new implementation is already committed or integrated at that base SHA. Projects,
-mixed-status bulk rejection, density refinements, final committed captures and mandatory pre/post
-integration gates remain unfinished. No actual model generation or public deployment occurred.
+These historical captures came from the working tree based on `67f76a62`, bound to bundle hashes;
+they do not claim that the new implementation was committed or integrated at that base SHA. At
+that checkpoint, Projects, mixed-status bulk rejection, density refinements, final committed
+captures and pre/post integration gates were unfinished. The completion below supersedes that
+status without changing those earlier bytes. No actual model generation or public deployment occurred.
+
+
+### Completed Orders and Projects gallery
+
+[#498 final evidence](https://github.com/barocss/barocss/issues/498#issuecomment-5926408985) records
+task `92ce8f8d63a6a3e68799b6bbb1034f67a489f8ee` and local merge
+`0c1d3c828e2e58e3b6035a85b107b94bef0e34a0`. The live host at
+`http://127.0.0.1:5176` runs from the exact clean `~/.barocss-ai/v3/wt/verify-498` checkout.
+
+Final durable directory: `~/.barocss-ai/v3/render-workflows-498-0c1d3c82/`.
+`workflow-index.json` associates **18 immutable PNG/JSON pairs**, all with the exact merged SHA:
+Orders normal/error/mutated/empty/mixed-bulk-error and Projects normal/error/mutated/empty, each
+at desktop and mobile viewport sizes. Representative images are `orders-normal-1200.png`,
+`orders-normal-390.png`, `projects-normal-1200.png` and `projects-normal-390.png`. Full-page PNG
+height can exceed the 900px viewport. Existing preliminary and original gallery files remain intact.
+
+Delivered data: 48 fictional orders, 12 customers, 16 products, three projects, 24 tasks and six
+assignees. Both screens implement related-data search, combined filters, stable sorting, pagination,
+selected detail and permitted local mutations. Orders includes real detail tabs, known-ID/revision
+checks and atomic mixed-status bulk rejection. Projects includes grouped tasks, due-date/null handling,
+subtask changes and guarded completion. Queries, filters, page, selection, Orders checked set/tab and
+accepted entity changes persist across workspace/reference switches; reload resets the session.
+
+Execute's mandatory pre/post checks passed: library build, 12 workflow tests, six original gallery
+tests and diff check. Planner independently confirmed closed/v3:done status and the local merge,
+validated all 18 artifact associations using the evidence validator, confirmed their candidate SHA,
+inspected actual final Orders/Projects desktop and Projects mobile images, and received HTTP 200
+from both 5175 and 5176. All final records report no overflow or page/CSP/external-request errors.
+This independent inspection complements the scripted operation/runtime checks; it does not claim
+additional live-model evidence.
+
+The host table/navigation/tabs/controls and authored preset remain distinct from substantive
+validated Renderer panels. No public renderer contract or package API changed. Original 13/26
+gallery data, stopped AG-UI work, blocked #495 and existing Release ownership are preserved.
+Zero model calls/downloads/private imports/public deployment occurred. Reproduction and append/
+capture commands are in `examples/render-gallery/README.md` at the exact local merge.
