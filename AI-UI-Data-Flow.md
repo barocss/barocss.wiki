@@ -46,6 +46,14 @@ The configured application in [#488](https://github.com/barocss/barocss/issues/4
 
 Preparation tests in #491 must reject a valid outer envelope containing malformed or disallowed inner UI, and must prove that configured prompt declarations match runtime validation. A rejected candidate preserves the last valid screen and input. This requirement does not authorize a new live model run or change the historical frozen experiment packets.
 
+## Browser CSS lifecycle in the application
+
+Planner inspected committed local develop `0741e4869337234fb3ecdb90482246cf3d6cf7af` for the #490 application boundary. `packages/barocss-browser/src/baro-boot.ts` exports `getRuntime` and `baroStart`. `getRuntime` creates a document runtime on first use, recreates it after destruction and can update its configuration. A later mismatched nonce or constructable option is warned about and ignored; those options must be supplied on first creation. `baroStart` observes the document body with an initial scan and defers boot to DOMContentLoaded if the body is absent. Its document overload does not return the runtime; the host obtains the owned instance through `getRuntime`.
+
+`BrowserRuntime.destroy()` disconnects change detection, cancels its owned garbage-collection work, cleans styles/caches and sets `getStats().isDestroyed`. This is existing runtime behavior. No CSS-core change is selected from this inspection.
+
+[#490](https://github.com/barocss/barocss/issues/490) must exercise its actual restrictive CSP, expected computed styles on initial and subsequent screens, zero CSP violations and disposal/remount of its own runtime and listeners. The application must configure the initial runtime before class preload, use a supported nonce/constructable path and preserve a nonce when a style-element fallback is used. It must not destroy another host's runtime. These are prepared integration criteria, not newly observed browser results or model-latency evidence.
+
 ## Retained data and transformations
 
 Files below refer to the bounded progressive launcher. They are created only when the corresponding stage is reached. A failed startup does not produce a successful turn record.
