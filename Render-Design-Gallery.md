@@ -108,12 +108,13 @@ should be selected from observed gallery gaps and actual user scenarios, rather 
 components to make screenshots appear broader.
 
 
-## Relational workflow improvement — authorized, implementation pending
+## Relational workflow improvement — active, first composite screen pending
 
 Owner request (2026-10-01): improve the simple gallery using complex related data and working
-operations, not more static samples. [#498](https://github.com/barocss/barocss/issues/498) is ready
-(PRIORITY 55) and was handed once to the existing Execute Work. This is a preparation/handoff
-record, not a claim that the improved UI or new captures exist yet.
+operations. [#498](https://github.com/barocss/barocss/issues/498) is claimed by existing Execute
+(`v3:running`, PRIORITY 55). The authoritative body now includes the owner’s composite business UI
+clarification. Scope was forwarded to the same Execute Work; the first screen/capture result is
+still pending.
 
 The bounded scope is two authored workspaces: Orders joins customers/products and implements
 search, status/customer filters, date/total sort, selected detail and allowed local status changes;
@@ -122,13 +123,25 @@ selection and guarded task/subtask changes. Fixtures contain 40–64 orders and 
 linked entities, long bilingual text, optional values, missing dates/assignees and empty/error cases.
 Per-workspace views and mutations survive workspace/specimen changes within a browser session.
 
-Existing five-type Specs remain unchanged. Windowed business list/detail panels are each validated
-and bounded to 32 nodes/declarations. Navigation, filtering, sorting and typography may use a small
-authored host shell/preset with explicit attribution. Domain data and projected workflow evidence
-are separately versioned; original JSON/image bytes and initial capture invariants stay intact.
+Orders becomes the improved landing page: functional left navigation, top search with status/customer
+filters, a central paginated six-column table with row selection and atomic permitted bulk status
+actions, and a right detail panel with overview, line-item and status-history tabs. These regions
+share host state; filters, selection, selected sets, tabs and mutations survive workspace switches.
+Mobile rearranges rows into usable labelled records and stacks the detail panel.
+
+Existing five-type Specs remain unchanged. Native semantic Table/navigation/tabs/filter/selection
+controls belong to the authored host, not the public render Spec. Substantive summary/detail and
+project panels use the built-root Renderer, each validated and bounded to 32 nodes/declarations,
+with at most four identified panels per workspace. Inspectable Spec/contract/state and explicit
+host/preset attribution prevent a richer host from overstating renderer capability. Domain data
+and projected workflow evidence are separately versioned; original JSON/image bytes and initial
+capture invariants stay intact.
 The baseline gallery remains on 5175; a new loopback host defaults to 5176 and does not stop it.
 
-First milestone: one working Orders screen, desktop/mobile captures, actual operation results and
-state-preservation checks at a new URL. The authoritative Issue contains full acceptance and
+First milestone: the working composite Orders screen at a new URL with durable 1200×900 and
+390×900 PNG paths. Evidence must cover filter → row selection → detail/tabs → status mutation,
+simultaneous counts/table/detail changes, atomic bulk rejection and preserved view state. Existing
+Library screenshot transfer is reported when available and does not block implementation.
+The authoritative Issue contains full acceptance and
 mandatory pre/post verification. No new public renderer/API, models, dependencies, remote product
 push/PR/deployment/release or AG-UI follow-up is authorized by this improvement.
