@@ -197,10 +197,11 @@ The owner's 2026-10-06 decision adds two independent CSS-syntax engines.
 [Goal tracker #503](https://github.com/barocss/barocss/issues/503) and
 [engine roadmap](CSS-GPU-and-CAD-Engines) define the final direction and evidence gates.
 First GPU #499 and CAD #500 are closed after exact-head postchecks at local merge `6e0dd51e`.
-Current independent tasks are [#501 GPU indexed drawing](https://github.com/barocss/barocss/issues/501)
-and [#502 CAD tessellation](https://github.com/barocss/barocss/issues/502), both dispatched/active.
-Planner continuously prepares bounded follow-ups from their verified results; actual joint consumer
-is next after both integrate. Execute GPU retains shared files and sole serial local integration.
+GPU #501 and CAD #502 also passed exact-head postchecks at `61853961`. Current active tasks are
+[#504 actual joint consumer](https://github.com/barocss/barocss/issues/504) in GPU Execute and
+[#505 exact open-surface extrusion](https://github.com/barocss/barocss/issues/505) in CAD Execute.
+Planner reconciled actual built packet/API compatibility; rendered joint pixels and constructed
+export are not yet verified. It continues preparing bounded follow-ups from actual results. Execute GPU retains shared files and sole serial local integration.
 Execute CAD supplies its own package/example branch and evidence. These private experimental
 packages neither unlock #495 nor expand the renderer Spec or active Release scope.
 

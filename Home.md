@@ -7,11 +7,12 @@ Current engine direction (2026-10-06): [CSS-syntax GPU and CAD engines](CSS-GPU-
 application and independently verified CAD interchange, with gated future topology/solid/STEP work.
 Original GPU [#499](https://github.com/barocss/barocss/issues/499) and NURBS/IGES
 [#500](https://github.com/barocss/barocss/issues/500) are verified and locally integrated at `6e0dd51e`.
-Both packages remain private experimental. Execute GPU is implementing indexed preview drawing
-[#501](https://github.com/barocss/barocss/issues/501); Execute CAD is implementing bounded surface
-tessellation [#502](https://github.com/barocss/barocss/issues/502). Their contract is identical and
-both Works are active. GPU alone serially integrates. Planner continuously prepares next Issues
-against the goal; actual joint preview follows their postchecks. No third `3d` package is selected.
+Both packages remain private experimental. Indexed GPU #501 and CAD tessellation #502 are also
+closed after exact-head postchecks at `61853961`. Current active tasks are real CAD-to-GPU
+[#504](https://github.com/barocss/barocss/issues/504) for Execute GPU and exact open-surface extrusion
+[#505](https://github.com/barocss/barocss/issues/505) for Execute CAD. Both run independently with
+disjoint ownership; GPU alone serially integrates. Planner continuously prepares next Issues
+against the goal; actual joint pixels and constructed export evidence remain to be verified. No third `3d` package is selected.
 Existing render/gallery records and #495's live-model boundary remain separate.
 
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
