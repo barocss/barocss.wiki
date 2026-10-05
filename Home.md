@@ -2,6 +2,14 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
+New owner-selected product direction (2026-10-06): [CSS-syntax GPU and CAD engines](CSS-GPU-and-CAD-Engines).
+Two independent experimental packages are planned: `@barocss/gpu` for scene-to-shader rendering,
+and `@barocss/cad` for original NURBS computation and CAD file interchange. The first prepared
+Issues are [#499](https://github.com/barocss/barocss/issues/499) (actual WebGL2 pixel evidence,
+priority 10) and [#500](https://github.com/barocss/barocss/issues/500) (independent IGES read-back,
+priority 20). The broader syntax is a design horizon, not implemented CAD or npm availability.
+Existing render/gallery records and #495's live-model boundary remain separate.
+
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
 ([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.
 

@@ -193,6 +193,13 @@ full product objective or establish real-time suitability.
 
 ## Execution queue
 
+The owner's 2026-10-06 decision adds two independent CSS-syntax engines. Their first prepared
+Issues take precedence in Execute's eligible local queue: [#499 GPU](https://github.com/barocss/barocss/issues/499),
+priority 10, and [#500 CAD](https://github.com/barocss/barocss/issues/500), priority 20.
+[The engine design](CSS-GPU-and-CAD-Engines) defines scope, wider syntax and interchange limits.
+Neither is an expansion of the current renderer Spec, a live-model experiment, a release dispatch
+or evidence that the AI UI objective is complete. Existing blocked #495 is not unlocked by them.
+
 The owner's 2026-10-01 [design gallery request](Render-Design-Gallery) adds an independent local
 sample/capture lane. It does not unlock live authority, introduce renderer primitives or publish a site.
 
