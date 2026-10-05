@@ -193,16 +193,16 @@ full product objective or establish real-time suitability.
 
 ## Execution queue
 
-The owner's 2026-10-06 decision adds two independent CSS-syntax engines. Their first prepared
-Issues take precedence in Execute's eligible local queue: [#499 GPU](https://github.com/barocss/barocss/issues/499),
-priority 10, and [#500 CAD](https://github.com/barocss/barocss/issues/500), priority 20.
-[The engine design](CSS-GPU-and-CAD-Engines) defines scope, wider syntax and interchange limits.
-Neither is an expansion of the current renderer Spec, a live-model experiment, a release dispatch
-or evidence that the AI UI objective is complete. Existing blocked #495 is not unlocked by them.
-The owner's subsequent operating decision assigns #499 to Execute GPU and #500 to a separate
-Execute CAD for concurrent implementation. These two fixed claims override the generic one-Execute
-queue. Shared root registration and all local develop merges remain with Execute GPU; CAD supplies
-an integration-ready branch and evidence, not its own develop merge or premature done verdict.
+The owner's 2026-10-06 decision adds two independent CSS-syntax engines.
+[Goal tracker #503](https://github.com/barocss/barocss/issues/503) and
+[engine roadmap](CSS-GPU-and-CAD-Engines) define the final direction and evidence gates.
+First GPU #499 and CAD #500 are closed after exact-head postchecks at local merge `6e0dd51e`.
+Current independent tasks are [#501 GPU indexed drawing](https://github.com/barocss/barocss/issues/501)
+and [#502 CAD tessellation](https://github.com/barocss/barocss/issues/502), both dispatched/active.
+Planner continuously prepares bounded follow-ups from their verified results; actual joint consumer
+is next after both integrate. Execute GPU retains shared files and sole serial local integration.
+Execute CAD supplies its own package/example branch and evidence. These private experimental
+packages neither unlock #495 nor expand the renderer Spec or active Release scope.
 
 The owner's 2026-10-01 [design gallery request](Render-Design-Gallery) adds an independent local
 sample/capture lane. It does not unlock live authority, introduce renderer primitives or publish a site.

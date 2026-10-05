@@ -2,16 +2,17 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
-New owner-selected product direction (2026-10-06): [CSS-syntax GPU and CAD engines](CSS-GPU-and-CAD-Engines).
-Two independent experimental packages are planned: `@barocss/gpu` for scene-to-shader rendering,
-and `@barocss/cad` for original NURBS computation and CAD file interchange. The first prepared
-Issues are [#499](https://github.com/barocss/barocss/issues/499) (actual WebGL2 pixel evidence,
-priority 10) and [#500](https://github.com/barocss/barocss/issues/500) (independent IGES read-back,
-priority 20). The broader syntax is a design horizon, not implemented CAD or npm availability.
+Current engine direction (2026-10-06): [CSS-syntax GPU and CAD engines](CSS-GPU-and-CAD-Engines).
+[Final goal #503](https://github.com/barocss/barocss/issues/503) tracks the source-to-geometry-to-screen
+application and independently verified CAD interchange, with gated future topology/solid/STEP work.
+Original GPU [#499](https://github.com/barocss/barocss/issues/499) and NURBS/IGES
+[#500](https://github.com/barocss/barocss/issues/500) are verified and locally integrated at `6e0dd51e`.
+Both packages remain private experimental. Execute GPU is implementing indexed preview drawing
+[#501](https://github.com/barocss/barocss/issues/501); Execute CAD is implementing bounded surface
+tessellation [#502](https://github.com/barocss/barocss/issues/502). Their contract is identical and
+both Works are active. GPU alone serially integrates. Planner continuously prepares next Issues
+against the goal; actual joint preview follows their postchecks. No third `3d` package is selected.
 Existing render/gallery records and #495's live-model boundary remain separate.
-The owner authorized parallel implementation: Execute GPU owns #499; new Execute CAD owns #500.
-Only Execute GPU integrates the two branches and edits shared root files. Their future rendering
-connection needs a versioned tessellation/mesh contract; no third `3d` package is selected.
 
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
 ([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.
