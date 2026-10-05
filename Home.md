@@ -9,6 +9,9 @@ Issues are [#499](https://github.com/barocss/barocss/issues/499) (actual WebGL2 
 priority 10) and [#500](https://github.com/barocss/barocss/issues/500) (independent IGES read-back,
 priority 20). The broader syntax is a design horizon, not implemented CAD or npm availability.
 Existing render/gallery records and #495's live-model boundary remain separate.
+The owner authorized parallel implementation: Execute GPU owns #499; new Execute CAD owns #500.
+Only Execute GPU integrates the two branches and edits shared root files. Their future rendering
+connection needs a versioned tessellation/mesh contract; no third `3d` package is selected.
 
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
 ([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.

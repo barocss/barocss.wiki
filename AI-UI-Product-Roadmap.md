@@ -199,6 +199,10 @@ priority 10, and [#500 CAD](https://github.com/barocss/barocss/issues/500), prio
 [The engine design](CSS-GPU-and-CAD-Engines) defines scope, wider syntax and interchange limits.
 Neither is an expansion of the current renderer Spec, a live-model experiment, a release dispatch
 or evidence that the AI UI objective is complete. Existing blocked #495 is not unlocked by them.
+The owner's subsequent operating decision assigns #499 to Execute GPU and #500 to a separate
+Execute CAD for concurrent implementation. These two fixed claims override the generic one-Execute
+queue. Shared root registration and all local develop merges remain with Execute GPU; CAD supplies
+an integration-ready branch and evidence, not its own develop merge or premature done verdict.
 
 The owner's 2026-10-01 [design gallery request](Render-Design-Gallery) adds an independent local
 sample/capture lane. It does not unlock live authority, introduce renderer primitives or publish a site.
