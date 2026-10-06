@@ -2,6 +2,10 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
+## Working CAD prototype
+
+[Open the Box workspace](http://127.0.0.1:51208/workspace.html#box): create, edit dimensions, orbit, save native intent, reopen and edit again. Prototype546 build/actual browser run passed; broad validation is deferred by direct owner. GPU implements CAD edge display560 next; CAD implements filled region preview562.
+
 ## CAD and GPU manuals
 
 - [CAD feature manual](CAD-Manual): source/parameters, geometry/D1, profiles/arcs, extrusion, topology/solids, preview/workspace, projects/history, editable feature documents, IGES/STEP and sketch constraints.
