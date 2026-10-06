@@ -2,18 +2,15 @@
 
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
-Current engine direction (2026-10-06): [CSS-syntax GPU and CAD engines](CSS-GPU-and-CAD-Engines).
-[Final goal #503](https://github.com/barocss/barocss/issues/503) tracks the source-to-geometry-to-screen
-application and independently verified CAD interchange, with gated future topology/solid/STEP work.
-Original GPU [#499](https://github.com/barocss/barocss/issues/499) and NURBS/IGES
-[#500](https://github.com/barocss/barocss/issues/500) are verified and locally integrated at `6e0dd51e`.
-Both packages remain private experimental. Indexed GPU #501 and CAD tessellation #502 are also
-closed after exact-head postchecks at `61853961`. Current active tasks are real CAD-to-GPU
-[#504](https://github.com/barocss/barocss/issues/504) for Execute GPU and exact open-surface extrusion
-[#505](https://github.com/barocss/barocss/issues/505) for Execute CAD. Both run independently with
-disjoint ownership; GPU alone serially integrates. Planner continuously prepares next Issues
-against the goal; actual joint pixels and constructed export evidence remain to be verified. No third `3d` package is selected.
-Existing render/gallery records and #495's live-model boundary remain separate.
+## CAD and GPU manuals
+
+- [CAD feature manual](CAD-Manual): source/parameters, geometry/D1, profiles/arcs, extrusion, topology/solids, preview/workspace, projects/history, editable feature documents, IGES/STEP and sketch constraints.
+- [GPU feature manual](GPU-Manual): scene language/styles, compiler/diagnostics, mesh packets, cameras/orbit and renderer lifecycle.
+- [CAD → GPU transfer manual](CAD-GPU-Manual-Transfer): actual geometry/packet/units/indices/normals/bounds and resource lifetime.
+
+Each page records usage, executable examples, expected output, input/errors, limits and evidence. Availability distinguishes planned, active, native verified and fully integrated features. Both packages remain private experimental.
+
+Current engine direction: [CSS GPU and CAD engines](CSS-GPU-and-CAD-Engines), [native modelling specification](CAD-Native-Model-Spec), [agreed feature inventory](CAD-Feature-Backlog) and [goal #503](https://github.com/barocss/barocss/issues/503). The current verified gallery/camera checkpoint is #556 at `1e887191`; local root has canvas + Example, with existing authoring tools at `/workspace.html`. GPU is serially integrating native #553/#554/#555/#557; CAD implements bounded sketch constraints #558. These active tasks are not completed application features. Render/kiosk/release and #495's live-model boundary remain separate.
 
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
 ([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.
