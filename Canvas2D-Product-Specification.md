@@ -1,77 +1,80 @@
-# Canvas2D product specification and execution roadmap
+# Canvas2D product specification
 
-Owner request: a reusable own GPU-backed2D canvas suitable for design-tool consumers, with an executable next Issue and coherent later roadmap. This is implementation guidance, not a claim that a Figma-class editor is complete. [Family660](https://github.com/barocss/barocss/issues/660), [execution queues](3D-Library-Execution-Queues).
+Revision: 2026-10-08. Owner: Execute Canvas2D. This page is the current product contract and requirement map. [Earlier planning snapshot](Canvas2D-Planning-History-2026-10-08) is retained as history; its old status and candidate order are not current. [Module status](Canvas2D-Module-Plan) records exact delivery evidence. The [3D library family goal](https://github.com/barocss/barocss/issues/660) is the umbrella, not an executable Canvas2D feature card.
 
-## 1. Current evidence and boundaries
+## 1. Product decision
 
-| Category | Authoritative fact | Limit |
-|---|---|---|
-| Implemented | #664 retained own WebGL2 scene; #669 M/L/Q/C/Z adaptive strokes, file versions0/1 | No filled paths, images, text or genericSVG importer |
-| Locally integrated | #669 nativee9959e42 -> task8eb23938 -> merge31019361; current owned Canvas tree inspected atb90b5aa0 | Public configured/dist JS+types; npm not published |
-| Actually run | Current compiled build/v0-v1 file flow0/0; original native headed pixels/handle drag/clip/zoom/DPR/SaveOpen/resource proof retained in #669 | Current integration browser was not rerun; no device/Figma/color/performance parity |
-| Inference/design | Filled paths are the next visual primitive; assets and interaction make the library useful to design applications | Inference from missing APIs/use cases, not a customer study or measured implementation |
-| Planned | #678 fills/hit/capabilities; #684 image resources; later nonzero/SVG/text/interaction/Boolean/scalability | Future work stays under660/linked Issues and is not advertised as supported |
+`@barocss/canvas2d` is an independently consumable, retained 2D scene renderer for design-tool hosts. The host supplies a versioned scene and decoded assets, draws it on its canvas, and uses semantic node IDs for visible-object selection. The renderer owns WebGL2 draw state and copied accepted data. The host owns editing commands, files, accessibility controls, font shaping, and document history. This division lets a design editor use the library without treating a demo as the product API.
 
-The current renderer owns its shaders/buffers/VAO/listeners and copies accepted scene data. The host owns DOM/canvas, pointer/keyboard, animation, files and application history. Geometry lives in logical pixels, X-right/Y-down; transform=parent*translate*rotate*scale; screen=pan+zoom*world; DPR changes backing pixels. Layers then input order determine paint; reverse order determines visible hit. Axis-aligned Frame clips intersect; rotated frame/ancestor clips refuse. RGB numbers are current shader channels, straight alpha input/premultiplied output with source-over; ICC/P3/HDR/linear-light correctness is not certified.
+The first target consumer is the repository's `examples/canvas2d-scene` application. A second consumer must be able to import compiled JS and types, register assets, restore a scene, render, and hit-test without importing the example. A future host document layer must save both the scene and its asset bytes so that cold Open works. A scene JSON file alone is insufficient for images or glyphs.
 
-Current limits:256 nodes/depth16,32 paths,256 commands/path,1024 segments/path,16384 total vertices,1MiB JSON,16M backing pixels, authored/pan±1e6 and composed±1e9,scale.01..100,rotation±2pi,zoom.05..64,DPR.5..4 and actualGL limits. These are explicit prototype capacities, not the final professional design-canvas target.
+This is a prototype contract. It does not promise Figma parity, HTML Canvas 2D API compatibility, platform text shaping, SVG completeness, color-managed output, CAD geometry, multi-user editing, a frame-rate target, or npm publication. Browser and device support is stated only by actual receipts.
 
-## 2. Product structure and ownership
+### Representative user flows
 
-| Layer | Responsible module | Contract |
-|---|---|---|
-| Data/paint | Canvas2D | Versioned owned Scene, strict plain data, deterministic paint/hit/clip, serialization and resource registry |
-| Rendering | Canvas2D specialized own WebGL2 passes | Flat vector/image/glyph primitives; no Pixi/Skia runtime or CAD packet fabrication. GPU shared capability is proposed to GPU if genuinely needed |
-| Interaction/document | Host initially; future Interaction only when separately authorized | Selection/commands/undo/snapping/accessibility; does not become hidden state inside renderer |
-| Import/export | Optional own bounded adapters | SVG or document assets translated to supported Scene; unsupported semantics refused, no browserSVG substitute renderer |
-| Native3D/CAD bridge | Explicit host adapter using CAD/GPU/Viewer | Original mm/XYZ source remains authoritative; projection produces display nodes and qualified source bindings separately |
-| Integration | Execute Integration | Serial original deltas/sharedrootlock; no module feature implementation |
+1. A host registers RGBA8 assets, validates a versioned scene, renders it, and selects the top visible node by ID. An invalid candidate leaves the accepted scene and existing frame intact.
+2. A host changes the authored scene through an explicit command transaction. Selection, drag, resize, rotation, snapping, undo/redo, keyboard access, and file controls stay outside the renderer.
+3. A host saves a document bundle with scene JSON and referenced asset bytes. A fresh host opens the bundle, checks versions and hashes, registers assets, then admits the scene. Missing or incompatible data is reported without a partial document replacement.
+4. Optional import/export adapters translate only declared subsets. They report unsupported semantics; they never use a browser SVG or third-party renderer as a silent fallback.
 
-A Canvas node ID is a Canvas/context identity, not a CAD Curve/Face/Edge ID. A projected sampled outline is not a certified native boundary. Any bridge must retain native model/geometry IDs, original parameters, declared projection/frame/mm-to-pixel conversion and approximation status separately. Editing a Canvas path does not silently regenerate nativeCAD. Native edits call the CAD API and publish a new explicit display snapshot.
+## 2. Current support and evidence snapshot
 
-## 3. Immediate stage: closed fills and holes — assigned #678
+Snapshot at 2026-10-08; Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
 
-Use case: arbitrary closed icon/shape fills, cutouts and nested islands. SceneV2 adds PathV2 commands plus optional fill{rule:evenodd,color} and stroke{width,color}, at least one paint, explicit Z for all filled contours. Oldv0/v1/types remain supported. Same pixels/transform/layer/ownership as baseline. Strict JSON and existing negative-zero refusal continue.
-
-Rendering design: own stencil-parity mask from accepted adaptive Float32 contour fans, one color cover then stroke. Check actual context stencil capability, never assume a requested context has usable bits; old scenes remain usable on existing no-stencil context and filled admission refuses explicitly. Correct stencil/color-mask resets and scissor intersections across paths are part of the contract. CPU parity hit uses the same accepted contours, transparent paint and clip/layer rules. getFillObservation returns copied counts/contours/flatness; getCapabilities states availability. Self-crossing parity is display semantics, not topology certification.
-
-Dependencies:actual669 code, platform WebGL2; no GPU/CAD/third-party implementation dependency. Ownership:Canvas package/example. Limits:8 contours/path and old256commands/1024segments/32paths/16384 combined fan+cover+stroke vertices; oldJSON/backing/transform bounds. Atomic admission/view/resize, CPU scene retained across loss, ownedGPU disposal. No nonzero winding, Boolean,SVG or antialias/color portability claim.
-
-Executable acceptance: affectedCanvas build, fill-probe.mjs, one isolated actual WebGL browser. Curved concave outer/hole/nested island, self-crossing fill, underlying color and clip; known pixels/hits, control drag, DPR/zoom, v0/v1/v2 SaveOpen, real no-stencil refusal and one budget/open-contour refusal retaining frame. Capture actual URL/pixels/console/resources. No broad baseline rerun. [Exact678 contract](https://github.com/barocss/barocss/issues/678).
-
-## 4. Next stage: local image assets — preassigned #684
-
-Use case:design composition with image/background/icon assets. Core takes copied decoded RGBA8 pixels, not URLs/DOM objects. SceneV3 references asset IDs with logical size,opacity,sampling and optionalpixel crop; v0-v2 stay intact. Host decoder/file picker is explicit; core does not fetch or download assets.
-
-APIs:setImageAsset/getImageAsset/removeImageAsset with immutable copied input/output; stage replacement allocation before adoption, reject removal while referenced, missing/unsafe image/crop retains prior state. Pixel rows are X-right/Y-down; shader verifies orientation and premultiplied composition. Accepted UV/filter/alpha semantics also drive image hit. Each texture is owned, replaced/disposed safely and rebuilt from retained CPU data after restore.
-
-Dependencies:clean native678 and existing texture-capable WebGL2, no new package. Limits:16 assets/32MiB total pixels,dim<=4096/actualMAX_TEXTURE_SIZE,oldnode/vertex/backing budgets. SceneJSON saves references only; a host-provided asset bundle is needed for cold restoration. Do not claim that SceneJSON contains image bytes. Exactresource/error/context-loss policy frozen in684claim.
-
-Acceptance:one affectedbuild/compiledresource flow and actual asymmetrical2x2RGBA/checker browser; orientation/alpha/crop/rotation/clip/hit, caller-byte mutation independence, valid replacement/invalid retention, SceneJSON with provided registry, context/disposal. [Exact684 contract](https://github.com/barocss/barocss/issues/684).
-
-## 5. Later phases, priority and executable completion conditions
-
-These are planned work items under parent660, not currently implemented support. Canvas2D chooses the order and creates/defines necessary child Issues before implementation. Planner supplies candidates and maintains overall direction.
-
-| Priority/phase | Use case and candidate public/data boundary | Render/hit/clip/save/resource contract | Prerequisite and small actual acceptance |
+| Issue | Capability | Delivery stage at snapshot | Evidence |
 |---|---|---|---|
-| P1 interaction/document | Host command controller:selection,multi-select,drag/resize/rotate,undo/redo and explicit snapping | Renderer stays stateless about editor history; immutable accepted Scene transactions, consistent clipping/visible hit; save authored scene/history separately | Corefill/image API; actualpointer+keyboard edit/undo/file reopen retaining IDs; oneinvalidtransaction keepsframe. Consider separateInteraction only with realreuse and ownerauthorization |
-| P1 basic text presentation | GlyphRun nodes from explicit font/atlas/layout assets; baseline/advances/positions and semantic text separately | Own glyph draw/clip/hit with resource IDs; do not claim complex-script shaping from bitmap glyphs; asset bundle required | Imageresources; actual readable string/asymmetricbaseline/zoom, caret/selection host semantics. Font decoding/shaping/Unicode/BiDi/IME need their own bounded contracts; browser host shaping is declared adapter, not an own shaping claim |
-| P2 nonzero fill andSVGsubset | Own nonzero winding then optionalSVG->Scene importer, explicitviewBox/userunits/transforms/IDs | Correct defaultSVG nonzero rule; unsupportedtags/filter/font/arc/transform semantics refuse. No SVG-as-renderer fallback or silentevenodd substitution | Measuredfillbackend; one realSVGsubset file withholes/transforms roundtrip and knownpixels/hit; no genericall-SVGclaim |
-| P2 export/document assets | Versioned Scene+asset package and own boundedvector/raster export | Separate originalScene from renderedpixels; semanticIDs/assetlinks, durable coldOpen with actual files | Imagetextresource contracts; produce realbundle, reopen inclean host, knownpixels/IDs/bytes; OSdownload delivery separately observed |
-| P3 vectorBoolean/detail | Own contour arrangements/intersections/union/intersection/difference and strokeoffsets | Exact supported2Dgeometry/uncertainty/refusal policies; sampled display is not automatically exactcurveBoolean. New nativepath result/lineage saved | Stablecontours/nonzero/sourceparam; one real concave/hole Boolean known topology and visible result; ambiguous/degenerate refused atomically. Never use CADBRep identity withoutbridge |
-| P3 scalability/backends | Measured batches/spatialhit/dirtybounds/resourcepooling; optionalownGPUsharedkernel/OffscreenCanvas/WebGPU | Change onlyafter actualbottleneck; preserve paint/hit/file/lifetime semantics; actualbrowser/device supportmatrix | Functionalapps with realdataset; measuredframe/upload/memory and specificregressionrisk. No current60fps/thousands-of-nodes/hardwareparitypromise |
+| [#664](https://github.com/barocss/barocss/issues/664) | Retained v0 scene, WebGL2 draw/hit, pan/zoom, JSON example | Closed; locally integrated as `0f59fb8d` | Exact API, browser and file receipts in the Issue |
+| [#669](https://github.com/barocss/barocss/issues/669) | v1 M/L/Q/C/Z adaptive stroke paths | Closed; locally integrated as `31019361` | Native and merged-head receipts in the Issue |
+| [#678](https://github.com/barocss/barocss/issues/678) | v2 even-odd filled paths, hole-aware hit, stencil capability | Closed; locally integrated through `18b6f526` / `b21b65b3` | Native browser and merged-head receipts in the Issue |
+| [#684](https://github.com/barocss/barocss/issues/684) | v3 owned RGBA8 images and textures | Closed; locally integrated through `18abd9ff` / `66a1073f` | Native browser/resource and merged-head receipts in the Issue |
+| [#691](https://github.com/barocss/barocss/issues/691) | v4 semantic glyph runs using owned RGBA atlases | Closed; native `b4018264`, locally integrated through `ee8ddc42` / `19ccd074` | Native Chromium and merged-head receipts in the Issue |
 
-Keyboard access and semantic DOM state start in every reference app:focusable toolbar/filecontrols and a host object list with selection/name/status. The core returns semantic IDs/state needed by that adapter; pixels alone are not accessibility. Full screen-reader/IME/platform conformance is a later actual validation phase, not declared complete. Compatibility baseline is actually run Chromium/WebGL2 only when a receipt says so; otherbrowsers/backends/devices remain planned.
+The package is configured for public access and produces JS and TypeScript declarations in affected local builds. No npm publication, general device matrix, color accuracy certification, or professional design-editor acceptance is evidenced.
 
-## 6. Common contract for every phase
+## 3. Normative current renderer profile
 
-- Version-awareownedScene and resource namespace; strictfields/budgets/getters/IDs, oldversions retained. Existingv0/v1 JSON duplicate-member behavior follows JSON.parse; do not advertise strictduplicate rejection without a separately implementedreader.
-- updateScene/setView/resize stage beforeadoption; render is explicit; failedcandidate doesnotreplace prioraccepteddata/frame. Generated Float32/hit/raster approximations are documented.
-- Resource ownership andlost/restored/disposed transitions explicit; no callerCanvas/listener/file/player/CAD source disposal. Only own GPUresources/listeners are removed.
-- Exports/input commands anddependencyversion recorded beforecode. Implement -> one affectedbuild -> one short actualconsumer -> nextreadyIssue. Evidence labelsimplemented/integrated/actuallyused/fullyvalidated/npm separate.
-- ALL concrete work/bugs/deeper validation tracked in678/684/660 or linkedchild. No fillerresearch, staticmock-onlycompletion, repeatedoldtests, broadpackaged/reader/parity/fullguards/campaigns/verify-local.py. No productpublication/release/newWork/schedule/model/supervisor approval follows from this design.
+### Public API and state
 
-## 7. Platform evidence versus our design
+The public surface is `createCanvas2D(canvas, options)` returning a renderer with `updateScene`, `setView`, `resize`, `render`, `hitTest`, `getPathObservation`, `getFillObservation`, `getCapabilities`, `setImageAsset`, `getImageAsset`, `removeImageAsset`, and `dispose`. `parseSceneJSON` and `stringifySceneJSON` handle the bounded scene format. The source package README and declaration build define precise TypeScript signatures. No hidden clock, network fetch, DOM editor state, font parser, or CAD source mutation belongs to this API.
 
-Current source evidence is the integrated package's schema.ts/path.ts/renderer.ts/README and original#664/#669receipts. Platform reference: [Khronos WebGL2 specification](https://registry.khronos.org/webgl/specs/latest/2.0/) (editor draft; actualcontext parameters require inspection). Stencil parity/fan/CPUhit integration is our proposed algorithm and needs actual678pixel/capability evidence. No external project's geometry/render kernel is used.
+`updateScene`, `setView`, and `resize` validate and stage their candidate before replacing accepted state. The host calls `render` explicitly. Errors use `Canvas2DError.code`: `INVALID_SCENE`, `SCENE_LIMIT`, `INVALID_VIEW`, `INVALID_SIZE`, `WEBGL_UNAVAILABLE`, `CONTEXT_LOST`, `DISPOSED`, `SERIALIZATION`, `UNSUPPORTED_FEATURE`, `INVALID_ASSET`, `ASSET_LIMIT`, or `ASSET_IN_USE`. A bad scene, asset replacement, crop, view, or size does not become a partially accepted document. Context loss preserves CPU state but cannot render until restoration; disposal removes only owned GPU objects and listeners.
+
+### Scene and coordinate contract
+
+A scene is `{version,unit:'logical-px',contextId,nodes}` with exact plain data, unique stable ASCII node IDs, and no extra fields. v0 has groups, frames, rectangles, and lines. v1 adds stroked `path` M/L/Q/C/Z commands. v2 adds path `fill:{color,rule:'evenodd'}` and/or `stroke:{color,width}`. v3 adds `image` nodes referring to separately registered RGBA8 assets. v4 adds `glyphRun` nodes with authored semantic text, baseline, atlas ID, glyph source rectangles and UTF-16 scalar-boundary ranges. Each version preserves older admitted shapes; older versions refuse newer nodes. The v4 local integration receipt is in #691.
+
+Coordinates are logical pixels, x right and y down. Node transform is `parent × translate × rotate × scale`; view is `screen = pan + zoom × world`; DPR changes backing pixels. Siblings paint by layer then input order; hit testing reverses the paint order and samples visible alpha for image/glyph nodes. Frame clipping is axis-aligned and intersects inherited clips. Unsupported rotated frame clipping is refused. Source colors are straight RGBA channels in `[0,1]`; shader output is premultiplied source-over. ICC/P3/HDR and linear-light correctness are not certified.
+
+Assets use a separate ID namespace and copied top-to-bottom RGBA8 bytes. The host decodes images and fonts. Scene JSON stores references, crop and glyph metadata, not pixel bytes. `setImageAsset` copies input; `getImageAsset` returns a copy; removing an asset referenced by the accepted scene fails. Glyph runs draw only host-positioned quads and retain text; the renderer does not shape, wrap, perform BiDi, manage IME, or compute a caret.
+
+The prototype limits are 256 nodes, depth 16, 32 paths, 32 glyph runs, 64 glyphs per run, 512 UTF-16 units per run, 16,384 total draw/mask vertices, 1 MiB scene JSON, 16 assets and 32 MiB copied RGBA8 bytes, asset dimensions at most 4096 and the actual GL limit, 16 million backing pixels, and the bounds in the package README. These are admission limits, not product scale targets. Authored path flattening and hit testing use accepted Float32 display geometry; they are not exact CAD predicates.
+
+A Canvas node ID is a Canvas identity, not a CAD Curve/Face/Edge ID. Any CAD projection adapter must keep native source IDs, original parameters, declared frame/unit conversion, and approximation status outside the Canvas scene. Editing a display path does not modify native CAD geometry.
+
+## 4. Requirement and Issue map
+
+The status column describes capability coverage at this snapshot, not Issue closure. Each planned card must freeze its own exact input/output examples, compatibility, refusal policy, and one affected build plus short actual consumer before implementation.
+
+| Requirement | User-visible result and acceptance boundary | Owner / dependency | Status / Issue |
+|---|---|---|---|
+| C2D-01 retained display | Strict scene, stable IDs, paint/hit/clip, explicit lifecycle and JSON | Canvas2D; WebGL2 | Prototype integrated [#664](https://github.com/barocss/barocss/issues/664) |
+| C2D-02 vector stroke/fill | Authored curves; even-odd closed fills and holes with observed pixels/hits | Canvas2D; C2D-01 | Prototype integrated [#669](https://github.com/barocss/barocss/issues/669), [#678](https://github.com/barocss/barocss/issues/678) |
+| C2D-03 image resources | Host-owned decoded bytes, crop/filter/alpha, cold-registry refusal, restore/dispose | Canvas2D; C2D-01 | Prototype integrated [#684](https://github.com/barocss/barocss/issues/684) |
+| C2D-04 text presentation | Semantic text plus host-shaped atlas quads, visible hits and cold-registry refusal | Canvas2D; C2D-03 | Prototype integrated [#691](https://github.com/barocss/barocss/issues/691) |
+| C2D-05 command transactions | Host scene commands, atomic rejected edit, undo/redo and stable ID retention | Canvas2D example host; C2D-01–03 | Open [#702](https://github.com/barocss/barocss/issues/702) |
+| C2D-06 interaction/accessibility | Multi-selection, drag/resize/rotate, explicit snap, keyboard and semantic DOM object list | Canvas2D example host; C2D-05 | Open [#703](https://github.com/barocss/barocss/issues/703) |
+| C2D-07 text editing adapter | Host caret/selection/IME/shaping boundary with semantic text and atlas regeneration | Host adapter; C2D-04/05 | Open [#704](https://github.com/barocss/barocss/issues/704) |
+| C2D-08 durable document | Versioned scene+asset bundle, integrity check and atomic cold Open | Canvas2D owned adapter; C2D-03/04 | Open [#705](https://github.com/barocss/barocss/issues/705) |
+| C2D-09 nonzero fill | Nonzero winding draw/hit and old even-odd compatibility | Canvas2D core; C2D-02 | Open [#706](https://github.com/barocss/barocss/issues/706) |
+| C2D-10 bounded SVG import | Declared paths/fills/transforms/viewBox subset, IDs, unsupported-feature report | Canvas2D owned adapter; C2D-09 | Open [#707](https://github.com/barocss/barocss/issues/707) |
+| C2D-11 export | Explicit raster output and bounded vector subset with loss diagnostics | Canvas2D owned adapter; C2D-08/10 | Open [#708](https://github.com/barocss/barocss/issues/708) |
+| C2D-12 vector Boolean | Supported 2D contour operations with topology/refusal/lineage contract | Canvas2D core; C2D-09 | Open [#709](https://github.com/barocss/barocss/issues/709) |
+| C2D-13 scale/backends | Measured scene/upload/hit bottleneck and one targeted optimization | Canvas2D core; real C2D-05/08 consumer | Open [#710](https://github.com/barocss/barocss/issues/710) |
+
+## 5. Delivery rules and open decisions
+
+Priority: C2D-05 and C2D-06 make the real host workflow credible. C2D-08 can proceed because image/glyph assets are integrated. C2D-09 precedes SVG semantics that require default nonzero fill. Remaining work follows measured consumer needs and the dependencies above; issue numbers are not a forced implementation order. Each new feature has a frozen Issue before code. The current user request assigns Canvas2D specification and Issue creation to Execute Canvas2D; Planner receives the created Issue numbers for awareness.
+
+Every Issue must state its owner and paths, prerequisite commit/API, scene/file version effects, units/identity, asset/resource ownership, accepted and rejected examples, explicit limits, old-version compatibility, and one actual build/consumer observation. An implementation report separates native commit, local integration, actual consumer evidence, full validation, and publication. A new prototype receipt does not certify older browsers, hardware, fonts, color, performance, or Figma parity.
+
+Open product decisions stay with the corresponding Issue: the durable bundle's container and manifest format (C2D-08); the exact SVG subset and unsupported-tag behavior (C2D-10); vector export's representable subset (C2D-11); Boolean tolerance and ambiguous topology refusal (C2D-12); and performance targets after a real representative scene is measured (C2D-13). None of these is silently fixed by the current demo.

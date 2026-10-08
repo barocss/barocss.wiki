@@ -1,37 +1,27 @@
-# Owner-reviewed execution direction
+# Canvas2D module plan and current status
 
-[Detailed product specification and phase acceptance](Canvas2D-Product-Specification). Currentownv0/v1 and source/API/browser proof remain distinct from plannedfeatures. Available candidates [#678filledpaths](https://github.com/barocss/barocss/issues/678), and [#684imageassets](https://github.com/barocss/barocss/issues/684). [Auto-continuequeue](3D-Library-Execution-Queues). NativeCAD identity is never inferred from Canvasdisplaynodes. Latertext/SVG/interaction/Boolean/accessibility/performance work is tracked in660 and frozenchildIssues beforecode.
+Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Product-Specification) for requirements, supported profiles, exclusions and the Issue map. The [earlier module-plan snapshot](Canvas2D-Module-Plan-History-2026-10-08) is retained for historical context; its old pending/proposed status is not current.
 
----
+## Actual local state
 
-# Scene v1 paths #669 now locally integrated
+The Canvas2D-specific Issues [#664](https://github.com/barocss/barocss/issues/664), [#669](https://github.com/barocss/barocss/issues/669), [#678](https://github.com/barocss/barocss/issues/678), [#684](https://github.com/barocss/barocss/issues/684) and [#691](https://github.com/barocss/barocss/issues/691) are closed and locally integrated in `develop`. Their exact native, merge, build, file and browser receipts remain in each Issue. The latest v4 glyph merge is `19ccd074` (task `ee8ddc42`). This is an experimental prototype package with compiled JS and declarations. It has not been published to npm or accepted as a professional design editor.
 
-Exact task `8eb2393842416fbae4cd98ef2d75329d2b7c3950`, merge `31019361d4806635dc2dc218b7a087406b254399` ([current receipt](https://github.com/barocss/barocss/issues/669#issuecomment-6052969304)). Current compiled build and v0/v1 native-file API probe passed. Original Q/C/Z stroke render/handle/zoom/DPR/clip evidence remains; current-head browser rendering was not rerun. Native parent history was reconciled as a delta once. Filled paths, SVG, text, images and color/performance quality remain future contracts under #660. No Figma or hardware parity claim.
+The renderer currently supports versioned retained scenes, rect/line/path vector drawing, even-odd fills, copied RGBA8 image assets, host-positioned glyph atlas runs, visible hit testing, axis-aligned frame clips, pan/zoom/DPR, strict JSON, and owned WebGL2 lifecycle. The example provides basic pointer drag and Save/Open, but no command history, multi-selection, durable asset bundle, font shaping, general SVG, Boolean, or measured scale target.
 
----
+## Ready and dependent work
 
-# Canvas2D Module Plan
+| Requirement | Issue | Dependency and boundary |
+|---|---|---|
+| Host atomic commands and undo/redo | [#702](https://github.com/barocss/barocss/issues/702) | Ready on integrated v3/v4; example host, renderer remains stateless |
+| Host selection/transform/accessibility controls | [#703](https://github.com/barocss/barocss/issues/703) | Needs #702; example host |
+| Text editing adapter | [#704](https://github.com/barocss/barocss/issues/704) | Needs #691 and #702; bounded host shaping policy |
+| Scene and asset bundle | [#705](https://github.com/barocss/barocss/issues/705) | Ready on integrated #684/#691; separate document format |
+| Nonzero fill | [#706](https://github.com/barocss/barocss/issues/706) | Ready on #678; renderer owns winding contract |
+| SVG subset importer | [#707](https://github.com/barocss/barocss/issues/707) | Needs #706; unsupported semantics refuse |
+| Raster/vector export | [#708](https://github.com/barocss/barocss/issues/708) | Needs #705/#707; derived output, source document retained |
+| Simple polygon Boolean | [#709](https://github.com/barocss/barocss/issues/709) | Needs #706; not CAD B-Rep Boolean |
+| Measured scaling optimization | [#710](https://github.com/barocss/barocss/issues/710) | Needs a real #702/#705 consumer and baseline measurement |
 
-## Actual Canvas2D664 integration
+Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives the Issue numbers and status for awareness.
 
-Task006e58961f5d752410490e7bcb8e9237bb780ad2 integrated0f59fb8d54de730035b778f57910cfad0979a1be afterViewer665. Four affected task/merge build/compiledJSON probe exits0; current isolated browser drag35/45→65/65,125%zoom, actualSaveBlob bytehash845b51631b7dbefd9c4f89bc8116879af78f950b657c251d843eb84889f0f7f0 and supportedIABOpen/restoredselection/onecanvas/console0. Original DPR2/pixel/hit/clip/invalid/contextloss/dispose proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/664#issuecomment-6052199596). Usable http://127.0.0.1:52170/examples/canvas2d-scene/ . No OSdownload/Pixi/hardware/Figma/npm/professional parity claim. Scenev1Curve strokes remain active669. This supersedes pending664status below.
-
-## Assigned own library
-
-Owner explicitly assigned [664](https://github.com/barocss/barocss/issues/664) to Execute Canvas2D. Product @barocss/canvas2d is a public independent retained 2D library; onlynewpackage andexamples/canvas2d-scene owned. Status: active task/setup, public API/implementation/build/browserproof stillpending. Base16dd7c goalheaders/publiccore preserved, GPUsole root/integrator. Use own GPU2Dcode, externalPixi/Figma designreferences only.
-
-## Proposed contract (not a shipped API)
-
-createCanvas2D(canvas,opts), updateScene, setView, resize, hitTest, render, dispose. Scenev0 context/nodeidentity, groups/frames/rectangles/lines, transforms, painter order andboundedrectangular clipping. Unitslogical pixels, x-right/y-down, explicitpan/zoom/DPR. NotCADmm/Surfaceidentity; no implicitnativeframe orMotion mapping. Own specializedWebGL2 draw layer permitted; sharedGPU infrastructure onlythroughGPU-owned publicproposal.
-
-Initialbounds256nodes/depth16/16384geometryvertices, finitecoords±1e6logical pixels, RGBA0..1, positive linewidth<=1000, zoom.05..64/DPR.5..4, backingpixels<=16million/actualGLlimits. Worker freezes exactschema/ID/order/transform/color/clip/allocator/errorrules before code. Unsupportedclip transforms refuse; hit test respectsactual node/clip/painterrules. Invalidcandidate retainsaccepted scene/view/frame wherecontextavailable. Disposeonlyowned GPUresources/listeners, idempotent.
-
-## Usable reference prototype
-
-2 frames withcoloredrectangles/finite butt-caplines; actualpanzoom/selection/drag/layer/clipping/sceneSaveOpen. PublicretainedsceneAPI consumesdata, reference app ownsinteractionUI. Onecanvas, actualstate/pixels/IDs/knownhit observations, isolatedhost; one affected build+shortrealAPI/browser/fileflow. ExistingCAD/Motion/Loader/user hosts untouched.
-
-## Tracked extensions
-
-Text shaping/editing/fonts, arbitraryvectorcurves/clipmasks, images, color-managedoutput/effects, editor-core/UndoRedo/snap/design-document/component/collaboration remainplanned664linkedchildren. A basiccanvasprototype doesnotproveFigma/Pixi/hardwareparity. [Familybacklog](3D-Library-Backlog) · [Specification](3D-Library-Specification).
-
-Allwork actual GitHub Issues; nativeimplementation/integration/npmpublication separate. Broadercampaignsdeferred; noactual registry/publication/releasechange.
+Canvas2D owns `packages/barocss-canvas2d/**` and `examples/canvas2d-scene/**`. Shared root, lock, static product policy and serial integration stay with Execute Integration. No Issue here authorizes a new Work, unrelated module edit, npm publication, product push, PR, deployment or release.
