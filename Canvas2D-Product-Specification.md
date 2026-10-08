@@ -324,7 +324,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #849 merged head `2bb924b9`. Deterministic probes check v0–v7 compatibility, exact v8 admission, default `normal`, copied data, normal → add → normal, invalid rollback, v6/v7/v8 tree reconstruction and v1 document round trip. Run Node 22 build, package consumer declaration check and affected probes. In an actual compiled Chromium/WebGL2 consumer, composite a fixed partially transparent RGBA8 sprite over an opaque color underlay, measure exact normal and add pixels and unchanged Sprite hits, then draw a following normal object to prove state restoration. Use real pointerdown. Download a v8 document at add mode; chooser-Open on a fresh canvas/renderer/tree, verify source bytes, pixels/hits and mode, then edit the restored handle to normal and check again. Record native and separate merged-head receipts. The fixed corpus does not certify broad devices, blend families, color spaces or publication.
 
-### C2D-39: Scene v9 display-object visibility
+### C2D-39: Scene v9 display-object visibility ([#862](https://github.com/barocss/barocss/issues/862))
 
 **Problem and user.** A game or editor host must be able to hide a sprite, vector object or complete container without removing its identity, authored data or children. It must be able to save and reopen that state. Current public handles have no visibility control.
 
@@ -384,7 +384,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-36 Scene v7 sprite RGB tint | Recolor one public sprite without replacing RGBA8 asset bytes | Canvas2D schema/renderer/tree/consumer; integrated #843 repaired head | Closed; native `2e9c70c5`, [locally integrated `ac1e46b6` with separate merged-head build, browser and file proof](https://github.com/barocss/barocss/issues/846#issuecomment-6063214310) |
 | C2D-37 public sprite sampling edit | Switch one public sprite between nearest and linear filtering | Canvas2D display tree/consumer; integrated Scene v7 #846 head | Closed; native `ad50fc68`, [locally integrated `2bb924b9` with separate merged-head build, browser and file proof](https://github.com/barocss/barocss/issues/849#issuecomment-6063716386) |
 | C2D-38 Scene v8 sprite additive blend | Add one bounded per-sprite RGB/alpha additive composite mode | Canvas2D schema/renderer/tree/consumer; integrated #849 head | [#858](https://github.com/barocss/barocss/issues/858) closed; native `fb5ed025` [proof](https://github.com/barocss/barocss/issues/858#issuecomment-6063915139), local develop merge `096f5c5f` [separate merged-head proof](https://github.com/barocss/barocss/issues/858#issuecomment-6064001723) |
-| C2D-39 Scene v9 display-object visibility | Persist and edit visibility across all public object kinds; suppress hidden subtrees in paint/hit | Canvas2D schema/renderer/tree/consumer; integrated #858 head | Wiki contract published; Issue to be created |
+| C2D-39 Scene v9 display-object visibility | Persist and edit visibility across all public object kinds; suppress hidden subtrees in paint/hit | Canvas2D schema/renderer/tree/consumer; integrated #858 head | [#862](https://github.com/barocss/barocss/issues/862) open; Wiki contract published before Issue |
 
 ## 5. Delivery rules and open decisions
 
