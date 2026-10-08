@@ -23,7 +23,7 @@ PixiJS's [architecture](https://pixijs.com/8.x/guides/concepts/architecture) and
 
 ## 2. Current support and evidence snapshot
 
-Snapshot at 2026-10-08: 16 direct Canvas2D Issues through [#741](https://github.com/barocss/barocss/issues/741) are closed with local Integration receipts. C2D-14 is the second-consumer checkpoint in [#739](https://github.com/barocss/barocss/issues/739), and C2D-15 is the anchored-image checkpoint in #741. C2D-16 [#747](https://github.com/barocss/barocss/issues/747) is open. Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
+Snapshot at 2026-10-08: 16 direct Canvas2D Issues through [#741](https://github.com/barocss/barocss/issues/741) are closed with local Integration receipts. C2D-14 is the second-consumer checkpoint in [#739](https://github.com/barocss/barocss/issues/739), and C2D-15 is the anchored-image checkpoint in #741. C2D-16 [#747](https://github.com/barocss/barocss/issues/747) has native evidence and awaits Integration. C2D-17 [#753](https://github.com/barocss/barocss/issues/753) is specified and open. Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
 
 | Issue | Capability | Delivery stage at snapshot | Evidence |
 |---|---|---|---|
@@ -136,7 +136,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-14 independent compiled consumer | Separate package-local host proves public JS/types, asset, document and semantic hit route | Canvas2D package consumer; C2D-01/03/08 | Prototype integrated through task `416c4c92` / merge `c3544659` [#739](https://github.com/barocss/barocss/issues/739) |
 | C2D-15 anchored image placement | Scene v6 destination anchor, rotation, alpha hit, old-version compatibility and v1 cold Open | Canvas2D core; C2D-03/08 | Closed; native `236e7e9d`, locally integrated `cd04d448` [#741](https://github.com/barocss/barocss/issues/741) |
 | C2D-16 public display tree | Stable container/sprite handles, atomic edits and Scene v6 snapshots for a compiled second consumer | Canvas2D core; C2D-15 | Native `5bfe356c` with browser/file evidence; awaiting Integration [#747](https://github.com/barocss/barocss/issues/747) |
-| C2D-17 display-tree reconstruction | Restore new group/image handles from a v6 document and resume edits after atomic Open | Canvas2D core/consumer; C2D-16 | Specification drafted before Issue; depends on #747 Integration |
+| C2D-17 display-tree reconstruction | Restore new group/image handles from a v6 document and resume edits after atomic Open | Canvas2D core/consumer; C2D-16 | Open; specified [#753](https://github.com/barocss/barocss/issues/753); depends on #747 Integration |
 
 ## 5. Delivery rules and open decisions
 
