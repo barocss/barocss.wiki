@@ -140,7 +140,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from integrated C2D-19. In a compiled package-local consumer, create a group with a filled even-odd path containing a hole, one stroked curved path and an image. Submit Scene v6 and verify actual WebGL2 pixels/hits for fill, hole, stroke, image overlap and layer/reorder. Change one path's commands/paint through its handle and verify new pixels/hits and canonical snapshot. Route a real pointer click on a path to path→group→stage. Save a real v1 document, change the live path, then chooser-Open it on a fresh renderer/tree; confirm new path handles and continued editing. Reject an invalid path edit and a valid v6 rectangle document while preserving accepted state. Run Node 22 affected build, independent consumer type check, deterministic path-handle/refusal probe and one Chromium/WebGL2 file and pointer flow. Record exact native child and separate merged-head receipt. No broad Graphics or design-tool parity claim.
 
-### C2D-21: public path command builder
+### C2D-21: public path command builder ([#762](https://github.com/barocss/barocss/issues/762))
 
 **Problem and user.** A host can edit a path handle but must still hand-author every Scene command. A small public builder should let an application construct common 2D geometry and pass its commands to `createPath` or `setPath`. This is a library API, independent of the example host. It is one step toward a Graphics-style authoring surface, without claiming PixiJS API compatibility.
 
@@ -180,7 +180,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-18 pointer event delivery | Route a semantic image hit through sprite, containers and stage | Canvas2D core/consumer; C2D-17 | Closed; native `b4ff1645`, [locally integrated `1da3e7e0`](https://github.com/barocss/barocss/issues/754#issuecomment-6058195564) |
 | C2D-19 bounded frame ticker | Ordered and capped time callbacks for host-driven display-tree animation | Canvas2D core/consumer; C2D-18 | Closed; native `9ba50720`, [locally integrated `77332bddd4`](https://github.com/barocss/barocss/issues/756#issuecomment-6058347183) |
 | C2D-20 public path handle | Editable Scene v6 vector path object and pointer target | Canvas2D core/consumer; C2D-19 clean base | Open; [native `0c7b5ed6` with browser/file proof](https://github.com/barocss/barocss/issues/760#issuecomment-6058422611); Integration pending |
-| C2D-21 path command builder | Common rect/circle and Q/C commands for public path handles | Canvas2D core/consumer; C2D-20 clean base | Planned; Wiki contract precedes Issue |
+| C2D-21 path command builder | Common rect/circle and Q/C commands for public path handles | Canvas2D core/consumer; C2D-20 clean base | Open; [Wiki contract precedes #762](https://github.com/barocss/barocss/issues/762); implementation pending |
 
 ## 5. Delivery rules and open decisions
 
