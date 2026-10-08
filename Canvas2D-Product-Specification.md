@@ -235,7 +235,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-23 public rectangle handle | Create, edit, route and reconstruct a Scene v6 rectangle object | Canvas2D core/consumer; integrated #760 clean base | Closed; native `bba63a54`, [locally integrated `93da9f16` with merged-head browser/file proof](https://github.com/barocss/barocss/issues/780#issuecomment-6059014729) |
 | C2D-24 bounded URL image loader | Fetch bounded raster bytes and decode for host-owned sprite registration | Canvas2D helper/consumer; integrated #777 clean base | [#785](https://github.com/barocss/barocss/issues/785#issuecomment-6059095699) open; native `12187f28` on exact #777 merged parent with compiled browser/file proof; Integration pending |
 | C2D-25 public glyph run handle | Create, edit, route and reconstruct a host-shaped Scene v6 glyph run | Canvas2D core/consumer; integrated #780 clean base | [#787](https://github.com/barocss/barocss/issues/787#issuecomment-6060257298) open; native chain `0ba1c19f`→`a11b50af` with compiled browser/file proof; Integration pending |
-| C2D-26 public frame container handle | Create, edit, clip, route and reconstruct a Scene v6 frame parent | Canvas2D core/consumer; integrated #780 clean base | Specification frozen; Issue to be created before code |
+| C2D-26 public frame container handle | Create, edit, clip, route and reconstruct a Scene v6 frame parent | Canvas2D core/consumer; integrated #780 clean base | [#789](https://github.com/barocss/barocss/issues/789) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
