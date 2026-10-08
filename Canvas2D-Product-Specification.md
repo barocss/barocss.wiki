@@ -312,7 +312,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Implement on a clean locally integrated Scene v7 #846 head, or hold until that head is available. A deterministic probe checks nearest → linear → nearest, refusal rollback, copied handle data, snapshot, v7 reconstruction and v1 document round trip. Run Node 22 build, public declaration check and affected existing probes. In a compiled Chromium/WebGL2 consumer, draw one fixed opaque two-color RGBA8 asset enlarged enough to show distinct nearest and linear boundary samples, record exact observed pixel values, and verify the same Sprite hit and real pointer route through both states. Download the document at linear sampling; chooser-Open on a fresh canvas/renderer/tree, check the copied source bytes, pixel, hit and sampling value, then change the restored handle back to nearest and check again. Record native and separate merged-head receipts. The fixed image does not certify all scaling ratios, devices or color spaces.
 
-### C2D-38: Scene v8 sprite additive blend
+### C2D-38: Scene v8 sprite additive blend ([#858](https://github.com/barocss/barocss/issues/858))
 
 **Problem and user.** The renderer composites every sprite with source-over. A host cannot use an additive sprite for a glow or light overlay while keeping its image, tint, geometry and handle. This is one bounded image blend operation; it does not establish a general filter or effects system.
 
@@ -371,7 +371,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-35 bounded named sprite atlas catalog | Resolve copied named crop frames for a single host-owned image | Canvas2D helper/consumer; integrated #838 clean base | Closed; native `a3d174e4`, [locally merged `33ab814f` and verified on repaired head `0032f362` with atlas/browser/file proof](https://github.com/barocss/barocss/issues/843#issuecomment-6062583708) |
 | C2D-36 Scene v7 sprite RGB tint | Recolor one public sprite without replacing RGBA8 asset bytes | Canvas2D schema/renderer/tree/consumer; integrated #843 repaired head | Closed; native `2e9c70c5`, [locally integrated `ac1e46b6` with separate merged-head build, browser and file proof](https://github.com/barocss/barocss/issues/846#issuecomment-6063214310) |
 | C2D-37 public sprite sampling edit | Switch one public sprite between nearest and linear filtering | Canvas2D display tree/consumer; integrated Scene v7 #846 head | Closed; native `ad50fc68`, [locally integrated `2bb924b9` with separate merged-head build, browser and file proof](https://github.com/barocss/barocss/issues/849#issuecomment-6063716386) |
-| C2D-38 Scene v8 sprite additive blend | Add one bounded per-sprite RGB/alpha additive composite mode | Canvas2D schema/renderer/tree/consumer; integrated #849 head | Wiki contract ready; Issue and implementation pending |
+| C2D-38 Scene v8 sprite additive blend | Add one bounded per-sprite RGB/alpha additive composite mode | Canvas2D schema/renderer/tree/consumer; integrated #849 head | [#858](https://github.com/barocss/barocss/issues/858) open; contract frozen, implementation pending |
 
 ## 5. Delivery rules and open decisions
 
