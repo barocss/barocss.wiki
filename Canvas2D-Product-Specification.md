@@ -230,7 +230,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #794 merged head `886eb20e`, independently of pending #797. A deterministic probe creates a sprite under a container, changes and clears crops, checks copied data, snapshot and reconstruction, and proves malformed crop refusal leaves the handle/tree unchanged. A compiled consumer registers the existing 2×2 RGBA8 atlas and draws one destination sprite over yellow in Chromium/WebGL2: red `(0,0,1,1)` crop hits Sprite, transparent `(1,0,1,1)` crop falls through to Back, green `(1,1,1,1)` crop hits Sprite, and `null` restores the full four-texel layout. Check actual pixels/hits and pointer route. Submit a schema-valid crop outside the 2×2 asset, verify `INVALID_ASSET` and prior accepted pixels/hits, then restore a valid crop. Save a real v1 document, cold Open it on a fresh canvas/tree, verify restored crop pixels/hits and edit the reconstructed handle to another crop. Run Node 22 build, public declaration type check, deterministic probe and one browser/file flow. Record native and separate merged-head receipts. This fixed nearest-sampled 2×2 case does not establish a full animation system, atlas packing, filtered-edge behavior or broad devices.
 
-### C2D-30: public sprite destination size editing
+### C2D-30: public sprite destination size editing ([#802](https://github.com/barocss/barocss/issues/802))
 
 **Problem and user.** A Scene v6 image has logical-pixel destination `width` and `height`, but a public `SpriteHandle` cannot edit either dimension after creation or reconstruction. A host that resizes a sprite must replace its handle or author raw Scene data. Expose one atomic destination size edit so interaction and document hosts retain sprite identity.
 
@@ -279,7 +279,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-27 public line handle | Create, edit, route and reconstruct a Scene v6 finite line | Canvas2D core/consumer; integrated #780 clean base | Closed; native `cd56d67c`, [locally integrated `886eb20e` with merged-head line/browser/file proof](https://github.com/barocss/barocss/issues/794#issuecomment-6060795019) |
 | C2D-28 URL raster asset cache | Reuse bounded decoded HTTP raster bytes across sprite requests with explicit lifecycle | Canvas2D helper/consumer; integrated #794 clean base | [#797](https://github.com/barocss/barocss/issues/797#issuecomment-6061026568) open; native `a8243cd2` with compiled browser/file proof; Integration pending |
 | C2D-29 sprite source rectangle edit | Change a public sprite's source crop and reconstruct it without a Scene format change | Canvas2D core/consumer; integrated #794 clean base | [#799](https://github.com/barocss/barocss/issues/799#issuecomment-6061202644) open; native `49438eeb` with compiled browser/file proof; Integration pending |
-| C2D-30 sprite destination size edit | Change a public sprite's logical-pixel width/height atomically and reconstruct it | Canvas2D core/consumer; integrated #794 clean base | Specification frozen before Issue and code |
+| C2D-30 sprite destination size edit | Change a public sprite's logical-pixel width/height atomically and reconstruct it | Canvas2D core/consumer; integrated #794 clean base | [#802](https://github.com/barocss/barocss/issues/802) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
