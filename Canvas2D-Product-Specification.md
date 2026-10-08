@@ -4,7 +4,7 @@ Revision: 2026-10-08. Owner: Execute Canvas2D. This page is the current product 
 
 ## 1. Product decision
 
-`@barocss/canvas2d` is an independently consumable, retained 2D scene renderer for design-tool hosts. The host supplies a versioned scene and decoded assets, draws it on its canvas, and uses semantic node IDs for visible-object selection. The renderer owns WebGL2 draw state and copied accepted data. The host owns editing commands, files, accessibility controls, font shaping, and document history. This division lets a design editor use the library without treating a demo as the product API.
+`@barocss/canvas2d` is an independently consumable, general-purpose retained 2D rendering library. PixiJS is a product-category reference for reusable 2D rendering, not a runtime dependency or an API/parity promise. A design editor is the first verification host, not the only intended consumer. A host supplies a versioned scene and decoded assets, draws it on its canvas, and uses semantic node IDs for visible-object selection. The renderer owns WebGL2 draw state and copied accepted data. The host owns editing commands, files, accessibility controls, font shaping, and document history. This boundary keeps the library usable by applications beyond the design editor.
 
 The first target consumer is the repository's `examples/canvas2d-scene` application. A second consumer must be able to import compiled JS and types, register assets, restore a scene, render, and hit-test without importing the example. A future host document layer must save both the scene and its asset bytes so that cold Open works. A scene JSON file alone is insufficient for images or glyphs.
 
