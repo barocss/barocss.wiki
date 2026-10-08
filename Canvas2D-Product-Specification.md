@@ -270,7 +270,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #802 `000c9c9e` as an independent native branch; C2D-32 is a separate pending change. A deterministic probe covers stage, container and frame destinations, insertion at front/middle/end, copied child lists, snapshots, reconstruction and later edits, stable handles/listeners, event ancestry, invalid inputs, ancestor cycles and a depth/clip refusal with exact rollback. A compiled consumer in actual Chromium/WebGL2 moves a rectangle between translated groups, checks before/after exact pixels and hits plus a real pointer route through the new parent, then saves a real v1 document and chooser-Opens it on a fresh canvas/tree. Move the reconstructed child again and check pixels/hits. Run Node 22 build, public declaration type check, affected probes and one browser/file flow; record separate native and merged-head receipts. One fixed tree/browser case is not cross-tree transfer, world-pose preservation, broad-device support or performance certification.
 
-### C2D-34: host-driven sprite frame animation
+### C2D-34: host-driven sprite frame animation ([#838](https://github.com/barocss/barocss/issues/838))
 
 **Problem and user.** The public ticker provides time and `SpriteHandle.setImageSource` changes a sprite's source, but a host must implement frame durations, loop/one-shot state and seek logic itself. Provide a bounded, deterministic sequence controller that composes those existing APIs.
 
@@ -323,7 +323,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-31 sprite image source switch | Change registered image ID and optional crop on one public sprite without replacing its handle | Canvas2D core/consumer; integrated #802 clean base | Closed; native `a04454e6`, [locally integrated `71f2edd0` with merged-head browser/file proof](https://github.com/barocss/barocss/issues/806#issuecomment-6061883893) |
 | C2D-32 display parent child reordering | Move a direct child atomically and change same-layer paint/hit order | Canvas2D core/consumer; integrated #802 clean base | [#808](https://github.com/barocss/barocss/issues/808#issuecomment-6061785013) open; native `23444e6a` with compiled browser/file proof; Integration pending |
 | C2D-33 cross-parent display reparenting | Move an attached child and descendants to another parent with atomic rollback | Canvas2D core/consumer; integrated #802 clean base | [#809](https://github.com/barocss/barocss/issues/809#issuecomment-6061959657) open; native `5583ef3f` with compiled browser/file proof; Integration pending |
-| C2D-34 host-driven sprite frame animation | Advance a bounded image/crop sequence through the public sprite handle and ticker | Canvas2D helper/consumer; integrated #806 clean base | Specification frozen before code; Issue pending |
+| C2D-34 host-driven sprite frame animation | Advance a bounded image/crop sequence through the public sprite handle and ticker | Canvas2D helper/consumer; integrated #806 clean base | [#838](https://github.com/barocss/barocss/issues/838) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
