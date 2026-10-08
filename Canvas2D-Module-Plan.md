@@ -4,7 +4,7 @@ Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Produc
 
 ## Actual local state
 
-The Canvas2D-specific Issues through #802 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `000c9c9e` (#802); exact native, merge, build, file and browser receipts remain in each Issue. This experimental package is neither published to npm nor accepted as a professional design editor.
+The Canvas2D-specific Issues through #802 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `000c9c9e` (#802); exact native, merge, build, file and browser receipts remain in each Issue. #806 has independent native evidence and awaits Integration. This experimental package is neither published to npm nor accepted as a professional design editor.
 
 The renderer supports retained Scenes through v6, rect/line/path drawing, even-odd and bounded nonzero fills, copied RGBA8 images, host-positioned glyph atlas runs, hit testing, axis-aligned clips, pan/zoom/DPR, strict JSON and WebGL2 lifecycle. The example host now has locally integrated command history, multi-selection and transform controls. The versioned Scene+asset document adapter and bounded SVG importer are also locally integrated. The #707 merged-head browser check covered one imported SVG and one arc refusal; the native receipt separately covers Save/Open and three refusal fixtures.
 
@@ -40,7 +40,7 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Bounded URL raster asset cache | [#797](https://github.com/barocss/barocss/issues/797#issuecomment-6061266431) | Closed; native `a8243cd2`, locally integrated `0ebd100f` with merged-head cache/HTTP/browser/file proof |
 | Public sprite source rectangle edit | [#799](https://github.com/barocss/barocss/issues/799#issuecomment-6061327974) | Closed; native `49438eeb`, locally integrated `3273f88a` with merged-head crop/browser/file proof |
 | Public sprite destination size edit | [#802](https://github.com/barocss/barocss/issues/802#issuecomment-6061413778) | Closed; native `4c8654e3`, locally integrated `000c9c9e` with merged-head size/browser/file proof |
-| Public sprite image source switch | [#806](https://github.com/barocss/barocss/issues/806) | C2D-31 frozen before code; integrated #802 clean base |
+| Public sprite image source switch | [#806](https://github.com/barocss/barocss/issues/806#issuecomment-6061577922) | Native `a04454e6` on exact integrated #802 parent; compiled source/browser/file proof; Integration pending |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives only the created Issue numbers for awareness.
 
