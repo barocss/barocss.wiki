@@ -170,7 +170,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #760 head `572b3eb2`, independently of pending #762/#777. A deterministic probe checks a rectangle inside a container, cloned data/snapshot, atomic size/fill edit, invalid size/color/extra fields, duplicate ID, detached and mismatched pointer hits, reconstruction and old-version refusal. A compiled second consumer creates a colored rect under a container beside an overlapping sprite or path, verifies actual Chromium/WebGL2 pixels/hits and painter order, then resizes/recolors it and checks new edge pixels/hits and pointer order. Save one real v1 document, cold Open on a fresh renderer/tree, confirm new rectangle handle and continued editing. Run Node 22 package build, declaration consumer type check, deterministic probe and one actual browser/file flow. Record a native child separately from the Integration merged-head receipt. This is a rectangle-object slice, not broad PixiJS API parity.
 
-### C2D-24: bounded URL image loading (Issue to be created)
+### C2D-24: bounded URL image loading ([#785](https://github.com/barocss/barocss/issues/785))
 
 **Problem and user.** C2D-22 decodes a host-provided raster `Blob`, but a browser application still has to fetch a URL and enforce an encoded-byte limit before decoding it. A small public helper should return copied RGBA8 bytes for `renderer.setImageAsset`. It is a network convenience for a reusable 2D library, not an asset registry or cache.
 
@@ -213,7 +213,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-21 path command builder | Common rect/circle and Q/C commands for public path handles | Canvas2D core/consumer; C2D-20 clean base | Closed; native `40f4d686`, [locally integrated `923d14ad` with merged-head browser/file proof](https://github.com/barocss/barocss/issues/762#issuecomment-6058803337) |
 | C2D-22 raster Blob decoder | Turn a host-provided PNG/JPEG/WebP file into owned RGBA8 sprite bytes | Canvas2D core/consumer; C2D-19 clean base | Closed; native `0e621772`, [locally integrated `bf2e93d6` with merged-head browser/file proof](https://github.com/barocss/barocss/issues/777#issuecomment-6058826872) |
 | C2D-23 public rectangle handle | Create, edit, route and reconstruct a Scene v6 rectangle object | Canvas2D core/consumer; integrated #760 clean base | [#780](https://github.com/barocss/barocss/issues/780#issuecomment-6058888236) open; native `bba63a54` on exact #760 merged parent with compiled browser/file proof; Integration pending |
-| C2D-24 bounded URL image loader | Fetch bounded raster bytes and decode for host-owned sprite registration | Canvas2D helper/consumer; integrated #777 clean base | Spec frozen; Issue pending |
+| C2D-24 bounded URL image loader | Fetch bounded raster bytes and decode for host-owned sprite registration | Canvas2D helper/consumer; integrated #777 clean base | [#785](https://github.com/barocss/barocss/issues/785) open; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
