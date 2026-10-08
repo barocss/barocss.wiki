@@ -27,8 +27,8 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Anchored image placement | [#741](https://github.com/barocss/barocss/issues/741) | Closed; native `236e7e9d`, integrated `cd04d448`; Scene v6 anchor and actual cold Open verified |
 | Public display tree | [#747](https://github.com/barocss/barocss/issues/747) | Closed; native `5bfe356c`, integrated `ff871485`; compiled typed consumer and browser/file flow passed |
 | Reconstruct display tree | [#753](https://github.com/barocss/barocss/issues/753#issuecomment-6057942165) | Closed; native `1c0a9753`, locally integrated `30b8a1bc` with merged-head file/browser proof |
-| Pointer event delivery | [#754](https://github.com/barocss/barocss/issues/754#issuecomment-6058062953) | Native `b4ff1645` with compiled/browser/file proof; Integration pending; #753 integrated |
-| Bounded frame ticker | [#756](https://github.com/barocss/barocss/issues/756) | Wiki C2D-19 contract precedes Issue; depends on #754 Integration |
+| Pointer event delivery | [#754](https://github.com/barocss/barocss/issues/754#issuecomment-6058195564) | Closed; native `b4ff1645`, locally integrated `1da3e7e0` with merged-head browser proof |
+| Bounded frame ticker | [#756](https://github.com/barocss/barocss/issues/756) | Open; Wiki C2D-19 contract precedes Issue; #754 integrated |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives the Issue numbers and status for awareness.
 
