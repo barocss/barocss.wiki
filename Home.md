@@ -1,3 +1,5 @@
+[Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
+
 # BaroCSS
 
 [Current cross-Execute progress and exact dependencies](3D-Library-Progress)
