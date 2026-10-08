@@ -9,7 +9,7 @@
 - [Independent Motion manual](Motion-Manual).
 - [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](Viewer-Module-Plan), explicitly owner-assigned664/665.
 
-GPU/CAD/interop publicconfiguration657 is integrated with actualcompiledentry/build/consumer proof. NativeThreeLoader658 is integrated. Motion659/662 andBabylon663 have nativeprototype evidence; exactcurrentintegrationstatus is in thelive specification. No actualnpm publication orprofessionalCADcompletion claim. Newfunctionality/validationdebt/consumeradoption usesGitHubIssues.
+GPU/CAD/interop publicconfiguration657 is integrated with actualcompiledentry/build/consumer proof. NativeThreeLoader658 is integrated. Original Motion659 is prototype-integrated; Motion662 and Babylon663 have native prototype evidence pending integration; exactcurrentintegrationstatus is in thelive specification. No actualnpm publication orprofessionalCADcompletion claim. Newfunctionality/validationdebt/consumeradoption usesGitHubIssues.
 
 ## Historical checkpoint records
 
