@@ -8,14 +8,14 @@
 
 ## Own public 3D library family — current direction
 
-[Product vision and goal660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog). Editor/gallery/demo apps verify independent libraries. The user activated this Goal; commercialCAD503 remains the deeper CADpillar.
+[Product vision and goal #660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog) · [Physics product roadmap](Physics-Product-Roadmap). Editor, gallery and demo apps verify independent libraries. Commercial CAD #503 remains the deeper CAD work.
 
 - [CAD manual](CAD-Manual) and [GPU manual](GPU-Manual).
 - [Native Loader and interop manual](Loader-Manual).
-- [Independent Motion manual](Motion-Manual).
+- [Physics manual](Physics-Manual). The [Motion manual](Motion-Manual) is retained as history.
 - [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](Viewer-Module-Plan), explicitly owner-assigned664/665.
 
-GPU/CAD/interop publicconfiguration657 is integrated with actualcompiledentry/build/consumer proof. NativeThreeLoader658 is integrated. Original Motion659 is prototype-integrated; Motion662 and Babylon663 have native prototype evidence pending integration; exactcurrentintegrationstatus is in thelive specification. No actualnpm publication orprofessionalCADcompletion claim. Newfunctionality/validationdebt/consumeradoption usesGitHubIssues.
+Viewer pose migration [#749](https://github.com/barocss/barocss/issues/749), independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and Physics v0 [#751](https://github.com/barocss/barocss/issues/751) are locally integrated. The next Physics work follows the ordered roadmap. No Physics npm publication or professional simulation validation is reported. New functionality, validation work and consumer adoption use GitHub Issues.
 
 ## Historical checkpoint records
 
