@@ -26,7 +26,7 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Independent compiled consumer | [#739](https://github.com/barocss/barocss/issues/739) | Closed; integrated `c3544659`; compiled JS/types and real v1 Save/Open/refusal |
 | Anchored image placement | [#741](https://github.com/barocss/barocss/issues/741) | Closed; native `236e7e9d`, integrated `cd04d448`; Scene v6 anchor and actual cold Open verified |
 | Public display tree | [#747](https://github.com/barocss/barocss/issues/747) | Closed; native `5bfe356c`, integrated `ff871485`; compiled typed consumer and browser/file flow passed |
-| Reconstruct display tree | [#753](https://github.com/barocss/barocss/issues/753) | Open; Wiki contract precedes Issue; #747 integrated |
+| Reconstruct display tree | [#753](https://github.com/barocss/barocss/issues/753#issuecomment-6057851235) | Native `1c0a9753` with file/browser proof; Integration pending; #747 integrated |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives the Issue numbers and status for awareness.
 
