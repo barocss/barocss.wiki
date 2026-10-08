@@ -23,7 +23,7 @@ PixiJS's [architecture](https://pixijs.com/8.x/guides/concepts/architecture) and
 
 ## 2. Current support and evidence snapshot
 
-Snapshot at 2026-10-08: the 14 existing direct Canvas2D Issues are closed with local Integration receipts. C2D-14 is the native-complete second-consumer checkpoint in [#739](https://github.com/barocss/barocss/issues/739); its Integration receipt is pending. Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
+Snapshot at 2026-10-08: the 14 existing direct Canvas2D Issues are closed with local Integration receipts. C2D-14 is the locally integrated second-consumer checkpoint in [#739](https://github.com/barocss/barocss/issues/739). Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
 
 | Issue | Capability | Delivery stage at snapshot | Evidence |
 |---|---|---|---|
@@ -113,12 +113,12 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-11 export | v1 document PNG and loss-diagnosed Scene v5 SVG subset | Canvas2D owned adapter; C2D-08/10 | Prototype integrated [#708](https://github.com/barocss/barocss/issues/708) |
 | C2D-12 vector Boolean | Exact integer orthogonal union/intersection/difference, contact refusal and source lineage | Canvas2D owned adapter; C2D-09 | Prototype integrated [#709](https://github.com/barocss/barocss/issues/709) |
 | C2D-13 scale/backends | Fixed host scene, measured update/render/upload/hit/commit and one history-copy optimization | Canvas2D example host; real C2D-05/08 consumer | Prototype integrated [#710](https://github.com/barocss/barocss/issues/710) |
-| C2D-14 independent compiled consumer | Separate package-local host proves public JS/types, asset, document and semantic hit route | Canvas2D package consumer; C2D-01/03/08 | Native complete at `37b84498`; Integration pending [#739](https://github.com/barocss/barocss/issues/739) |
+| C2D-14 independent compiled consumer | Separate package-local host proves public JS/types, asset, document and semantic hit route | Canvas2D package consumer; C2D-01/03/08 | Prototype integrated through task `416c4c92` / merge `c3544659` [#739](https://github.com/barocss/barocss/issues/739) |
 | C2D-15 anchored image placement | Scene v6 destination anchor, rotation, alpha hit, old-version compatibility and v1 cold Open | Canvas2D core; C2D-03/08 | Open; specified [#741](https://github.com/barocss/barocss/issues/741) |
 
 ## 5. Delivery rules and open decisions
 
-C2D-05 through C2D-13 are locally integrated. C2D-14 is native complete at `37b84498` and awaits serial Integration adoption. [The native receipt](https://github.com/barocss/barocss/issues/739#issuecomment-6057152859) records compiled entry/type, actual file, pixel/hit and refusal evidence. Remaining work follows measured consumer needs and the dependencies above; issue numbers are not a forced implementation order. Each new feature has a frozen Issue before code. The current user request assigns Canvas2D specification and Issue creation to Execute Canvas2D; Planner receives the created Issue numbers for awareness.
+C2D-05 through C2D-13 are locally integrated. C2D-14 is locally integrated through `c3544659`. [Native](https://github.com/barocss/barocss/issues/739#issuecomment-6057152859) and [merged-head](https://github.com/barocss/barocss/issues/739#issuecomment-6057191843) receipts record compiled entry/type, actual file, pixel/hit and refusal evidence. Remaining work follows measured consumer needs and the dependencies above; issue numbers are not a forced implementation order. Each new feature has a frozen Issue before code. The current user request assigns Canvas2D specification and Issue creation to Execute Canvas2D; Planner receives the created Issue numbers for awareness.
 
 Every Issue must state its owner and paths, prerequisite commit/API, scene/file version effects, units/identity, asset/resource ownership, accepted and rejected examples, explicit limits, old-version compatibility, and one actual build/consumer observation. An implementation report separates native commit, local integration, actual consumer evidence, full validation, and publication. A new prototype receipt does not certify older browsers, hardware, fonts, color, performance, or Figma parity.
 
