@@ -240,7 +240,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #794 merged head `886eb20e`, independently of pending #797 and #799. A deterministic probe creates a sprite under a container, resizes with fractional and integer dimensions, checks copied data, snapshot, reconstruction and continued edits, and proves each invalid argument leaves both dimensions and tree unchanged. A compiled consumer registers the existing 2×2 RGBA8 asset and uses Chromium/WebGL2 to compare exact pixels and semantic hits before and after a size change, including transparent fall-through, an anchored placement and a real pointer route. Save a real v1 document, cold Open it on a fresh canvas/tree, verify dimensions/pixels/hits/asset bytes and resize the reconstructed handle. Run Node 22 build, public declaration type check, deterministic probe and one browser/file flow; record separate native and merged-head receipts. One fixed texture and browser do not establish general image scaling quality, layout, performance or broad-device support.
 
-### C2D-31: public sprite image source switching
+### C2D-31: public sprite image source switching ([#806](https://github.com/barocss/barocss/issues/806))
 
 **Problem and user.** A Scene v6 image refers to a host-registered asset by `imageId`; a `SpriteHandle` can change its source crop and destination size but cannot point to another registered asset. A host that swaps sprite art must replace the handle or author a raw Scene, losing its public object identity and pointer listeners. Let the host change the asset reference and crop in one edit.
 
@@ -290,7 +290,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-28 URL raster asset cache | Reuse bounded decoded HTTP raster bytes across sprite requests with explicit lifecycle | Canvas2D helper/consumer; integrated #794 clean base | Closed; native `a8243cd2`, [locally integrated `0ebd100f` with merged-head cache/HTTP/browser/file proof](https://github.com/barocss/barocss/issues/797#issuecomment-6061266431) |
 | C2D-29 sprite source rectangle edit | Change a public sprite's source crop and reconstruct it without a Scene format change | Canvas2D core/consumer; integrated #794 clean base | Closed; native `49438eeb`, [locally integrated `3273f88a` with merged-head crop/browser/file proof](https://github.com/barocss/barocss/issues/799#issuecomment-6061327974) |
 | C2D-30 sprite destination size edit | Change a public sprite's logical-pixel width/height atomically and reconstruct it | Canvas2D core/consumer; integrated #794 clean base | Closed; native `4c8654e3`, [locally integrated `000c9c9e` with merged-head size/browser/file proof](https://github.com/barocss/barocss/issues/802#issuecomment-6061413778) |
-| C2D-31 sprite image source switch | Change registered image ID and optional crop on one public sprite without replacing its handle | Canvas2D core/consumer; integrated #802 clean base | Specification frozen before Issue and code |
+| C2D-31 sprite image source switch | Change registered image ID and optional crop on one public sprite without replacing its handle | Canvas2D core/consumer; integrated #802 clean base | [#806](https://github.com/barocss/barocss/issues/806) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
