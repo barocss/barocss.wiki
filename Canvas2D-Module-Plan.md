@@ -8,7 +8,7 @@ The Canvas2D-specific Issues [#664](https://github.com/barocss/barocss/issues/66
 
 The renderer supports retained Scenes through v5, rect/line/path drawing, even-odd and bounded nonzero fills, copied RGBA8 images, host-positioned glyph atlas runs, hit testing, axis-aligned clips, pan/zoom/DPR, strict JSON and WebGL2 lifecycle. The example host now has locally integrated command history, multi-selection and transform controls. The versioned Scene+asset document adapter and bounded SVG importer are also locally integrated. The #707 merged-head browser check covered one imported SVG and one arc refusal; the native receipt separately covers Save/Open and three refusal fixtures.
 
-The authored orthogonal Boolean adapter is locally integrated through `23c7342a` in [#709](https://github.com/barocss/barocss/issues/709). Its concave-and-hole probe, native and merged-head Chromium pixel/hit flows, refusal and 904-byte result-file Save/Open passed. The bounded export adapters are native complete at `17f86ad6` in [#708](https://github.com/barocss/barocss/issues/708), with actual PNG/SVG files and browser round-trips; Integration remains pending. General polygon/curve/CAD Boolean, host text editing and a measured scale target remain open.
+The authored orthogonal Boolean adapter is locally integrated through `23c7342a` in [#709](https://github.com/barocss/barocss/issues/709). Its concave-and-hole probe, native and merged-head Chromium pixel/hit flows, refusal and 904-byte result-file Save/Open passed. The bounded export adapters are native complete at `17f86ad6` in [#708](https://github.com/barocss/barocss/issues/708), with actual PNG/SVG files and browser round-trips; Integration remains pending. General polygon/curve/CAD Boolean and a measured scale target remain open. The fixed H/I/space host text editing adapter is native complete at `cbb3f4d9` in [#704](https://github.com/barocss/barocss/issues/704), with DOM selection, glyph pixels/hits and v1 Save/Open verified; Integration is pending.
 
 ## Ready and dependent work
 
@@ -16,7 +16,7 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 |---|---|---|
 | Host atomic commands and undo/redo | [#702](https://github.com/barocss/barocss/issues/702) | Closed; integrated `5a8ec9fa`; example host, renderer remains stateless |
 | Host selection/transform/accessibility controls | [#703](https://github.com/barocss/barocss/issues/703) | Closed; integrated `0ac2d11d`; bounded example host |
-| Text editing adapter | [#704](https://github.com/barocss/barocss/issues/704) | Needs #691 and #702; bounded host shaping policy |
+| Text editing adapter | [#704](https://github.com/barocss/barocss/issues/704) | Native complete at `cbb3f4d9`; fixed H/I/space host policy; serial Integration pending |
 | Scene and asset bundle | [#705](https://github.com/barocss/barocss/issues/705) | Closed; integrated `52c14628`; merged-head file/API probe and native Chromium file flow |
 | Nonzero fill | [#706](https://github.com/barocss/barocss/issues/706) | Closed; integrated `3e001e7b`; bounded v5 winding contract |
 | SVG subset importer | [#707](https://github.com/barocss/barocss/issues/707) | Closed; integrated `3fbef32e`; unsupported semantics refuse |
