@@ -1,3 +1,5 @@
+[Module-owned Issue selection](3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification)
+
 [Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
 
 # BaroCSS
