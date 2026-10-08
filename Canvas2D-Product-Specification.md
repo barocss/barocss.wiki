@@ -114,7 +114,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-12 vector Boolean | Exact integer orthogonal union/intersection/difference, contact refusal and source lineage | Canvas2D owned adapter; C2D-09 | Prototype integrated [#709](https://github.com/barocss/barocss/issues/709) |
 | C2D-13 scale/backends | Fixed host scene, measured update/render/upload/hit/commit and one history-copy optimization | Canvas2D example host; real C2D-05/08 consumer | Prototype integrated [#710](https://github.com/barocss/barocss/issues/710) |
 | C2D-14 independent compiled consumer | Separate package-local host proves public JS/types, asset, document and semantic hit route | Canvas2D package consumer; C2D-01/03/08 | Prototype integrated through task `416c4c92` / merge `c3544659` [#739](https://github.com/barocss/barocss/issues/739) |
-| C2D-15 anchored image placement | Scene v6 destination anchor, rotation, alpha hit, old-version compatibility and v1 cold Open | Canvas2D core; C2D-03/08 | Open; specified [#741](https://github.com/barocss/barocss/issues/741) |
+| C2D-15 anchored image placement | Scene v6 destination anchor, rotation, alpha hit, old-version compatibility and v1 cold Open | Canvas2D core; C2D-03/08 | Native `236e7e9d` with browser/file evidence; awaiting Integration [#741](https://github.com/barocss/barocss/issues/741) |
 
 ## 5. Delivery rules and open decisions
 
