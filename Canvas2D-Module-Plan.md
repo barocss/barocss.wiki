@@ -34,7 +34,7 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Raster Blob decoder | [#777](https://github.com/barocss/barocss/issues/777#issuecomment-6058711056) | Closed; native `0e621772`, integrated `bf2e93d6` with merged-head PNG/file/browser proof |
 | Public rectangle handle | [#780](https://github.com/barocss/barocss/issues/780) | Closed; native `bba63a54`, integrated `93da9f16` with merged-head browser/file proof |
 | Bounded URL image loader | [#785](https://github.com/barocss/barocss/issues/785#issuecomment-6060603443) | Closed; native `12187f28`, integrated `c9b73af8` with merged-head Node 22, HTTP/browser/file proof |
-| Public host-shaped glyph run handle | [#787](https://github.com/barocss/barocss/issues/787#issuecomment-6060257298) | Native chain `0ba1c19f`→`a11b50af` merged into local `develop` at `dfe3df7b`; merged-head receipt and Issue closure pending |
+| Public host-shaped glyph run handle | [#787](https://github.com/barocss/barocss/issues/787#issuecomment-6060643047) | Closed; native chain `0ba1c19f`→`a11b50af`, integrated `dfe3df7b` with merged-head glyph/browser/file and all-atlas-byte proof |
 | Public frame container handle | [#789](https://github.com/barocss/barocss/issues/789#issuecomment-6060403005) | Native `7a70d609` on exact integrated #780 parent; compiled clip/browser/file proof; Integration pending |
 | Public line handle | [#794](https://github.com/barocss/barocss/issues/794#issuecomment-6060562372) | Native `cd56d67c` on exact integrated #780 parent; compiled line/browser/file proof; Integration pending |
 
