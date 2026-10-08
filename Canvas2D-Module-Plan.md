@@ -1,3 +1,9 @@
+# Scene v1 paths #669 now locally integrated
+
+Exact task `8eb2393842416fbae4cd98ef2d75329d2b7c3950`, merge `31019361d4806635dc2dc218b7a087406b254399` ([current receipt](https://github.com/barocss/barocss/issues/669#issuecomment-6052969304)). Current compiled build and v0/v1 native-file API probe passed. Original Q/C/Z stroke render/handle/zoom/DPR/clip evidence remains; current-head browser rendering was not rerun. Native parent history was reconciled as a delta once. Filled paths, SVG, text, images and color/performance quality remain future contracts under #660. No Figma or hardware parity claim.
+
+---
+
 # Canvas2D Module Plan
 
 ## Actual Canvas2D664 integration
