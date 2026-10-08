@@ -8,7 +8,7 @@ The Canvas2D-specific Issues [#664](https://github.com/barocss/barocss/issues/66
 
 The renderer currently supports versioned retained scenes, rect/line/path vector drawing, even-odd fills, copied RGBA8 image assets, host-positioned glyph atlas runs, visible hit testing, axis-aligned frame clips, pan/zoom/DPR, strict JSON, and owned WebGL2 lifecycle. The locally integrated example provides basic pointer drag and Save/Open. Multi-selection and transform controls are implemented natively in the host example at `3ac8511b` but await serial integration. Durable asset bundles, font shaping, general SVG, Boolean, and a measured scale target remain planned.
 
-Host command history is implemented natively at `f35f46c6` in [#702](https://github.com/barocss/barocss/issues/702), with a compiled probe and one Chromium interaction/file flow. Host multi-selection and controls are implemented natively at `3ac8511b` in [#703](https://github.com/barocss/barocss/issues/703), with a second probe and two Chromium passes. Both await serial local Integration adoption, so neither is yet a merged-head or published product claim.
+Host command history is implemented natively at `f35f46c6` in [#702](https://github.com/barocss/barocss/issues/702), with a compiled probe and one Chromium interaction/file flow. Host multi-selection and controls are implemented natively at `3ac8511b` in [#703](https://github.com/barocss/barocss/issues/703), with a second probe and two Chromium passes. Bounded v5 nonzero winding fill is implemented natively at `71101c23` in [#706](https://github.com/barocss/barocss/issues/706), with a compiled probe and Chromium pixel/hit/refusal/restore flow. All three await serial local Integration adoption, so none is yet a merged-head or published product claim.
 
 ## Ready and dependent work
 
@@ -18,7 +18,7 @@ Host command history is implemented natively at `f35f46c6` in [#702](https://git
 | Host selection/transform/accessibility controls | [#703](https://github.com/barocss/barocss/issues/703) | Native complete at `3ac8511b`; integrate after #702; bounded example host |
 | Text editing adapter | [#704](https://github.com/barocss/barocss/issues/704) | Needs #691 and #702; bounded host shaping policy |
 | Scene and asset bundle | [#705](https://github.com/barocss/barocss/issues/705) | Ready on integrated #684/#691; separate document format |
-| Nonzero fill | [#706](https://github.com/barocss/barocss/issues/706) | Ready on #678; renderer owns winding contract |
+| Nonzero fill | [#706](https://github.com/barocss/barocss/issues/706) | Native complete at `71101c23`; integrate v5 delta; renderer owns winding contract |
 | SVG subset importer | [#707](https://github.com/barocss/barocss/issues/707) | Needs #706; unsupported semantics refuse |
 | Raster/vector export | [#708](https://github.com/barocss/barocss/issues/708) | Needs #705/#707; derived output, source document retained |
 | Simple polygon Boolean | [#709](https://github.com/barocss/barocss/issues/709) | Needs #706; not CAD B-Rep Boolean |
