@@ -19,7 +19,7 @@ This is a prototype contract. It does not promise Figma parity, HTML Canvas 2D A
 
 ## 2. Current support and evidence snapshot
 
-Snapshot at 2026-10-08; Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
+Snapshot at 2026-10-08: 14 direct Canvas2D Issues are mapped below; 13 are closed with local Integration receipts, and #710 is open with a native result awaiting Integration. Issue state and local integration can change after this revision. A native commit is not a merged consumer, and a locally integrated package is not a published release.
 
 | Issue | Capability | Delivery stage at snapshot | Evidence |
 |---|---|---|---|
