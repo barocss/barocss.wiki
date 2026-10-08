@@ -150,7 +150,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from the locally integrated C2D-20 parent. A deterministic probe checks exact rectangle and four-cubic circle command order/coefficients, manual Q/C chain, independent `build` copies, clear/reuse and atomic refusals. A compiled second consumer creates one rectangle and one approximate circle through the builder, attaches both as path handles in a container, submits Scene v6 and checks actual Chromium/WebGL2 fill pixels/hits, outside pixels/hits and pointer routing. Change the circle radius through `setPath({commands: builder...,fill})`, then check moved edge pixels/hits and canonical snapshot. Save one v1 document and cold Open into new path handles; check geometry and continued editing. Run Node 22 library build, independent type check, deterministic probe and one actual browser/file flow. Record exact native child and separate Integration receipt. No arc segment, rounded rectangle, ellipse, stroke cap/join control, per-subpath paint, gradients, masks, text drawing, automatic rendering or general GraphicsContext is included.
 
-### C2D-22: host-provided raster Blob decoding
+### C2D-22: host-provided raster Blob decoding ([#777](https://github.com/barocss/barocss/issues/777))
 
 **Problem and user.** A second application currently has to turn an image file into exact RGBA8 bytes before it can register a sprite asset. The public library should accept a host-provided raster `Blob` and return pixels suitable for `setImageAsset`. PixiJS [Assets](https://pixijs.com/8.x/guides/components/assets) is a comparison for convenient asynchronous image use. This bounded helper performs no fetch or cache and makes no PixiJS API claim.
 
@@ -191,7 +191,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-19 bounded frame ticker | Ordered and capped time callbacks for host-driven display-tree animation | Canvas2D core/consumer; C2D-18 | Closed; native `9ba50720`, [locally integrated `77332bddd4`](https://github.com/barocss/barocss/issues/756#issuecomment-6058347183) |
 | C2D-20 public path handle | Editable Scene v6 vector path object and pointer target | Canvas2D core/consumer; C2D-19 clean base | Open; [native `0c7b5ed6` with browser/file proof](https://github.com/barocss/barocss/issues/760#issuecomment-6058422611); Integration pending |
 | C2D-21 path command builder | Common rect/circle and Q/C commands for public path handles | Canvas2D core/consumer; C2D-20 clean base | Open; draft `4dc06a0b` on #760 native child with one browser/file proof; awaiting #760 Integration to fix final parent [#762](https://github.com/barocss/barocss/issues/762) |
-| C2D-22 raster Blob decoder | Turn a host-provided PNG/JPEG/WebP file into owned RGBA8 sprite bytes | Canvas2D core/consumer; C2D-19 clean base | Planned; independent of C2D-20/21; Wiki contract precedes Issue |
+| C2D-22 raster Blob decoder | Turn a host-provided PNG/JPEG/WebP file into owned RGBA8 sprite bytes | Canvas2D core/consumer; C2D-19 clean base | Open; independent of C2D-20/21; [Wiki contract precedes #777](https://github.com/barocss/barocss/issues/777) |
 
 ## 5. Delivery rules and open decisions
 
