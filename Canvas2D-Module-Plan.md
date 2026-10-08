@@ -4,7 +4,7 @@ Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Produc
 
 ## Actual local state
 
-The Canvas2D-specific Issues through #794 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `886eb20e` (#794); exact native, merge, build, file and browser receipts remain in each Issue. #797 and #799 have independent native implementations and await Integration. This experimental package is neither published to npm nor accepted as a professional design editor.
+The Canvas2D-specific Issues through #799 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `3273f88a` (#799); exact native, merge, build, file and browser receipts remain in each Issue. #802 has an independent native implementation and awaits Integration. This experimental package is neither published to npm nor accepted as a professional design editor.
 
 The renderer supports retained Scenes through v6, rect/line/path drawing, even-odd and bounded nonzero fills, copied RGBA8 images, host-positioned glyph atlas runs, hit testing, axis-aligned clips, pan/zoom/DPR, strict JSON and WebGL2 lifecycle. The example host now has locally integrated command history, multi-selection and transform controls. The versioned Scene+asset document adapter and bounded SVG importer are also locally integrated. The #707 merged-head browser check covered one imported SVG and one arc refusal; the native receipt separately covers Save/Open and three refusal fixtures.
 
@@ -37,9 +37,9 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Public host-shaped glyph run handle | [#787](https://github.com/barocss/barocss/issues/787#issuecomment-6060643047) | Closed; native chain `0ba1c19f`→`a11b50af`, integrated `dfe3df7b` with merged-head glyph/browser/file and all-atlas-byte proof |
 | Public frame container handle | [#789](https://github.com/barocss/barocss/issues/789#issuecomment-6060756667) | Closed; native `7a70d609`, integrated `7c8b29ef` with merged-head clip/browser/file proof |
 | Public line handle | [#794](https://github.com/barocss/barocss/issues/794#issuecomment-6060795019) | Closed; native `cd56d67c`, integrated `886eb20e` with merged-head line/browser/file proof |
-| Bounded URL raster asset cache | [#797](https://github.com/barocss/barocss/issues/797#issuecomment-6061026568) | Native `a8243cd2` on exact integrated #794 parent; compiled cache/browser/file proof; Integration pending |
-| Public sprite source rectangle edit | [#799](https://github.com/barocss/barocss/issues/799#issuecomment-6061202644) | Native `49438eeb` on exact integrated #794 parent; compiled crop/browser/file proof; Integration pending |
-| Public sprite destination size edit | [#802](https://github.com/barocss/barocss/issues/802) | C2D-30 frozen before code; integrated #794 clean base, independent of pending #797/#799 |
+| Bounded URL raster asset cache | [#797](https://github.com/barocss/barocss/issues/797#issuecomment-6061266431) | Closed; native `a8243cd2`, locally integrated `0ebd100f` with merged-head cache/HTTP/browser/file proof |
+| Public sprite source rectangle edit | [#799](https://github.com/barocss/barocss/issues/799#issuecomment-6061327974) | Closed; native `49438eeb`, locally integrated `3273f88a` with merged-head crop/browser/file proof |
+| Public sprite destination size edit | [#802](https://github.com/barocss/barocss/issues/802#issuecomment-6061379665) | Native `4c8654e3` on exact integrated #794 parent; compiled size/browser/file proof; Integration pending |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives only the created Issue numbers for awareness.
 
