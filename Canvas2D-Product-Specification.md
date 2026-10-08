@@ -290,7 +290,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #838 merged head `5dc86e0b`. A deterministic probe checks copied named frames, repeat/order, empty/unknown/oversized sequence refusal, invalid object shapes, duplicate names and crop containment without partial state. A compiled consumer registers one fixed RGBA8 atlas, makes a public Sprite and animation from named frames, and checks two exact Chromium/WebGL2 pixels/hits and stable pointer delivery after a host ticker step. Download a real v1 document at the changed frame; chooser-Open on a fresh canvas/tree, register the image bytes, rebuild the catalog/controller and check restored pixels/hits and a further frame step. Run Node 22 build, declaration type check, catalog/animation/document probes and browser/file flow. Record native and separate merged-head receipts. A fixed two-frame atlas does not certify third-party metadata formats, large sheets, broad devices or publication.
 
-### C2D-36: Scene v7 sprite RGB tint
+### C2D-36: Scene v7 sprite RGB tint ([#846](https://github.com/barocss/barocss/issues/846))
 
 **Problem and user.** A host can position, crop, resize, fade and animate a sprite, but cannot recolor one sprite while reusing its registered RGBA8 image. A reusable 2D library needs per-sprite tint that survives a versioned Scene and document. This is an image color multiplier, not a filter stack or color-management claim.
 
@@ -347,7 +347,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-33 cross-parent display reparenting | Move an attached child and descendants to another parent with atomic rollback | Canvas2D core/consumer; integrated #802 clean base | Closed; native `5583ef3f`, [locally integrated `fa253f8d` with merged-head reparent/browser/file proof](https://github.com/barocss/barocss/issues/809#issuecomment-6062211347) |
 | C2D-34 host-driven sprite frame animation | Advance a bounded image/crop sequence through the public sprite handle and ticker | Canvas2D helper/consumer; integrated #806 clean base | Closed; native `98232b6a`, [locally integrated `5dc86e0b` with merged-head ticker, animation, browser and file proof](https://github.com/barocss/barocss/issues/838#issuecomment-6062252409) |
 | C2D-35 bounded named sprite atlas catalog | Resolve copied named crop frames for a single host-owned image | Canvas2D helper/consumer; integrated #838 clean base | Closed; native `a3d174e4`, [locally merged `33ab814f` and verified on repaired head `0032f362` with atlas/browser/file proof](https://github.com/barocss/barocss/issues/843#issuecomment-6062583708) |
-| C2D-36 Scene v7 sprite RGB tint | Recolor one public sprite without replacing RGBA8 asset bytes | Canvas2D schema/renderer/tree/consumer; integrated #843 repaired head | Specified in Wiki; Issue and implementation pending |
+| C2D-36 Scene v7 sprite RGB tint | Recolor one public sprite without replacing RGBA8 asset bytes | Canvas2D schema/renderer/tree/consumer; integrated #843 repaired head | [#846](https://github.com/barocss/barocss/issues/846) open; contract frozen, implementation pending |
 
 ## 5. Delivery rules and open decisions
 
