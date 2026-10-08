@@ -4,7 +4,7 @@ Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Produc
 
 ## Actual local state
 
-The Canvas2D-specific Issues through #802, #806, #808, #809 and #838 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `5dc86e0b` (#838); exact native, merge, build, file and browser receipts remain in each Issue. This experimental package is neither published to npm nor accepted as a professional design editor.
+The Canvas2D-specific Issues through #802, #806, #808, #809, #838 and #843 are closed and locally integrated in `develop`. The latest verified Canvas2D head is `0032f362` (#843 merge `33ab814f` plus consumer canvas-size repair); exact native, merge, build, file and browser receipts remain in each Issue. This experimental package is neither published to npm nor accepted as a professional design editor.
 
 The renderer supports retained Scenes through v6, rect/line/path drawing, even-odd and bounded nonzero fills, copied RGBA8 images, host-positioned glyph atlas runs, hit testing, axis-aligned clips, pan/zoom/DPR, strict JSON and WebGL2 lifecycle. The example host now has locally integrated command history, multi-selection and transform controls. The versioned Scene+asset document adapter and bounded SVG importer are also locally integrated. The #707 merged-head browser check covered one imported SVG and one arc refusal; the native receipt separately covers Save/Open and three refusal fixtures.
 
@@ -44,7 +44,7 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Public display parent child reorder | [#808](https://github.com/barocss/barocss/issues/808#issuecomment-6062178705) | Closed; native `23444e6a`, locally integrated `63468aa7` with merged-head order/browser/file proof |
 | Atomic cross-parent display child reparent | [#809](https://github.com/barocss/barocss/issues/809#issuecomment-6062211347) | Closed; native `5583ef3f`, locally integrated `fa253f8d` with merged-head reparent/browser/file proof |
 | Host-driven sprite frame animation | [#838](https://github.com/barocss/barocss/issues/838#issuecomment-6062252409) | Closed; native `98232b6a`, locally integrated `5dc86e0b` with merged-head ticker, animation, browser and file proof |
-| Bounded named sprite atlas catalog | [#843](https://github.com/barocss/barocss/issues/843#issuecomment-6062390679) | Native `a3d174e4` on exact #838 merged parent with compiled atlas/browser/file proof; Integration pending |
+| Bounded named sprite atlas catalog | [#843](https://github.com/barocss/barocss/issues/843#issuecomment-6062583708) | Closed; native `a3d174e4`, locally merged `33ab814f`, final verified head `0032f362` after consumer canvas-size repair; merged-head atlas/browser/file proof |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives only the created Issue numbers for awareness.
 
