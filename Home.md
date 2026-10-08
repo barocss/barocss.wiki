@@ -1,5 +1,7 @@
 # BaroCSS
 
+[Current cross-Execute progress and exact dependencies](3D-Library-Progress)
+
 ## Own public 3D library family — current direction
 
 [Product vision and goal660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog). Editor/gallery/demo apps verify independent libraries. The user activated this Goal; commercialCAD503 remains the deeper CADpillar.

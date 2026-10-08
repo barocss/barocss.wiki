@@ -1,5 +1,9 @@
 # Canvas2D Module Plan
 
+## Actual Canvas2D664 integration
+
+Task006e58961f5d752410490e7bcb8e9237bb780ad2 integrated0f59fb8d54de730035b778f57910cfad0979a1be afterViewer665. Four affected task/merge build/compiledJSON probe exits0; current isolated browser drag35/45→65/65,125%zoom, actualSaveBlob bytehash845b51631b7dbefd9c4f89bc8116879af78f950b657c251d843eb84889f0f7f0 and supportedIABOpen/restoredselection/onecanvas/console0. Original DPR2/pixel/hit/clip/invalid/contextloss/dispose proof preserved, notclaimedreplayed. [Completion](https://github.com/barocss/barocss/issues/664#issuecomment-6052199596). Usable http://127.0.0.1:52170/examples/canvas2d-scene/ . No OSdownload/Pixi/hardware/Figma/npm/professional parity claim. Scenev1Curve strokes remain active669. This supersedes pending664status below.
+
 ## Assigned own library
 
 Owner explicitly assigned [664](https://github.com/barocss/barocss/issues/664) to Execute Canvas2D. Product @barocss/canvas2d is a public independent retained 2D library; onlynewpackage andexamples/canvas2d-scene owned. Status: active task/setup, public API/implementation/build/browserproof stillpending. Base16dd7c goalheaders/publiccore preserved, GPUsole root/integrator. Use own GPU2Dcode, externalPixi/Figma designreferences only.
