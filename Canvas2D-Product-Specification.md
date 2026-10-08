@@ -160,7 +160,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from the locally integrated C2D-19 parent; this helper is independent of pending C2D-20/21. In an independent compiled consumer, use an actual 2×2 PNG file chosen through the browser file picker, decode and register it, draw a sprite, and check four pixels, transparent-alpha hit fallthrough and copied asset bytes in Chromium/WebGL2. Save a real v1 document and cold Open it on a fresh renderer with the decoded bytes. Reject corrupt PNG, unsupported MIME and encoded/decoded limit cases while retaining the accepted renderer/asset state and prior pixels/hits. Run Node 22 library build, public declaration consumer type check, a small refusal probe and one actual browser/file flow. Record exact native child and separate Integration merged-head receipt. No general PixiJS Assets loader or broad browser/color accuracy claim.
 
-### C2D-23: public rectangle handle (Issue to be created)
+### C2D-23: public rectangle handle ([#780](https://github.com/barocss/barocss/issues/780))
 
 **Problem and user.** Scene v6 already draws and hit-tests `rect`, but a compiled application cannot create, edit or reconstruct that node through the public display tree. The host must either hand-author a Scene or turn the rectangle into a path. A rectangle handle gives applications a direct, editable primitive and preserves the existing Scene identity.
 
@@ -202,7 +202,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-20 public path handle | Editable Scene v6 vector path object and pointer target | Canvas2D core/consumer; C2D-19 clean base | Closed; native `0c7b5ed6`, [locally integrated `572b3eb2`](https://github.com/barocss/barocss/issues/760#issuecomment-6058718945) |
 | C2D-21 path command builder | Common rect/circle and Q/C commands for public path handles | Canvas2D core/consumer; C2D-20 clean base | Open; [native `40f4d686` on integrated #760 with final-parent browser/file proof](https://github.com/barocss/barocss/issues/762#issuecomment-6058752049); Integration pending |
 | C2D-22 raster Blob decoder | Turn a host-provided PNG/JPEG/WebP file into owned RGBA8 sprite bytes | Canvas2D core/consumer; C2D-19 clean base | Open; independent native `0e621772` on integrated #756 with browser/file proof; [Integration pending](https://github.com/barocss/barocss/issues/777#issuecomment-6058711056) |
-| C2D-23 public rectangle handle | Create, edit, route and reconstruct a Scene v6 rectangle object | Canvas2D core/consumer; integrated #760 clean base | Spec frozen; Issue pending |
+| C2D-23 public rectangle handle | Create, edit, route and reconstruct a Scene v6 rectangle object | Canvas2D core/consumer; integrated #760 clean base | [#780](https://github.com/barocss/barocss/issues/780) open; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
