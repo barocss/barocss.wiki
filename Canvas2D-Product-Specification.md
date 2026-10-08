@@ -280,7 +280,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #806 merged head `71f2edd0`, independently of pending #808/#809. A deterministic probe covers two assets and crops, exact boundaries, multiple-frame advance, loop, one-shot completion/restart, seek, paused/disposed behavior, copies and invalid input with atomic retention. A compiled consumer registers fixed RGBA8 assets, drives frames from the public ticker in actual Chromium/WebGL2, and checks exact pixels/hits and stable sprite pointer delivery. Save an actual v1 document at a noninitial frame; chooser-Open on a fresh canvas/tree with assets and rebind a new controller at the saved frame, then advance and verify pixels/hits. Run Node 22 build, declaration type check, probes and browser/file flow; record separate native and merged-head receipts. A fixed atlas/browser flow does not certify real-time cadence, dropped-frame policy beyond the provided delta, large spritesheets or broad devices.
 
-### C2D-35: bounded named sprite atlas catalog
+### C2D-35: bounded named sprite atlas catalog ([#843](https://github.com/barocss/barocss/issues/843))
 
 **Problem and user.** A host can switch sprite sources and drive frame animation, but it must repeat raw crop rectangles and asset IDs at each call site. A reusable scene consumer needs stable names for small frames in one owned RGBA8 image. A public metadata catalog reduces mismatched frame dimensions before a sprite is changed.
 
@@ -334,7 +334,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-32 display parent child reordering | Move a direct child atomically and change same-layer paint/hit order | Canvas2D core/consumer; integrated #802 clean base | Closed; native `23444e6a`, [locally integrated `63468aa7` with merged-head browser/file proof](https://github.com/barocss/barocss/issues/808#issuecomment-6062178705) |
 | C2D-33 cross-parent display reparenting | Move an attached child and descendants to another parent with atomic rollback | Canvas2D core/consumer; integrated #802 clean base | Closed; native `5583ef3f`, [locally integrated `fa253f8d` with merged-head reparent/browser/file proof](https://github.com/barocss/barocss/issues/809#issuecomment-6062211347) |
 | C2D-34 host-driven sprite frame animation | Advance a bounded image/crop sequence through the public sprite handle and ticker | Canvas2D helper/consumer; integrated #806 clean base | Closed; native `98232b6a`, [locally integrated `5dc86e0b` with merged-head ticker, animation, browser and file proof](https://github.com/barocss/barocss/issues/838#issuecomment-6062252409) |
-| C2D-35 bounded named sprite atlas catalog | Resolve copied named crop frames for a single host-owned image | Canvas2D helper/consumer; integrated #838 clean base | Specified in Wiki; Issue and implementation pending |
+| C2D-35 bounded named sprite atlas catalog | Resolve copied named crop frames for a single host-owned image | Canvas2D helper/consumer; integrated #838 clean base | [#843](https://github.com/barocss/barocss/issues/843) open; contract frozen, implementation pending |
 
 ## 5. Delivery rules and open decisions
 
