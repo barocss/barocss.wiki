@@ -1,5 +1,11 @@
 # Human directives (standing)
 
+## Current owner direction — 2026-10-08
+
+Own public3D libraryfamily [660](https://github.com/barocss/barocss/issues/660), current [productvision](3D-Library-Product-Vision) and [livespecification](3D-Library-Specification). GPU/CAD/nativeLoader/Motion are independentproducts; Canvas2D664/Viewer665 have explicitlyauthorized ExecuteWork. Publicconfiguration differsfromnpm publication; prototypeaffectedbuild+shortrealrun gate, broadercampaignsdeferred, allworktrackedIssues. Historicaldirectives below retainproof andaresupersededwherecontradictory.
+
+---
+
 # EFFECTIVE OWNER DIRECTION — IMPLEMENT THE PROTOTYPE FIRST
 
 2026-10-06 direct owner instruction supersedes every contrary test gate in historical Issue bodies, policy headers and earlier narrowed addenda. GPU and CAD must persist with implementation. Build the affected code, perform one short real API/demo/browser run, record the exact committed/merged SHA and actual result, then continue implementation. Fix concrete build/runtime failures.

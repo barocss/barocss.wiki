@@ -1,5 +1,11 @@
 # Vision
 
+## Current owner direction — 2026-10-08
+
+Own public3D libraryfamily [660](https://github.com/barocss/barocss/issues/660), current [productvision](3D-Library-Product-Vision) and [livespecification](3D-Library-Specification). GPU/CAD/nativeLoader/Motion are independentproducts; Canvas2D664/Viewer665 have explicitlyauthorized ExecuteWork. Publicconfiguration differsfromnpm publication; prototypeaffectedbuild+shortrealrun gate, broadercampaignsdeferred, allworktrackedIssues. Historicaldirectives below retainproof andaresupersededwherecontradictory.
+
+---
+
 BaroCSS is UI infrastructure for an era where AI generates, understands, modifies and verifies UI
 (Human ↔ AI ↔ UI). Tailwind compatibility is strategically useful, not the product boundary. BaroCSS owns
 only what it alone knows or does (class → rule resolution, theme/config semantics, runtime generation,

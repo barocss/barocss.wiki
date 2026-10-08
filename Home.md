@@ -1,5 +1,22 @@
 # BaroCSS
 
+## Own public 3D library family — current direction
+
+[Product vision and goal660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog). Editor/gallery/demo apps verify independent libraries. The user activated this Goal; commercialCAD503 remains the deeper CADpillar.
+
+- [CAD manual](CAD-Manual) and [GPU manual](GPU-Manual).
+- [Native Loader and interop manual](Loader-Manual).
+- [Independent Motion manual](Motion-Manual).
+- [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](Viewer-Module-Plan), explicitly owner-assigned664/665.
+
+GPU/CAD/interop publicconfiguration657 is integrated with actualcompiledentry/build/consumer proof. NativeThreeLoader658 is integrated. Motion659/662 andBabylon663 have nativeprototype evidence; exactcurrentintegrationstatus is in thelive specification. No actualnpm publication orprofessionalCADcompletion claim. Newfunctionality/validationdebt/consumeradoption usesGitHubIssues.
+
+## Historical checkpoint records
+
+The chronology below preserves oldevidence andformerassignments. Earlier private-only/app-only/activeissue descriptions are supersededbycurrentgoal660 andlive specification.
+
+---
+
 Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
 ## Working CAD prototype
