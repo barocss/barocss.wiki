@@ -220,7 +220,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #794 merged head `886eb20e`, which includes #785. A deterministic injected-fetcher probe checks one GET for concurrent and resident same-key requests, copied return bytes, query/fragment keys, LRU order, resident entry/byte and distinct in-flight limits, oversized-result and fetch-failure retention, plus pending delete/clear/dispose cancellation and stale-result refusal. Check strict options, invalid URLs and disposed access. A compiled consumer in actual Chromium/WebGL2 loads a same-origin 2×2 PNG through HTTP, uses the result for a sprite, proves a second load is a cache hit and returned-byte mutation cannot alter resident pixels, then evicts and refetches using a second URL. Check four sprite/underlay pixels and hits. Save an actual v1 document and cold Open it into a fresh renderer to confirm that cache lifetime is independent of document bytes. Run Node 22 build, public declaration type check, deterministic probe and one browser/file flow. Record native and separate merged-head receipts. One same-origin browser and fixed raster do not certify CDN behavior, broad devices, cache performance or publication.
 
-### C2D-29: public sprite source rectangle editing
+### C2D-29: public sprite source rectangle editing ([#799](https://github.com/barocss/barocss/issues/799))
 
 **Problem and user.** Scene v6 images already accept an optional pixel `sourceRect`, and the renderer samples/hit-tests that crop. The public `SpriteHandle` can set anchor and opacity but cannot change its crop. A host that advances frames from one small atlas must rebuild the Scene directly. Expose this existing crop as an explicit handle edit; the host owns its ticker, frame timing and atlas.
 
@@ -268,7 +268,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-26 public frame container handle | Create, edit, clip, route and reconstruct a Scene v6 frame parent | Canvas2D core/consumer; integrated #780 clean base | Closed; native `7a70d609`, [locally integrated `7c8b29ef` with merged-head clip/browser/file proof](https://github.com/barocss/barocss/issues/789#issuecomment-6060756667) |
 | C2D-27 public line handle | Create, edit, route and reconstruct a Scene v6 finite line | Canvas2D core/consumer; integrated #780 clean base | Closed; native `cd56d67c`, [locally integrated `886eb20e` with merged-head line/browser/file proof](https://github.com/barocss/barocss/issues/794#issuecomment-6060795019) |
 | C2D-28 URL raster asset cache | Reuse bounded decoded HTTP raster bytes across sprite requests with explicit lifecycle | Canvas2D helper/consumer; integrated #794 clean base | [#797](https://github.com/barocss/barocss/issues/797#issuecomment-6061026568) open; native `a8243cd2` with compiled browser/file proof; Integration pending |
-| C2D-29 sprite source rectangle edit | Change a public sprite's source crop and reconstruct it without a Scene format change | Canvas2D core/consumer; integrated #794 clean base | Frozen specification; Issue to be created before code |
+| C2D-29 sprite source rectangle edit | Change a public sprite's source crop and reconstruct it without a Scene format change | Canvas2D core/consumer; integrated #794 clean base | [#799](https://github.com/barocss/barocss/issues/799) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
