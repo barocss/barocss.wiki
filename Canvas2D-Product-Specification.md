@@ -260,7 +260,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #802 merged head `000c9c9e`, independently of pending #806. A deterministic probe covers stage, container and frame parents; direct-child moves in both directions and no-op; copied `children`/snapshot and reconstruction; stable identities/listeners; invalid index, foreign, detached and non-child refusal without reordering. A compiled consumer uses two overlapping same-layer rectangles plus one higher-layer rectangle in actual Chromium/WebGL2. Verify exact pixel/hit samples before and after same-layer reorder, the higher-layer pixel/hit remains on top even if its list index changes, and a real pointer route through the reordered rectangle, container and stage. Save a real v1 document, chooser-Open it on a fresh canvas/tree, confirm order/pixels/hits and reorder a reconstructed child. Run Node 22 build, public declaration type check, deterministic probe and one browser/file flow; record separate native and merged-head receipts. This does not add global z-index, cross-parent reparenting or broad scene performance claims.
 
-### C2D-33: atomic cross-parent display child reparenting
+### C2D-33: atomic cross-parent display child reparenting ([#809](https://github.com/barocss/barocss/issues/809))
 
 **Problem and user.** A host can move an attached display object between parents only by removing and adding it. Between those calls, the object has no parent, and a failed attach leaves the host to repair the tree. A reusable scene graph needs one validated move while retaining the original handle.
 
@@ -312,7 +312,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-30 sprite destination size edit | Change a public sprite's logical-pixel width/height atomically and reconstruct it | Canvas2D core/consumer; integrated #794 clean base | Closed; native `4c8654e3`, [locally integrated `000c9c9e` with merged-head size/browser/file proof](https://github.com/barocss/barocss/issues/802#issuecomment-6061413778) |
 | C2D-31 sprite image source switch | Change registered image ID and optional crop on one public sprite without replacing its handle | Canvas2D core/consumer; integrated #802 clean base | [#806](https://github.com/barocss/barocss/issues/806#issuecomment-6061577922) open; native `a04454e6` with compiled browser/file proof; Integration pending |
 | C2D-32 display parent child reordering | Move a direct child atomically and change same-layer paint/hit order | Canvas2D core/consumer; integrated #802 clean base | [#808](https://github.com/barocss/barocss/issues/808#issuecomment-6061785013) open; native `23444e6a` with compiled browser/file proof; Integration pending |
-| C2D-33 cross-parent display reparenting | Move an attached child and descendants to another parent with atomic rollback | Canvas2D core/consumer; integrated #802 clean base | Specification frozen before code; Issue pending |
+| C2D-33 cross-parent display reparenting | Move an attached child and descendants to another parent with atomic rollback | Canvas2D core/consumer; integrated #802 clean base | [#809](https://github.com/barocss/barocss/issues/809) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
