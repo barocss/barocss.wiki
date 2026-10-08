@@ -4,7 +4,7 @@ Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Produc
 
 ## Actual local state
 
-The Canvas2D-specific Issues through #802 and #806 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `71f2edd0` (#806); exact native, merge, build, file and browser receipts remain in each Issue. #808 and #809 have independent native evidence and await Integration. This experimental package is neither published to npm nor accepted as a professional design editor.
+The Canvas2D-specific Issues through #802, #806 and #808 are closed and locally integrated in `develop`. The latest verified Canvas2D merge is `63468aa7` (#808); exact native, merge, build, file and browser receipts remain in each Issue. #809 has a visible local merge `fa253f8d` but still awaits its separate merged-head receipt and Issue closure. #838 has independent native evidence and awaits Integration. This experimental package is neither published to npm nor accepted as a professional design editor.
 
 The renderer supports retained Scenes through v6, rect/line/path drawing, even-odd and bounded nonzero fills, copied RGBA8 images, host-positioned glyph atlas runs, hit testing, axis-aligned clips, pan/zoom/DPR, strict JSON and WebGL2 lifecycle. The example host now has locally integrated command history, multi-selection and transform controls. The versioned Scene+asset document adapter and bounded SVG importer are also locally integrated. The #707 merged-head browser check covered one imported SVG and one arc refusal; the native receipt separately covers Save/Open and three refusal fixtures.
 
@@ -41,9 +41,9 @@ The authored orthogonal Boolean adapter is locally integrated through `23c7342a`
 | Public sprite source rectangle edit | [#799](https://github.com/barocss/barocss/issues/799#issuecomment-6061327974) | Closed; native `49438eeb`, locally integrated `3273f88a` with merged-head crop/browser/file proof |
 | Public sprite destination size edit | [#802](https://github.com/barocss/barocss/issues/802#issuecomment-6061413778) | Closed; native `4c8654e3`, locally integrated `000c9c9e` with merged-head size/browser/file proof |
 | Public sprite image source switch | [#806](https://github.com/barocss/barocss/issues/806#issuecomment-6061883893) | Closed; native `a04454e6`, locally integrated `71f2edd0` with merged-head source/browser/file proof |
-| Public display parent child reorder | [#808](https://github.com/barocss/barocss/issues/808#issuecomment-6061785013) | Native `23444e6a` on exact integrated #802 parent; compiled order/browser/file proof; Integration pending |
-| Atomic cross-parent display child reparent | [#809](https://github.com/barocss/barocss/issues/809#issuecomment-6061959657) | Native `5583ef3f` on exact integrated #802 parent; compiled tree/browser/file proof; Integration pending |
-| Host-driven sprite frame animation | [#838](https://github.com/barocss/barocss/issues/838) | C2D-34 contract frozen before code; independent integrated #806 base |
+| Public display parent child reorder | [#808](https://github.com/barocss/barocss/issues/808#issuecomment-6062178705) | Closed; native `23444e6a`, locally integrated `63468aa7` with merged-head order/browser/file proof |
+| Atomic cross-parent display child reparent | [#809](https://github.com/barocss/barocss/issues/809#issuecomment-6061959657) | Native `5583ef3f`; local merge `fa253f8d` observed, merged-head receipt and Issue closure pending |
+| Host-driven sprite frame animation | [#838](https://github.com/barocss/barocss/issues/838#issuecomment-6062192315) | Native `98232b6a` on exact integrated #806 parent; compiled animation/browser/file proof; Integration pending |
 
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives only the created Issue numbers for awareness.
 
