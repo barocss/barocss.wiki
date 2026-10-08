@@ -348,7 +348,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from the locally integrated #862 head `1719837e`. Check all seven handle kinds, unchanged fields, exact Scene v9 snapshot and reconstruction, invalid rollback including rotated ancestor clip, copied data and existing pointer listener identity. Run Node 22 build, compiled consumer type check and affected probes. In an actual compiled Chromium/WebGL2 consumer, move and scale one sprite over a distinct underlay, rotate a supported non-clipped object, measure pixels and hit IDs before and after, and send real pointerdown through its stable handle. Save a v1 document, chooser-Open on a fresh canvas/renderer/tree, verify asset bytes and transform values, then edit the restored handle again. Record native and separate merged-head receipts. The fixed consumer is not a broad performance/device or release claim.
 
-### C2D-41: public display-object local/world point conversion
+### C2D-41: public display-object local/world point conversion ([#867](https://github.com/barocss/barocss/issues/867))
 
 **Problem and user.** Nested display objects keep local transforms. A game or editing host needs to place an overlay at an object's point and convert a pointer back into that object's local space. Reconstructing parent matrices outside the library duplicates renderer rules and can become stale after reparenting.
 
@@ -408,7 +408,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-38 Scene v8 sprite additive blend | Add one bounded per-sprite RGB/alpha additive composite mode | Canvas2D schema/renderer/tree/consumer; integrated #849 head | [#858](https://github.com/barocss/barocss/issues/858) closed; native `fb5ed025` [proof](https://github.com/barocss/barocss/issues/858#issuecomment-6063915139), local develop merge `096f5c5f` [separate merged-head proof](https://github.com/barocss/barocss/issues/858#issuecomment-6064001723) |
 | C2D-39 Scene v9 display-object visibility | Persist and edit visibility across all public object kinds; suppress hidden subtrees in paint/hit | Canvas2D schema/renderer/tree/consumer; integrated #858 head | [#862](https://github.com/barocss/barocss/issues/862) closed; native `9695b09b` [proof](https://github.com/barocss/barocss/issues/862#issuecomment-6064676584), local develop merge `1719837e` [separate merged-head proof](https://github.com/barocss/barocss/issues/862#issuecomment-6064800028) |
 | C2D-40 public display-object transform setters | Edit local position, scale and rotation independently without changing other object fields | Canvas2D display tree/consumer; integrated #862 head | [#865](https://github.com/barocss/barocss/issues/865) OPEN; native `3726b689` [verified](https://github.com/barocss/barocss/issues/865#issuecomment-6065110663); Integration pending |
-| C2D-41 public display-object point conversion | Convert points between current handle-local and Scene-world logical coordinates | Canvas2D display tree/consumer; separately integrated #865 head required | Wiki contract prepared before Issue; implementation waits for #865 merged-head proof |
+| C2D-41 public display-object point conversion | Convert points between current handle-local and Scene-world logical coordinates | Canvas2D display tree/consumer; separately integrated #865 head required | [#867](https://github.com/barocss/barocss/issues/867) OPEN; Wiki contract published before Issue; implementation waits for #865 merged-head proof |
 
 ## 5. Delivery rules and open decisions
 
