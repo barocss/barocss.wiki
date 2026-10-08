@@ -210,7 +210,7 @@ The native #710 fixed host corpus uses Scene v4 at 800×480 logical pixels/DPR2 
 
 **Bounded acceptance.** Start from locally integrated #780 merged head `93da9f16`, independent of pending #785/#787/#789. A deterministic probe creates a group with one line and rectangle, checks copied data, line mutation and exact snapshot, rejects zero-length/zero-width/extra-field/duplicate-ID edits atomically, checks line pointer route and stale hit refusal, and reconstructs new handles. A separate compiled consumer draws a 12-pixel blue line in Chromium/WebGL2, checks an interior ink/line hit and a nearby white/background hit, sends a real pointer event, then changes endpoints/stroke and checks new pixels/hits. Download a v1 document, change the live line, chooser-Open the saved file into a fresh canvas/tree, restore old pixels/hits, and edit the reconstructed line. Run Node 22 build, public declaration type check, deterministic probe and browser/file flow. Record exact native and separate merged-head receipts. This does not establish broad line styling or device support.
 
-### C2D-28: bounded URL raster asset cache
+### C2D-28: bounded URL raster asset cache ([#797](https://github.com/barocss/barocss/issues/797))
 
 **Problem and user.** `loadImageURL` fetches and decodes one raster each call. A host that shows the same sprite URL in several views must currently deduplicate requests and retain decoded bytes itself. A reusable 2D library should offer an explicit, bounded cache while leaving renderer registration and asset IDs with the host.
 
@@ -257,7 +257,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-25 public glyph run handle | Create, edit, route and reconstruct a host-shaped Scene v6 glyph run | Canvas2D core/consumer; integrated #780 clean base | Closed; native chain `0ba1c19f`→`a11b50af`, [locally integrated `dfe3df7b` with merged-head glyph/browser/file and all-atlas-byte proof](https://github.com/barocss/barocss/issues/787#issuecomment-6060643047) |
 | C2D-26 public frame container handle | Create, edit, clip, route and reconstruct a Scene v6 frame parent | Canvas2D core/consumer; integrated #780 clean base | Closed; native `7a70d609`, [locally integrated `7c8b29ef` with merged-head clip/browser/file proof](https://github.com/barocss/barocss/issues/789#issuecomment-6060756667) |
 | C2D-27 public line handle | Create, edit, route and reconstruct a Scene v6 finite line | Canvas2D core/consumer; integrated #780 clean base | Closed; native `cd56d67c`, [locally integrated `886eb20e` with merged-head line/browser/file proof](https://github.com/barocss/barocss/issues/794#issuecomment-6060795019) |
-| C2D-28 URL raster asset cache | Reuse bounded decoded HTTP raster bytes across sprite requests with explicit lifecycle | Canvas2D helper/consumer; integrated #794 clean base | Frozen specification; Issue to be created before code |
+| C2D-28 URL raster asset cache | Reuse bounded decoded HTTP raster bytes across sprite requests with explicit lifecycle | Canvas2D helper/consumer; integrated #794 clean base | [#797](https://github.com/barocss/barocss/issues/797) open; specification frozen before code |
 
 ## 5. Delivery rules and open decisions
 
