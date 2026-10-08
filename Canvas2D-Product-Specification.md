@@ -29,6 +29,7 @@ Snapshot at 2026-10-08; Issue state and local integration can change after this 
 | [#684](https://github.com/barocss/barocss/issues/684) | v3 owned RGBA8 images and textures | Closed; locally integrated through `18abd9ff` / `66a1073f` | Native browser/resource and merged-head receipts in the Issue |
 | [#691](https://github.com/barocss/barocss/issues/691) | v4 semantic glyph runs using owned RGBA atlases | Closed; native `b4018264`, locally integrated through `ee8ddc42` / `19ccd074` | Native Chromium and merged-head receipts in the Issue |
 | [#702](https://github.com/barocss/barocss/issues/702) | Host command history, preview, undo/redo and file-root behavior | Open; native `f35f46c6` complete; local integration pending | [Native command and browser receipt](https://github.com/barocss/barocss/issues/702#issuecomment-6055519505) |
+| [#703](https://github.com/barocss/barocss/issues/703) | Host multi-selection, transforms, snap, keyboard and semantic object list | Open; native `3ac8511b` complete; integration after #702 pending | [Native interaction and browser receipt](https://github.com/barocss/barocss/issues/703#issuecomment-6055700875) |
 
 The package is configured for public access and produces JS and TypeScript declarations in affected local builds. No npm publication, general device matrix, color accuracy certification, or professional design-editor acceptance is evidenced.
 
@@ -63,7 +64,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-03 image resources | Host-owned decoded bytes, crop/filter/alpha, cold-registry refusal, restore/dispose | Canvas2D; C2D-01 | Prototype integrated [#684](https://github.com/barocss/barocss/issues/684) |
 | C2D-04 text presentation | Semantic text plus host-shaped atlas quads, visible hits and cold-registry refusal | Canvas2D; C2D-03 | Prototype integrated [#691](https://github.com/barocss/barocss/issues/691) |
 | C2D-05 command transactions | Host scene commands, atomic rejected edit, undo/redo and stable ID retention | Canvas2D example host; C2D-01–03 | Native complete, integration pending [#702](https://github.com/barocss/barocss/issues/702) |
-| C2D-06 interaction/accessibility | Multi-selection, drag/resize/rotate, explicit snap, keyboard and semantic DOM object list | Canvas2D example host; C2D-05 | Open [#703](https://github.com/barocss/barocss/issues/703) |
+| C2D-06 interaction/accessibility | Multi-selection, drag/resize/rotate, explicit snap, keyboard and semantic DOM object list | Canvas2D example host; C2D-05 | Native complete, integration pending [#703](https://github.com/barocss/barocss/issues/703) |
 | C2D-07 text editing adapter | Host caret/selection/IME/shaping boundary with semantic text and atlas regeneration | Host adapter; C2D-04/05 | Open [#704](https://github.com/barocss/barocss/issues/704) |
 | C2D-08 durable document | Versioned scene+asset bundle, integrity check and atomic cold Open | Canvas2D owned adapter; C2D-03/04 | Open [#705](https://github.com/barocss/barocss/issues/705) |
 | C2D-09 nonzero fill | Nonzero winding draw/hit and old even-odd compatibility | Canvas2D core; C2D-02 | Open [#706](https://github.com/barocss/barocss/issues/706) |
@@ -74,7 +75,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 
 ## 5. Delivery rules and open decisions
 
-Priority: integrate C2D-05's completed native command slice, then C2D-06 makes the real host workflow credible. C2D-08 can proceed because image/glyph assets are integrated. C2D-09 precedes SVG semantics that require default nonzero fill. Remaining work follows measured consumer needs and the dependencies above; issue numbers are not a forced implementation order. Each new feature has a frozen Issue before code. The current user request assigns Canvas2D specification and Issue creation to Execute Canvas2D; Planner receives the created Issue numbers for awareness.
+Priority: integrate C2D-05's completed native command slice, then integrate C2D-06's native host controls. C2D-08 can proceed because image/glyph assets are integrated. C2D-09 precedes SVG semantics that require default nonzero fill. Remaining work follows measured consumer needs and the dependencies above; issue numbers are not a forced implementation order. Each new feature has a frozen Issue before code. The current user request assigns Canvas2D specification and Issue creation to Execute Canvas2D; Planner receives the created Issue numbers for awareness.
 
 Every Issue must state its owner and paths, prerequisite commit/API, scene/file version effects, units/identity, asset/resource ownership, accepted and rejected examples, explicit limits, old-version compatibility, and one actual build/consumer observation. An implementation report separates native commit, local integration, actual consumer evidence, full validation, and publication. A new prototype receipt does not certify older browsers, hardware, fonts, color, performance, or Figma parity.
 

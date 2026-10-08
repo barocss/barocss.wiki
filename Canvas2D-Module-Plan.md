@@ -6,16 +6,16 @@ Revision: 2026-10-08. Read the [canonical product specification](Canvas2D-Produc
 
 The Canvas2D-specific Issues [#664](https://github.com/barocss/barocss/issues/664), [#669](https://github.com/barocss/barocss/issues/669), [#678](https://github.com/barocss/barocss/issues/678), [#684](https://github.com/barocss/barocss/issues/684) and [#691](https://github.com/barocss/barocss/issues/691) are closed and locally integrated in `develop`. Their exact native, merge, build, file and browser receipts remain in each Issue. The latest v4 glyph merge is `19ccd074` (task `ee8ddc42`). This is an experimental prototype package with compiled JS and declarations. It has not been published to npm or accepted as a professional design editor.
 
-The renderer currently supports versioned retained scenes, rect/line/path vector drawing, even-odd fills, copied RGBA8 image assets, host-positioned glyph atlas runs, visible hit testing, axis-aligned frame clips, pan/zoom/DPR, strict JSON, and owned WebGL2 lifecycle. The locally integrated example provides basic pointer drag and Save/Open. Multi-selection, durable asset bundles, font shaping, general SVG, Boolean, and a measured scale target remain planned.
+The renderer currently supports versioned retained scenes, rect/line/path vector drawing, even-odd fills, copied RGBA8 image assets, host-positioned glyph atlas runs, visible hit testing, axis-aligned frame clips, pan/zoom/DPR, strict JSON, and owned WebGL2 lifecycle. The locally integrated example provides basic pointer drag and Save/Open. Multi-selection and transform controls are implemented natively in the host example at `3ac8511b` but await serial integration. Durable asset bundles, font shaping, general SVG, Boolean, and a measured scale target remain planned.
 
-Host command history is implemented natively at `f35f46c6` in [#702](https://github.com/barocss/barocss/issues/702), with a compiled probe and one Chromium interaction/file flow. It awaits local Integration adoption, so it is not yet a merged-head or published product claim.
+Host command history is implemented natively at `f35f46c6` in [#702](https://github.com/barocss/barocss/issues/702), with a compiled probe and one Chromium interaction/file flow. Host multi-selection and controls are implemented natively at `3ac8511b` in [#703](https://github.com/barocss/barocss/issues/703), with a second probe and two Chromium passes. Both await serial local Integration adoption, so neither is yet a merged-head or published product claim.
 
 ## Ready and dependent work
 
 | Requirement | Issue | Dependency and boundary |
 |---|---|---|
 | Host atomic commands and undo/redo | [#702](https://github.com/barocss/barocss/issues/702) | Native complete; serial integration pending; example host, renderer remains stateless |
-| Host selection/transform/accessibility controls | [#703](https://github.com/barocss/barocss/issues/703) | Needs #702; example host |
+| Host selection/transform/accessibility controls | [#703](https://github.com/barocss/barocss/issues/703) | Native complete at `3ac8511b`; integrate after #702; bounded example host |
 | Text editing adapter | [#704](https://github.com/barocss/barocss/issues/704) | Needs #691 and #702; bounded host shaping policy |
 | Scene and asset bundle | [#705](https://github.com/barocss/barocss/issues/705) | Ready on integrated #684/#691; separate document format |
 | Nonzero fill | [#706](https://github.com/barocss/barocss/issues/706) | Ready on #678; renderer owns winding contract |
