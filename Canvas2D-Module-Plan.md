@@ -1,10 +1,12 @@
 # Canvas2D module plan and current status
 
-## 2026-10-10 C2D-75 병합과 C2D-79 구현 시작
+## 2026-10-10 C2D-75 병합과 C2D-79 native 완료
 
 #1025 native `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `e4e188c714fb059b56b14840b71f967c635ee6a3`는 first parent `c38bd8d7` 뒤 local develop `343941b6f85efa08024dc79f9d0d1f2b3c93d13a`에 병합됐다. Integration의 exact 범위/코드 가용성 공지와 로컬 ancestry를 확인했다. 38개 package 경로이며 34개 파일은 native와 같다. README 2개/type 설정/root export의 충돌은 현재 Application/game과 mask 내용을 함께 보존했다. 상태는 **merged; integration validation pending**이다. 원본 [native 실행 기록6082690102](https://github.com/barocss/barocss/issues/1025#issuecomment-6082690102)을 보존하며 이번 Git 확인을 새 통합 build/UI/파일 실행으로 표시하지 않는다. 통합 후속 검증은 #674에 추적한다.
 
-준비된 #1054 C2D-79의 코드 의존성이 충족됐다. exact clean parent `343941b6`에서 branch `codex/canvas2d-1054`, managed worktree `/Users/user/.codex/worktrees/canvas2d-nested-masks-1054/barocss`로 구현을 시작했다. [claim6086996477](https://github.com/barocss/barocss/issues/1054#issuecomment-6086996477). 계약 fef6da8의 Scene26 depth2/Scene25 거부 유지/CPU·공통·이미지 predicate/128 fragment vector 한도를 구현하고 검증한다. 아직 native 완료가 아니다. #1024는 #1011 actual merge를 기다리고 #1052 원본과 deferred #1032를 보존한다.
+#1054 C2D-79는 exact parent `343941b6f85efa08024dc79f9d0d1f2b3c93d13a` 위 단일 native child `e63258e097554853711b08f2effded7b64bcdf64`로 완료했다. branch `codex/canvas2d-1054`, clean managed worktree `/Users/user/.codex/worktrees/canvas2d-nested-masks-1054/barocss`, owned package 40개 경로다. [native 영수증6087208628](https://github.com/barocss/barocss/issues/1054#issuecomment-6087208628). 상태는 **native complete; Integration pending**이다. Scene26 depth2 conjunction, Scene25 nested 거부 유지, hidden third SCENE_LIMIT, copied stack/CPU/common/image/glyph/frame predicate, fixed64vec2+2counts/128-vector capacity를 구현했다.
+
+Node22 affected223.9KiB build/strict checkJs/compiled-root types/focused37 refusal, 실제 Chromium155-WebGL2 DPR2의 17 control stages·19 interior pixel/hit·실제 pointer6·zero/one/two siblings·third 거부 frame유지·disjoint·contextrestore·Dispose를 통과했다. 실제6346-byte v1 Save/chooser Open/newcanvas/두 commandlists·14 IDs·전체448 atlasbytes/복원 Inner 편집과11162-byte PNG 640×480/19sample decode를 확인했다. 실제 shader link common126/image119 vectors 및 생성=삭제를 기록했다. reported127 injection은 실제127-vector 하드웨어 검증이 아니다. 첫 probe/fixture/driver 실패와 수정, CLI upload의 동일 파일 두 번째 Open도 영수증에 보존했다. 정확한 수치 경계 parity/Boolean bounds/성능/pack/설치/배포를 주장하지 않는다. #1024는 #1011 actual merge를 기다리며 #1052 원본과 deferred #1032를 보존한다.
 
 
 ## 2026-10-10 C2D-78 native 완료 — 통합 대기
@@ -154,7 +156,7 @@ C2D-77 [Application contract](Canvas2D-Product-Specification#c2d-77-owned-displa
 
 C2D-78 [existing atlas game Application adoption](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game) was published at a75a4d6 before [#1052](https://github.com/barocss/barocss/issues/1052); OPEN / native complete / Integration pending at aec8935f on exact2237b37a. Both #994/#1037 merged ancestries and original proof are confirmed. Consumer-only game update/lifetime replacement, host capture/animation/load preserved; no second game or core/schema/manifest/package campaign.
 
-C2D-79 [two inherited copied polygon masks](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks) was published at fef6da8 before [#1054](https://github.com/barocss/barocss/issues/1054); OPEN / dependency waiting / no code yet. Requires announced #1025 exact merge and native proof; v26 depth2 intersection, preserved v25 nested refusal, fixed two GPU slots/128-vector budget, CPU/frame/bounds/file/lifetime contract. No Path-handle reference or Boolean geometry.
+C2D-79 [two inherited copied polygon masks](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks) was published at fef6da8 before [#1054](https://github.com/barocss/barocss/issues/1054); OPEN / native complete / Integration pending. Native e63258e0 uses exact #1025 merge343941b6; v26 depth2 intersection, preserved v25 nested refusal, fixed two GPU slots/128-vector budget, CPU/frame/bounds/file/lifetime contract. No Path-handle reference or Boolean geometry.
 
 
 **#1037 현재 작업 경로:** 두 managed checkout이 연속으로 없어진 것을 확인했다. 각 root에는 이름 파일만 남았다. 제거 원인은 확인하지 못했다. 원본 branch `codex/canvas2d-1037`와 native `5f24d057`는 보존됐다. 같은 브랜치를 별도 Git worktree `/Users/user/.barocss-ai/v3/wt/canvas2d-application-1037-native`에 복구했다. clean 상태, exact parent ab81aac, 원본 커밋과 전체 tracked 파일의 차이 없음, committed evidence 9개를 확인했다. [현재 경로 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6084629804). Integration은 이 경로를 사용한다. 기존 실행 영수증은 유지하며 복구를 새 실행 검증이나 통합 완료로 표시하지 않는다.
