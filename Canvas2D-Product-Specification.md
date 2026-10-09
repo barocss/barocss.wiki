@@ -496,7 +496,7 @@ The prototype limits are 256 nodes, depth 16, 32 paths, 32 glyph runs, 64 glyphs
 
 A Canvas node ID is a Canvas identity, not a CAD Curve/Face/Edge ID. Any CAD projection adapter must keep native source IDs, original parameters, declared frame/unit conversion, and approximation status outside the Canvas scene. Editing a display path does not modify native CAD geometry.
 
-### C2D-54: signed display-object scale and mirroring
+### C2D-54: signed display-object scale and mirroring ([#917](https://github.com/barocss/barocss/issues/917))
 
 **Problem and user.** An artist can position, rotate and pivot a display object but cannot face a character or icon in the opposite direction with the current positive-only scale. Rebuilding an atlas crop or every child coordinate for a horizontal flip is unnecessary host work. Signed scale makes a mirrored object a stable authored transform that survives document Open.
 
@@ -566,7 +566,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-52 explicit display-object pointer capture | Keep a drag target's pointer route after the spatial hit changes | Canvas2D display tree/consumer; verified #900 merged parent `e20ad87d` | [#907](https://github.com/barocss/barocss/issues/907) CLOSED; specification first at `c7c2f1c`; native `7ac8579f` [verified](https://github.com/barocss/barocss/issues/907#issuecomment-6071982064), local `develop` merge `abc6183a` [separately verified](https://github.com/barocss/barocss/issues/907#issuecomment-6072047036) |
 | C2D-53 authored display-object pivot | Rotate a shape or container around an authored point that survives document Open | Canvas2D Scene v14/schema/renderer/tree/consumer; verified #907 merged parent `abc6183a` | [#911](https://github.com/barocss/barocss/issues/911) OPEN; specification first at `b1aeb23`; native `f12014bc` [verified](https://github.com/barocss/barocss/issues/911#issuecomment-6072181675); Integration and separate merged-head verification pending |
 
-| C2D-54 signed display-object scale and mirroring | Face an authored sprite or grouped shape in the opposite direction without changing image bytes or child coordinates | Canvas2D Scene v15/schema/renderer/tree/consumer; requires separately verified #911 merged head | Wiki product contract specified before Issue; Issue and native implementation pending |
+| C2D-54 signed display-object scale and mirroring | Face an authored sprite or grouped shape in the opposite direction without changing image bytes or child coordinates | Canvas2D Scene v15/schema/renderer/tree/consumer; requires separately verified #911 merged head | [#917](https://github.com/barocss/barocss/issues/917) OPEN; specification first at `10e4a66`; native implementation pending |
 
 ## 5. Delivery rules and open decisions
 
