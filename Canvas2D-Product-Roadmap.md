@@ -27,12 +27,12 @@
 | Sprite 이미지, atlas, 애니메이션, nine-slice, 반복 | 구현 및 로컬 통합 | [#843](https://github.com/barocss/barocss/issues/843), [#838](https://github.com/barocss/barocss/issues/838), [#897](https://github.com/barocss/barocss/issues/897), [#900](https://github.com/barocss/barocss/issues/900) |
 | Path builder, fill, stroke cap/join/dash | 구현 및 로컬 통합 | [#933](https://github.com/barocss/barocss/issues/933), [#938](https://github.com/barocss/barocss/issues/938), [#944](https://github.com/barocss/barocss/issues/944), [#948](https://github.com/barocss/barocss/issues/948), [#960](https://github.com/barocss/barocss/issues/960) |
 | 2색 선형 Path fill | Scene v22 로컬 통합 및 별도 검증 완료 | [#965의 통합 기록](https://github.com/barocss/barocss/issues/965#issuecomment-6078843720), 기준 커밋 `c835e081` |
-| 2색 원형 Path fill | 네이티브 검증 완료, Integration 대기 | [#970](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573), `57535890`, Scene v23 |
-| Renderer 배경색과 alpha | 네이티브 검증 완료, Integration 대기 | [#976](https://github.com/barocss/barocss/issues/976#issuecomment-6079211309), `da7b6872`, 독립 #965 parent |
+| 2색 원형 Path fill | 로컬 통합·실제 소비 검증 완료 | [#970 통합 기록](https://github.com/barocss/barocss/issues/970#issuecomment-6079511183), `58848034`, Scene v23. 포인터·픽셀·저장·열기·재편집 통과 |
+| Renderer 배경색과 alpha | 로컬 통합·실제 소비 검증 완료 | [#976 통합 기록](https://github.com/barocss/barocss/issues/976#issuecomment-6079554425), `f217cd70`. 배경 합성·Scene v23 파일·PNG 통과. 원형 fill 보존 |
 | Text 표시 | 호스트가 shaping과 atlas를 제공하는 glyph run 지원 | [#787](https://github.com/barocss/barocss/issues/787); 자동 font layout의 증거로 확대하지 않는다 |
 | Clip | 축 정렬 Frame clip 지원 | 현재 Scene은 회전된 Frame clip을 거부한다 |
 
-현재 최신 검증된 통합 기준은 #965다. #970과 #976이 통합되면 이 표와 모듈 계획을 실제 검증 기록에 따라 갱신한다.
+현재 최신 검증된 통합 기준은 #976의 `f217cd70`이다. #970과 #976은 CLOSED이며, 각 통합 커밋의 실제 검증 기록을 위 표에 연결했다. 배포 상태는 별도다.
 
 ## 3. 우선순위와 제품 단계
 
@@ -40,7 +40,7 @@
 
 **결과물:** 2색 선형·원형 Path fill과 Renderer 배경을 기존 Sprite/Path/입력/문서 API와 함께 사용할 수 있다.
 
-**현재 이슈:** #970과 #976. 두 기능의 독립 네이티브 커밋은 모두 #965의 검증된 통합 parent 위에 있다. Integration이 각 원본 delta를 한 번씩 채택한다. 공유 import 줄의 충돌이 있으면 두 기능의 추가 항목을 보존한다.
+**완료 이슈:** #970과 #976. Integration이 각 원본 delta를 한 번씩 채택했다. #976 import와 타입 검사 설정 충돌은 두 기능을 보존해 정리했다. #976 뒤의 원형 fill 프로브와 실제 픽셀도 통과했다. 다음 이슈 #983의 #970 선행 조건은 충족됐다.
 
 **완료 조건:** 각 이슈가 CLOSED이고 별도의 통합 커밋 검증 기록이 있어야 한다. 빌드·타입·집중 probe와 실제 픽셀/입력/파일 흐름이 해당 기능을 확인해야 한다. Wiki의 상태 표를 갱신한다.
 
@@ -48,7 +48,7 @@
 
 **사용자 결과:** Frame을 회전하거나 부모 아래에 배치해도 자식의 그림과 입력 영역이 Frame의 변환된 사각형 안에 남는다. 게임 패널, 차트 viewport와 다이어그램 그룹에서 사용한다.
 
-**다음 범위:** C2D-68 transformed frame clipping. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
+**다음 이슈:** [#983](https://github.com/barocss/barocss/issues/983), C2D-68 transformed frame clipping. Wiki 스펙 `68346bb`를 이슈 전에 게시했다. 구현은 #970의 별도 검증된 통합 parent `58848034`에서 시작했다. 파일 소유권을 나누어 병렬 구현했고 native `207aa7ee`의 빌드·타입·집중 probe·실제 픽셀/포인터·5,213바이트 파일 재열기를 검증했다. [검증 기록](https://github.com/barocss/barocss/issues/983#issuecomment-6079737764). 별도 통합 검증은 대기 중이다. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
 
 **필요한 결과물:** schema와 public Frame handle, renderer와 image/path/glyph pass, semantic hit와 conservative bounds, cold document reconstruction을 함께 처리한다. Frame 자신의 fill과 자식에 적용되는 clip의 순서를 명시한다. 원본 이미지나 glyph atlas를 변형하지 않는다.
 
@@ -69,6 +69,8 @@
 | 작은 게임 장면 | 이미지 로딩, atlas Sprite 애니메이션, Container 변환, host ticker, pointer capture | 실제 프레임 진행과 입력, 리소스 종료 |
 | 차트 장면 | Path builder, stroke/fill, pan/zoom, clip, hit stack | 실제 경계·선택·클리핑, 재편집 |
 | 다이어그램 장면 | 중첩 객체, glyph 표시, 포인터 이동, Save/Open, PNG | 새 캔버스에서 동일한 객체와 입력 복원 |
+
+**다음 기존 이슈:** [#985](https://github.com/barocss/barocss/issues/985)는 현재 공개 트리의 단색 group/path snapshot이 SVG exporter의 v5 제한으로 거부되는 실제 조립 문제를 기록한다. #983 이후 현재 Scene v24의 지원 필드와 의도한 canonicalization을 Wiki 계약으로 먼저 고정한다. 현재 예제의 단색 경로를 실제 SVG 파일로 내보내고 기존 importer로 다시 열어 geometry/paint/hit/ID를 비교한다. 미지원 필드는 명시적으로 거부한다.
 
 기존 API와 예제를 먼저 사용한다. 실행 가능한 예제에서 반복 조립이 실제 문제로 확인되면 Application 또는 resource facade 이슈를 만든다. 새 facade는 기존 renderer/tree/ticker의 소유권과 오류를 재사용한다. 렌더링 시점과 scheduler 소유권은 새 스펙에서 명시한다.
 

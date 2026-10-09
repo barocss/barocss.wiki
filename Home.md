@@ -1,6 +1,6 @@
 [Module-owned Issue selection](3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification) · [Canvas2D product roadmap](Canvas2D-Product-Roadmap)
 
-[Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
+[Current Integration roadmap and continuous delivery](3D-Library-Integration-Roadmap) · [Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
 
 # BaroCSS
 
@@ -11,7 +11,7 @@
 [Product vision and goal #660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog) · [Physics product roadmap](Physics-Product-Roadmap). Editor, gallery and demo apps verify independent libraries. Commercial CAD #503 remains the deeper CAD work.
 
 - [CAD manual](CAD-Manual) and [GPU manual](GPU-Manual).
-- [Native Loader and interop manual](Loader-Manual).
+- [Native Loader and interop manual](Loader-Manual) · [Detailed Loader product roadmap](Loader-Product-Roadmap).
 - [Physics manual](Physics-Manual). The [Motion manual](Motion-Manual) is retained as history.
 - [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](Viewer-Module-Plan), explicitly owner-assigned664/665.
 
