@@ -1,6 +1,6 @@
 # Native Source Import in the Render Editor
 
-Status: native verified atf9489699; serial Integration and its later current-provider validation are separate. Bounded child of #1048. Owner: Execute Render Editor. Commercial editor UX and source authority follow [Editor Commercial UX Contract](Editor-Commercial-UX-Contract).
+Status: merged at6a04c2bf; integration validation pending. Native verified atf9489699; its executed proof remains separate. Bounded child of #1048. Owner: Execute Render Editor. Commercial editor UX and source authority follow [Editor Commercial UX Contract](Editor-Commercial-UX-Contract).
 
 ## User result and real dependencies
 
@@ -42,3 +42,7 @@ Affected package build0 at75192f8e (all package blobs identical atfinal), final 
 Normal accepted, retained-failure and fresh-reedit screens were actually inspected under `/Users/user/.barocss-ai/v3/render-editor-1113/evidence/settled-focus-flow/`. Immutable manifest `/Users/user/.barocss-ai/v3/render-editor-1113/handoff-f9489699.json` carries9childblobs/actuallog/file/image hashes. First JSXonCancel typefailure uses actualDOMlistener repair; managedCLI nativechooser modal response failure uses a real fresh-page picker; focus target/close-restoration and numericinput-format assertions were repaired with preserved receipts. An interim dirtyrepair run is not clean-checkpoint evidence. No compiled-reader/packed/globalgeometry/device/recovery replay claim.
 
 [Actual1103consumer note](https://github.com/barocss/barocss/issues/1103#issuecomment-6089538643) is an app preparation/refusal/live-retention observation with alreadyacceptedrendering, separate from GPU'sCPUproducer proof and1113serialIntegration. It is not1107posedgeometry consumption. Whole1048Viewer/multiasset,1049appearance, nativegeometryediting/picking and publication remain separate. Nextcode adoption uses actual mergedavailability rather than unrun integratedUI checks as a gate.
+
+## Serial Integration availability
+
+Actual local merge `6a04c2bfea969c438fa6453e98dd54881a414d0a` has parents `d3c57e4109ce62c011a19053256b9d1ec0bdd590` and immutable native `f9489699deca8943f36c8d54e87d9282f1d3499c`. Render Editor checked native ancestry and9/9native child file identities. Status: **merged; integration validation pending**. This read-only check is not a new Root build/UI/file/recovery or compiled-reader flow. Earlier native package/app/source/API/native-file/Chrome proof, actual1103admission refusal, first failures and interimdirtyrecord remain intact. Author checkout andsource52047/mixed52049/import52051 previews stay preserved. Available import code has noViewer1061/1075/1095/full1048 gate; later current-provider validation remains under1113/674, separate from newbounded feature code availability. No1107pose or1099restoration replay is inferred.
