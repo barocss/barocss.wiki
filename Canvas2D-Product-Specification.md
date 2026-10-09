@@ -820,7 +820,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 ### C2D-77: owned display Application with an explicit update/render phase
 
-**Issue:** not created yet. Stage C, a ready functional slice on exact accepted common `ab81aacade3def44e1736ab0b935a8f6b72278ae`. No technical dependency on pending #985/#994/#995/#996/#1011/#1025 or deferred #1032. Preserve their native/draft branches. No Scene version, manifest or document envelope change.
+**Issue:** [#1037](https://github.com/barocss/barocss/issues/1037), OPEN; contract `e05a671` published before Issue/code. Stage C, a ready functional slice on exact accepted common `ab81aacade3def44e1736ab0b935a8f6b72278ae`. No technical dependency on pending #985/#994/#995/#996/#1011/#1025 or deferred #1032. Preserve their native/draft branches. No Scene version, manifest or document envelope change.
 
 **Concrete product gap.** `createCanvas2D`, `createDisplayTree` and `createTicker` exist independently; root exports contain no Application. #756 deliberately excludes renderer coupling. Atlas game (#994 game.mjs111–114/285–289), clipped chart (#995 chart.mjs148–153) and glyph diagram (#996 diagram.mjs213–216) repeat snapshot→updateScene→render and separate lifetime setup. All-state Application searches found no duplicate owned Issue. An optional small facade makes a Pixi-like retained scene usable without copying that loop. File candidate transactions, pointer capture and input bindings remain host policies; no editor/kernel replacement.
 
