@@ -4,6 +4,52 @@
 
 Both editors target commercial authoring products. Follow [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract): refined task UI, complete staged feature/interaction inventory, contextual Help for explanations, honest capability status, stable viewport/focus and actual error recovery. packages/ holds reusable modules; apps/cad-editor and apps/render-editor are the full shadcn applications. Maintain references to established editors as design research. Current functional milestones continue; broader validation remains separately deferred.
 
+## Native RE-M1 receipt — 2026-10-10
+
+[#1047](https://github.com/barocss/barocss/issues/1047) is **native verified**, with serial Integration adoption still pending under [#1051](https://github.com/barocss/barocss/issues/1051). Registry publication and broad commercial quality acceptance have not occurred.
+
+- Frozen accepted parent: `397ac1e591375d8b5ce67ffc859bebcbd98db409`.
+- Exact clean native child: `444644354c799cdec6271916f929b1e190ced96e`, branch `codex/render-editor-1047`.
+- Actual outputs: public-configured reusable `packages/barocss-render-editor` plus private full shadcn `apps/render-editor`; 31 owned files, no root/lock/provider edits.
+- Immutable native handoff: `/Users/user/.barocss-ai/v3/render-editor-1047/handoff-44464435.json`, with exact authored blobs and receipt SHA256 values. Source and compiled evidence are separate.
+- Actual Node22 package and app builds passed. The app build retains installed upstream client-directive warnings; they are not a failed build or a release certification.
+- Pure ordinary-source CPU flow passed: 182 source inputs, no React/DOM/timer/listener import side effects, actual GPU metadata for three objects, forged/stale/foreign/reused candidate refusal, independent source/camera drafts, callback/reentrancy retention, 32-entry and 4MiB measured history bounds.
+- Actual Chrome source flow passed: edit two objects, add/remove original IDs, source/camera Apply and Undo/Redo, actual downloaded file -> fresh native file picker Open -> re-edit -> second download. The 810-byte saved document SHA256 is `fbf474179e71a2715625dd2477b4783bde6447fa9fc931870f680a3c910e10fd`; authored text/IDs/sourceVersion/camera are retained, not IR/GLSL/buffers.
+- Invalid syntax/camera, unsupported/malformed/oversized files, a real program allocation refusal and a second-camera-call Open refusal retain accepted authoring/history/live frame. Combined Open compensation uses actual source update then camera calls; this remains a host protocol, not an atomic GPU API.
+- Real context loss marks the preview unavailable while retaining CPU data. Old renderer disposal happens during loss, with explicit preventDefault; after real restoration, explicit recovery mounts a fresh source1 renderer and reconstructs the accepted pixel hash.
+- Owned program/VAO/context-loss listener/canvas resize observer counts reach zero; caller canvas/DOM and authored data remain. Source fixture edits used for cache proof are restored, browser and Vite host are closed, worktree is clean.
+- Two unchanged Vite requests reuse the same transform object. A real fixture source edit invalidates it and appears after reload. No timing/speedup claim is made.
+- Explicit transitive published-map checkpoint passed for editor/GPU/CAD: own source inputs0, emitted root/React ESM, 168 own declaration files reached through dist maps, explicit CSS4694 bytes byte-equal to source. React entry import is verified separately; browser mounting uses the source entry. No tarball/registry claim.
+
+First failures remain immutable under `/Users/user/.barocss-ai/v3/render-editor-1047/evidence/`. [#1058](https://github.com/barocss/barocss/issues/1058) fixes refusal notices resizing the accepted framebuffer. [#1060](https://github.com/barocss/barocss/issues/1060) fixes loss-time disposal/restoration eligibility. Earlier menu animation/global-observer/extension-driver failures are retained as harness evidence, not hidden runtime support claims.
+
+Main task UI now has concise File/Edit/Workspace/Help commands, object names, draft/applied state, camera scene units and degree fields, stable alerts and advanced-camera disclosure. API/source-version/WebGL/revision explanations are in contextual Help/README/Wiki. Machine-readable revision attributes support evidence without developer copy on the canvas.
+
+Next owned stage is [#1048](https://github.com/barocss/barocss/issues/1048): freeze the next versioned original-native asset document and qualified display contract. Data/qualification work can proceed independently; whole-scene visible Open must use the supported restriction or provider seam frozen in [#1061](https://github.com/barocss/barocss/issues/1061). Existing Viewer transactions are not silently composed into an atomicity promise.
+
+## Staged feature and interaction inventory
+
+Each row states the current user task and its real boundary. Native implementation, local Integration, measured product quality and registry publication remain separate.
+
+| Stage / task | Interaction and authority | Provider / refusal / focus boundary | Issue and status |
+| --- | --- | --- | --- |
+| Scene workspace | File/Edit menus, project hash routes, two genuine three-object scenes; accepted-only local project cache | Host owns navigation/storage; workspace is tab-local and Help states file persistence | #1047 native verified; #1051 adoption pending |
+| Original source authoring | Edit full original source, Apply/Discard, add/remove/reorder objects; source text and IDs remain authoritative | Actual compileGpu/source1 limits; diagnostics keep original draft and applied frame; no second parser | #1047 native verified for the bounded source flow |
+| Object inventory / selection | Copied real object name/type list, active row locates real source declaration | UI selection is not precise SDF canvas picking; structured object gizmos/inspector authoring require a later scoped contract | #1047 bounded native selection; later scope under #1029 |
+| Camera authoring | Position/target/field of view; Up and clips expand on request; drafts Apply independently | Public validateMeshCamera/setCamera; scene units/degrees; source IDs unchanged; invalid input retained | #1047 native verified |
+| Accepted history | Source and camera Undo/Redo after visible acceptance; increasing editor revisions | 32 entries /4MiB; candidate and renderer refusal do not advance history; editable keyboard commands are excluded | #1047 native verified; physical IME certification deferred |
+| Native file lifecycle | Native picker, File.size precheck, download, fresh Open/re-edit; actual dirty Apply/Discard/Cancel | Original authored JSON only; late read refuses after a new draft; browser download does not prove unrestricted disk persistence | #1047 native verified |
+| Error / recovery | Compact stable alert, actionable context recovery; retained source and focus target | No claim of pixels surviving lost context; dispose then restore/re-mount; first failures preserved | #1058/#1060 native verified; adoption pending |
+| Reusable distribution | Pure session/controller; React viewport/panels/slots/callbacks; explicit CSS | Public src defaults, full dist publishConfig; existing GPU engine remains external; no app router/files in module | #1047 native verified; #1051 shared registration |
+| Original native CAD assets | Preserve complete CAD documents/source/revisions; qualified asset tree and selected1..4display refs | CAD/Loader validation, actual Viewer admission, explicit units/frame/display poses; no degree5 preview retagging | #1048 planned; whole-replacement contract #1061 |
+| Qualified appearance | Material source and bounded declared uniforms, light and view controls; contextual Surface target | Actual opaque profile; visible qualified Surface,1..4objects, selection-highlight restrictions; no SDF material claim | #1049 planned after qualified native admission |
+| Rigid preview | Edit/play/pause/step/reset; save initial proxy/configuration and recreate world on Reset | Actual Physics/Viewer; host fixed clock; transient state never overwrites original CAD; no engineering-load certification | #1050 planned |
+| True combined view | Shared-depth SDF and native mesh composition in one provider context | Requires explicit GPU/Viewer seam and actual two-way occlusion; no canvas overlay substitute | GPU #1059 proposed; editor consumption planned |
+| Animation / render / exports | Tracks, supported quality controls, rendered image and native/display export are distinct tasks | Actual provider profiles and format/resource/units contracts precede executable child Issues; no retired Motion revival | #1029 stage6 candidates; not implemented |
+| Product quality / release | Representative original-file compatibility, named-device lifecycle, keyboard/IME/accessibility and independently consumable release evidence | Named scoped acceptance and separate release authority; broad campaigns remain deferred | #1029 stage7 candidates; no commercial parity/release claim |
+
+Reference review is design research only. The [commercial UX contract](Editor-Commercial-UX-Contract) records official FreeCAD/Onshape/Babylon/Blender patterns. The official [Blender File documentation](https://docs.blender.org/manual/id/5.0/files/blend/open_save.html) and [Undo/Redo documentation](https://docs.blender.org/manual/en/latest/interface/undo_redo.html) support discoverable File/Edit actions and explicit handling of unsaved work. Our document authority, capabilities and completion evidence come from the receipts above; no external engine or screenshot is an implementation contract.
+
 Status: owner-authorized roadmap published before startup Issues and Work creation. Implementation and validation require actual receipts.
 
 Owner decision: create the original public package `@barocss/render-editor` and a dedicated Execute Render Editor lane. The editor consumes our GPU, CAD, Viewer, Loader, and Physics libraries. It does not implement their engines.
@@ -193,7 +239,7 @@ Suggested admission, frozen before code:
 - Camera fields are the exact real `MeshCamera` fields: `eye`, `target`, `up`, `fovYDegrees`, `near`, `far`. Validate through public `validateMeshCamera`; original accepted and draft camera are separate. Do not invent an orbit method on `SceneRenderer`. Host controls compute only view input and call actual `setCamera`.
 - Active inventory ID is editor UI state, not an exact native/SDF hit. Source-range navigation can use actual copied compiler AST/ranges. Do not implement a second GPU parser or claim canvas SDF picking exists.
 
-No generated shader or accepted GPU IR is required in the saved file. Read metadata such as scene name, source version, pipeline, object IDs/types/count from a copied actual compiler result. Do not invent renderer metadata getters: `SceneRenderer` has no public scene getter in the inspected source.
+No generated shader or accepted GPU IR is required in the saved file. Read metadata such as scene name, source version, pipeline, object IDs/types/count from a copied actual compiler result. Use copied actual compiler metadata, not renderer getters, as editor inventory and persistence authority. The accepted provider does expose scene/shader/camera getters; none makes derived state the authored file.
 
 ### 6.3 Proposed pure session API
 

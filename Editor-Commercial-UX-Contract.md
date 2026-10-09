@@ -97,3 +97,14 @@ These are design references, not runtime dependencies or compatibility evidence.
 | [Blender recovery](https://docs.blender.org/manual/en/latest/troubleshooting/recover.html) | Separate backup/recovery workflows for saved and unsaved work. | File lifecycle is explicit now; autosave/recent files/recovery require actual persistence contracts in later Issues. |
 
 First-stage constraints remain binding: CAD Curve is read-only in #1043; Render inventory selection is not precise SDF canvas picking; browser download status stays truthful. Future commercial controls appear only when their native and host contracts are ready.
+
+## Current executed checkpoint ledger — 2026-10-10
+
+| Editor | Actual owned evidence | Remaining acceptance |
+|---|---|---|
+| CAD CE-F01 | [#1043 native receipt](https://github.com/barocss/barocss/issues/1043#issuecomment-6083940974), immutable `397ac1e591375d8b5ce67ffc859bebcbd98db409 -> dadc5bc7fddfb0f7c6d40994b73f4d743378edc5`. Exactly35 package/app files, clean author checkout, affected library/app builds and final same-child source009/compiled003 flows passed. Actual download, fresh Open/re-edit, unchanged Curve, genuine field/file/Viewer refusals, history/lifetime and Help keyboard/focus were observed. Main task UI and contextual Help are separated. | Sole Integration adoption and shared registration #1051 remain separate. #1044 draft/selection transitions is the author's next selected functional work. This two-asset Surface/Curve profile is not general commercial CAD acceptance. |
+| Render RE-M1 | Current #1047 retains source/camera/file/history observations. Concrete app defects #1058 (refusal notice resized viewport) and #1060 (stale GL disposal during restored context) have owned, bounded repairs. | Final same-child recovery/lifetime/browser/file receipt and Integration adoption are pending. A reported fix is not final acceptance. |
+
+Planner inspected the actual CAD source009 initial screenshot and existing source009/compiled003 result files; no extra runtime campaign was run. All earlier author failures remain preserved. A clean native author checkpoint does not establish current shared-app availability, npm publication or full commercial quality.
+
+Render Stage5's bounded common-depth provider is [GPU #1059](https://github.com/barocss/barocss/issues/1059), currently PLANNED: exact public envelope, shared clip/depth semantics, ownership and budgets require a freeze before implementation. It does not gate either editor's startup. Existing native Curve/Surface shared-depth evidence does not prove SDF/native Surface cross-pipeline occlusion.
