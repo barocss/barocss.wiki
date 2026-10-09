@@ -1,5 +1,12 @@
 # Canvas2D product specification
 
+## 현재 운영 정책 — 2026-10-10 병합 후 즉시 진행
+
+[#674의 사용자 정책](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830)을 따른다. Integration이 원본 delta를 병합하고 exact parent/native/merged SHA, 범위와 코드 가용성을 알리면 필요한 코드를 사용하는 후속 작업을 시작한다. 보존된 native 빌드와 실제 기능 흐름 증거를 확인한다. 로컬 Git ancestry와 실제 API·schema·profile·ABI 의존성은 계속 확인한다. 아직 병합하지 않은 코드나 실제 빌드 실패는 준비된 의존성으로 표시하지 않는다.
+
+병합 상태는 **merged; integration validation pending**으로 기록한다. 통합 후 화면·Save/Open·복구 검증은 exact merge SHA와 실행 항목을 갖는 #674 또는 별도 후속 이슈에 기록한다. 미실행 검증과 Issue OPEN 상태만으로 다음 구현을 막지 않는다. 미실행 검증을 통과로 표시하거나 병합을 전체 검증·배포 완료로 표시하지 않는다. 기존 native·통합 검증 영수증과 첫 실패 기록은 그대로 보존한다. 이 절은 아래의 예전 통합 검증·CLOSED 선행 gate보다 우선한다.
+
+
 Revision: 2026-10-09. Owner: Execute Canvas2D. This page is the current product contract and requirement map. [Earlier planning snapshot](Canvas2D-Planning-History-2026-10-08) is retained as history; its old status and candidate order are not current. [Module status](Canvas2D-Module-Plan) records exact delivery evidence. The [product roadmap](Canvas2D-Product-Roadmap) defines milestones and continuous Issue selection. The [3D library family goal](https://github.com/barocss/barocss/issues/660) is the umbrella, not an executable Canvas2D feature card.
 
 ## 1. Product decision
@@ -752,7 +759,7 @@ Measure text advance and actualBoundingBoxLeft/Right/Ascent/Descent. Derive logi
 
 ### C2D-74: public bounded browser text raster preparation
 
-**Issue:** [#1024](https://github.com/barocss/barocss/issues/1024), OPEN; pre-code contract `56f644e` published before Issue. Execute Canvas2D owns the package implementation. Implement on the exact separately verified #1011 merged head after its native `c4ee321a` is adopted and its affected merged-head receipt is available. Preserve all pending native worktrees. No #985 dependency.
+**Issue:** [#1024](https://github.com/barocss/barocss/issues/1024), OPEN; pre-code contract `56f644e` published before Issue. Execute Canvas2D owns the package implementation. Implement on the exact clean develop head after Integration announces the #1011 merged SHA/scope, native `c4ee321a` ancestry and preserved author proof are confirmed. Pending integrated screen/file/recovery checks or Issue OPEN status alone do not block code use; concrete profile/ABI/build failures do. Preserve all pending native worktrees. No #985 dependency.
 
 **Product result and evidence for the gap.** Roadmap stage D needs a library entry that consumers can reuse. #1011 proved actual browser measurement, alpha-aware text hits and durable copied bytes, but `consumer/text-raster-host.mjs` is private host policy. A second app must currently repeat measurement, bounds, font assignment and pixel copying. The new helper prepares data for the existing public image registry and GlyphRun handle. It does not own the display tree, renderer, fonts, async host generations or document session. Searches of all Canvas2D text/raster and adapter Issues found #1011 and closed #704; neither supplies this public function.
 
@@ -844,7 +851,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 **Issue and stage.** [#1052](https://github.com/barocss/barocss/issues/1052), OPEN / dependency waiting; contract `a75a4d6` was published before Issue/code. Prepared Stage C consumer followup; no code yet. Execute Canvas2D owns only package consumer/docs files. Existing #994 is the original low-level atlas game; #1037 provides the Application. This followup changes the existing game after both are accepted. It does not duplicate either native implementation or add a second game host. All-state Application/atlas searches found only #994/#1037 as relevant prior cards.
 
-**Exact prerequisite.** Start from one clean, separately verified local develop head whose ancestry includes accepted #994 native2771ecf9 and #1037 native5f24d057, with both Issues CLOSED and their own merged-head receipts. Record that exact parent before code. Do not build on unaccepted native branches or overwrite their current worktrees. Pending #1025 mask, #1024 text and deferred #1032 package acceptance are not prerequisites.
+**Exact prerequisite.** Start from one clean local develop head whose ancestry includes adopted #994 native2771ecf9 and #1037 native5f24d057, after Integration announces each exact merged SHA/scope and preserved native author proof is confirmed. Pending integrated screen/file/recovery checks and Issue closure are not code-availability gates; concrete profile/ABI/build incompatibilities remain blockers. Record that exact parent before code. Do not build on unaccepted native branches or overwrite their current worktrees. Pending #1025 mask, #1024 text and deferred #1032 package acceptance are not prerequisites.
 
 **Product result.** The existing 320×200 logical / DPR2 atlas game uses the new public Application for its update/render/lifetime loop. Keep its PNG atlas, actor, three tokens, score, Play/Pause/Step/Reset, transparent hit and captured drag. The engine owns renderer/tree/ticker; the host owns animation, DOM listeners, file/load policy and native/display pointer capture. Current Scene snapshot version comes from the admitted tree. No schema, envelope, renderer, ticker, root API or manifest change.
 
@@ -864,7 +871,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 ### C2D-79: two inherited copied polygon masks
 
-**Stage and readiness.** [#1054](https://github.com/barocss/barocss/issues/1054), OPEN / dependency waiting. Contract `fef6da8` was published before Issue/code. Prepared Stage E followup; no code yet. Execute Canvas2D owns the package/example paths. Implement only after #1025 is CLOSED with preserved native ancestry and a separate verified merged-head receipt. Record that exact clean parent. Application, game/text consumers and deferred package acceptance are not prerequisites. Keep all pending native worktrees intact.
+**Stage and readiness.** [#1054](https://github.com/barocss/barocss/issues/1054), OPEN / dependency waiting. Contract `fef6da8` was published before Issue/code. Prepared Stage E followup; no code yet. Execute Canvas2D owns the package/example paths. Implement after Integration announces the exact #1025 merged SHA/scope, with native e4e188c7 ancestry and preserved author proof. Pending integrated screen/file/recovery checks and Issue closure alone do not block implementation; record merged with integration validation pending and preserve concrete schema/ABI/build blockers. Record that exact clean parent. Application, game/text consumers and deferred package acceptance are not prerequisites. Keep all pending native worktrees intact.
 
 **Source-backed product gap.** The pending C2D-75 implementation explicitly rejects a masked group below another masked group in schema.ts543 and renderer.ts202. Its draw payload and shared common/image mask uniforms hold one contour. A host cannot combine an outer shaped panel with an inner shaped thumbnail without flattening the hierarchy or replacing one crop. This followup permits two copied group-local masks on one ancestor chain. It extends the existing value-owned mask model; it does not introduce referenced Path handles, Boolean geometry or a general filter system. All-state nested-polygon search found #1025/#983 and unrelated CAD cards, with no separate Canvas2D followup.
 

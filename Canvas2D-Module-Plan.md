@@ -1,5 +1,12 @@
 # Canvas2D module plan and current status
 
+## 현재 운영 정책 — 2026-10-10 병합 후 즉시 진행
+
+[#674의 사용자 정책](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830)을 따른다. Integration이 원본 delta를 병합하고 exact parent/native/merged SHA, 범위와 코드 가용성을 알리면 필요한 코드를 사용하는 후속 작업을 시작한다. 보존된 native 빌드와 실제 기능 흐름 증거를 확인한다. 로컬 Git ancestry와 실제 API·schema·profile·ABI 의존성은 계속 확인한다. 아직 병합하지 않은 코드나 실제 빌드 실패는 준비된 의존성으로 표시하지 않는다.
+
+병합 상태는 **merged; integration validation pending**으로 기록한다. 통합 후 화면·Save/Open·복구 검증은 exact merge SHA와 실행 항목을 갖는 #674 또는 별도 후속 이슈에 기록한다. 미실행 검증과 Issue OPEN 상태만으로 다음 구현을 막지 않는다. 미실행 검증을 통과로 표시하거나 병합을 전체 검증·배포 완료로 표시하지 않는다. 기존 native·통합 검증 영수증과 첫 실패 기록은 그대로 보존한다. 이 절은 아래의 예전 통합 검증·CLOSED 선행 gate보다 우선한다.
+
+
 Revision: 2026-10-09. The [detailed product roadmap](Canvas2D-Product-Roadmap) defines milestones, consumer outputs, completion criteria and continuous Issue selection. Read the [canonical product specification](Canvas2D-Product-Specification) for requirements, supported profiles, exclusions and the Issue map. The [earlier module-plan snapshot](Canvas2D-Module-Plan-History-2026-10-08) is retained for historical context; its old pending/proposed status is not current.
 
 ## Actual local state

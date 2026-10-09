@@ -1,5 +1,12 @@
 # Canvas2D 제품 로드맵
 
+## 현재 운영 정책 — 2026-10-10 병합 후 즉시 진행
+
+[#674의 사용자 정책](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830)을 따른다. Integration이 원본 delta를 병합하고 exact parent/native/merged SHA, 범위와 코드 가용성을 알리면 필요한 코드를 사용하는 후속 작업을 시작한다. 보존된 native 빌드와 실제 기능 흐름 증거를 확인한다. 로컬 Git ancestry와 실제 API·schema·profile·ABI 의존성은 계속 확인한다. 아직 병합하지 않은 코드나 실제 빌드 실패는 준비된 의존성으로 표시하지 않는다.
+
+병합 상태는 **merged; integration validation pending**으로 기록한다. 통합 후 화면·Save/Open·복구 검증은 exact merge SHA와 실행 항목을 갖는 #674 또는 별도 후속 이슈에 기록한다. 미실행 검증과 Issue OPEN 상태만으로 다음 구현을 막지 않는다. 미실행 검증을 통과로 표시하거나 병합을 전체 검증·배포 완료로 표시하지 않는다. 기존 native·통합 검증 영수증과 첫 실패 기록은 그대로 보존한다. 이 절은 아래의 예전 통합 검증·CLOSED 선행 gate보다 우선한다.
+
+
 기준일: 2026-10-09. 관리자는 Execute Canvas2D다. [제품 스펙](Canvas2D-Product-Specification)은 개별 기능의 계약을 정의한다. [모듈 계획](Canvas2D-Module-Plan)은 이슈와 검증 상태를 기록한다. 이 문서는 제품 목표, 우선순위, 단계별 결과물과 완료 조건을 관리한다.
 
 ## 1. 제품 목표와 완성 기준
@@ -76,7 +83,7 @@
 
 **완료 조건:** 코드 예제와 공개 타입이 일치한다. 소비자가 내부 파일이나 편집기 전용 모듈을 import하지 않는다. 사용한 API와 지원 한도를 설명한다. 기능별로 불필요한 전체 검증을 반복하지 않는다.
 
-**사전 준비 C2D-78 / [#1052](https://github.com/barocss/barocss/issues/1052):** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 별도 검증된 통합 head가 모두 준비된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
+**사전 준비 C2D-78 / [#1052](https://github.com/barocss/barocss/issues/1052):** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 exact 병합 SHA와 원본 증거가 확인된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
 
 ### 단계 D — 소비자가 사용할 수 있는 텍스트 경로
 
@@ -96,7 +103,7 @@
 
 **사용자 결과:** 화면 효과를 넣어도 리소스 한도, dispose와 복원 동작이 명확하다.
 
-**다음 독립 계약:** C2D-75 copied polygon mask. accepted #1010 ab81aac에 보존된 #983 runtime 위에서 구현했고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. nativee4e188c7에서 Node22/type/focused probe와 실제 WebGL2 픽셀·포인터·문서/PNG/context restoration을 통과했다. 별도 통합 대기다. 다음 [#1054](https://github.com/barocss/barocss/issues/1054) C2D-79는 외부 shaped panel 아래의 내부 thumbnail group에 두 번째 copied mask를 적용한다. #1025가 의도적으로 거부하는 현재 조립 한계를 schema/renderer source에서 확인했다. 두 contour의 paint/hit 교집합, depth2/기존8mask·256point 한도, sibling reset, fixed uniform budget과 이전v25 거부 보존을 [사전 계약](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks)에 기록했다. #1025 별도 검증된 통합 뒤의 의존 작업이며 아직 코드가 없다. 참조 mask와 render texture/filter는 별도 범위다.
+**다음 독립 계약:** C2D-75 copied polygon mask. accepted #1010 ab81aac에 보존된 #983 runtime 위에서 구현했고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. nativee4e188c7에서 Node22/type/focused probe와 실제 WebGL2 픽셀·포인터·문서/PNG/context restoration을 통과했다. 별도 통합 대기다. 다음 [#1054](https://github.com/barocss/barocss/issues/1054) C2D-79는 외부 shaped panel 아래의 내부 thumbnail group에 두 번째 copied mask를 적용한다. #1025가 의도적으로 거부하는 현재 조립 한계를 schema/renderer source에서 확인했다. 두 contour의 paint/hit 교집합, depth2/기존8mask·256point 한도, sibling reset, fixed uniform budget과 이전v25 거부 보존을 [사전 계약](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks)에 기록했다. #1025 exact 병합 공지와 원본 증거 확인 뒤의 의존 작업이며 아직 코드가 없다. 참조 mask와 render texture/filter는 별도 범위다.
 
 각 이슈는 texture/FBO/stencil 자원, 최대 크기·개수·총 bytes, 상태 복원, 기존 Scene과 document 호환, semantic hit 정책과 실패 원자성을 정한다. 반투명 대상 위의 합성은 실제 픽셀로 확인한다. 효과가 다음 일반 객체의 GPU 상태에 영향을 주는지도 확인한다.
 
@@ -125,11 +132,11 @@
 | 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | 검증된 #983 c731a0fd | native c632c5a5 검증 완료, 별도 통합 대기 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
 | 병렬 독립 | [#1011](https://github.com/barocss/barocss/issues/1011) C2D-73 브라우저 font 텍스트 소비자 | 이미 검증된 #976 f217cd70 | native c4ee321a 검증 완료, 별도 통합 대기 | 실제 glyph/space 픽셀·hit, v1 bytes Open/편집·PNG |
 | 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | 검증된 #983 c731a0fd | native15fcd7a5 검증 완료, 별도 통합 대기 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
-| 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | 별도 verified #1011 merge | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
+| 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | exact announced #1011 merge + native proof | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
 | 통합 대기 E | [#1025](https://github.com/barocss/barocss/issues/1025) C2D-75 copied polygon group mask | accepted common ab81aac / verified #983 runtime | 계약d19afaf 선게시; nativee4e188c7 검증 완료, 별도 통합 대기 | concave crop paint/hit·frame교집합·파일복원·contextrestore |
 | 다음 기능 C | [#1037](https://github.com/barocss/barocss/issues/1037) C2D-77 Application | accepted #1010 ab81aac | 계약e05a671 선게시; native5f24d057 검증 완료, 별도 통합 대기 | update→snapshot→admission→single render/lifecycle/실제pixel·hit |
-| 후속 C | [#1052](https://github.com/barocss/barocss/issues/1052) C2D-78 기존 atlas 게임 Application 채택 | 별도 verified CLOSED #994/#1037가 함께 있는 exact parent | 계약a75a4d6 선게시/Issue 생성; 의존성 대기, 코드 없음 | 실제 RAF/update→one render·Step/Reset/capture·자동 거부/복구·종료 |
-| 후속 E | [#1054](https://github.com/barocss/barocss/issues/1054) C2D-79 중첩 copied mask2 | 별도 verified CLOSED #1025 exact parent | 계약fef6da8 선게시/Issue 생성; 의존성 대기, 코드 없음 | 두 mask/frame 교집합·third-depth 거부·sibling reset·문서/복원 |
+| 후속 C | [#1052](https://github.com/barocss/barocss/issues/1052) C2D-78 기존 atlas 게임 Application 채택 | announced #994/#1037 merge ancestry + native proof가 함께 있는 exact parent | 계약a75a4d6 선게시/Issue 생성; 의존성 대기, 코드 없음 | 실제 RAF/update→one render·Step/Reset/capture·자동 거부/복구·종료 |
+| 후속 E | [#1054](https://github.com/barocss/barocss/issues/1054) C2D-79 중첩 copied mask2 | announced #1025 exact merge + native proof | 계약fef6da8 선게시/Issue 생성; 의존성 대기, 코드 없음 | 두 mask/frame 교집합·third-depth 거부·sibling reset·문서/복원 |
 | 후속 단계 F 보류 | [#1032](https://github.com/barocss/barocss/issues/1032) C2D-76 installed tarball acceptance | accepted #1010 ab81aac | 계약7be7ec7 선게시/Issue 생성; 검증 캠페인 보류, source 초안 보존 | 실제pack/offline설치/installed ESM·types/외부 browser Save·Open |
 
 세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 검증된 #983 c731a0fd에서 독립 native 검증을 마쳤고 별도 통합 대기다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
