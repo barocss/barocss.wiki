@@ -1,5 +1,16 @@
 # Canvas2D 제품 로드맵
 
+## 2026-10-10 C2D-78 native 완료 — 통합 대기
+
+#994는 local develop `2237b37acf74ff6464f715eb77af5609f8e898b6`에 병합됐다. 앞서 병합된 #1037 `bace70f1`과 함께 원본 ancestry를 확인했다. 신규 game 파일은 원본과 같고 README/consumer tsconfig 충돌은 기존 Application/clip 내용과 game 추가를 함께 보존했다. 두 병합의 상태는 **merged; integration validation pending**이며 기존 native 실행 증거와 후속 통합 검증 큐를 유지한다. 아래 이전 관측의 #994 미통합 문구는 현재 상태가 아니다.
+
+준비된 #1052 C2D-78을 바로 구현했다. exact parent `2237b37acf74ff6464f715eb77af5609f8e898b6` → single native `aec8935fc6860a89e318a20b948f2ce3b69609ac`, branch `codex/canvas2d-1052`, clean managed worktree `/Users/user/.codex/worktrees/canvas2d-game-application-1052/barocss`. 기존 game.mjs를 Application으로 바꿨으며 10개 consumer/docs/evidence 경로만 변경했다. 새 게임 호스트, core/schema/manifest/root/lock/PNG 변경은 없다. [native 실행 기록6086899872](https://github.com/barocss/barocss/issues/1052#issuecomment-6086899872).
+
+Node22 build206.9KiB/strict checkJs/compiled-root types와 실제 Chromium155/WebGL2 DPR2 Play/Pause/Step/Reset·캔버스 밖 capture·token1 pickup·자동 INVALID_ASSET 이전 화면 유지/CPU tree 변경·Repair·Dispose를 통과했다. 초기1 color clear/5draw와 자동 성공 update당1 clear를 실제 GL 명령 관측으로 확인했다. 첫/resume delta0는 실제 RAF에서, elapsed1000→cap100은 명시적 제어 timestamp로 검증했다. 늦은 decoded load/Cancel/reload는0/1 Application 생성, stale native callback은 tick/render에 영향없음을 확인했다. 기존 score3/atlas 전체 계약은 #994 증거를 재사용했다. 성능/pack/install/문서/PNG 캠페인은 없다.
+
+#1052 상태는 **native complete; Integration pending**, 아직 develop 채택이나 별도 통합 실행 완료가 아니다. 다음 기존 #1024 public browser text는 #1011 actual merge, #1054 nested copied masks는 #1025 actual merge를 확인하면 진행한다. 이미 범위/오류/수용 기준이 준비돼 있으며 새 대기 이슈를 복제하지 않는다. deferred #1032는 별도 package-quality owner 단계까지 보존한다.
+
+
 ## 2026-10-10 C2D-77 병합 — 통합 검증 대기
 
 #1037 Application은 local develop `bace70f162081f5cae786c34df0fd5970b8b6f00`에 병합됐다. Integration 직전 parent는 `14f650de5ec49e1598610a003216cc4ac6476c36`, 원본 parent/native는 `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `5f24d057970e2812752020bfe7b0b7c358ab2d9e`다. 원본 native ancestry와 packages/barocss-canvas2d의 전체 파일 일치를 확인했다. 범위는 16개 package 경로이며 manifest/root/lock/Scene 변경은 없다. [원본 실행 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6083329031)과 committed evidence 9개를 보존한다.
@@ -144,7 +155,7 @@
 | 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | exact announced #1011 merge + native proof | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
 | 통합 대기 E | [#1025](https://github.com/barocss/barocss/issues/1025) C2D-75 copied polygon group mask | accepted common ab81aac / verified #983 runtime | 계약d19afaf 선게시; nativee4e188c7 검증 완료, 별도 통합 대기 | concave crop paint/hit·frame교집합·파일복원·contextrestore |
 | 통합 검증 대기 C | [#1037](https://github.com/barocss/barocss/issues/1037) C2D-77 Application | accepted #1010 ab81aac | 계약e05a671 선게시; native5f24d057 → mergebace70f1; integration validation pending | update→snapshot→admission→single render/lifecycle/실제pixel·hit |
-| 후속 C | [#1052](https://github.com/barocss/barocss/issues/1052) C2D-78 기존 atlas 게임 Application 채택 | announced #994/#1037 merge ancestry + native proof가 함께 있는 exact parent | 계약a75a4d6 선게시/Issue 생성; 의존성 대기, 코드 없음 | 실제 RAF/update→one render·Step/Reset/capture·자동 거부/복구·종료 |
+| 통합 대기 C | [#1052](https://github.com/barocss/barocss/issues/1052) C2D-78 기존 atlas 게임 Application 채택 | announced #994/#1037 merge ancestry + native proof가 함께 있는 exact parent | 계약a75a4d6 선게시; nativeaec8935f 기능 검증 완료, Integration pending | 실제 RAF/update→one render·Step/Reset/capture·자동 거부/복구·종료 |
 | 후속 E | [#1054](https://github.com/barocss/barocss/issues/1054) C2D-79 중첩 copied mask2 | announced #1025 exact merge + native proof | 계약fef6da8 선게시/Issue 생성; 의존성 대기, 코드 없음 | 두 mask/frame 교집합·third-depth 거부·sibling reset·문서/복원 |
 | 후속 단계 F 보류 | [#1032](https://github.com/barocss/barocss/issues/1032) C2D-76 installed tarball acceptance | accepted #1010 ab81aac | 계약7be7ec7 선게시/Issue 생성; 검증 캠페인 보류, source 초안 보존 | 실제pack/offline설치/installed ESM·types/외부 browser Save·Open |
 
