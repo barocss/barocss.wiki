@@ -578,7 +578,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 
 | C2D-54 signed display-object scale and mirroring | Face an authored sprite or grouped shape in the opposite direction without changing image bytes or child coordinates | Canvas2D Scene v15/schema/renderer/tree/consumer; requires separately verified #911 merged head | [#917](https://github.com/barocss/barocss/issues/917) CLOSED; specification first at `10e4a66`; native `0fc0485c` [verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072273373), local `develop` merge `6ed9850a` [separately verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072304435) |
 
-| C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | [#918](https://github.com/barocss/barocss/issues/918) OPEN; specification first at `98b5fdf`; native implementation pending |
+| C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | [#918](https://github.com/barocss/barocss/issues/918) OPEN; specification first at `98b5fdf`; native `7fda0eaa` [verified](https://github.com/barocss/barocss/issues/918#issuecomment-6072388623); Integration pending |
 
 ## 5. Delivery rules and open decisions
 
