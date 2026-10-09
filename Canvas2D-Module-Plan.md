@@ -1,5 +1,14 @@
 # Canvas2D module plan and current status
 
+## 2026-10-10 C2D-77 병합 — 통합 검증 대기
+
+#1037 Application은 local develop `bace70f162081f5cae786c34df0fd5970b8b6f00`에 병합됐다. Integration 직전 parent는 `14f650de5ec49e1598610a003216cc4ac6476c36`, 원본 parent/native는 `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `5f24d057970e2812752020bfe7b0b7c358ab2d9e`다. 원본 native ancestry와 packages/barocss-canvas2d의 전체 파일 일치를 확인했다. 범위는 16개 package 경로이며 manifest/root/lock/Scene 변경은 없다. [원본 실행 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6083329031)과 committed evidence 9개를 보존한다.
+
+상태는 **merged; integration validation pending**이다. 이번 확인은 Git ancestry/파일 비교이며 새 build/type/browser 실행이 아니다. 통합 head의 affected build/types, 실제 Application update/render·pointer·refusal/recovery·dispose 검증은 #674 후속 큐에 exact merge SHA로 추적한다. 이 기능은 document envelope를 바꾸지 않으므로 Save/Open은 후속 소비자 적용 범위에 맞춰 확인한다. 미실행 항목을 통과나 배포 완료로 표시하지 않는다.
+
+후속 #1052의 Application 의존성은 준비됐다. 같은 develop에는 #994 native `2771ecf9` ancestry와 consumer/game.mjs가 아직 없다. 기존 게임에 Application을 채택하는 #1052는 #994 actual merge 공지와 원본 증거 확인 후 시작한다. #1037 Issue OPEN과 통합 화면·파일 미실행은 시작 차단 조건이 아니다. #1024는 #1011 actual merge, #1054는 #1025 actual merge를 기다린다. 기존 준비 계약과 pending 원본을 유지한다.
+
+
 ## 현재 운영 정책 — 2026-10-10 병합 후 즉시 진행
 
 [#674의 사용자 정책](https://github.com/barocss/barocss/issues/674#issuecomment-6085589830)을 따른다. Integration이 원본 delta를 병합하고 exact parent/native/merged SHA, 범위와 코드 가용성을 알리면 필요한 코드를 사용하는 후속 작업을 시작한다. 보존된 native 빌드와 실제 기능 흐름 증거를 확인한다. 로컬 Git ancestry와 실제 API·schema·profile·ABI 의존성은 계속 확인한다. 아직 병합하지 않은 코드나 실제 빌드 실패는 준비된 의존성으로 표시하지 않는다.
@@ -125,9 +134,9 @@ C2D-76 [external tarball acceptance contract](Canvas2D-Product-Specification#c2d
 
 C2D-77 [Application contract](Canvas2D-Product-Specification#c2d-77-owned-display-application-with-an-explicit-updaterender-phase) was published at e05a671 before [#1037](https://github.com/barocss/barocss/issues/1037); OPEN/native `5f24d057` on exact acceptedab81; build206.9KiB/strict types/focused refusals/actual Chromium155-WebGL2 control-pixel-hit-pointer-lifetime passed, [receipt6083329031](https://github.com/barocss/barocss/issues/1037#issuecomment-6083329031). Separate Integration pending; defaultstopped/update phase/rawticker boundary/partial admission retention/owned disposal are frozen. No pack gate, Scene or manifest change.
 
-C2D-78 [existing atlas game Application adoption](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game) was published at a75a4d6 before [#1052](https://github.com/barocss/barocss/issues/1052); OPEN / dependency waiting / no code yet. Requires separately verified CLOSED #994 and #1037 in one exact accepted parent. Consumer-only game update/lifetime replacement, host capture/animation/load preserved; no second game or core/schema/manifest/package campaign.
+C2D-78 [existing atlas game Application adoption](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game) was published at a75a4d6 before [#1052](https://github.com/barocss/barocss/issues/1052); OPEN / dependency waiting / no code yet. Requires announced #994/#1037 merges and native proof in one exact parent; #1037 is merged at bace70f1, #994 code remains absent. Consumer-only game update/lifetime replacement, host capture/animation/load preserved; no second game or core/schema/manifest/package campaign.
 
-C2D-79 [two inherited copied polygon masks](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks) was published at fef6da8 before [#1054](https://github.com/barocss/barocss/issues/1054); OPEN / dependency waiting / no code yet. Requires separately verified CLOSED #1025; v26 depth2 intersection, preserved v25 nested refusal, fixed two GPU slots/128-vector budget, CPU/frame/bounds/file/lifetime contract. No Path-handle reference or Boolean geometry.
+C2D-79 [two inherited copied polygon masks](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks) was published at fef6da8 before [#1054](https://github.com/barocss/barocss/issues/1054); OPEN / dependency waiting / no code yet. Requires announced #1025 exact merge and native proof; v26 depth2 intersection, preserved v25 nested refusal, fixed two GPU slots/128-vector budget, CPU/frame/bounds/file/lifetime contract. No Path-handle reference or Boolean geometry.
 
 
 **#1037 현재 작업 경로:** 두 managed checkout이 연속으로 없어진 것을 확인했다. 각 root에는 이름 파일만 남았다. 제거 원인은 확인하지 못했다. 원본 branch `codex/canvas2d-1037`와 native `5f24d057`는 보존됐다. 같은 브랜치를 별도 Git worktree `/Users/user/.barocss-ai/v3/wt/canvas2d-application-1037-native`에 복구했다. clean 상태, exact parent ab81aac, 원본 커밋과 전체 tracked 파일의 차이 없음, committed evidence 9개를 확인했다. [현재 경로 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6084629804). Integration은 이 경로를 사용한다. 기존 실행 영수증은 유지하며 복구를 새 실행 검증이나 통합 완료로 표시하지 않는다.
