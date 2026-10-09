@@ -1,0 +1,122 @@
+# Canvas2D 제품 로드맵
+
+기준일: 2026-10-09. 관리자는 Execute Canvas2D다. [제품 스펙](Canvas2D-Product-Specification)은 개별 기능의 계약을 정의한다. [모듈 계획](Canvas2D-Module-Plan)은 이슈와 검증 상태를 기록한다. 이 문서는 제품 목표, 우선순위, 단계별 결과물과 완료 조건을 관리한다.
+
+## 1. 제품 목표와 완성 기준
+
+목표는 독립해서 사용할 수 있는 `@barocss/canvas2d` 라이브러리다. PixiJS와 같은 용도의 2D 표시 트리, Sprite, 벡터 그래픽, 텍스트 표시, 입력 이벤트와 렌더링 생명주기를 제공한다. 엔진은 BaroCSS의 Scene과 WebGL2 구현을 사용한다. 패키지 소비자는 자신의 게임, 차트 또는 다이어그램 호스트를 작성할 수 있어야 한다.
+
+첫 제품 단계는 다음 결과가 함께 있어야 완료다.
+
+1. 저장소 밖 ESM/TypeScript 소비자가 공개 패키지 진입점으로 실행된다.
+2. 소비자가 Container, Sprite, Path, Text 표시와 입력을 한 화면에서 구성한다. 지원하는 Text의 책임 범위를 명시한다.
+3. 호스트가 프레임 진행과 렌더링 시점을 제어한다. 리소스 수명과 dispose 동작을 설명한다.
+4. 실제 브라우저에서 변환, 클리핑, 합성, semantic hit와 포인터 경로가 맞는다.
+5. 저장한 문서를 새 캔버스에서 다시 열고 공개 핸들로 편집할 수 있다. PNG 파일의 실제 픽셀을 확인한다.
+6. 잘못된 입력과 자원 한도 초과는 정해진 오류를 반환한다. 이전에 수용한 상태와 프레임을 유지한다.
+7. 공개 API 사용법, 단위, 소유권, 호환 버전, 지원 한도와 미지원 기능을 문서화한다.
+
+네이티브 구현 완료, 로컬 develop 통합, 실제 소비자 검증, npm 배포는 각각 다른 상태다. 배포와 릴리스는 별도 권한을 따른다.
+
+## 2. 현재 검증된 기준
+
+| 범위 | 현재 상태 | 근거 |
+|---|---|---|
+| 독립 패키지 진입점과 문서 소비자 | 구현 및 로컬 통합 | [#739](https://github.com/barocss/barocss/issues/739), [#747](https://github.com/barocss/barocss/issues/747), [#753](https://github.com/barocss/barocss/issues/753) |
+| 공개 표시 핸들, 변환, bounds, 입력 | 구현 및 로컬 통합 | 제품 스펙 C2D-17~C2D-57의 이슈 기록 |
+| Sprite 이미지, atlas, 애니메이션, nine-slice, 반복 | 구현 및 로컬 통합 | [#843](https://github.com/barocss/barocss/issues/843), [#838](https://github.com/barocss/barocss/issues/838), [#897](https://github.com/barocss/barocss/issues/897), [#900](https://github.com/barocss/barocss/issues/900) |
+| Path builder, fill, stroke cap/join/dash | 구현 및 로컬 통합 | [#933](https://github.com/barocss/barocss/issues/933), [#938](https://github.com/barocss/barocss/issues/938), [#944](https://github.com/barocss/barocss/issues/944), [#948](https://github.com/barocss/barocss/issues/948), [#960](https://github.com/barocss/barocss/issues/960) |
+| 2색 선형 Path fill | Scene v22 로컬 통합 및 별도 검증 완료 | [#965의 통합 기록](https://github.com/barocss/barocss/issues/965#issuecomment-6078843720), 기준 커밋 `c835e081` |
+| 2색 원형 Path fill | 네이티브 검증 완료, Integration 대기 | [#970](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573), `57535890`, Scene v23 |
+| Renderer 배경색과 alpha | 네이티브 검증 완료, Integration 대기 | [#976](https://github.com/barocss/barocss/issues/976#issuecomment-6079211309), `da7b6872`, 독립 #965 parent |
+| Text 표시 | 호스트가 shaping과 atlas를 제공하는 glyph run 지원 | [#787](https://github.com/barocss/barocss/issues/787); 자동 font layout의 증거로 확대하지 않는다 |
+| Clip | 축 정렬 Frame clip 지원 | 현재 Scene은 회전된 Frame clip을 거부한다 |
+
+현재 최신 검증된 통합 기준은 #965다. #970과 #976이 통합되면 이 표와 모듈 계획을 실제 검증 기록에 따라 갱신한다.
+
+## 3. 우선순위와 제품 단계
+
+### 단계 A — 현재 표시 기능의 통합 마감
+
+**결과물:** 2색 선형·원형 Path fill과 Renderer 배경을 기존 Sprite/Path/입력/문서 API와 함께 사용할 수 있다.
+
+**현재 이슈:** #970과 #976. 두 기능의 독립 네이티브 커밋은 모두 #965의 검증된 통합 parent 위에 있다. Integration이 각 원본 delta를 한 번씩 채택한다. 공유 import 줄의 충돌이 있으면 두 기능의 추가 항목을 보존한다.
+
+**완료 조건:** 각 이슈가 CLOSED이고 별도의 통합 커밋 검증 기록이 있어야 한다. 빌드·타입·집중 probe와 실제 픽셀/입력/파일 흐름이 해당 기능을 확인해야 한다. Wiki의 상태 표를 갱신한다.
+
+### 단계 B — 변환된 컨테이너의 클리핑
+
+**사용자 결과:** Frame을 회전하거나 부모 아래에 배치해도 자식의 그림과 입력 영역이 Frame의 변환된 사각형 안에 남는다. 게임 패널, 차트 viewport와 다이어그램 그룹에서 사용한다.
+
+**다음 범위:** C2D-68 transformed frame clipping. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
+
+**필요한 결과물:** schema와 public Frame handle, renderer와 image/path/glyph pass, semantic hit와 conservative bounds, cold document reconstruction을 함께 처리한다. Frame 자신의 fill과 자식에 적용되는 clip의 순서를 명시한다. 원본 이미지나 glyph atlas를 변형하지 않는다.
+
+**실제 소비자:** 회전된 Frame 안에 Sprite와 Path를 넣는다. 바깥에 다른 객체를 배치한다. 안쪽/바깥쪽 픽셀과 semantic hit를 비교한다. 바깥 포인터가 아래 객체로 전달되는지 확인한다. 중첩 Frame, 비균일 부모 변환, 저장·새 캔버스 Open과 복원 핸들 편집을 확인한다.
+
+**완료 조건:** 새 버전의 허용/거부와 자원 한도를 probe로 확인한다. 실제 브라우저의 픽셀/포인터/파일 검증을 완료한다. 별도 통합 검증 후 종료한다.
+
+**뒤따르는 후보:** 명시적 Path mask. 이는 새 mask 참조의 수명, 자기 참조·순환 거부, stencil 또는 별도 자원의 소유권이 필요하다. Frame clip을 완료한 뒤 독립 스펙과 이슈로 판단한다.
+
+### 단계 C — 공개 API를 통한 작은 앱 완성
+
+**사용자 결과:** 소비자가 공개 import만으로 작은 2D 앱을 작성하고 유지할 수 있다.
+
+**결과물:** 다음 세 가지 호스트 흐름을 문서화하고 독립 실행한다.
+
+| 소비자 | 필수 흐름 | 확인할 결과 |
+|---|---|---|
+| 작은 게임 장면 | 이미지 로딩, atlas Sprite 애니메이션, Container 변환, host ticker, pointer capture | 실제 프레임 진행과 입력, 리소스 종료 |
+| 차트 장면 | Path builder, stroke/fill, pan/zoom, clip, hit stack | 실제 경계·선택·클리핑, 재편집 |
+| 다이어그램 장면 | 중첩 객체, glyph 표시, 포인터 이동, Save/Open, PNG | 새 캔버스에서 동일한 객체와 입력 복원 |
+
+기존 API와 예제를 먼저 사용한다. 실행 가능한 예제에서 반복 조립이 실제 문제로 확인되면 Application 또는 resource facade 이슈를 만든다. 새 facade는 기존 renderer/tree/ticker의 소유권과 오류를 재사용한다. 렌더링 시점과 scheduler 소유권은 새 스펙에서 명시한다.
+
+**완료 조건:** 코드 예제와 공개 타입이 일치한다. 소비자가 내부 파일이나 편집기 전용 모듈을 import하지 않는다. 사용한 API와 지원 한도를 설명한다. 기능별로 불필요한 전체 검증을 반복하지 않는다.
+
+### 단계 D — 소비자가 사용할 수 있는 텍스트 경로
+
+**사용자 결과:** 소비자가 텍스트의 표시 결과와 font 준비 상태를 예측할 수 있다.
+
+**현재 기반:** semantic text와 호스트가 제공한 glyph atlas/quad를 표시한다. 현재 증거는 일반 Unicode shaping 또는 자동 font layout을 인증하지 않는다.
+
+**다음 설계 후보:** 브라우저 font를 사용하는 제한된 Text adapter. 입력 text, font/style, logical size, DPR과 줄바꿈 정책을 계약으로 정한다. font loading은 호스트가 명시적으로 준비한다. adapter가 생성한 raster/atlas bytes의 크기와 소유권을 정의한다. 기존 image/glyph 자원 API를 재사용한다.
+
+**필요한 결정:** browser raster text와 host-shaped glyph run의 사용 목적, font 준비 실패, 지원 문자열/길이, multiline/측정 정책, texture 갱신 시점, dispose, 저장 문서에서 font와 raster의 관계를 명시한다. 각 결정은 구현 전에 Wiki와 이슈에 기록한다.
+
+**완료 조건:** 고정된 실제 font와 문자열에서 크기·픽셀·hit·DPR 결과를 확인한다. 텍스트 변경과 리소스 교체를 검사한다. 재열기 결과를 설명한다. 지원하지 않는 shaping/font 조건을 정확히 기록한다.
+
+### 단계 E — 합성, mask와 렌더링 자원
+
+**사용자 결과:** 화면 효과를 넣어도 리소스 한도, dispose와 복원 동작이 명확하다.
+
+**우선순위 후보:** 실제 앱 필요에 따라 blend 확장, Path mask, render texture, 제한된 filter 순서로 선정한다. 현재 normal/additive 지원은 각 이슈 기록을 따른다.
+
+각 이슈는 texture/FBO/stencil 자원, 최대 크기·개수·총 bytes, 상태 복원, 기존 Scene과 document 호환, semantic hit 정책과 실패 원자성을 정한다. 반투명 대상 위의 합성은 실제 픽셀로 확인한다. 효과가 다음 일반 객체의 GPU 상태에 영향을 주는지도 확인한다.
+
+**완료 조건:** 한 개의 효과가 실제 소비자에서 동작한다. 자원 거부와 dispose/context restoration을 확인한다. 넓은 filter 조합이나 고성능 지원은 별도 증거가 있을 때만 기록한다.
+
+### 단계 F — 독립 소비자 품질과 배포 준비
+
+**결과물:** 공개 API 가이드, 버전·단위·소유권 표, 독립 소비자 예제, 실제 설치 가능한 패키지 산출물과 검증 기록.
+
+- ESM 진입점과 TypeScript 선언의 외부 설치 소비를 단계 마감 시 확인한다. 기존 pack 증거를 먼저 확인하고 변경 위험이 있을 때 새 검증을 수행한다.
+- Scene 버전 추가 시 이전 버전의 정확한 입력 스키마와 공개 tree 업그레이드 정책을 기록한다. 파일 envelope와 renderer 호스트 설정의 차이를 설명한다.
+- 테스트한 브라우저, DPR, 실제 지원 한도와 첫 실패를 기록한다. 실행하지 않은 브라우저 지원을 완료로 표시하지 않는다.
+- 성능은 작은 실사용 장면과 측정된 병목에서 시작한다. CPU 제출, GPU render, atlas/texture bytes와 dispose 결과를 분리한다. 목표치는 측정 후 계약에 넣는다.
+- npm 배포·PR·릴리스는 별도 권한과 절차를 따른다.
+
+**완료 조건:** 외부 소비자가 문서대로 실행하고 리소스를 종료할 수 있다. 공개 API와 예제, 설치 산출물과 현재 Wiki 상태가 일치한다. 남은 결함은 구체적인 GitHub 이슈로 남긴다.
+
+## 4. 연속 실행과 Wiki 관리 규칙
+
+1. 각 실행은 GitHub 이슈, Wiki와 로컬 Git 상태를 먼저 확인한다. 완료한 작업을 다시 구현하지 않는다.
+2. 네이티브 작업이 끝나면 기존 open 이슈에서 다음 ready slice를 찾는다. 다른 lane의 작업을 중복 소유하지 않는다.
+3. 적합한 이슈가 없으면 이 로드맵의 다음 제품 단계를 선택한다. 중복을 조사하고 Wiki에 계약을 먼저 게시한다.
+4. Execute Canvas2D가 이슈를 직접 만들고 구현한다. Planner에게는 만든 이슈 번호만 공유한다.
+5. 의존 기능이 통합 대기면 깨끗한 다른 worktree에서 독립 기능을 진행할 수 있다. 대기 중인 원본 branch와 commit을 보존한다.
+6. 이슈 상태, 네이티브 SHA, 통합 SHA, 실제 소비자 결과가 바뀌면 로드맵·스펙·모듈 계획을 갱신한다.
+7. 필요한 검증이 통과하면 다음 작업으로 이동한다. 실제 실패나 새 위험이 있을 때만 검증을 넓힌다.
+8. 완료, 실패 또는 사용자 조치가 필요한 변화만 알린다. 변화가 없는 대기 상태를 반복 알리지 않는다.
+
+Canvas2D의 소유 경로는 `packages/barocss-canvas2d/**`와 `examples/canvas2d-scene/**`다. Integration이 공유 checkout과 develop의 유일한 작성자다. [#776](https://github.com/barocss/barocss/issues/776)의 Physics 소비자는 해당 lane과 합의된 공개 인터페이스를 사용한다.
