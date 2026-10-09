@@ -1,5 +1,12 @@
 # Canvas2D module plan and current status
 
+## 2026-10-10 C2D-75 병합과 C2D-79 구현 시작
+
+#1025 native `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `e4e188c714fb059b56b14840b71f967c635ee6a3`는 first parent `c38bd8d7` 뒤 local develop `343941b6f85efa08024dc79f9d0d1f2b3c93d13a`에 병합됐다. Integration의 exact 범위/코드 가용성 공지와 로컬 ancestry를 확인했다. 38개 package 경로이며 34개 파일은 native와 같다. README 2개/type 설정/root export의 충돌은 현재 Application/game과 mask 내용을 함께 보존했다. 상태는 **merged; integration validation pending**이다. 원본 [native 실행 기록6082690102](https://github.com/barocss/barocss/issues/1025#issuecomment-6082690102)을 보존하며 이번 Git 확인을 새 통합 build/UI/파일 실행으로 표시하지 않는다. 통합 후속 검증은 #674에 추적한다.
+
+준비된 #1054 C2D-79의 코드 의존성이 충족됐다. exact clean parent `343941b6`에서 branch `codex/canvas2d-1054`, managed worktree `/Users/user/.codex/worktrees/canvas2d-nested-masks-1054/barocss`로 구현을 시작했다. [claim6086996477](https://github.com/barocss/barocss/issues/1054#issuecomment-6086996477). 계약 fef6da8의 Scene26 depth2/Scene25 거부 유지/CPU·공통·이미지 predicate/128 fragment vector 한도를 구현하고 검증한다. 아직 native 완료가 아니다. #1024는 #1011 actual merge를 기다리고 #1052 원본과 deferred #1032를 보존한다.
+
+
 ## 2026-10-10 C2D-78 native 완료 — 통합 대기
 
 #994는 local develop `2237b37acf74ff6464f715eb77af5609f8e898b6`에 병합됐다. 앞서 병합된 #1037 `bace70f1`과 함께 원본 ancestry를 확인했다. 신규 game 파일은 원본과 같고 README/consumer tsconfig 충돌은 기존 Application/clip 내용과 game 추가를 함께 보존했다. 두 병합의 상태는 **merged; integration validation pending**이며 기존 native 실행 증거와 후속 통합 검증 큐를 유지한다. 아래 이전 관측의 #994 미통합 문구는 현재 상태가 아니다.
