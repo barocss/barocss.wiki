@@ -528,3 +528,9 @@ Actual Integration-owned strict52048sourcehost preserved nativeauthor52047 and u
 ## Merge-first diagnostic UI availability — 2026-10-10
 
 1066exact44464435→4eaac2fd merged00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e, sixowned UI/style/README/flowpaths. AssignedRenderEditor+Planner notices were tool-accepted; sourceerrorsversusPreviewnotice/Retry/Details/Restore andscope/genuineAPI availabilityrecorded. IntegratedUI/file/recoveryfollow-upisopen674; nativeactualfullflow isseparate. Earlier1047actualsource/file/compiledreceiptstilldescribesbaseline4446, not1066validation. Producer1059mixeddepthcodeisalso presentf043159f andnotifiedtoRenderEditor, withoneSphere/oneSurfacepacketlimit andactualhostsourcequalification; no genericmixededitortransaction isclaimed.
+
+## Merge-first mixed document availability — #1092
+
+Exact f043159f→680ff046 was adopted once at `475791e5fb2a42dd27cf446c1c86727f29497a7e`. The actual direct CAD importer/link was registered at `7c8a1446139b02df52c56628da488056d8b3839f`; all previous semantic lock data remains equal. [Merge receipt](https://github.com/barocss/barocss/issues/1092#issuecomment-6086591176); [open validation follow-up](https://github.com/barocss/barocss/issues/674#issuecomment-6086591499).
+
+Assigned Render Editor and Planner notices were tool-accepted. Render Editor acknowledged the exact code in comment6086484658. This is pure document/source qualification foundation: native `actualGL:false` and `appMixedMode:false`. Current Root library/source/API/cold-file checks are pending. Actual mixed application Open/Save/history/framebuffer/recovery belongs to active #1099. #1059 → #1092 → #1099 is the dependency route; direct public GPU consumption does not require Viewer #1075. Commercial normal/failure task UI and contextual Help/manual/draft/focus bindings belong in the existing focused feature flow, with no extra merge gate.
