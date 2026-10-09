@@ -1,5 +1,9 @@
 # Render Editor Product Roadmap
 
+## Latest owner requirement — commercial product UX
+
+Both editors target commercial authoring products. Follow [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract): refined task UI, complete staged feature/interaction inventory, contextual Help for explanations, honest capability status, stable viewport/focus and actual error recovery. packages/ holds reusable modules; apps/cad-editor and apps/render-editor are the full shadcn applications. Maintain references to established editors as design research. Current functional milestones continue; broader validation remains separately deferred.
+
 Status: owner-authorized roadmap published before startup Issues and Work creation. Implementation and validation require actual receipts.
 
 Owner decision: create the original public package `@barocss/render-editor` and a dedicated Execute Render Editor lane. The editor consumes our GPU, CAD, Viewer, Loader, and Physics libraries. It does not implement their engines.
