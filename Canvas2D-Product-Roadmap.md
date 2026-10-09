@@ -140,3 +140,7 @@
 8. 완료, 실패 또는 사용자 조치가 필요한 변화만 알린다. 변화가 없는 대기 상태를 반복 알리지 않는다.
 
 Canvas2D의 소유 경로는 `packages/barocss-canvas2d/**`와 `examples/canvas2d-scene/**`다. Integration이 공유 checkout과 develop의 유일한 작성자다. [#776](https://github.com/barocss/barocss/issues/776)의 Physics 소비자는 해당 lane과 합의된 공개 인터페이스를 사용한다.
+
+**소비자 좌표 계약 교정:** #995의 renderer hitTestAll 입력은 logical viewport다. renderer가 pan/zoom을 내부에서 역변환한다. host의 world/plot-local 계산은 데이터 편집과 tree pointer 전달에 사용한다. 코드 시작 전에 C2D-71의 모호한 world 입력을 교정했다.
+
+**개발 manifest 경계:** #1010에서 package.json만 Integration에 전달했다 ([소유권 기록](https://github.com/barocss/barocss/issues/1010#issuecomment-6080977924)). README/타입 설정과 현재 소비자 코드는 Canvas2D가 유지한다. source-default 개발과 dist 출판 맵의 통합은 별도 검증 대상이다.
