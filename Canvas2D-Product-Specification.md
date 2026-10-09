@@ -864,7 +864,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 ### C2D-79: two inherited copied polygon masks
 
-**Stage and readiness.** Prepared Stage E followup; no code yet. Execute Canvas2D owns the package/example paths. Implement only after #1025 is CLOSED with preserved native ancestry and a separate verified merged-head receipt. Record that exact clean parent. Application, game/text consumers and deferred package acceptance are not prerequisites. Keep all pending native worktrees intact.
+**Stage and readiness.** [#1054](https://github.com/barocss/barocss/issues/1054), OPEN / dependency waiting. Contract `fef6da8` was published before Issue/code. Prepared Stage E followup; no code yet. Execute Canvas2D owns the package/example paths. Implement only after #1025 is CLOSED with preserved native ancestry and a separate verified merged-head receipt. Record that exact clean parent. Application, game/text consumers and deferred package acceptance are not prerequisites. Keep all pending native worktrees intact.
 
 **Source-backed product gap.** The pending C2D-75 implementation explicitly rejects a masked group below another masked group in schema.ts543 and renderer.ts202. Its draw payload and shared common/image mask uniforms hold one contour. A host cannot combine an outer shaped panel with an inner shaped thumbnail without flattening the hierarchy or replacing one crop. This followup permits two copied group-local masks on one ancestor chain. It extends the existing value-owned mask model; it does not introduce referenced Path handles, Boolean geometry or a general filter system. All-state nested-polygon search found #1025/#983 and unrelated CAD cards, with no separate Canvas2D followup.
 
