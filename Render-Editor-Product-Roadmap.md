@@ -396,6 +396,12 @@ Start only after an exact GPU render-pass/scene contract and Viewer consumer agr
 
 GPU owns the compiler/render-pass change. Viewer owns any public mode/state/lifecycle facade change. Render Editor owns authoring data and host controls only.
 
+### Bounded Stage5 consumer decision — 2026-10-10
+
+[GPU #1059 compatibility receipt](https://github.com/barocss/barocss/issues/1059#issuecomment-6084140203) records the actual future editor requirement after reading immutable GPU specification `cff284bdc0ea7896abe20408929a916e0fff45d6`. The copied qualified Surface packet is sufficient as GPU display input when the editor/Viewer host retains and cold-validates the complete original CAD document/source/revision, regenerates the packet through actual CAD, and keeps host revision/digest checks outside GPU packet certification. No GPU native-source-reconstruction getter is required by this first consumer.
+
+The proposed one-Sphere/one-Surface profile remains additive and planned. Current multi-object source1 files must never be silently reduced to fit it. Complete frame update, defensive CPU frame copies, structured live-retention versus unavailable results, backing-pixel resize retention, loss-time disposal and explicit re-mount after restoration are required in the provider's final freeze. Empty/missing inputs are named refusals in that profile; no invented clear sentinel or private framebuffer composition. The #1047 renderer/context receipt does not prove mixed-depth runtime. Viewer replacement stays #1061. Startup and full source1 editing remain independent.
+
 ## 11. Stage 6 — animation, render controls and bounded export
 
 Begin with concrete user scenarios and existing package capability tests. Proposed formats and controls are not current exports. No independent retired Motion package is silently revived.
