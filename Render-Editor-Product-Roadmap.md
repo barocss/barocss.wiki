@@ -6,7 +6,7 @@ Both editors target commercial authoring products. Follow [Commercial Editor UI 
 
 ## Native RE-M1 receipt — 2026-10-10
 
-[#1047](https://github.com/barocss/barocss/issues/1047) is **native verified**, with serial Integration adoption still pending under [#1051](https://github.com/barocss/barocss/issues/1051). Registry publication and broad commercial quality acceptance have not occurred.
+[#1047](https://github.com/barocss/barocss/issues/1047) is **native verified and locally integrated**. [Integration receipt6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634) records exact native44464435 adoption once at `7ba424b6cf2657a5c69db09acc716c71d104812a`; shared [#1051](https://github.com/barocss/barocss/issues/1051#issuecomment-6085004450) registration is `84ee44ea9e045aff4199a4ff2ec047fbf8e48bc4`. Native1058/1060 fixes were contained in that aggregate, not reapplied separately. Registry publication and broad commercial quality acceptance have not occurred. #1066 remains a separate native UI delta awaiting its own adoption receipt.
 
 - Frozen accepted parent: `397ac1e591375d8b5ce67ffc859bebcbd98db409`.
 - Exact clean native child: `444644354c799cdec6271916f929b1e190ced96e`, branch `codex/render-editor-1047`.
@@ -27,6 +27,10 @@ Main task UI now has concise File/Edit/Workspace/Help commands, object names, dr
 
 Next owned stage is [#1048](https://github.com/barocss/barocss/issues/1048): freeze the next versioned original-native asset document and qualified display contract. Data/qualification work can proceed independently; whole-scene visible Open must use the supported restriction or provider seam frozen in [#1061](https://github.com/barocss/barocss/issues/1061). Existing Viewer transactions are not silently composed into an atomicity promise.
 
+### Separate shared acceptance for RE-M1
+
+Integration executed affected app/library/dependency builds and an explicit actual published root/React/type/CSS consumer. Its own52048 source app and CUA actions performed physical two-object edits/cameraZ9, genuine853-byte Save -> fresh native Open -> re-edit ->854-byte Save, preserving source/three original IDs/camera. An observation helper's incorrect compileGpu signature was repaired separately; product/build/browser did not need replay. Its stable geometry-region screenshot comparison is not a direct full readPixels or native fault/context/resource replay. Author52047 was preserved. Compiled React browser mounting, installed-package graph, registry publication and global quality remain unclaimed. Original native6084084763 and #1066 native4eaac2fd receipts stay distinct.
+
 ## Native task-state refinement — #1066, 2026-10-10
 
 [#1066](https://github.com/barocss/barocss/issues/1066) is native verified at clean `4eaac2fdbdb60d7a6dfe689a3fc5bf0c00fe3212`, parent `444644354c799cdec6271916f929b1e190ced96e`. This is a six-file React/app/copy/style/existing-flow delta. Original #1047 native source/compiled receipts and first failures are unchanged. Sole Integration adoption remains separate.
@@ -43,14 +47,14 @@ Each row states the current user task and its real boundary. Native implementati
 
 | Stage / task | Interaction and authority | Provider / refusal / focus boundary | Issue and status |
 | --- | --- | --- | --- |
-| Scene workspace | File/Edit menus, project hash routes, two genuine three-object scenes; accepted-only local project cache | Host owns navigation/storage; workspace is tab-local and Help states file persistence | #1047 native verified; #1051 adoption pending |
+| Scene workspace | File/Edit menus, project hash routes, two genuine three-object scenes; accepted-only local project cache | Host owns navigation/storage; workspace is tab-local and Help states file persistence | #1047 locally integrated; #1051 registered |
 | Original source authoring | Edit full original source, Apply/Discard, add/remove/reorder objects; source text and IDs remain authoritative | Actual compileGpu/source1 limits; diagnostics keep original draft and applied frame; no second parser | #1047 native verified for the bounded source flow |
 | Object inventory / selection | Copied real object name/type list, active row locates real source declaration | UI selection is not precise SDF canvas picking; structured object gizmos/inspector authoring require a later scoped contract | #1047 bounded native selection; later scope under #1029 |
 | Camera authoring | Position/target/field of view; Up and clips expand on request; drafts Apply independently | Public validateMeshCamera/setCamera; scene units/degrees; source IDs unchanged; invalid input retained | #1047 native verified |
 | Accepted history | Source and camera Undo/Redo after visible acceptance; increasing editor revisions | 32 entries /4MiB; candidate and renderer refusal do not advance history; editable keyboard commands are excluded | #1047 native verified; physical IME certification deferred |
 | Native file lifecycle | Native picker, File.size precheck, download, fresh Open/re-edit; actual dirty Apply/Discard/Cancel | Original authored JSON only; late read refuses after a new draft; browser download does not prove unrestricted disk persistence | #1047 native verified |
-| Error / recovery | Separate counted Source errors and Preview notice; retained Retry versus unavailable Restore; optional machine Details | Live refusal preserves dimensions/pixels/focus; loss preserves CPU authority, not old pixels; first receipts remain | #1058/#1060/#1066 native verified; adoption pending |
-| Reusable distribution | Pure session/controller; React viewport/panels/slots/callbacks; explicit CSS | Public src defaults, full dist publishConfig; existing GPU engine remains external; no app router/files in module | #1047 native verified; #1051 shared registration |
+| Error / recovery | Separate counted Source errors and Preview notice; retained Retry versus unavailable Restore; optional machine Details | Live refusal preserves dimensions/pixels/focus; loss preserves CPU authority, not old pixels; first receipts remain | #1058/#1060 integrated in startup; #1066 native, separate adoption pending |
+| Reusable distribution | Pure session/controller; React viewport/panels/slots/callbacks; explicit CSS | Public src defaults, full dist publishConfig; existing GPU engine remains external; no app router/files in module | #1047 local source/compiled consumer accepted; #1051 registered |
 | Original native CAD assets | Preserve complete CAD documents/source/revisions; qualified asset tree and selected1..4display refs | #1061 author-native replacement; CAD/Loader rebuild, explicit units/poses; GPU1072 Face mode is a distinct later route | #1048 schema/app consumer planned; serial provider availability separate |
 | Qualified appearance | Material source and bounded declared uniforms, light and view controls; contextual Surface target | Actual opaque profile; visible qualified Surface,1..4objects, selection-highlight restrictions; no SDF material claim | #1049 planned after qualified native admission |
 | Rigid preview | Edit/play/pause/step/reset; save initial proxy/configuration and recreate world on Reset | Actual Physics/Viewer; host fixed clock; transient state never overwrites original CAD; no engineering-load certification | #1050 planned |
