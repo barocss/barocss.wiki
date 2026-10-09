@@ -506,7 +506,7 @@ A Canvas node ID is a Canvas identity, not a CAD Curve/Face/Edge ID. Any CAD pro
 
 **Bounded acceptance.** Begin from the separately verified #911 merged head. Run the affected Node 22 build, strict compiled consumer types and a focused v0–v15 scale/refusal/round-trip probe. In actual Chromium/WebGL2, use an asymmetric two-color RGBA8 image to show its horizontal and vertical mirror by exact pixels and hit/pointer at both positions; compare with unmodified registered bytes. Check a pivoted rectangle and mirrored parent/child point conversion and bounds, a clipped frame, and a path with a hole under reflection. A rejected zero or too-small scale must retain prior pixels and hits. Browser Save an actual v1 Scene v15 document, chooser-Open on a fresh canvas/tree, compare pixels/hits/scale, then edit the restored handle back to positive scale. Record native and separate merged-head receipts. This bounded test does not establish arbitrary SVG/CSS transform parity or broad device support.
 
-### C2D-55: bounded sprite interaction rectangle
+### C2D-55: bounded sprite interaction rectangle ([#918](https://github.com/barocss/barocss/issues/918))
 
 **Problem and user.** A transparent sprite texel currently lets an underlying object receive the semantic hit. A character with transparent padding needs a stable area for selection and dragging without repainting its texture or adding a visible rectangle to the scene. One authored sprite hit rectangle gives the host an explicit interaction target while leaving its image and document assets intact.
 
@@ -578,7 +578,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 
 | C2D-54 signed display-object scale and mirroring | Face an authored sprite or grouped shape in the opposite direction without changing image bytes or child coordinates | Canvas2D Scene v15/schema/renderer/tree/consumer; requires separately verified #911 merged head | [#917](https://github.com/barocss/barocss/issues/917) CLOSED; specification first at `10e4a66`; native `0fc0485c` [verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072273373), local `develop` merge `6ed9850a` [separately verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072304435) |
 
-| C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | Wiki product contract specified before Issue; Issue and native implementation pending |
+| C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | [#918](https://github.com/barocss/barocss/issues/918) OPEN; specification first at `98b5fdf`; native implementation pending |
 
 ## 5. Delivery rules and open decisions
 
