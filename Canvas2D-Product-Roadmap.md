@@ -27,12 +27,12 @@
 | Sprite 이미지, atlas, 애니메이션, nine-slice, 반복 | 구현 및 로컬 통합 | [#843](https://github.com/barocss/barocss/issues/843), [#838](https://github.com/barocss/barocss/issues/838), [#897](https://github.com/barocss/barocss/issues/897), [#900](https://github.com/barocss/barocss/issues/900) |
 | Path builder, fill, stroke cap/join/dash | 구현 및 로컬 통합 | [#933](https://github.com/barocss/barocss/issues/933), [#938](https://github.com/barocss/barocss/issues/938), [#944](https://github.com/barocss/barocss/issues/944), [#948](https://github.com/barocss/barocss/issues/948), [#960](https://github.com/barocss/barocss/issues/960) |
 | 2색 선형 Path fill | Scene v22 로컬 통합 및 별도 검증 완료 | [#965의 통합 기록](https://github.com/barocss/barocss/issues/965#issuecomment-6078843720), 기준 커밋 `c835e081` |
-| 2색 원형 Path fill | 네이티브 검증 완료, Integration 대기 | [#970](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573), `57535890`, Scene v23 |
-| Renderer 배경색과 alpha | 네이티브 검증 완료, Integration 대기 | [#976](https://github.com/barocss/barocss/issues/976#issuecomment-6079211309), `da7b6872`, 독립 #965 parent |
+| 2색 원형 Path fill | 로컬 통합·실제 소비 검증 완료 | [#970 통합 기록](https://github.com/barocss/barocss/issues/970#issuecomment-6079511183), `58848034`, Scene v23. 포인터·픽셀·저장·열기·재편집 통과 |
+| Renderer 배경색과 alpha | 로컬 통합·실제 소비 검증 완료 | [#976 통합 기록](https://github.com/barocss/barocss/issues/976#issuecomment-6079554425), `f217cd70`. 배경 합성·Scene v23 파일·PNG 통과. 원형 fill 보존 |
 | Text 표시 | 호스트가 shaping과 atlas를 제공하는 glyph run 지원 | [#787](https://github.com/barocss/barocss/issues/787); 자동 font layout의 증거로 확대하지 않는다 |
 | Clip | 축 정렬 Frame clip 지원 | 현재 Scene은 회전된 Frame clip을 거부한다 |
 
-현재 최신 검증된 통합 기준은 #965다. #970과 #976이 통합되면 이 표와 모듈 계획을 실제 검증 기록에 따라 갱신한다.
+현재 최신 검증된 통합 기준은 #976의 `f217cd70`이다. #970과 #976은 CLOSED이며, 각 통합 커밋의 실제 검증 기록을 위 표에 연결했다. 배포 상태는 별도다.
 
 ## 3. 우선순위와 제품 단계
 
@@ -40,7 +40,7 @@
 
 **결과물:** 2색 선형·원형 Path fill과 Renderer 배경을 기존 Sprite/Path/입력/문서 API와 함께 사용할 수 있다.
 
-**현재 이슈:** #970과 #976. 두 기능의 독립 네이티브 커밋은 모두 #965의 검증된 통합 parent 위에 있다. Integration이 각 원본 delta를 한 번씩 채택한다. 공유 import 줄의 충돌이 있으면 두 기능의 추가 항목을 보존한다.
+**완료 이슈:** #970과 #976. Integration이 각 원본 delta를 한 번씩 채택했다. #976 import와 타입 검사 설정 충돌은 두 기능을 보존해 정리했다. #976 뒤의 원형 fill 프로브와 실제 픽셀도 통과했다. 다음 이슈 #983의 #970 선행 조건은 충족됐다.
 
 **완료 조건:** 각 이슈가 CLOSED이고 별도의 통합 커밋 검증 기록이 있어야 한다. 빌드·타입·집중 probe와 실제 픽셀/입력/파일 흐름이 해당 기능을 확인해야 한다. Wiki의 상태 표를 갱신한다.
 
