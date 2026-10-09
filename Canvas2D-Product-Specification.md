@@ -1,5 +1,12 @@
 # Canvas2D product specification
 
+## 2026-10-10 C2D-75 병합과 C2D-79 구현 시작
+
+#1025 native `ab81aacade3def44e1736ab0b935a8f6b72278ae` → `e4e188c714fb059b56b14840b71f967c635ee6a3`는 first parent `c38bd8d7` 뒤 local develop `343941b6f85efa08024dc79f9d0d1f2b3c93d13a`에 병합됐다. Integration의 exact 범위/코드 가용성 공지와 로컬 ancestry를 확인했다. 38개 package 경로이며 34개 파일은 native와 같다. README 2개/type 설정/root export의 충돌은 현재 Application/game과 mask 내용을 함께 보존했다. 상태는 **merged; integration validation pending**이다. 원본 [native 실행 기록6082690102](https://github.com/barocss/barocss/issues/1025#issuecomment-6082690102)을 보존하며 이번 Git 확인을 새 통합 build/UI/파일 실행으로 표시하지 않는다. 통합 후속 검증은 #674에 추적한다.
+
+준비된 #1054 C2D-79의 코드 의존성이 충족됐다. exact clean parent `343941b6`에서 branch `codex/canvas2d-1054`, managed worktree `/Users/user/.codex/worktrees/canvas2d-nested-masks-1054/barocss`로 구현을 시작했다. [claim6086996477](https://github.com/barocss/barocss/issues/1054#issuecomment-6086996477). 계약 fef6da8의 Scene26 depth2/Scene25 거부 유지/CPU·공통·이미지 predicate/128 fragment vector 한도를 구현하고 검증한다. 아직 native 완료가 아니다. #1024는 #1011 actual merge를 기다리고 #1052 원본과 deferred #1032를 보존한다.
+
+
 ## 2026-10-10 C2D-78 native 완료 — 통합 대기
 
 #994는 local develop `2237b37acf74ff6464f715eb77af5609f8e898b6`에 병합됐다. 앞서 병합된 #1037 `bace70f1`과 함께 원본 ancestry를 확인했다. 신규 game 파일은 원본과 같고 README/consumer tsconfig 충돌은 기존 Application/clip 내용과 game 추가를 함께 보존했다. 두 병합의 상태는 **merged; integration validation pending**이며 기존 native 실행 증거와 후속 통합 검증 큐를 유지한다. 아래 이전 관측의 #994 미통합 문구는 현재 상태가 아니다.
@@ -994,12 +1001,12 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-73 bounded browser-font raster text | Prepare a browser-font label, swap atomically, reopen saved bytes and edit | Consumer only; verified #976 f217cd70, no #983 dependency | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; native c4ee321a verified, Integration pending |
 
 | C2D-74 public browser text raster | Bounded measured label as owned RGBA and whole-label glyph layout | Canvas2D root helper; verified #1011 merge | [#1024](https://github.com/barocss/barocss/issues/1024) OPEN; dependency waiting, no code |
-| C2D-75 copied polygon group mask | One copied concave group crop shared by paint/hit | Canvas2D Scene25; accepted common ab81aac | [#1025](https://github.com/barocss/barocss/issues/1025) OPEN; nativee4e188c7 verified, Integration pending |
+| C2D-75 copied polygon group mask | One copied concave group crop shared by paint/hit | Canvas2D Scene25; accepted common ab81aac | [#1025](https://github.com/barocss/barocss/issues/1025) OPEN; nativee4e188c7 → merge343941b6; integration validation pending |
 | C2D-76 installed tarball checkpoint | External installed ESM/types/browser receipt | Package-quality owner schedule | [#1032](https://github.com/barocss/barocss/issues/1032) DEFERRED; source draft only, no executed pack/install |
 | C2D-77 owned Application | Normal updates then one render, explicit owned disposal | Canvas2D root factory; accepted common ab81aac | [#1037](https://github.com/barocss/barocss/issues/1037) OPEN; native5f24d057 → mergebace70f1; integration validation pending |
 | C2D-78 game Application adoption | Existing atlas game uses Application while host keeps input/load/animation | Consumer only; announced #994/#1037 merges + native proof at exact2237b37a | [#1052](https://github.com/barocss/barocss/issues/1052) OPEN; nativeaec8935f complete, Integration pending |
 
-| C2D-79 two inherited copied polygon masks | Outer panel and inner thumbnail masks intersect paint/hit with depth2 and fixed resource limits | Canvas2D Scene26; separately verified #1025 merge | [#1054](https://github.com/barocss/barocss/issues/1054) OPEN; contractfef6da8 prepared, dependency waiting, no code |
+| C2D-79 two inherited copied polygon masks | Outer panel and inner thumbnail masks intersect paint/hit with depth2 and fixed resource limits | Canvas2D Scene26; separately verified #1025 merge | [#1054](https://github.com/barocss/barocss/issues/1054) OPEN; contractfef6da8; implementing on exact343941b6 |
 
 ## 5. Delivery rules and open decisions
 
