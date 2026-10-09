@@ -94,7 +94,7 @@
 
 **사용자 결과:** 화면 효과를 넣어도 리소스 한도, dispose와 복원 동작이 명확하다.
 
-**다음 독립 계약:** C2D-75 copied polygon mask. 검증된 #983 c731a0fd 위에서 구현할 수 있고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. 아직 코드와 실행 증거는 없다. render texture/filter와 추가 blend는 실제 필요에 따라 다음 계약으로 판단한다.
+**다음 독립 계약:** C2D-75 copied polygon mask. accepted #1010 ab81aac에 보존된 #983 runtime 위에서 구현했고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. nativee4e188c7에서 Node22/type/focused probe와 실제 WebGL2 픽셀·포인터·문서/PNG/context restoration을 통과했다. 별도 통합 대기다. render texture/filter와 추가 blend는 실제 필요에 따라 다음 계약으로 판단한다.
 
 각 이슈는 texture/FBO/stencil 자원, 최대 크기·개수·총 bytes, 상태 복원, 기존 Scene과 document 호환, semantic hit 정책과 실패 원자성을 정한다. 반투명 대상 위의 합성은 실제 픽셀로 확인한다. 효과가 다음 일반 객체의 GPU 상태에 영향을 주는지도 확인한다.
 
@@ -125,7 +125,6 @@
 | 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | 검증된 #983 c731a0fd | native15fcd7a5 검증 완료, 별도 통합 대기 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
 | 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | 별도 verified #1011 merge | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
 | 통합 대기 E | [#1025](https://github.com/barocss/barocss/issues/1025) C2D-75 copied polygon group mask | accepted common ab81aac / verified #983 runtime | 계약d19afaf 선게시; nativee4e188c7 검증 완료, 별도 통합 대기 | concave crop paint/hit·frame교집합·파일복원·contextrestore |
-
 | 다음 독립 F | [#1032](https://github.com/barocss/barocss/issues/1032) C2D-76 installed tarball acceptance | accepted #1010 ab81aac | 계약7be7ec7 선게시/Issue 생성; 독립 ready | 실제pack/offline설치/installed ESM·types/외부 browser Save·Open |
 
 세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 검증된 #983 c731a0fd에서 독립 native 검증을 마쳤고 별도 통합 대기다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
