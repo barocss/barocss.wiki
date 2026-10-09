@@ -1,3 +1,5 @@
+[CAD Editor precise roadmap](CAD-Editor-Product-Roadmap) · [Render Editor precise roadmap](Render-Editor-Product-Roadmap) — new module packages and separate shadcn apps.
+
 [CAD and Render Editor architecture proposal](3D-Editor-Architecture) — source-backed roles and first workflows in #1029.
 
 [Development source and published entry conventions](3D-Library-Development-Conventions) — owner-approved #1010 conversion, implementation pending.

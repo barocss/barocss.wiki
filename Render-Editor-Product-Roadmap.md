@@ -1,0 +1,405 @@
+# Render Editor Product Roadmap
+
+Status: owner-authorized roadmap published before startup Issues and Work creation. Implementation and validation require actual receipts.
+
+Owner decision: create the original public package `@barocss/render-editor` and a dedicated Execute Render Editor lane. The editor consumes our GPU, CAD, Viewer, Loader, and Physics libraries. It does not implement their engines.
+
+Parent coordination: own 3D library family #660, serial Integration #674, and editor planning #1029. Existing module authors choose their work order. These stages express dependencies, not a global FIFO or Planner approval gate.
+
+## 1. Product result
+
+A user writes a GPU scene, sees compiler diagnostics, applies a valid edit, saves the original source, opens it in a fresh editor, and edits it again. Later the same product loads native CAD assets, authors supported opaque materials, controls a Viewer scene, and previews explicitly configured Physics proxies. A true combined SDF and CAD depth view is a separate renderer capability with its own contract.
+
+The first delivery is a reusable module in `packages/barocss-render-editor` plus a full shadcn-based application in `apps/render-editor`. The CAD application belongs in `apps/cad-editor`. This replaces the earlier tentative example-host structure. A generated screenshot, an internal demo harness, or a folder of renderer fixtures does not replace those outputs.
+
+## 2. Evidence and current boundaries
+
+This draft inspected local Integration at `397ac1e591375d8b5ce67ffc859bebcbd98db409`. Accepted source-default #1010, `ab81aacade3def44e1736ab0b935a8f6b72278ae`, is an ancestor. This draft ran no build or browser flow.
+
+Current reusable APIs:
+
+| Provider | Actual public API | Boundary |
+| --- | --- | --- |
+| GPU scene | `compileGpu`, `parseScene`, `compileScene`, `mountScene`, `SceneRenderer.update` | Scene source0 is the default; source1 needs explicit `{sourceVersion:1}`. The first editor fixes source1. SDF objects are GPU authored geometry, not native CAD Bodies. |
+| GPU camera | `validateMeshCamera`, `prepareCamera`, actual `SceneRenderer.setCamera`, `resize`, `readPixels`, `dispose` | `setCamera` is a real existing API. It is a separate camera transaction. It does not prove a combined source/camera/material transaction. |
+| GPU material | `compileMeshMaterial`, `validateMeshMaterialIR`, `lowerMeshMaterial`; public `MeshMaterialBinding` type | Current profile is `mesh-opaque-fragment-v0`. The binding validator is internal, not a promised public editor dependency. No caller GLSL. |
+| CAD | `compileCadModel`, `createCadDocument`, `serializeCadDocument`, `parseCadDocument`, `validateCadDocumentResult` | Original source, coefficients, parameters, IDs, revision, units and native query results remain CAD authority. |
+| Loader | Public `./native`, `./document`, `./model-set` and named renderer entries | Loader validates/routes native assets and owns its result resources. Adapter output does not become editable CAD authority. |
+| Viewer | `createViewer`, `loadNative`, `loadDocument`, `loadModelSet`, `setView`, `attachPointerControls`, `attachKeyboardControls`, `pickGeometry`, `selectGeometry`, `setVisibleGeometry`, `setSurfaceMaterial`, `applyGeometryMotionFrame`, `projectNativePoint`, `clear`, `dispose` | Current primitive display is bounded to 1–4 Surface/Curve objects. Qualified material binding has additional selection and visibility limits. No GPU SDF source admission API exists on Viewer. |
+| Physics | `createPhysicsWorld`, `getState`, fixed-step `step`, `dispose`; `./cad-proxy` admission/pose helpers | SI units and explicit primitive proxies. Current world state is not a universal editable restart file. Simulation is distinct from original CAD geometry. |
+
+Source evidence:
+
+- `packages/barocss-gpu/src/index.ts`: supported public exports.
+- `packages/barocss-gpu/src/gpu-compiler.ts`: `GpuCompileInput`, diagnostics and scene-versus-indexed-mesh execution.
+- `packages/barocss-gpu/src/scene-front.ts`: source1 grammar and parser limits.
+- `packages/barocss-gpu/src/renderer.ts`: source update retention, camera update, resize and disposal.
+- `packages/barocss-gpu/src/mesh-material.ts`: compiler, reconstructed IR and bounded opaque material profile.
+- `packages/barocss-viewer/src/index.ts`: accepted native scene, camera/input, qualified materials, display pose and lifecycle.
+- `packages/barocss-physics/src/types.ts`: actual world/config/command API and SI units.
+- `examples/workspace-source/`: accepted ordinary source imports and separate transitive published-map compiled check.
+- `examples/gpu-scene/app.js` and `material-authoring-flow.mjs`: existing scene Apply and material source/diagnostic behavior. The latter is a verification host, not a complete saved-document editor.
+- `examples/viewer-object-tree`, `viewer-multi-material`, and `physics-viewer-scene`: existing consumer patterns.
+- `examples/cad-preview/src/components/ui` and `editor-app.tsx`: installed React/Radix/shadcn-style components and layout patterns. Native controller code is not a shared Render Editor engine.
+
+## 3. Package and lane ownership
+
+New dedicated package paths:
+
+```text
+packages/barocss-render-editor/**
+apps/render-editor/**
+```
+
+Execute Render Editor owns the package session/document/controller/React/lifecycle code and the full application in an isolated checkout. It owns the editor roadmap and scoped child contracts after publication. It may use up to two transient helpers on disjoint files. The primary owns the accepted contract, final committed build/flow, native receipt and handoff.
+
+All primary and helper agents use `gpt-6.1-sol` with high reasoning under the current owner instruction. A helper is not a new permanent Work.
+
+Module authors retain their GPU/CAD/Viewer/Loader/Physics runtime files. A required provider change is frozen in its existing or duplicate-checked module Issue, then implemented by its module owner. The Render Editor does not copy a CAD controller, evaluator, tessellator, shader kernel, Viewer renderer, solver, or input engine.
+
+`@barocss/render` renders DOM/CSS applications. Its runtime is not a 3D geometry or rendering kernel and is not copied into this package.
+
+Integration alone writes the shared integration checkout and root/shared/lock paths. Expected startup root edits are limited to:
+
+| File | Purpose | Writer |
+| --- | --- | --- |
+| `pnpm-workspace.yaml` | Existing `apps/*` and `packages/*` wildcards already register both new paths. Change only if an actual workspace rule requires it. | Integration |
+| root `package.json` | Add one explicit `dev:render-editor` command and a focused host command if needed. Preserve existing `dev:cad`, `dev:gpu` and release commands. | Integration |
+| `pnpm-lock.yaml` | Record actual workspace importers and reused installed dependency versions. No dependency download is implied. | Integration |
+| Shared policy/static/tooling or extracted UI paths | Only a demonstrated small overlap with an exact frozen path. | Integration |
+
+The editor author proposes these patches in its startup Issue. It does not edit them concurrently. The actual CAD Editor application is `apps/cad-editor`. The actual Render Editor application is `apps/render-editor`. Both use the existing installed shadcn-based UI patterns and have separate application compositions and documents. This latest owner decision supersedes tentative example-host paths in #1029. A shared UI extraction needs an explicit Integration-owned path and a real second consumer; it is not a startup framework task.
+
+## 4. Public development and publishing convention
+
+Proposed package metadata:
+
+- Name `@barocss/render-editor`.
+- Version `0.0.0-experimental`, `private:false`, ESM, MIT, `publishConfig.access:public`.
+- Development `main`, `types` and all exports use actual `src` files.
+- `publishConfig.main`, `publishConfig.types` and the complete `publishConfig.exports` use matching emitted `dist` files.
+- Initial entries: root pure session API, `./react` UI API, `./style.css` style asset.
+- No new required source condition and no per-package source alias.
+- Root imports do not import React, mount a renderer, access DOM, start a clock, install global listeners, fetch assets or write files.
+- The React entry imports React and supplies reusable editor panels/viewport lifecycle through an owned adapter. Application menus, native file picker/download, workspace/project routing and sample fixtures belong to `apps/render-editor`, not the library.
+- CSS is an explicit asset. The host imports `@barocss/render-editor/style.css`; the root does not secretly inject style tags.
+- Keep CSS side effects explicit. Preserve CSS in compiled output and package files.
+- React is an explicit peer for the React entry. Reuse installed React 19.2.3 and existing component patterns. Do not add a UI/runtime dependency to solve an already covered task.
+- The first runtime dependency is `@barocss/gpu:workspace:*`. Add CAD/Loader/Viewer/Physics workspace dependencies when their stages actually import them, through Integration's importer/lock reconciliation.
+
+Proposed entry mapping:
+
+| Entry | Development | Publishing override |
+| --- | --- | --- |
+| `.` | `src/index.ts` | `dist/index.js`, `dist/index.d.ts` |
+| `./react` | `src/react.tsx` | `dist/react.js`, `dist/react.d.ts` |
+| `./style.css` | `src/style.css` | `dist/style.css` |
+
+A public configuration is not registry publication. No `pnpm pack`, npm publish, deployment, release, product push or PR is authorized by this roadmap. #801 and the existing Release 0.12.2 authority remain separate.
+
+## 5. Authoring authority and persistence
+
+The Render Editor document is a new explicitly named host authoring format. It is not a new CAD source version, CAD document, GPU IR version, or Physics snapshot protocol.
+
+Authority rules:
+
+1. Save original GPU scene/material source, supported source/profile versions, authored parameters and qualified bindings.
+2. Save original CAD source/document or an explicit asset reference with required revision/hash rules. Never replace it with a mesh or glTF and claim editable native recovery.
+3. Keep original IDs separate from editor row IDs, asset aliases, simulated body IDs and derived display identities.
+4. Save display pose/visibility/camera as display settings with explicit frame and units.
+5. Save Physics initial configuration and explicit proxy bindings. Save a command sequence only under a later bounded replay contract. Do not serialize live pointers or imply `getState()` is a supported general restore input.
+6. AST/IR/lowered GLSL, tessellation, sample points, Float32 buffers, GL resources and screenshots are derived outputs. Recompile or rebuild them after Open.
+7. Native measurements report original authored geometry. Moving/scaling the display or simulating a proxy does not rewrite dimensions or coefficients.
+8. Blob URLs and local HTTP URLs are runtime transport, not persistent asset authority. Revoke owned URLs and preserve caller resources.
+
+Use explicit document migrations only after a real second schema. Do not accept unknown fields, silently repair versions, round source values, or normalize source text on first Save/Open.
+
+## 6. First startup milestone — package plus source1 scene authoring
+
+Name: **RE-M1 — Edit, inspect, save and reopen a multi-object GPU scene and camera**.
+
+Readiness: ready to freeze at an actual clean current Integration parent. Existing GPU source1 compiler/renderer and accepted #1010 source development are the runtime providers. CAD editor, Viewer cloth, native high-degree sampling and mixed-depth rendering are not dependencies of this milestone.
+
+### 6.1 First files
+
+Suggested exact startup files, frozen before implementation:
+
+```text
+packages/barocss-render-editor/package.json
+packages/barocss-render-editor/tsconfig.json
+packages/barocss-render-editor/README.md
+packages/barocss-render-editor/LICENSE
+packages/barocss-render-editor/src/index.ts
+packages/barocss-render-editor/src/document.ts
+packages/barocss-render-editor/src/session.ts
+packages/barocss-render-editor/src/errors.ts
+packages/barocss-render-editor/src/controller.ts
+packages/barocss-render-editor/src/scene-viewport.ts
+packages/barocss-render-editor/src/react.tsx
+packages/barocss-render-editor/src/style.css
+packages/barocss-render-editor/scripts/copy-css.mjs
+apps/render-editor/package.json
+apps/render-editor/index.html
+apps/render-editor/vite.config.ts
+apps/render-editor/src/main.tsx
+apps/render-editor/src/app.tsx
+apps/render-editor/src/workspace.ts
+apps/render-editor/src/file-actions.ts
+apps/render-editor/src/fixtures/initial-scene.ts
+apps/render-editor/README.md
+apps/render-editor/source-flow.mjs
+apps/render-editor/compiled-flow.mjs
+```
+
+The list is a proposed small implementation split, not evidence that these paths exist. The primary may reduce it before the Issue freeze. No new service, kernel or general plugin registry is required.
+
+Helper A may own only `document.ts`, `session.ts`, `errors.ts` and the CPU flow. Helper B may own only the React entry/style/reference host. The primary owns package/config/barrel/viewport adapter, contract, reconciliation and final evidence. Helpers must not edit each other's paths or Integration.
+
+### 6.2 Proposed first document
+
+All names below are proposed editor APIs/schema, not current provider exports.
+
+```ts
+interface RenderSceneDocumentV0 {
+  format: 'barocss-render-editor';
+  version: 0;
+  kind: 'gpu-scene';
+  documentId: string;
+  title: string;
+  revision: number;
+  sourceVersion: 1;
+  sceneSource: string;
+  camera: MeshCamera;
+}
+```
+
+Exact initial fields only. `camera` uses the actual GPU `MeshCamera` shape and `validateMeshCamera`. The first application edits a complete sourceVersion1 scene with several objects and an object inventory, plus real camera controls. There is no one-fixture editor limit. The first document has no material, CAD, Physics or arbitrary renderer pipeline. Source and camera updates are distinct existing renderer transactions; combined Open needs an explicit compensation/error contract, not an invented atomic GPU API.
+
+Suggested admission, frozen before code:
+
+- File is UTF-8 JSON, at most 262144 bytes before JSON parsing. Check browser `File.size` before reading and encoded size for string inputs.
+- `sceneSource` is byte-exact original text, at most 65536 UTF-8 bytes. GPU parser independently checks its real source/token/object/rule/declaration/AST limits.
+- `documentId` is a unique editor document key, ASCII identifier 1–48 characters. It is not a GPU object ID or native CAD geometry ID.
+- `title` is at most 128 characters. `revision` is an integer 0..2147483647.
+- Exact own enumerable data records only for API input. Reject getters, symbols, sparse/foreign/cyclic objects and unsupported versions without invoking getters.
+- Initial sourceVersion is exactly1. Source0 and a future version are explicitly unsupported by RE-M1, although the provider has source0 support.
+- History has at most32 accepted authored entries and at most4MiB of measured serialized UTF-8 document payload. Evict oldest history entries only after a successful commit; reject a candidate that cannot fit by itself.
+- Preserve original source text, whitespace and comments. Derived metadata comes from the actual successful `compileGpu` result.
+- Compiler scene limits include up to32 objects and 64KiB source/shader bounds. The application supports complete admitted multi-object source1 text and a copied object inventory. A short three-object flow is evidence for those objects and their edits, not all32 objects on every device.
+- Camera fields are the exact real `MeshCamera` fields: `eye`, `target`, `up`, `fovYDegrees`, `near`, `far`. Validate through public `validateMeshCamera`; original accepted and draft camera are separate. Do not invent an orbit method on `SceneRenderer`. Host controls compute only view input and call actual `setCamera`.
+- Active inventory ID is editor UI state, not an exact native/SDF hit. Source-range navigation can use actual copied compiler AST/ranges. Do not implement a second GPU parser or claim canvas SDF picking exists.
+
+No generated shader or accepted GPU IR is required in the saved file. Read metadata such as scene name, source version, pipeline, object IDs/types/count from a copied actual compiler result. Do not invent renderer metadata getters: `SceneRenderer` has no public scene getter in the inspected source.
+
+### 6.3 Proposed pure session API
+
+Keep the root small and DOM-free. A possible freeze is:
+
+```ts
+createRenderEditorSession(initial: RenderSceneDocumentV0): RenderEditorSession
+createRenderEditorController(session, presenter): RenderEditorController
+parseRenderEditorDocument(text: string): RenderSceneDocumentV0
+serializeRenderEditorDocument(document: RenderSceneDocumentV0): string
+```
+
+Session methods can be bounded to:
+
+```ts
+getSnapshot()
+subscribe(listener)
+setDraftSource(source)
+setDraftCamera(camera)
+setActiveObject(id | null)
+prepareDraft()
+prepareOpen(text)
+commitPrepared(candidate)
+discardDraft()
+prepareUndo()
+prepareRedo()
+markSaved(revision)
+dispose()
+```
+
+Exact return/error DTOs and method names must be fixed in the startup Issue before code. Prepared candidates have copied validated authored input, actual compiler diagnostics/metadata and a session generation token. They are not live renderer objects. A stale, forged, reused or foreign candidate refuses.
+
+The pure session can commit CPU-validated authored state in a headless consumer. The reusable controller accepts a caller-injected presentation interface and coordinates prepare/present/commit/history; it does not construct DOM or a renderer itself. The React viewport supplies the actual existing GPU adapter. Track authored accepted revision and presented revision separately so CPU acceptance is never called visible GPU acceptance. Consumers that want visible transactions must use the adapter protocol. No application project router or native file picker is exported from the pure root.
+
+### 6.4 Presentation and history protocol
+
+1. Editing changes only the draft. Show the draft marker and actual compiler diagnostic spans. Do not silently replace the last accepted visible scene on each keystroke.
+2. Source Apply prepares through `compileGpu({kind:'scene',source,sourceVersion:1})` using the ordinary public GPU package import. Rebuild copied inventory/name/type/ID/source ranges from the actual result; permit adding/removing/reordering several objects through complete original source edits. Camera Apply validates its own draft through `validateMeshCamera`.
+3. The viewport adapter calls the actual existing `renderer.update(candidate.sceneSource)` once. On success it commits the prepared session candidate, records the presented revision and pushes accepted history. On refusal it keeps accepted authoring state/history and reports the actual renderer error.
+4. Initial mount calls `mountScene(canvas, source, acceptedCamera, {sourceVersion:1})`. Camera Apply uses the actual `renderer.setCamera(candidate.camera)` and commits camera/history only on success. The adapter owns only the renderer and listeners it creates. A mount failure records no presented scene. It does not install a shader kernel or native geometry engine.
+5. Save serializes the accepted document only. If a draft is pending, require an explicit Apply or Discard choice in the normal UI before Save. The user-facing label states that the accepted scene is being saved.
+6. Browser download is a requested download, not proof of disk persistence. Mark saved only for the accepted revision actually serialized; record the host's download/open observation honestly.
+7. Open checks bytes/schema/version and compiles the original source before presentation. A dirty draft uses a clear Apply/Discard/Cancel interaction. Both source and camera are validated before any GPU update. Existing `update` and `setCamera` are separate calls. Freeze their order and explicit compensation to the previous source/camera if the second call refuses. Do not commit imported document identity/history until both succeed. If compensation cannot recover a live frame, retain original CPU authoring state and report presentation unavailable; never claim old pixels remain after context loss. An invalid file/schema/source/camera refuses before presentation and does not replace accepted file identity/source/history. This is a host recovery protocol, not a new atomic GPU command.
+8. Undo/Redo prepare accepted document candidates, present once, then commit history position. A GPU refusal leaves the history cursor unchanged. Source and camera changes both create bounded authored history entries. Combined restoration follows the same explicit source/camera recovery protocol. These are editor authored revisions, not native geometry or simulation undo.
+9. Resize and disposal use existing GPU APIs. Context loss retains copied CPU authoring state but does not claim old pixels remain visible. A recovery action creates a fresh renderer explicitly.
+
+Suggested editor error codes: `DOCUMENT_INPUT`, `DOCUMENT_VERSION`, `DOCUMENT_BYTES`, `SOURCE_REFUSED`, `STALE_CANDIDATE`, `PRESENTATION_REFUSED`, `HISTORY_LIMIT`, `DISPOSED`. Preserve actual GPU diagnostic code/range/cause inside a bounded copied diagnostic DTO. These codes are proposed editor errors, not new GPU errors.
+
+### 6.5 React host and dev/build commands
+
+Proposed React API: `RenderEditor({controller, slots?, onAction?, onError?})` from `@barocss/render-editor/react`, with reusable source/draft diagnostics, copied object inventory, camera inputs and existing-backend viewport lifecycle. Optional toolbar/workspace-header slots receive application-owned controls. An optional requested-action callback delegates New/Save/Open to the application; the package does not perform file I/O, navigation or project storage. The pure session and a reusable controller coordinate prepared source/camera/history state; a caller-supplied presentation adapter keeps the pure layer DOM-free. Exact props/methods/slot DTOs are frozen before code.
+
+`apps/render-editor` is the actual shadcn-based application: menus, workspace layout, project/workspace identity and routing, File New/Save/Open, native file picker/download, sample fixtures, app keyboard shortcuts and application error presentation. It composes the package instead of putting all app flows into the package React component. Reuse installed React/shadcn patterns. No new UI dependency is required by the design. Editable targets retain normal typing/IME behavior; app keyboard commands do not intercept composing text. A local explicit project/workspace route is a first application shell; it is not a cloud project store or SaaS contract.
+
+Use ordinary workspace imports with Vite's existing TypeScript transformation and module graph. No `/gpu.js` per-request rebuild middleware, relative own dist imports, bespoke source aliases, or raw Node source import claim.
+
+Proposed library build uses installed TypeScript/esbuild and an explicit CSS copy. Preserve external package dependencies in release JS rather than privately copying engines. Configure separate root and React outputs/declarations; root must remain React/DOM-free. Do not add a declaration repair or alias unless the actual affected build fails.
+
+Commands to freeze after Integration registers the actual workspace:
+
+```sh
+pnpm --filter @barocss/render-editor build:library
+pnpm --filter @barocss/render-editor-app dev
+node apps/render-editor/source-flow.mjs --output <unique-evidence-directory>
+node apps/render-editor/compiled-flow.mjs --output <unique-evidence-directory>
+```
+
+Those are proposed scripts, not executed commands. Source flow uses a capable Vite/esbuild runner; it does not prebuild dependencies for each edit. Compiled flow explicitly reads complete `publishConfig` import/type maps for transitive own packages and checks freshly emitted artifacts. Reuse #1010's published-map resolver where appropriate. Its all-six-family assertion is not a generic requirement for this smaller editor flow.
+
+### 6.6 First observable acceptance
+
+At a clean committed child, the primary runs one affected package build and one short actual source/session/file/HTTP/WebGL2 flow. The explicit compiled API/style check is a completion checkpoint, not an edit-time prebuild cycle. No broad suite/packed/gallery/Review campaign.
+
+Required observations:
+
+- Root source import creates no DOM, renderer, timer or global event side effects.
+- Ordinary source graph reaches the editor and actual GPU source without own dist fallback.
+- An actual multi-object source1 scene (at least three separately identified supported objects) mounts visibly in one canvas/context. Metadata and inventory are copied from real `compileGpu` output. Edit two different objects, add one and remove one through admitted source; preserve unedited IDs/source intent. The full app menus/workspace/file picker are usable. No one-fixture engine or fake item list.
+- Physical source edit changes only draft, then Apply changes source/object metadata/inventory and pixels. Physical camera input changes only camera draft, then actual `setCamera` changes accepted view/pixels while source/object IDs stay. Save/Open and Undo/Redo cover source and camera. Bad syntax and a concrete GPU refusal preserve prior accepted state/history where the context remains available.
+- Actual Save output is opened from the saved file in a fresh host/session. Original source/version/IDs, complete inventory, camera and metadata are retained. Re-edit, Apply and Save again work. An in-memory JSON round trip alone is insufficient.
+- Undo/Redo and Discard update the correct accepted/draft/history states; invalid/stale/foreign candidates retain the accepted session.
+- Open of an unsupported version, oversized file and malformed source refuses without replacing the accepted scene/document.
+- Two unchanged dev requests reuse module work; an actual source edit is visible after reload without stale output. Do not claim a speedup from one timing.
+- Dispose/recreate releases owned resources/listeners and retains caller canvas/DOM. Browser/GL errors and exact first failures are recorded.
+- Explicit compiled root/React/type/CSS entries are observed separately; no tarball or registry claim.
+
+### 6.7 Startup candidates
+
+Publish the Wiki roadmap before creating these Issues. Search open and closed Issues and reuse a matching card. The startup is one executable slice; these candidates may be combined into one frozen Issue when their shared acceptance is smaller than separate handoffs.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `feat(render-editor): establish public session controller React package and shadcn application` | Accepted #1010 and actual installed GPU/React tooling | Root is headless; React entry mounts real source1; emitted root/React/type/CSS map exists and explicit compiled import works. |
+| `feat(render-editor): edit complete multi-object GPU scenes and cameras with accepted history` | Package/session and actual GPU update | Edit several source objects, copied inventory, camera draft/Apply, bad syntax, Undo/Redo and renderer refusal compare accepted source/camera/history/metadata/pixels. |
+| `feat(render-editor-app): save reopen and re-edit original scene source inventory and camera` | Actual session/update protocol | Use real app menus/file picker, download saved file, fresh route/session Open, byte-exact source/IDs/camera/inventory, re-edit and save again; invalid files retain authoring and documented presentation state. |
+| `dev(render-editor): deliver source application and compiled package checkpoints` | Actual package and host | Source graph/cache/edit flow plus separate published-map compiled JS/type/CSS proof; no new source condition or packed campaign. |
+
+## 7. Stage 2 — native CAD assets and Viewer scenes
+
+Native asset admission and display reuse CAD/Loader/Viewer. The Render Editor can import and inspect geometry. Native CAD authoring/controller work remains in the CAD Editor lane.
+
+Before implementation freeze the next document version's asset entries, original source/document representation, source revision/hash, selected qualified refs, frame/unit assertion and display settings. Do not mutate the RE-M1 document in place or infer a universal `.barocad` parser from one supported source.
+
+Dependencies: actual public CAD document/source APIs, accepted Loader wrappers and Viewer primitive admission. Current native high-degree producers such as #1026 are not automatically previewable: adaptive samplers are degree1–3. A new native sampling/profile and actual downstream admission must precede a degree5 preview claim. Preserve current #1031 endpoint-query work.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `feat(render-editor): retain native CAD asset source and qualified scene bindings` | Existing CAD validation/serialization and Loader native/document | Import authentic native asset, retain source bits/IDs/revision, save/open, cold-recompile and reject stale/forged refs. |
+| `feat(render-editor): present bounded native assets through the public Viewer` | Exact supported Viewer/Loader profiles | Display 1–4 admitted Surface/Curve objects in one Viewer canvas; fit/pick/visibility/input and invalid replacement keep truthful native state. |
+| `feat(render-editor): persist display poses and original-native inspection separately` | Accepted Viewer pose/reference APIs | Change display translation/yaw/scale, save/open settings, evaluate original native point; native coefficients/dimensions remain unchanged. |
+| `spec(render-editor): freeze atomic document scene replacement across Viewer settings` | Source-backed missing whole-scene transaction | Freeze candidate scene/pose/material/camera API or supported restriction; provider implements a needed minimal seam before a whole-document atomicity promise. |
+
+The last candidate is a real contract task. Viewer `loadDocument` followed by pose/material calls is not one transaction. Do not hide transition failure with a second canvas or reproduce private Viewer dispatch. Any provider seam stays Viewer-owned.
+
+## 8. Stage 3 — opaque materials, uniforms, light and view controls
+
+Dependencies: qualified native Viewer scene and actual GPU material compiler. Start with the existing opaque profile and public lighting options. Materials do not automatically apply to SDF scene objects. Shader source/profile versions remain explicit.
+
+Known Viewer constraints: `setSurfaceMaterial` requires a visible qualified native Surface in a scene of 1–4 total objects and refuses a currently highlighted selected Surface. Selecting a material-bound Surface also has a current restriction. Keep editor active target as copied host qualified state; use real picking/ref validation without inventing GPU selection highlighting on material-bound geometry.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `feat(render-editor): author opaque material source for qualified native Surfaces` | Actual compiler and Viewer material API | Source draft/diagnostic/Apply changes target pixels; original native source/UV/ref stays; bad source or allocation retains accepted appearance. |
+| `feat(render-editor): edit and persist declared bounded material uniforms` | Actual compiled uniform declarations/binding checks | Change one declared float in its range, save/open original source and values, rebuild IR; unknown/out-of-range values refuse with accepted binding retained. |
+| `feat(render-editor): expose supported light and camera controls` | Actual Viewer `setView`/lighting and GPU `setCamera` per mode | Real camera/light edits affect supported mode pixels and keep native/material authority; unsupported fields/mode changes refuse explicitly. |
+| `feat(render-editor): inspect material targets without conflicting native highlights` | Existing picking/qualified refs and documented material limits | Select a material target in the host inspector, edit it, hide/show it and replace scene; stale target and current highlight conflicts are handled visibly. |
+
+If source/frame uniforms are animated later, the host supplies time values; the compiler does not create a hidden clock. Reconstructed IR is verification data, not the saved authoring source.
+
+## 9. Stage 4 — optional rigid Physics previews
+
+This stage uses existing bounded primitive world/proxy contracts. It does not promise exact CAD collision, FEM, general cloth/soft-body consumption or engineering loads. Native asset validity and a simulation proxy are different facts.
+
+Dependencies: actual `createPhysicsWorld` profile, explicit CAD proxy admission when used, accepted Viewer complete pose binding. Freeze supported shape/count/config/time limits from the chosen current provider before code.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `feat(render-editor): configure explicit rigid preview proxies for native assets` | Actual Physics/CAD proxy APIs | Author sphere/box/capsule proxy and binding, inspect source identity, save initial config/open/re-admit; stale source or unsupported geometry refuses. |
+| `feat(render-editor): run caller-owned fixed-step preview controls` | Actual world and Viewer display pose | Play/Pause/Step/Reset changes only simulation/display state; fixed timestep and m→mm→scene conversion happen once; native asset stays exact. |
+| `feat(render-editor): persist initial simulation configuration and bounded replay intent` | Existing world commands; separate replay contract | Fresh Open recreates initial world; a short explicitly supported command log replays with recorded state/profile limits. No arbitrary snapshot restore claim. |
+| `example(render-editor): retain source and resources across preview faults` | Accepted proxy/clock/Viewer bridge | Real invalid step/stale binding/world refusal stops preview and preserves accepted authoring; clear/dispose/reset retains caller resources and controls. |
+
+## 10. Stage 5 — true mixed SDF and native CAD depth
+
+This is a GPU provider feature, not an editor composition trick. Current SDF `SceneRenderer` and Viewer primitive mesh backend are distinct. A two-canvas overlay or a picture of both modes does not prove shared depth.
+
+Start only after an exact GPU render-pass/scene contract and Viewer consumer agreement. Reuse original SDF compiler and native CAD/Viewer packets. Do not move kernels into the editor.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `spec(gpu): freeze shared-depth SDF and native mesh composition for editor consumption` | Existing two real backends and named mixed scene | Freeze depth/camera/ray/raster/units/identity/resource/empty/atomic-update limits; record current incompatibilities before provider code. |
+| `feat(gpu): deliver the agreed bounded SDF and native mesh depth composition` | Frozen provider contract and module owner | Authentic CAD mesh occludes SDF and SDF occludes mesh in controlled near/far cases; one context/depth, retained source/IDs and failure cleanup. |
+| `feat(render-editor): consume the accepted mixed scene contract` | Actual integrated GPU API and Viewer mode seam | Save/open original SDF source plus CAD asset references, edit each independently and verify both occlusion directions; no derived mesh becomes authority. |
+
+GPU owns the compiler/render-pass change. Viewer owns any public mode/state/lifecycle facade change. Render Editor owns authoring data and host controls only.
+
+## 11. Stage 6 — animation, render controls and bounded export
+
+Begin with concrete user scenarios and existing package capability tests. Proposed formats and controls are not current exports. No independent retired Motion package is silently revived.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `feat(render-editor): author bounded display and uniform animation tracks` | Existing Viewer pose/material APIs plus a frozen host track format | Save/open finite key/time/value tracks, caller-sample poses/uniforms, pause/scrub/reset; native geometry and accepted source remain original. |
+| `feat(render-editor): expose measured supported render quality settings` | Actual GPU accepted options and named device/scene budget | One real before/after quality control with image and runtime measurements; unsupported anti-alias/shadow/path-tracing controls are absent. |
+| `feat(render-editor): export a bounded rendered image with exact authoring receipt` | Actual framebuffer/host image encoding and explicit dimensions | Render supported resolution, save an actual image and source/profile receipt, reopen image dimensions/content; output is not native geometry exchange. |
+| `feat(render-editor): export a supported native or display asset through its real provider` | Exact CAD/Loader export contract | Original native source remains editable; selected display GLB has explicit loss/resource/frame semantics and actual independent target open. |
+
+Do not combine native source export, image capture and display GLB under one vague “export works” result. Each provider/format has its own actual flow and limits.
+
+## 12. Stage 7 — actual product quality and release readiness
+
+Functional source/build/short flow proves the prototype slices. Broader quality comes later when named product scenarios justify the work. No broad campaign is a startup dependency.
+
+| Candidate title | Dependency | Real observable flow |
+| --- | --- | --- |
+| `test(render-editor): verify saved document compatibility with representative user files` | Actual format/migrations and supported producer receipts | Cold-open/re-edit/save varied original documents, preserve source/IDs and reject unsupported versions without silent data loss. |
+| `test(render-editor): measure interactive editing and lifecycle on named devices` | Accepted real source/preview modes | Record cold/unchanged/edit latency, memory/resource retention, selected scene budgets and context-loss recovery on actual devices. |
+| `test(render-editor): verify keyboard IME focus and recovery in real editor use` | Actual React controls/source editor | Physical typing/composition, drafts, shortcuts, dialogs, save/open and error recovery; no IME claim from dispatched events alone. |
+| `release(render-editor): prepare independently consumable compiled package evidence` | Actual package/build/docs and separate release authorization | Public root/React/CSS/type map, independent installed consumer and supported host flow. Packing/publication occur only in the authorized release lane. |
+
+## 13. Delivery procedure and publication order
+
+1. Root publishes this roadmap to the shared Wiki and verifies the published commit/link before creating executable child Issues. Preserve concurrent Wiki changes by ordinary merge/rebase; no force rewrite.
+2. Each selected Issue names the exact clean parent, owned package/example paths, provider receipts, supported public API/profile, document fields/limits, one meaningful actual flow and explicit unsupported cases before code.
+3. Search open and closed Issues first. Reuse #1029 coordination and actual matching provider/consumer cards; do not create repeated waiting cards.
+4. Root creates the explicitly authorized Execute Render Editor Work with the ready RE-M1 package/application contract after Wiki publication and Issue creation. It does not create additional permanent helper/editor Works implicitly.
+5. The author progresses continuously on ready owned work. A missing provider calls for another ready editor task or a precise provider Issue. No Planner assignment/approval or fixed cross-module order.
+6. Use at most two helpers with disjoint responsibilities. The primary performs one affected build and one short actual flow at its clean final child. Record the first failure and retry only after a concrete fix; preserve immutable native receipts.
+7. Hand the exact native parent→child and owned paths once to sole Integration. Integration applies each delta once, reconciles only its real shared overlaps, and records its own affected build/short actual flow before closure.
+8. Update author and Wiki stages after each meaningful result: proposed, frozen, native implemented, native verified, locally integrated, fully validated, registry published. These are distinct states.
+9. Preserve inherited render/kiosk files, active module claims, paused #629, existing source-default conventions, Release 0.12.2 and all earlier immutable evidence.
+
+## 14. Decisions required for the first freeze
+
+These are routine author contract decisions, not requests for another human permission:
+
+- Keep the first document source1-only and source-authoritative, with a complete multi-object inventory and actual MeshCamera editing/persistence.
+- Freeze the small pure session candidate/commit protocol and clear CPU versus presented acceptance.
+- Freeze accepted-only Save plus explicit dirty-draft handling.
+- Freeze history byte/count limits and serialized document identity/revision behavior.
+- Choose actual installed React/shadcn UI reuse for `apps/render-editor` without copying native controllers; keep full application menus/file/routing/fixtures out of the reusable module.
+- Confirm exact root/React/CSS exports and two emitted JS/type entry paths.
+- Confirm root dev scripts and lock/importer links with sole Integration. Existing `apps/*` and `packages/*` workspace wildcards already cover the new app/package.
+- Choose one real browser host and actual Save/Open file observation; no screenshot-only completion.
+
+No first-milestone dependency requires a new shader kernel, a universal scene serializer, a new condition, a new backend, a general transaction manager, high-degree CAD preview, a whole-gallery migration, or registry publication.
+
+
+## Active startup tracking
+
+The owner-authorized Work 01a12128-250c-7963-bbfd-05fe101adfd8 is active on local with saved gpt-6.1-sol/high. This roadmap was published at aa762e6cfc1a396b6a54b464bbad3bef6e72cdc0 before the following Issues and before Work creation.
+
+[#1047](https://github.com/barocss/barocss/issues/1047), [#1048](https://github.com/barocss/barocss/issues/1048), [#1049](https://github.com/barocss/barocss/issues/1049), [#1050](https://github.com/barocss/barocss/issues/1050) are the initial bounded candidates; the first is the startup module/application milestone. [Shared registration #1051](https://github.com/barocss/barocss/issues/1051) belongs to sole Integration. Each author chooses next ready work and maintains this page from actual receipts. Runtime/API/UI completion is not inferred from task creation.
