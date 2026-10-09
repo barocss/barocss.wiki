@@ -396,3 +396,10 @@ These are routine author contract decisions, not requests for another human perm
 - Choose one real browser host and actual Save/Open file observation; no screenshot-only completion.
 
 No first-milestone dependency requires a new shader kernel, a universal scene serializer, a new condition, a new backend, a general transaction manager, high-degree CAD preview, a whole-gallery migration, or registry publication.
+
+
+## Active startup tracking
+
+The owner-authorized Work 01a12128-250c-7963-bbfd-05fe101adfd8 is active on local with saved gpt-6.1-sol/high. This roadmap was published at aa762e6cfc1a396b6a54b464bbad3bef6e72cdc0 before the following Issues and before Work creation.
+
+[#1047](https://github.com/barocss/barocss/issues/1047), [#1048](https://github.com/barocss/barocss/issues/1048), [#1049](https://github.com/barocss/barocss/issues/1049), [#1050](https://github.com/barocss/barocss/issues/1050) are the initial bounded candidates; the first is the startup module/application milestone. [Shared registration #1051](https://github.com/barocss/barocss/issues/1051) belongs to sole Integration. Each author chooses next ready work and maintains this page from actual receipts. Runtime/API/UI completion is not inferred from task creation.
