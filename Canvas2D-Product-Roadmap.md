@@ -114,6 +114,8 @@ Node22 build206.9KiB/strict checkJs/compiled-root types와 실제 Chromium155/We
 
 **사전 준비 C2D-78 / [#1052](https://github.com/barocss/barocss/issues/1052):** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 exact 병합 SHA와 원본 증거가 확인된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
 
+**다음 독립 ready 계약 C2D-81:** Application initialScene. accepted343941b6에 병합된 Application은 readonly owned tree를 빈 상태로만 생성한다. 별도 createDisplayTreeFromScene 결과를 소유 트리로 넣을 수 없어 파일 호스트가 renderer/tree/lifetime을 따로 조립한다. 중복 조사 후 [사전 계약](Canvas2D-Product-Specification#c2d-81-initial-owned-application-tree-from-an-accepted-scene)을 게시했다. optional initialScene의 CPU 사전 복원/contextId 일치, 기존v6-v25 범위/입력 복사, stopped 기본값/host asset 준비 후 render, 원본 오류/부분 cleanup, 실제 Save/Open/newapp/복원 핸들/PNG/context 종료 조건을 기록했다. Scene/manifest 변경 없이 exact343941b6에서 독립 구현할 수 있다. Issue는 이 게시 후 생성한다. #1024/#1109가 먼저ready이면 우선한다.
+
 ### 단계 D — 소비자가 사용할 수 있는 텍스트 경로
 
 **사용자 결과:** 소비자가 텍스트의 표시 결과와 font 준비 상태를 예측할 수 있다.
