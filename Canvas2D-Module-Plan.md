@@ -106,8 +106,8 @@ Canvas2D owns `packages/barocss-canvas2d/**` and `examples/canvas2d-scene/**`. S
 | Contract | Dependency | Stage |
 |---|---|---|
 | C2D-70 public atlas game | Verified #976 f217cd70; independent of #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; contract 0495e61 before Issue; native [2771ecf9 verified](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010), Integration pending |
-| C2D-71 public clipped chart | Separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; contract 0495e61 before Issue; selected for implementation on exact verified #983 `c731a0fd` |
-| C2D-72 public glyph diagram | Separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; contract 0495e61 before Issue; selected for implementation on exact verified #983 `c731a0fd` |
+| C2D-71 public clipped chart | Separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; contract 0495e61 before Issue; native c632c5a5 on verified #983 `c731a0fd`; build/type/focused probe/actual chart/file/edit/lifetime passed; Integration pending |
+| C2D-72 public glyph diagram | Separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; contract 0495e61 before Issue; native c632c5a5 on verified #983 `c731a0fd`; build/type/focused probe/actual chart/file/edit/lifetime passed; Integration pending |
 | C2D-73 bounded browser-font raster text | Verified #976 f217cd70; independent of pending clipping/SVG | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; contract 47150e7 before Issue; native c4ee321a on exact #976 f217cd70; build/types/focused probe/actual font-GPU-v1-PNG-lifetime passed; Integration pending |
 
 See [roadmap preparation queue](Canvas2D-Product-Roadmap#4-사전-준비-큐와-의존성-대기-작업). Preparation does not imply implementation or integration. During dependency waits, update real missing contracts and prepare Issues; preserve native handoffs.
