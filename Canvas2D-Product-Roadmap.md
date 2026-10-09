@@ -76,6 +76,8 @@
 
 **완료 조건:** 코드 예제와 공개 타입이 일치한다. 소비자가 내부 파일이나 편집기 전용 모듈을 import하지 않는다. 사용한 API와 지원 한도를 설명한다. 기능별로 불필요한 전체 검증을 반복하지 않는다.
 
+**사전 준비 C2D-78:** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 별도 검증된 통합 head가 모두 준비된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
+
 ### 단계 D — 소비자가 사용할 수 있는 텍스트 경로
 
 **사용자 결과:** 소비자가 텍스트의 표시 결과와 font 준비 상태를 예측할 수 있다.
