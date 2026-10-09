@@ -1,3 +1,5 @@
+[Development source and published entry conventions](3D-Library-Development-Conventions) — owner-approved #1010 conversion, implementation pending.
+
 [Module-owned Issue selection](3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification) · [Canvas2D product roadmap](Canvas2D-Product-Roadmap)
 
 [Current Integration roadmap and continuous delivery](3D-Library-Integration-Roadmap) · [Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
