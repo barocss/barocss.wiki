@@ -154,3 +154,6 @@ Canvas2D의 소유 경로는 `packages/barocss-canvas2d/**`와 `examples/canvas2
 **소비자 좌표 계약 교정:** #995의 renderer hitTestAll 입력은 logical viewport다. renderer가 pan/zoom을 내부에서 역변환한다. host의 world/plot-local 계산은 데이터 편집과 tree pointer 전달에 사용한다. 코드 시작 전에 C2D-71의 모호한 world 입력을 교정했다.
 
 **개발 manifest 경계:** #1010에서 package.json만 Integration에 전달했다 ([소유권 기록](https://github.com/barocss/barocss/issues/1010#issuecomment-6080977924)). README/타입 설정과 현재 소비자 코드는 Canvas2D가 유지한다. source-default 개발과 dist 출판 맵의 통합은 별도 검증 대상이다.
+
+
+**#1037 작업 경로 복구:** 기존 디렉터리가 없는 것을 확인했다. 제거 원인은 확인하지 못했다. 원본 branch `codex/canvas2d-1037`와 native `5f24d057`는 보존됐다. 새 managed worktree `/Users/user/.codex/worktrees/canvas2d-application-1037-recovered/barocss`에 같은 커밋을 복구했다. clean 상태와 원본 parent ab81aac, committed evidence 9개를 확인했다. [경로 정정 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6084279793). 기존 실행 영수증은 유지하며 이 복구를 새 실행 검증이나 통합 완료로 표시하지 않는다.
