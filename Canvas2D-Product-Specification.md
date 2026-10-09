@@ -646,7 +646,7 @@ An on run keeps the existing v19 stroke width and joins while it crosses sampled
 
 **Native stage.** Independent child `da7b6872` on exact verified #965 parent `c835e081` passed Node 22 build, strict consumer types, 13 color refusals before GPU allocation, actual Chromium/WebGL2 background/composition/resize/context restoration, v1 file chooser Open with supplied options, and PNG download/browser decoding. See the [native receipt](https://github.com/barocss/barocss/issues/976#issuecomment-6079211309). Integration and separate merged-head checks are pending.
 
-### C2D-68: bounded transformed frame clipping
+### C2D-68: bounded transformed frame clipping ([#983](https://github.com/barocss/barocss/issues/983))
 
 **Problem and user.** A game panel, chart viewport or diagram group needs to clip children after a frame or parent is rotated. The current renderer admits only axis-aligned frame clips. A consumer should be able to transform a clipped container with the same public transform API used by its other display objects.
 
@@ -733,7 +733,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-65 bounded two-stop linear path fill | Draw one editable path with a local color and alpha transition | Canvas2D Scene v22/schema/renderer/tree/consumer; verified #960 merged parent `a54a0a22` | [#965](https://github.com/barocss/barocss/issues/965) CLOSED; specification first at `3b13d5f`; native `e7eb4ada` [verified](https://github.com/barocss/barocss/issues/965#issuecomment-6077847943) plus final focused probe child `3082cebd` [verified](https://github.com/barocss/barocss/issues/965#issuecomment-6077915578); local develop merge `c835e081` and separate [merged-head receipt](https://github.com/barocss/barocss/issues/965#issuecomment-6078843720) |
 | C2D-66 bounded two-stop radial path fill | Draw one editable path with a circular local color and alpha transition | Canvas2D Scene v23/schema/renderer/tree/consumer; verified #965 merged parent `c835e081` | [#970](https://github.com/barocss/barocss/issues/970) OPEN; product contract published first at `5d18172`; native `57535890` [verified](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573); Integration pending |
 | C2D-67 renderer background color and alpha | Configure actual canvas/PNG background pixels without a selectable Scene object | Canvas2D renderer/document consumer; independent verified #965 merged parent `c835e081` | [#976](https://github.com/barocss/barocss/issues/976) OPEN; specification first at `a2f804b`; native `da7b6872` [verified](https://github.com/barocss/barocss/issues/976#issuecomment-6079211309); Integration pending |
-| C2D-68 bounded transformed frame clipping | Rotate a clipped frame while child pixels and spatial hits remain inside every ancestor rectangle | Canvas2D Scene v24/schema/tree/common and image renderer/consumer; requires separately verified #970 merged head | Product contract published before Issue; implementation awaits verified parent |
+| C2D-68 bounded transformed frame clipping | Rotate a clipped frame while child pixels and spatial hits remain inside every ancestor rectangle | Canvas2D Scene v24/schema/tree/common and image renderer/consumer; requires separately verified #970 merged head | [#983](https://github.com/barocss/barocss/issues/983) OPEN; specification first at `68346bb`; implementation awaits verified #970 merged parent |
 
 ## 5. Delivery rules and open decisions
 
