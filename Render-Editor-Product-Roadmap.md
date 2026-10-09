@@ -381,6 +381,14 @@ No six-Face editor or Viewer facade is implemented by these receipts. That profi
 | Replace an original native document with saved pose/visibility/camera | #1061 native Source0/canonical document, selected1..4Surface/Curve, current10-field binding pins | #1048 schema/consumer work planned; serial availability separate |
 | Inspect a complete source-qualified forward-Face set | #1072 native2..6 full Model0-five-object/Face assets, common camera/native depth; qualified source/Face/Surface/loop identity | Later explicit Face-mode contract; no app/picking/material/pose/visibility adoption claim |
 
+### Existing uniform world-section reference — #1082
+
+GPU author [#1082 example-native1df07caf](https://github.com/barocss/barocss/issues/1082#issuecomment-6085425924) adds one new reference flow, not an API or package change. Read-only source inspection confirms existing uniformDTO0/native-uniform-curve-v0/Scene2 sampleVersion2 displays original Model0/mm degree4 world Curve with129 native samples. Original weights24000/IDs/parameters stay authoritative. Full ruled parent is a THREE-object Model0 and Plane parent a ONE-object Model0; both remain separate original source files.
+
+SurfaceUV degree3 and PlaneUV degree4 are dimensionless JSON native sidecars. Preserve their source association, coefficients/IDs/domains and units; never scale/compile/render them as world mm geometry. The author's five local SurfaceUV/PlaneUV paired D0 checks, four actual line captures and tiny observed residual are bounded reference evidence, not a global section/evaluator certificate. Coplanar opaque parents were not drawn. Current compiled roots/maps were reused; no rebuilt package or counted import graph is inferred.
+
+This gives a future uniform/section asset route, not current Render Editor support or #1061 replacement admission: #1061 explicitly excludes uniform DTOs. Keep #1048 original asset/schema/file/history work and a later uniform/sidecar/parent association contract separate. Native1069 constructor/whole validation, Loader1078, Viewer/editor adoption, full parent composition and publication remain unclaimed. No duplicate waiting card, new backend or campaign is required by this reference receipt.
+
 ## 8. Stage 3 — opaque materials, uniforms, light and view controls
 
 Dependencies: qualified native Viewer scene and actual GPU material compiler. Start with the existing opaque profile and public lighting options. Materials do not automatically apply to SDF scene objects. Shader source/profile versions remain explicit.
