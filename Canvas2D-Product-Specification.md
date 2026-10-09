@@ -516,7 +516,7 @@ A Canvas node ID is a Canvas identity, not a CAD Curve/Face/Edge ID. Any CAD pro
 
 **Bounded acceptance.** Start from the separately verified #917 merged head. Run the affected Node 22 build, strict compiled consumer types and one focused v0–v16 schema/handle/refusal probe. In actual Chromium/WebGL2, a transparent texel must first fall through to a lower rectangle. Adding a hit rectangle must keep the same transparent pixel but route `hitTest`, `hitTestAll` and a real pointer to the sprite, including one point beyond its painted quad. Verify negative-scale plus pivot mapping, a clipped frame suppressing an otherwise covered point, zero alpha and `hitMode: none` fallthrough, a sliced or tiled sprite returning one ID, missing-asset refusal and rejected edit rollback. Save a real v1 Scene v16 document, chooser-Open into a fresh canvas/tree, compare pixels/hits/authored area, then remove the area on the restored handle and observe sampled-alpha fallthrough again. Record native and separate merged-head receipts. This fixed scene is not broad browser or device support.
 
-### C2D-56: bounded container interaction rectangle
+### C2D-56: bounded container interaction rectangle ([#921](https://github.com/barocss/barocss/issues/921))
 
 **Problem and user.** A group of sprites may leave a transparent gap between its children. A button, card or drag target needs the group itself to receive a pointer in that gap without inserting a painted rectangle or rewriting every child image. The host still owns DOM input and chooses when to submit a Scene.
 
@@ -591,7 +591,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-54 signed display-object scale and mirroring | Face an authored sprite or grouped shape in the opposite direction without changing image bytes or child coordinates | Canvas2D Scene v15/schema/renderer/tree/consumer; requires separately verified #911 merged head | [#917](https://github.com/barocss/barocss/issues/917) CLOSED; specification first at `10e4a66`; native `0fc0485c` [verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072273373), local `develop` merge `6ed9850a` [separately verified](https://github.com/barocss/barocss/issues/917#issuecomment-6072304435) |
 
 | C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | [#918](https://github.com/barocss/barocss/issues/918) OPEN; specification first at `98b5fdf`; native `7fda0eaa` [verified](https://github.com/barocss/barocss/issues/918#issuecomment-6072388623); Integration pending |
-| C2D-56 bounded container interaction rectangle | Select a group in the gap between painted children without drawing a background | Canvas2D Scene v17/schema/renderer/tree/consumer; requires separately verified #918 merged head | Specification first; Issue pending |
+| C2D-56 bounded container interaction rectangle | Select a group in the gap between painted children without drawing a background | Canvas2D Scene v17/schema/renderer/tree/consumer; requires separately verified #918 merged head | [#921](https://github.com/barocss/barocss/issues/921) OPEN; specification first at `bbda3ca`; native pending |
 
 ## 5. Delivery rules and open decisions
 
