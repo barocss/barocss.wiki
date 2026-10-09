@@ -48,7 +48,7 @@
 
 **사용자 결과:** Frame을 회전하거나 부모 아래에 배치해도 자식의 그림과 입력 영역이 Frame의 변환된 사각형 안에 남는다. 게임 패널, 차트 viewport와 다이어그램 그룹에서 사용한다.
 
-**다음 이슈:** [#983](https://github.com/barocss/barocss/issues/983), C2D-68 transformed frame clipping. Wiki 스펙 `68346bb`를 이슈 전에 게시했다. 구현은 #970의 별도 검증된 통합 parent `58848034`에서 시작했다. 파일 소유권을 나누어 병렬 구현했고 native `207aa7ee`의 빌드·타입·집중 probe·실제 픽셀/포인터·5,213바이트 파일 재열기를 검증했다. [검증 기록](https://github.com/barocss/barocss/issues/983#issuecomment-6079737764). 별도 통합 검증은 대기 중이다. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
+**다음 이슈:** [#983](https://github.com/barocss/barocss/issues/983), C2D-68 transformed frame clipping. Wiki 스펙 `68346bb`를 이슈 전에 게시했다. 구현은 #970의 별도 검증된 통합 parent `58848034`에서 시작했다. 파일 소유권을 나누어 병렬 구현했고 native `207aa7ee`의 빌드·타입·집중 probe·실제 픽셀/포인터·5,213바이트 파일 재열기를 검증했다. [검증 기록](https://github.com/barocss/barocss/issues/983#issuecomment-6079737764). 별도 통합 검증도 통과했다. Merge `c731a0fd`와 [별도 검증 기록](https://github.com/barocss/barocss/issues/983#issuecomment-6080678028)을 확인했다. 이슈는 CLOSED다. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
 
 **필요한 결과물:** schema와 public Frame handle, renderer와 image/path/glyph pass, semantic hit와 conservative bounds, cold document reconstruction을 함께 처리한다. Frame 자신의 fill과 자식에 적용되는 clip의 순서를 명시한다. 원본 이미지나 glyph atlas를 변형하지 않는다.
 
@@ -70,7 +70,7 @@
 | 차트 장면 | Path builder, stroke/fill, pan/zoom, clip, hit stack | 실제 경계·선택·클리핑, 재편집 |
 | 다이어그램 장면 | 중첩 객체, glyph 표시, 포인터 이동, Save/Open, PNG | 새 캔버스에서 동일한 객체와 입력 복원 |
 
-**다음 기존 이슈:** [#985](https://github.com/barocss/barocss/issues/985)는 현재 공개 트리의 단색 group/path snapshot이 SVG exporter의 v5 제한으로 거부되는 실제 조립 문제를 기록한다. #983 이후 현재 Scene v24의 지원 필드와 의도한 canonicalization을 [C2D-69 Wiki 계약](Canvas2D-Product-Specification#c2d-69-current-public-tree-solid-svg-export)으로 먼저 고정했다 (`28fceab`). 구현은 별도 검증된 #983 통합 head에서 시작한다. inherited visibility/alpha를 paint alpha로 정규화하고 source ID를 보존한다. 편집 트리 재구성은 원본 Scene 문서 책임이다. 현재 예제의 단색 경로를 실제 SVG 파일로 내보내고 기존 importer로 다시 열어 geometry/paint/hit/ID를 비교한다. 미지원 필드는 명시적으로 거부한다.
+**다음 기존 이슈:** [#985](https://github.com/barocss/barocss/issues/985)는 현재 공개 트리의 단색 group/path snapshot이 SVG exporter의 v5 제한으로 거부되는 실제 조립 문제를 기록한다. #983 이후 현재 Scene v24의 지원 필드와 의도한 canonicalization을 [C2D-69 Wiki 계약](Canvas2D-Product-Specification#c2d-69-current-public-tree-solid-svg-export)으로 먼저 고정했다 (`28fceab`). 구현은 별도 검증된 #983 통합 head `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`에서 시작한다. inherited visibility/alpha를 paint alpha로 정규화하고 source ID를 보존한다. 편집 트리 재구성은 원본 Scene 문서 책임이다. 현재 예제의 단색 경로를 실제 SVG 파일로 내보내고 기존 importer로 다시 열어 geometry/paint/hit/ID를 비교한다. 미지원 필드는 명시적으로 거부한다.
 
 기존 API와 예제를 먼저 사용한다. 실행 가능한 예제에서 반복 조립이 실제 문제로 확인되면 Application 또는 resource facade 이슈를 만든다. 새 facade는 기존 renderer/tree/ticker의 소유권과 오류를 재사용한다. 렌더링 시점과 scheduler 소유권은 새 스펙에서 명시한다.
 
@@ -118,13 +118,13 @@
 
 | 순서 | 결과물 | 선행 조건 | 대기 중 가능한 일 | 종료 조건 |
 |---|---|---|---|---|
-| 1 | #985 현재 트리 단색 SVG 내보내기 / C2D-69 | #983 별도 통합 검증 | 기존 계약과 exporter/importer 용량·오류 검토 | 실제 SVG Save/Open, 픽셀·hit·ID, 원본 핸들 재편집 |
+| 1 | #985 현재 트리 단색 SVG 내보내기 / C2D-69 | 검증된 #983 c731a0fd | 기존 계약과 exporter/importer 용량·오류 검토 | 실제 SVG Save/Open, 픽셀·hit·ID, 원본 핸들 재편집 |
 | 병렬 독립 | [#994](https://github.com/barocss/barocss/issues/994) C2D-70 atlas 게임 소비자 | 이미 검증된 #976 f217cd70 | 독립 native2771ecf9 검증 완료, 통합 대기. #983 원본 보존 | Play/Pause/Step/Reset, 실제 capture drag, 종료 후 callback 없음 |
-| 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | #983 별도 통합 검증 | 고정 데이터/좌표 변환/선택·거부·Open 계약 준비 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
+| 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | 검증된 #983 c731a0fd | 고정 데이터/좌표 변환/선택·거부·Open 계약 준비 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
 | 병렬 독립 | [#1011](https://github.com/barocss/barocss/issues/1011) C2D-73 브라우저 font 텍스트 소비자 | 이미 검증된 #976 f217cd70 | 측정·font 준비·후보 swap·파일 계약 준비 후 독립 구현 | 실제 glyph/space 픽셀·hit, v1 bytes Open/편집·PNG |
-| 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | #983 별도 통합 검증 | glyph atlas/후보 swap/자원·PNG 기준 준비 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
+| 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | 검증된 #983 c731a0fd | glyph atlas/후보 swap/자원·PNG 기준 준비 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
 
-세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 준비된 의존 작업이다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
+세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 검증된 #983 c731a0fd에서 시작할 수 있는 ready 작업이다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
 
 다음 단계 D는 #1011의 C2D-73 스펙 `47150e7`을 이슈 전에 게시했다. 고정 ASCII/browser font/raster 소유권과 후보 swap·문서·PNG 계약이 준비되어 독립 구현 가능하다. Planner에게 새 번호 #1011만 공유했다. 단계 E의 Path mask는 참조·순환·GPU 자원과 semantic hit 계약을 먼저 정한다. 현재 준비 큐를 실행 가능한 작은 작업으로 유지하고, 근거가 없는 넓은 기능 이슈를 쌓지 않는다.
 
