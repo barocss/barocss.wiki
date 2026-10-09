@@ -688,6 +688,8 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-70: public atlas game consumer
 
+**Issue:** [#994](https://github.com/barocss/barocss/issues/994). Contract `0495e61` preceded Issue creation. Ready on verified #976 parent; no dependency on #983/#985.
+
 **Product result.** A small runnable host combines the existing public atlas, sprite animation, ticker, display tree and pointer capture in one scene. It demonstrates app composition rather than another isolated feature probe. It has Play/Pause, single-step, Reset and Dispose controls and one draggable animated actor that can collect three tokens. A DOM score displays 0..3. No Physics simulation or new Application facade is introduced.
 
 **Dependency and ownership.** Ready independently of #983 and #985. Implementation starts at the separately verified #976 merged head `f217cd7060a22f44fcfa6612d701e5bf3e432942`, which includes #970. Preserve pending #983 worktree. Own `packages/barocss-canvas2d/consumer/game.*`, its evidence directory, consumer type configuration and documentation only. Import only `@barocss/canvas2d` and its document export if needed; local import maps resolve compiled entries. No core/source changes are planned. A discovered core defect becomes a separately specified issue.
@@ -700,6 +702,8 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-71: public clipped chart consumer
 
+**Issue:** [#995](https://github.com/barocss/barocss/issues/995). Contract `0495e61` preceded Issue creation. Prepared; waits for separately verified #983 merged parent. No source implementation yet.
+
 **Product result.** A small chart host assembles existing Path builders, a clipped Frame, view conversion, bounded hit stack and public handle editing. A user can pan/zoom, select an overlapping series, change one data point and reset. This is a fixed chart composition, not a plotting library.
 
 **Dependency and ownership.** Start on a separately verified #983 merged head, with its exact SHA recorded before code. #985 is not a dependency: chart Frame clips are outside its SVG subset. Own only new `consumer/chart.*`, chart evidence, type configuration and documentation inside the Canvas2D package. Preserve existing feature fixtures. No renderer/schema/API extension is planned.
@@ -711,6 +715,8 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 **Acceptance.** Build/types plus focused mapping/hit-order/retention checks. Actual Chromium/WebGL2 compares inside, clipped-outside and overlapping pixels/hits before and after pan/zoom and data edit. Real pointer selects the expected stack ID; outside plot input cannot select clipped marks. Save v1 document, chooser Open unchanged bytes into a fresh canvas, reconstruct handles, preserve IDs/pixels/hits and edit the restored series. Host dataset, selection and renderer view are not document fields; Open resets selection and view to documented defaults and derives editable point coordinates from the admitted path commands. Reject incompatible chart topology before replacing accepted canvas and dispose staged renderer on failure. Record actual file bytes/checksum and browser receipt. General scientific plots and export quality are not claimed.
 
 ### C2D-72: public glyph diagram consumer
+
+**Issue:** [#996](https://github.com/barocss/barocss/issues/996). Contract `0495e61` preceded Issue creation. Prepared; waits for separately verified #983 merged parent. No source implementation yet.
 
 **Product result.** A small editable diagram combines grouped boxes, host-shaped glyph runs, a connector Path, pointer capture, v1 document Save/Open and PNG export. It proves an app can reopen and resume public-handle edits with host resources.
 
@@ -808,6 +814,6 @@ Every Issue must state its owner and paths, prerequisite commit/API, scene/file 
 
 C2D-17 through C2D-40 are locally integrated with their separate Issue receipts. C2D-41 point conversion is locally integrated through `d2ca0727` with separate merged-head browser, pointer and document proof. C2D-42 alpha is locally integrated through `c16eb345` with separate merged-head browser, pointer and document proof. C2D-43 world bounds is locally integrated through `03059e22` with separate merged-head browser, pointer and document proof. C2D-44 rounded rectangle is locally integrated through `b7298d60` with separate merged-head browser, pointer and document proof. C2D-45 ellipse is locally integrated through `d3696c6c` with separate merged-head browser, pointer and document proof. C2D-46 hit mode is locally integrated through `0d1d9520` with separate merged-head browser, pointer and document proof. C2D-47 through C2D-60 are locally integrated, ending with #933 at `9c378714`; exact evidence stays in the Issue map above. The renderer checks composed transforms, active view and DPR when the host submits a snapshot, and keeps its previous frame if that submission fails. Filters and broader object kinds require separate product contracts with explicit resource ownership, refusal and disposal. Open product decisions stay with the corresponding Issue: future SVG subset expansion beyond C2D-10; future vector export expansion beyond C2D-11; future Boolean domain expansion beyond C2D-12; and broader performance targets beyond the single measured C2D-13 corpus. None of these is silently fixed by the current demo.
 
-| C2D-70 public atlas game consumer | Compose animation, ticker and captured drag with explicit teardown | Consumer only; verified #976 merge f217cd70, independent of pending #983/#985 | Spec prepared; Issue creation follows Wiki publication |
-| C2D-71 public clipped chart consumer | Pan/zoom, overlap selection and restored series editing | Consumer only; separately verified #983 merge | Spec prepared; Issue creation follows Wiki publication |
-| C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | Spec prepared; Issue creation follows Wiki publication |
+| C2D-70 public atlas game consumer | Compose animation, ticker and captured drag with explicit teardown | Consumer only; verified #976 merge f217cd70, independent of pending #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; ready, implementation not started |
+| C2D-71 public clipped chart consumer | Pan/zoom, overlap selection and restored series editing | Consumer only; separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; prepared, dependency pending |
+| C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; prepared, dependency pending |
