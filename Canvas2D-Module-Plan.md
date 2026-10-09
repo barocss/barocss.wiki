@@ -100,3 +100,13 @@ Canvas2D participates in cross-module work only through agreed interfaces. Exist
 Issue numbers show prepared work, not a forced order. Execute Canvas2D selects a ready owned Issue, freezes its exact API/file and refusal policy in the claim, implements it, runs one affected build and short real consumer, then reports the native result. Execute Integration alone adopts original deltas into `develop` and reports the merged-head check. Execute Canvas2D directly maintains this Wiki specification and creates its own Issues under the user's latest instruction; Planner receives only the created Issue numbers for awareness.
 
 Canvas2D owns `packages/barocss-canvas2d/**` and `examples/canvas2d-scene/**`. Shared root, lock, static product policy and serial integration stay with Execute Integration. No Issue here authorizes a new Work, unrelated module edit, npm publication, product push, PR, deployment or release.
+
+## Prepared consumer queue (2026-10-09)
+
+| Contract | Dependency | Stage |
+|---|---|---|
+| C2D-70 public atlas game | Verified #976 f217cd70; independent of #983/#985 | Spec published before Issue; consumer-only implementation ready |
+| C2D-71 public clipped chart | Separately verified #983 merge | Spec published before Issue; dependency pending |
+| C2D-72 public glyph diagram | Separately verified #983 merge | Spec published before Issue; dependency pending |
+
+See [roadmap preparation queue](Canvas2D-Product-Roadmap#4-사전-준비-큐와-의존성-대기-작업). Preparation does not imply implementation or integration. During dependency waits, update real missing contracts and prepare Issues; preserve native handoffs.
