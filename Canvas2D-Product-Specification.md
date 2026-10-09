@@ -568,7 +568,7 @@ The public `ContainerHandle` adds atomic `setHitArea(rect | null)`. `null` remov
 
 **Bounded acceptance.** Start from separately verified #932 merged head. Run the affected Node 22 build, strict compiled consumer types and one focused probe for point order, no implicit `Z`, explicit closure, copied/frozen input, two-point lower bound, 128-point upper bound, sparse/extra/getter/foreign arrays, invalid points, duplicate edges and cumulative command limit. In actual Chromium/WebGL2 at DPR2, stroke a three-point V route and check two segment pixels/hits, empty interior/background, a real browser pointer, and a rejected path edit retaining the prior frame. Save a v1 document; chooser-Open on a fresh canvas/renderer/tree; edit the restored path to move the V vertex and check changed pixels/hits. Record native and separate merged-head receipts. One route does not establish broad line-rendering accuracy.
 
-### C2D-61: authored path stroke caps
+### C2D-61: authored path stroke caps ([#938](https://github.com/barocss/barocss/issues/938))
 
 **Problem and user.** A route, chart mark or selection outline needs a chosen end shape. The public path stroke currently ends at the center of an open path (`butt`). A host cannot make square or round endpoints without adding other objects that change hit identity and document editing.
 
@@ -646,7 +646,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-58 signed-sweep arc path builder | Draw progress arcs and filled sectors without authoring cubic controls | Canvas2D path builder/consumer; requires separately verified #923 merged head | [#925](https://github.com/barocss/barocss/issues/925) CLOSED; specification first at `dd830ea`, correction `e71759a`; native `afcd93c7` → `c4eb44d0` [verified](https://github.com/barocss/barocss/issues/925#issuecomment-6073981303); local develop merge `b23a1210` [separately verified](https://github.com/barocss/barocss/issues/925#issuecomment-6074050145) |
 | C2D-59 bounded polygon path builder | Accept authored polygon vertices atomically for concave filled graphics | Canvas2D path builder/consumer; requires separately verified #925 merged head | [#932](https://github.com/barocss/barocss/issues/932) CLOSED; specification first at `ef343b5`; native `f5d31763` [verified](https://github.com/barocss/barocss/issues/932#issuecomment-6074117590); local develop merge `e9da0734` [separately verified](https://github.com/barocss/barocss/issues/932#issuecomment-6074228429) |
 | C2D-60 bounded open polyline path builder | Author chart and route strokes atomically from point lists | Canvas2D path builder/consumer; requires separately verified #932 merged head | [#933](https://github.com/barocss/barocss/issues/933) OPEN; specification first at `c55a757`; native `3dcf7a56` [verified](https://github.com/barocss/barocss/issues/933#issuecomment-6074262655); Integration pending |
-| C2D-61 authored path stroke caps | Choose butt, square or round endpoints on one editable path object | Canvas2D Scene v18/schema/renderer/tree/consumer; requires separately verified #933 merged head | Specification first; Issue pending |
+| C2D-61 authored path stroke caps | Choose butt, square or round endpoints on one editable path object | Canvas2D Scene v18/schema/renderer/tree/consumer; requires separately verified #933 merged head | [#938](https://github.com/barocss/barocss/issues/938) OPEN; specification first at `37b8726`; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
