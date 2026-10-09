@@ -105,7 +105,7 @@ Canvas2D owns `packages/barocss-canvas2d/**` and `examples/canvas2d-scene/**`. S
 
 | Contract | Dependency | Stage |
 |---|---|---|
-| C2D-70 public atlas game | Verified #976 f217cd70; independent of #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; contract 0495e61 before Issue; consumer implementation ready, not started |
+| C2D-70 public atlas game | Verified #976 f217cd70; independent of #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; contract 0495e61 before Issue; native [2771ecf9 verified](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010), Integration pending |
 | C2D-71 public clipped chart | Separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; contract 0495e61 before Issue; dependency pending |
 | C2D-72 public glyph diagram | Separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; contract 0495e61 before Issue; dependency pending |
 
