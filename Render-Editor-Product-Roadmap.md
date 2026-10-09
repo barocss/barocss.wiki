@@ -4,6 +4,14 @@
 
 Both editors target commercial authoring products. Follow [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract): refined task UI, complete staged feature/interaction inventory, contextual Help for explanations, honest capability status, stable viewport/focus and actual error recovery. packages/ holds reusable modules; apps/cad-editor and apps/render-editor are the full shadcn applications. Maintain references to established editors as design research. Current functional milestones continue; broader validation remains separately deferred.
 
+## Latest owner workflow — merged code and tracked validation are separate
+
+The direct owner workflow recorded in [#674](https://github.com/barocss/barocss/issues/674) (supported relay Sentinel_23f7733188748191ab659a36051f9322, 2026-10-10) supersedes historical post-merge screen/file gates. Sole Integration serially applies eligible immutable native deltas, then immediately records and announces exact merged SHA, scope and code dependency availability. The correct state is **merged; integration validation pending** until a named tracked follow-up actually supplies its UI/file/recovery receipt. A merge is not passed/fully validated/published.
+
+Native authors still run affected builds and one short actual flow before handoff. Consumers keep exact profile/ABI/native authority dependencies and repair actual runtime failures, but do not wait ONLY for an unrun post-merge UI/file check once required code is really merged and retained native proof exists. Missing code/profile/facade remains a real dependency, distinct from deferred validation. Record actual eligible merge notices/recipient acknowledgement and link validation debt in Issues; no extra standing approval or FIFO gate.
+
+Existing #1047/#1051 executed shared receipts remain completed historical checks, not reclassified as pending. #1066 and new native provider/example handoffs retain their exact independent deltas and first evidence. Current author worktree/claims and paused629/release/history are preserved; no root-policy edit, product publication, new Work or model/schedule change is implied.
+
 ## Native RE-M1 receipt — 2026-10-10
 
 [#1047](https://github.com/barocss/barocss/issues/1047) is **native verified and locally integrated**. [Integration receipt6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634) records exact native44464435 adoption once at `7ba424b6cf2657a5c69db09acc716c71d104812a`; shared [#1051](https://github.com/barocss/barocss/issues/1051#issuecomment-6085004450) registration is `84ee44ea9e045aff4199a4ff2ec047fbf8e48bc4`. Native1058/1060 fixes were contained in that aggregate, not reapplied separately. Registry publication and broad commercial quality acceptance have not occurred. #1066 remains a separate native UI delta awaiting its own adoption receipt.
