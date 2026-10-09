@@ -634,7 +634,7 @@ An on run keeps the existing v19 stroke width and joins while it crosses sampled
 
 **Native stage.** Independent child `57535890` on exact verified #965 merged parent `c835e081` passed Node 22 build, strict consumer types, focused schema/geometry/refusal probe, actual Chromium/WebGL2 radial and prior linear pixels, semantic hits, real pointer routes, and v1 Scene v23 file chooser Open on a fresh canvas with restored handle editing. See the [native receipt](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573). Integration and separate merged-head verification are pending.
 
-### C2D-67: renderer background color and alpha
+### C2D-67: renderer background color and alpha ([#976](https://github.com/barocss/barocss/issues/976))
 
 **Problem and user.** A game or diagram host needs a visible canvas background that also appears in its exported PNG. CSS background alone does not supply those raster pixels. Adding a scene-sized rectangle creates a selectable object and ties the background to world pan and zoom.
 
@@ -718,7 +718,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-64 bounded authored miter path stroke joins | Draw a sharp selectable outer corner with a bounded fallback on acute turns | Canvas2D Scene v21/schema/renderer/tree/consumer; verified #948 merged parent `8942e5d8` | [#960](https://github.com/barocss/barocss/issues/960) CLOSED; specification first at `d412721`; native `99a9a874` [verified](https://github.com/barocss/barocss/issues/960#issuecomment-6077477616), local `develop` merge `a54a0a22` [separately verified with Node 22, strict types, focused probe and actual Chromium/WebGL2 pointer/file flow](https://github.com/barocss/barocss/issues/960#issuecomment-6077571435) |
 | C2D-65 bounded two-stop linear path fill | Draw one editable path with a local color and alpha transition | Canvas2D Scene v22/schema/renderer/tree/consumer; verified #960 merged parent `a54a0a22` | [#965](https://github.com/barocss/barocss/issues/965) CLOSED; specification first at `3b13d5f`; native `e7eb4ada` [verified](https://github.com/barocss/barocss/issues/965#issuecomment-6077847943) plus final focused probe child `3082cebd` [verified](https://github.com/barocss/barocss/issues/965#issuecomment-6077915578); local develop merge `c835e081` and separate [merged-head receipt](https://github.com/barocss/barocss/issues/965#issuecomment-6078843720) |
 | C2D-66 bounded two-stop radial path fill | Draw one editable path with a circular local color and alpha transition | Canvas2D Scene v23/schema/renderer/tree/consumer; verified #965 merged parent `c835e081` | [#970](https://github.com/barocss/barocss/issues/970) OPEN; product contract published first at `5d18172`; native `57535890` [verified](https://github.com/barocss/barocss/issues/970#issuecomment-6079010573); Integration pending |
-| C2D-67 renderer background color and alpha | Configure actual canvas/PNG background pixels without a selectable Scene object | Canvas2D renderer/document consumer; independent verified #965 merged parent `c835e081` | Product contract published before Issue; implementation pending |
+| C2D-67 renderer background color and alpha | Configure actual canvas/PNG background pixels without a selectable Scene object | Canvas2D renderer/document consumer; independent verified #965 merged parent `c835e081` | [#976](https://github.com/barocss/barocss/issues/976) OPEN; specification first at `a2f804b`; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
