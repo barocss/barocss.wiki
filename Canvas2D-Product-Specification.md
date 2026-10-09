@@ -775,7 +775,7 @@ The result owns `asset: ImageAssetInput`, `layout: GlyphRunLayout`, `font` (the 
 
 ### C2D-75: copied simple polygon mask on a group
 
-**Status:** pre-code contract, Issue follows Wiki publication. Roadmap stage E, independent of pending SVG/text/app consumers. Implement on the exact separately verified #983 merged head `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f` in a different clean worktree. No source code exists for this scope yet.
+**Issue:** [#1025](https://github.com/barocss/barocss/issues/1025), OPEN; contract `d19afaf` published before Issue. Roadmap stage E, independent of pending SVG/text/app consumers. Implement on the exact separately verified #983 merged head `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f` in a different clean worktree. No source code exists for this scope yet.
 
 **Product result and audited gap.** A consumer can crop a group of sprites, glyphs and vector children with a concave polygon, such as an L-shaped panel, while frame clipping remains rectangular. All-state mask/polygon-mask Issue searches found no Canvas2D duplicate. #678 supplies path fill; #983 supplies transformed rectangular clip. `renderer.ts` clears stencil for each filled path and nonzero fill uses all winding bits, so a persistent container stencil mask would alter fill state. This first mask instead copies local polygon geometry and uses bounded shared fragment discard plus CPU predicates. No texture/FBO/stencil object, persistent mask bit or painted mask node is added. Later curves/holes/nesting/external PathHandle references require separate scope.
 
@@ -795,6 +795,8 @@ GPU fragment world interpolation and Float32 arithmetic can differ from CPU boun
 
 **Ownership and execution split.** Only Canvas2D package/example paths. Main owns schema/tree/renderer/bounds; a helper can own a polygon policy/clip shader module, another a consumer/probe fixture. Freeze interfaces and disjoint files before parallel writes; one build/commit owner. Keep all pending consumer native worktrees unchanged. This is one bounded useful mask, not a general effect framework or renderer replacement.
 
+
+Planner received the newly created #1024/#1025 numbers only. Both contracts preceded their Issues; neither has implementation or execution evidence yet.
 
 ## 4. Requirement and Issue map
 
