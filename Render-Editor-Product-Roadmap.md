@@ -67,7 +67,7 @@ This is a PURE authoring/qualification foundation: actualGL:false/appMixedMode:f
 
 ## Staged feature and interaction inventory
 
-Each row states the current user task and its real boundary. Native implementation, local Integration, measured product quality and registry publication remain separate.
+Each row states the current user task and its real boundary. Native implementation, local Integration, measured product quality and registry publication remain separate. Each executable child Issue also binds its contextual Help entry, manual topic, supported profile, valid recovery action, draft preservation and focus return under the shared UX contract.
 
 | Stage / task | Interaction and authority | Provider / refusal / focus boundary | Issue and status |
 | --- | --- | --- | --- |
@@ -445,13 +445,13 @@ Dependencies: actual `createPhysicsWorld` profile, explicit CAD proxy admission 
 
 This is a GPU provider feature, not an editor composition trick. Current SDF `SceneRenderer` and Viewer primitive mesh backend are distinct. A two-canvas overlay or a picture of both modes does not prove shared depth.
 
-Start only after an exact GPU render-pass/scene contract and Viewer consumer agreement. Reuse original SDF compiler and native CAD/Viewer packets. Do not move kernels into the editor.
+The bounded direct GPU route is available through #1059 and #1092. #1099 consumes public `mountMixedDepthScene` and whole-frame update; Viewer #1075 is a separate facade and is not a prerequisite for this route. Reuse original SDF compiler and actual native CAD tessellation; keep original sources authoritative.
 
 | Candidate title | Dependency | Real observable flow |
 | --- | --- | --- |
-| `spec(gpu): freeze shared-depth SDF and native mesh composition for editor consumption` | Existing two real backends and named mixed scene | Freeze depth/camera/ray/raster/units/identity/resource/empty/atomic-update limits; record current incompatibilities before provider code. |
-| `feat(gpu): deliver the agreed bounded SDF and native mesh depth composition` | Frozen provider contract and module owner | Authentic CAD mesh occludes SDF and SDF occludes mesh in controlled near/far cases; one context/depth, retained source/IDs and failure cleanup. |
-| `feat(render-editor): consume the accepted mixed scene contract` | Actual integrated GPU API and Viewer mode seam | Save/open original SDF source plus CAD asset references, edit each independently and verify both occlusion directions; no derived mesh becomes authority. |
+| GPU provider #1059 | Bounded contract implemented and merged `f043159f`; later integrated validation separate | Native provider evidence is recorded in #1059; this does not prove the editor app. |
+| Original-source foundation #1092 | Merged `475791e5` plus CAD importer `7c8a1446` | Pure document reconstruction retains full CAD source and creates the selected Surface frame; no mixed app/GL claim. |
+| Mixed session/application #1099 | Active over available direct public GPU route and #1092 | Apply, retain failures, Save/fresh Open/re-edit and observe actual mixed depth in the shadcn app; derived mesh remains display only. |
 
 GPU owns the compiler/render-pass change. Viewer owns any public mode/state/lifecycle facade change. Render Editor owns authoring data and host controls only.
 
@@ -459,7 +459,7 @@ GPU owns the compiler/render-pass change. Viewer owns any public mode/state/life
 
 [GPU #1059 compatibility receipt](https://github.com/barocss/barocss/issues/1059#issuecomment-6084140203) records the actual future editor requirement after reading immutable GPU specification `cff284bdc0ea7896abe20408929a916e0fff45d6`. The copied qualified Surface packet is sufficient as GPU display input when the editor/Viewer host retains and cold-validates the complete original CAD document/source/revision, regenerates the packet through actual CAD, and keeps host revision/digest checks outside GPU packet certification. No GPU native-source-reconstruction getter is required by this first consumer.
 
-GPU author has since [reported native completion at249c0a6c](https://github.com/barocss/barocss/issues/1059#issuecomment-6084434984). This is a provider-author receipt, not a Render Editor execution/adoption receipt. The one-Sphere/one-Surface profile remains additive; editor consumption is planned. Current multi-object source1 files must never be silently reduced to fit it. Complete frame update, defensive CPU frame copies, structured live-retention versus unavailable results, backing-pixel resize retention, loss-time disposal and explicit re-mount after restoration are required in the provider's final freeze. Empty/missing inputs are named refusals in that profile; no invented clear sentinel or private framebuffer composition. The #1047 renderer/context receipt does not prove mixed-depth runtime. Viewer replacement stays #1061. Startup and full source1 editing remain independent.
+GPU author has since [reported native completion at249c0a6c](https://github.com/barocss/barocss/issues/1059#issuecomment-6084434984). This is a provider-author receipt, not a Render Editor execution/adoption receipt. The one-Sphere/one-Surface profile remains additive; editor session/app consumption is active under #1099, with actual app completion pending. Current multi-object source1 files must never be silently reduced to fit it. Complete frame update, defensive CPU frame copies, structured live-retention versus unavailable results, backing-pixel resize retention, loss-time disposal and explicit re-mount after restoration are required in the provider's final freeze. Empty/missing inputs are named refusals in that profile; no invented clear sentinel or private framebuffer composition. The #1047 renderer/context receipt does not prove mixed-depth runtime. Viewer replacement stays #1061. Startup and full source1 editing remain independent.
 
 ## 11. Stage 6 — animation, render controls and bounded export
 

@@ -98,7 +98,7 @@ These are design references, not runtime dependencies or compatibility evidence.
 
 First-stage constraints remain binding: CAD Curve is read-only in #1043; Render inventory selection is not precise SDF canvas picking; browser download status stays truthful. Future commercial controls appear only when their native and host contracts are ready.
 
-## Current executed checkpoint ledger — 2026-10-10
+## Historical native startup checkpoint ledger — 2026-10-10
 
 | Editor | Actual owned evidence | Remaining acceptance |
 |---|---|---|
@@ -107,8 +107,54 @@ First-stage constraints remain binding: CAD Curve is read-only in #1043; Render 
 
 Planner inspected the actual CAD source009 initial screenshot, existing source009/compiled003 files, and the Render restorable-browser/source-browser.json, 44464435-compiled/compiled-flow.json, immutable handoff and accepted-app.png. No extra runtime campaign was run. All earlier author failures remain preserved. A clean native author checkpoint does not establish current shared-app availability, npm publication or full commercial quality.
 
-Render Stage5's bounded common-depth provider is [GPU #1059](https://github.com/barocss/barocss/issues/1059), currently PLANNED: exact public envelope, shared clip/depth semantics, ownership and budgets require a freeze before implementation. It does not gate either editor's startup. Existing native Curve/Surface shared-depth evidence does not prove SDF/native Surface cross-pipeline occlusion.
+Render Stage5's bounded common-depth provider is [GPU #1059](https://github.com/barocss/barocss/issues/1059), merged locally at `f043159f971644a0890bded899d092fed8568309`. Its one-Sphere/one-Surface profile does not imply arbitrary mixed scenes. The pure original-source document foundation [#1092](https://github.com/barocss/barocss/issues/1092) is merged at `475791e5fb2a42dd27cf446c1c86727f29497a7e`, with the CAD importer registered at `7c8a1446139b02df52c56628da488056d8b3839f`. Actual mixed session/app consumption is active [#1099](https://github.com/barocss/barocss/issues/1099); integrated screen/file/recovery checks remain pending. Provider code availability and completed app UX are distinct stages.
 
 ## Ready refinement from observed UI — #1066
 
 [Render error task-state refinement #1066](https://github.com/barocss/barocss/issues/1066) follows the actual accepted-app screenshot after a deliberate allocation refusal: Diagnostics0 accompanies one presentation error, raw allocation copy and a live preview/recovery action. The controller correctly retains accepted data and clears its error after successful recovery. This card refines count/category, concise actionable copy, optional technical Details and appropriate actions for retained versus unavailable preview. It does not reopen the context-recovery defect or erase native #1047 acceptance. Owned React/app paths and one same short real flow are frozen; the author chooses its own ready work order.
+
+
+## Feature-level UX records — owner clarification, 2026-10-10
+
+Maintain this record in each feature's existing GitHub Issue and link it from the owning roadmap. Extend an active Issue when its scope already matches; do not create a duplicate planning card. Both editors target commercial products. Each module selects ready work from real dependencies and retains its current implementation claim.
+
+| Record | Required content |
+|---|---|
+| User task | Who performs the task, the initial document/selection, and the visible result. |
+| Entry and controls | Where the action starts; exact concise labels, default values, units and relevant selection. |
+| Interaction states | Start, raw draft, preview if supported, commit, cancel; loading, empty, error and recovery behavior when applicable. |
+| Authority and history | Authored data versus display/simulation; what Apply, Undo/Redo and Save change or preserve. |
+| Input and focus | Keyboard path, Escape/Enter policy, IME/text editing, modal focus return and selection transitions. |
+| Failure | Field or compact notice, retained input/data/viewport, and the next valid action. Technical details are expandable. |
+| Dependencies and limits | Actual engine API and admitted profile; identify absent providers and a linked Issue. Never create inactive decorative tools. |
+| Contextual Help | Command/inspector entry point, topic/manual anchor, actual supported profile and next valid action; closing Help returns focus and preserves raw drafts. |
+| Reference decision | Official URL, review date, specific observed workflow, adopted or rejected choice and reason. A reference is not capability evidence. |
+| Completion | Exact native/merge SHA, actual affected build and focused flow; separately record pending integrated and commercial validation. |
+
+### Task copy and information placement
+
+Use action and property labels such as `Add length`, `Height (mm)`, `Apply`, `Cancel`, `Position` and `Recover preview`. A field error states the correction, for example `Enter a positive height.` A presentation failure states the next action, for example `Preview unavailable. Recover preview to continue.` These are copy examples; they must match the actual failed operation and retained state before use.
+
+Keep algorithms, feature lectures, public API names, revision diagnostics and capability inventories in contextual Help, manuals and Wiki. Show a consequential restriction beside the attempted action when the user needs it to decide. Routine panels should present useful controls, selection and concise status. Use the existing shadcn components and spacing consistently across each application.
+
+### Current issue application
+
+- CAD [#1097](https://github.com/barocss/barocss/issues/1097): Add/Edit/Remove length and explicit dependency repair rows; units, retained raw input, cancel/focus return and native authoring/history remain in the task contract.
+- Render [#1099](https://github.com/barocss/barocss/issues/1099): edit original sources and camera/display input, apply one complete mixed frame, Save/fresh Open and re-edit; named profile limits and source-versus-preview errors remain clear.
+- Follow the same record for later sketches, NURBS, assemblies, materials, lights, simulation and exports. A later feature appears as a tracked requirement until its real provider and executable scope are ready.
+
+### Reference and observation practice
+
+The official [Onshape Feature Basics](https://cad.onshape.com/help/Content/PartStudio/feature_basics.htm), reviewed 2026-10-10, documents selection-aware fields, Tab navigation, accept/cancel and contextual Help. Adapt those interaction principles to our actual CAD operations and shadcn UI; do not copy unsupported tools or geometry claims. Existing official FreeCAD, Blender and Babylon references above remain useful planning inputs; verify the relevant page or actual interface before recording a new observation.
+
+Inspect ordinary menus-closed authoring and a relevant failure state during the feature's already-required focused actual flow. Record concrete layout, focus or copy defects in the existing Issue or a bounded linked bug. This does not add a separate broad visual/accessibility/device campaign or delay merged-code availability. Broader commercial acceptance stays tracked separately.
+
+
+## Current code availability and active application work — 2026-10-10
+
+| Product | Actual availability | Current work / pending scope |
+|---|---|---|
+| CAD Editor | #1043 startup merged `338d586c08909459b02e3d42bcefe25d6d12d904`, with actual Integration receipt [6085003067](https://github.com/barocss/barocss/issues/1043#issuecomment-6085003067). Whole-source edit #1093 merged `0aa5ee031d2afd8aee0ae4461d179e9c38f218a0`. | #1097 active length-parameter lifecycle and explicit repairs. Later merged screen/file/recovery checks remain tracked under #674; no commercial completion claim. |
+| Render Editor | #1047 startup merged `7ba424b6cf2657a5c69db09acc716c71d104812a`, with actual Integration receipt [6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634). Refined error UI #1066 merged `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e`; original-source mixed foundation #1092 merged `475791e5fb2a42dd27cf446c1c86727f29497a7e`. | #1099 active mixed session and shadcn application. Its actual mixed viewport/file UX is not proved by #1092 pure data/API evidence. Later integrated checks remain under #674. |
+
+The historical startup table above preserves what was known at those native handoffs. This current summary supersedes its old next-task and pending-Integration wording, without upgrading unrelated native or pending checks.
