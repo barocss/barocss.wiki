@@ -70,7 +70,7 @@
 | 차트 장면 | Path builder, stroke/fill, pan/zoom, clip, hit stack | 실제 경계·선택·클리핑, 재편집 |
 | 다이어그램 장면 | 중첩 객체, glyph 표시, 포인터 이동, Save/Open, PNG | 새 캔버스에서 동일한 객체와 입력 복원 |
 
-**다음 기존 이슈:** [#985](https://github.com/barocss/barocss/issues/985)는 현재 공개 트리의 단색 group/path snapshot이 SVG exporter의 v5 제한으로 거부되는 실제 조립 문제를 기록한다. #983 이후 현재 Scene v24의 지원 필드와 의도한 canonicalization을 Wiki 계약으로 먼저 고정한다. 현재 예제의 단색 경로를 실제 SVG 파일로 내보내고 기존 importer로 다시 열어 geometry/paint/hit/ID를 비교한다. 미지원 필드는 명시적으로 거부한다.
+**다음 기존 이슈:** [#985](https://github.com/barocss/barocss/issues/985)는 현재 공개 트리의 단색 group/path snapshot이 SVG exporter의 v5 제한으로 거부되는 실제 조립 문제를 기록한다. #983 이후 현재 Scene v24의 지원 필드와 의도한 canonicalization을 [C2D-69 Wiki 계약](Canvas2D-Product-Specification#c2d-69-current-public-tree-solid-svg-export)으로 먼저 고정했다 (`28fceab`). 구현은 별도 검증된 #983 통합 head에서 시작한다. inherited visibility/alpha를 paint alpha로 정규화하고 source ID를 보존한다. 편집 트리 재구성은 원본 Scene 문서 책임이다. 현재 예제의 단색 경로를 실제 SVG 파일로 내보내고 기존 importer로 다시 열어 geometry/paint/hit/ID를 비교한다. 미지원 필드는 명시적으로 거부한다.
 
 기존 API와 예제를 먼저 사용한다. 실행 가능한 예제에서 반복 조립이 실제 문제로 확인되면 Application 또는 resource facade 이슈를 만든다. 새 facade는 기존 renderer/tree/ticker의 소유권과 오류를 재사용한다. 렌더링 시점과 scheduler 소유권은 새 스펙에서 명시한다.
 
