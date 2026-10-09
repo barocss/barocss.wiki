@@ -588,7 +588,7 @@ The public `ContainerHandle` adds atomic `setHitArea(rect | null)`. `null` remov
 
 **Bounded acceptance.** Start from a separately verified #938 merged head. Run the Node 22 library build, strict compiled consumer types and focused schema/path probes for v18 compatibility, required v19 join, public default, straight/turn/reversal/closed-seam geometry, style refusal and resource limits. In actual Chromium/WebGL2 at DPR2, compare a bevel V with a round V at an exterior pixel, the center and empty interior; check matching semantic hits and a real pointer route on the added round sector. Test a transformed turn and conservative bounds. A rejected `setPath` or view change must retain the prior frame. Save a v1 Scene v19 document through the browser, chooser-Open on a fresh canvas/renderer/tree and edit the restored path join. Record native and separate merged-head receipts. A short V does not prove general vector accuracy.
 
-### C2D-63: bounded authored path stroke dashes
+### C2D-63: bounded authored path stroke dashes ([#948](https://github.com/barocss/barocss/issues/948))
 
 **Problem and user.** A chart, route or selection outline needs visible on/off stroke lengths without splitting one editable path into many display objects. The gaps must also let semantic hits and pointer input reach the object below.
 
@@ -670,7 +670,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-60 bounded open polyline path builder | Author chart and route strokes atomically from point lists | Canvas2D path builder/consumer; requires separately verified #932 merged head | [#933](https://github.com/barocss/barocss/issues/933) CLOSED; specification first at `c55a757`; native `3dcf7a56` [verified](https://github.com/barocss/barocss/issues/933#issuecomment-6074262655); local develop merge `9c378714` [separately verified](https://github.com/barocss/barocss/issues/933#issuecomment-6074376185) |
 | C2D-61 authored path stroke caps | Choose butt, square or round endpoints on one editable path object | Canvas2D Scene v18/schema/renderer/tree/consumer; requires separately verified #933 merged head | [#938](https://github.com/barocss/barocss/issues/938) OPEN; specification first at `37b8726`; native `ca163532` [verified](https://github.com/barocss/barocss/issues/938#issuecomment-6074447413); Integration pending |
 | C2D-62 authored round path stroke joins | Round visible and selectable path turns without splitting the object | Canvas2D Scene v19/schema/renderer/tree/consumer; requires separately verified #938 merged head | [#944](https://github.com/barocss/barocss/issues/944) OPEN; specification first at `ce1ed69`; draft chain `0d9a0dc3`→`92520b85`→`99853baa` on #938 native child passed Node22 build/types, focused probe and actual Chromium/WebGL2 pointer/file flow; final native parent and Integration pending |
-| C2D-63 bounded authored path stroke dashes | Show editable on/off path strokes whose gaps pass pointer hits through | Canvas2D Scene v20/schema/renderer/tree/consumer; requires separately verified #944 merged head | Specification first; Issue and implementation pending |
+| C2D-63 bounded authored path stroke dashes | Show editable on/off path strokes whose gaps pass pointer hits through | Canvas2D Scene v20/schema/renderer/tree/consumer; requires separately verified #944 merged head | [#948](https://github.com/barocss/barocss/issues/948) OPEN; specification first at `3879116`; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
