@@ -96,7 +96,7 @@
 
 **사용자 결과:** 화면 효과를 넣어도 리소스 한도, dispose와 복원 동작이 명확하다.
 
-**다음 독립 계약:** C2D-75 copied polygon mask. accepted #1010 ab81aac에 보존된 #983 runtime 위에서 구현했고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. nativee4e188c7에서 Node22/type/focused probe와 실제 WebGL2 픽셀·포인터·문서/PNG/context restoration을 통과했다. 별도 통합 대기다. render texture/filter와 추가 blend는 실제 필요에 따라 다음 계약으로 판단한다.
+**다음 독립 계약:** C2D-75 copied polygon mask. accepted #1010 ab81aac에 보존된 #983 runtime 위에서 구현했고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. nativee4e188c7에서 Node22/type/focused probe와 실제 WebGL2 픽셀·포인터·문서/PNG/context restoration을 통과했다. 별도 통합 대기다. 다음 C2D-79는 외부 shaped panel 아래의 내부 thumbnail group에 두 번째 copied mask를 적용한다. #1025가 의도적으로 거부하는 현재 조립 한계를 schema/renderer source에서 확인했다. 두 contour의 paint/hit 교집합, depth2/기존8mask·256point 한도, sibling reset, fixed uniform budget과 이전v25 거부 보존을 [사전 계약](Canvas2D-Product-Specification#c2d-79-two-inherited-copied-polygon-masks)에 기록했다. #1025 별도 검증된 통합 뒤의 의존 작업이며 아직 코드가 없다. 참조 mask와 render texture/filter는 별도 범위다.
 
 각 이슈는 texture/FBO/stencil 자원, 최대 크기·개수·총 bytes, 상태 복원, 기존 Scene과 document 호환, semantic hit 정책과 실패 원자성을 정한다. 반투명 대상 위의 합성은 실제 픽셀로 확인한다. 효과가 다음 일반 객체의 GPU 상태에 영향을 주는지도 확인한다.
 
