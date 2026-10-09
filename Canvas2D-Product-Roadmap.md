@@ -48,7 +48,7 @@
 
 **사용자 결과:** Frame을 회전하거나 부모 아래에 배치해도 자식의 그림과 입력 영역이 Frame의 변환된 사각형 안에 남는다. 게임 패널, 차트 viewport와 다이어그램 그룹에서 사용한다.
 
-**다음 범위:** C2D-68 transformed frame clipping. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
+**다음 이슈:** [#983](https://github.com/barocss/barocss/issues/983), C2D-68 transformed frame clipping. Wiki 스펙 `68346bb`를 이슈 전에 게시했다. 구현은 #970의 별도 검증된 통합 parent에서 시작한다. 기존 `clip:true` Frame 계약을 확장한다. 직접 회전, 부모 회전, 비균일 scale, signed scale과 pivot을 포함한다. 새 Scene 버전의 허용 조건과 이전 버전의 거부 동작을 분리한다. 중첩 clip의 수, 표현 가능한 좌표와 GPU uniform 한도를 계약에 기록한다.
 
 **필요한 결과물:** schema와 public Frame handle, renderer와 image/path/glyph pass, semantic hit와 conservative bounds, cold document reconstruction을 함께 처리한다. Frame 자신의 fill과 자식에 적용되는 clip의 순서를 명시한다. 원본 이미지나 glyph atlas를 변형하지 않는다.
 
