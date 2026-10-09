@@ -23,3 +23,8 @@ Actual #1099 is locally merged at04613b328e01d0efe802cac56de2d791f424361c; its n
 Use a genuine original file with two distinct Surfaces and one retained Curve. Import -> explicitly select second Surface -> Apply -> change explicit selection -> Apply -> genuine Save -> fresh session/native picker Open -> exact original source/full inventory/selected ref -> re-edit and Save. Wrong source/no Surface/foreign selector/oversize/stale read/cancel and genuine reached preparation/display refusal preserve the correct accepted/draft/file state. Keep original source/model/unit bits and visible selected-only behavior distinct. Observe concise normal/failure UI and Help/focus in this same flow.
 
 Affected package build and app build, proposed new node apps/render-editor/native-source-import-flow.mjs for one actual public API/file/browser flow. The author freezes exact command/host/evidence and compiled map scope before code; don't claim the proposed driver already exists. Preserve first failures. Native checkpoint, exact merge, later current-provider integrated screen/file/recovery and full commercial validation remain separate. No broad suites/readers/packed/parity/Review or publication. Module selects its own ready order; this is not a Planner approval gate.
+
+
+## Tracked execution candidate
+
+[Issue #1113](https://github.com/barocss/barocss/issues/1113) was created after this Wiki contract was published at0694c64199a35de5d296c527d0b5ba9d3cf23d38. Exact scope/dependencies/observable flow are in the Issue. One handoff to the existing responsible Execute is recorded; implementation and target completion are not inferred from creation.
