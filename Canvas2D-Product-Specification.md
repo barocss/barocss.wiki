@@ -802,7 +802,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 ### C2D-76: repeatable installed-tarball consumer acceptance
 
-**Issue:** not created yet. Stage F. Independent ready consumer/tooling slice on exact accepted #1010 child `ab81aacade3def44e1736ab0b935a8f6b72278ae`; it needs neither pending polygon masks nor browser text/SVG/app adoption. Preserve every pending native checkout.
+**Issue:** [#1032](https://github.com/barocss/barocss/issues/1032), OPEN; contract `7be7ec7` published before Issue. Stage F. Independent ready consumer/tooling slice on exact accepted #1010 child `ab81aacade3def44e1736ab0b935a8f6b72278ae`; it needs neither pending polygon masks nor browser text/SVG/app adoption. Preserve every pending native checkout.
 
 **Audited result and gap.** A maintainer can build once, pack the actual package, then run the documented public API from an installed archive in an external project. #739 checks repository dist through an import map. Old alpha/sampling/blend/tiled receipts contain one-off external installs. #1010 receipt6081921614 checked source/compiled maps but explicitly did not execute pack. No repeatable owned external install + browser file fixture exists. All-state searches found no duplicate Canvas2D Issue; Loader #801 is a separate lane. This is an optional checkpoint at package-quality milestones or changed packaging risk, not a gate repeated for each feature.
 
