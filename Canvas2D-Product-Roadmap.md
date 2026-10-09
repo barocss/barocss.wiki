@@ -82,7 +82,9 @@
 
 **현재 기반:** semantic text와 호스트가 제공한 glyph atlas/quad를 표시한다. 현재 증거는 일반 Unicode shaping 또는 자동 font layout을 인증하지 않는다.
 
-**다음 설계 후보:** 브라우저 font를 사용하는 제한된 Text adapter. 입력 text, font/style, logical size, DPR과 줄바꿈 정책을 계약으로 정한다. font loading은 호스트가 명시적으로 준비한다. adapter가 생성한 raster/atlas bytes의 크기와 소유권을 정의한다. 기존 image/glyph 자원 API를 재사용한다.
+**사전 준비:** [#1011](https://github.com/barocss/barocss/issues/1011) C2D-73 bounded browser-font raster text 소비자를 [제품 스펙](Canvas2D-Product-Specification#c2d-73-bounded-browser-font-raster-text-consumer)으로 구체화한다. 검증된 #976 f217cd70에서 독립 구현 가능하다. 1..32 단일행 ASCII, 고정24px monospace/DPR2, 브라우저 측정·RGBA와 하나의 semantic glyph quad, 원자적 후보 swap, v1 저장된 bytes 재열기/수정과 PNG 기준이다. #983 통합을 기다리지 않는다.
+
+**후속 설계 후보:** 소비자 결과에서 필요가 확인되면 재사용 가능한 Text adapter를 판단한다. 입력 text, font/style, logical size, DPR과 줄바꿈 정책을 계약으로 정한다. font loading은 호스트가 명시적으로 준비한다. adapter가 생성한 raster/atlas bytes의 크기와 소유권을 정의한다. 기존 image/glyph 자원 API를 재사용한다.
 
 **필요한 결정:** browser raster text와 host-shaped glyph run의 사용 목적, font 준비 실패, 지원 문자열/길이, multiline/측정 정책, texture 갱신 시점, dispose, 저장 문서에서 font와 raster의 관계를 명시한다. 각 결정은 구현 전에 Wiki와 이슈에 기록한다.
 
@@ -110,13 +112,29 @@
 
 **완료 조건:** 외부 소비자가 문서대로 실행하고 리소스를 종료할 수 있다. 공개 API와 예제, 설치 산출물과 현재 Wiki 상태가 일치한다. 남은 결함은 구체적인 GitHub 이슈로 남긴다.
 
-## 4. 연속 실행과 Wiki 관리 규칙
+## 4. 사전 준비 큐와 의존성 대기 작업
+
+의존성이 준비되지 않았으면 대기 상태만 확인하지 않는다. 다음 범위의 코드와 중복 이슈를 조사하고, 제품 스펙과 수용 기준을 Wiki에 먼저 게시한 뒤 이슈를 미리 만든다. 준비 상태와 구현 완료를 구분한다. 매 실행마다 의미 있는 누락 계약이나 의존성 변경을 반영하되, 변경 없는 문구를 반복 수정하거나 같은 이슈를 다시 만들지 않는다.
+
+| 순서 | 결과물 | 선행 조건 | 대기 중 가능한 일 | 종료 조건 |
+|---|---|---|---|---|
+| 1 | #985 현재 트리 단색 SVG 내보내기 / C2D-69 | #983 별도 통합 검증 | 기존 계약과 exporter/importer 용량·오류 검토 | 실제 SVG Save/Open, 픽셀·hit·ID, 원본 핸들 재편집 |
+| 병렬 독립 | [#994](https://github.com/barocss/barocss/issues/994) C2D-70 atlas 게임 소비자 | 이미 검증된 #976 f217cd70 | 독립 native2771ecf9 검증 완료, 통합 대기. #983 원본 보존 | Play/Pause/Step/Reset, 실제 capture drag, 종료 후 callback 없음 |
+| 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | #983 별도 통합 검증 | 고정 데이터/좌표 변환/선택·거부·Open 계약 준비 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
+| 병렬 독립 | [#1011](https://github.com/barocss/barocss/issues/1011) C2D-73 브라우저 font 텍스트 소비자 | 이미 검증된 #976 f217cd70 | 측정·font 준비·후보 swap·파일 계약 준비 후 독립 구현 | 실제 glyph/space 픽셀·hit, v1 bytes Open/편집·PNG |
+| 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | #983 별도 통합 검증 | glyph atlas/후보 swap/자원·PNG 기준 준비 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
+
+세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 준비된 의존 작업이다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
+
+다음 단계 D는 #1011의 C2D-73 스펙 `47150e7`을 이슈 전에 게시했다. 고정 ASCII/browser font/raster 소유권과 후보 swap·문서·PNG 계약이 준비되어 독립 구현 가능하다. Planner에게 새 번호 #1011만 공유했다. 단계 E의 Path mask는 참조·순환·GPU 자원과 semantic hit 계약을 먼저 정한다. 현재 준비 큐를 실행 가능한 작은 작업으로 유지하고, 근거가 없는 넓은 기능 이슈를 쌓지 않는다.
+
+## 5. 연속 실행과 Wiki 관리 규칙
 
 1. 각 실행은 GitHub 이슈, Wiki와 로컬 Git 상태를 먼저 확인한다. 완료한 작업을 다시 구현하지 않는다.
 2. 네이티브 작업이 끝나면 기존 open 이슈에서 다음 ready slice를 찾는다. 다른 lane의 작업을 중복 소유하지 않는다.
 3. 적합한 이슈가 없으면 이 로드맵의 다음 제품 단계를 선택한다. 중복을 조사하고 Wiki에 계약을 먼저 게시한다.
 4. Execute Canvas2D가 이슈를 직접 만들고 구현한다. Planner에게는 만든 이슈 번호만 공유한다.
-5. 의존 기능이 통합 대기면 깨끗한 다른 worktree에서 독립 기능을 진행할 수 있다. 대기 중인 원본 branch와 commit을 보존한다.
+5. 의존 기능이 통합 대기면 다음 스펙·의존성·수용 기준을 보완하고 이슈를 미리 생성한다. 준비된 독립 작업은 깨끗한 다른 worktree에서 진행한다. 대기 중인 원본 branch와 commit을 보존한다.
 6. 이슈 상태, 네이티브 SHA, 통합 SHA, 실제 소비자 결과가 바뀌면 로드맵·스펙·모듈 계획을 갱신한다.
 7. 필요한 검증이 통과하면 다음 작업으로 이동한다. 실제 실패나 새 위험이 있을 때만 검증을 넓힌다.
 8. 완료, 실패 또는 사용자 조치가 필요한 변화만 알린다. 변화가 없는 대기 상태를 반복 알리지 않는다.
