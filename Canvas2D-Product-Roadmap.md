@@ -56,7 +56,7 @@
 
 **완료 조건:** 새 버전의 허용/거부와 자원 한도를 probe로 확인한다. 실제 브라우저의 픽셀/포인터/파일 검증을 완료한다. 별도 통합 검증 후 종료한다.
 
-**뒤따르는 후보:** 명시적 Path mask. 이는 새 mask 참조의 수명, 자기 참조·순환 거부, stencil 또는 별도 자원의 소유권이 필요하다. Frame clip을 완료한 뒤 독립 스펙과 이슈로 판단한다.
+**뒤따르는 계약:** C2D-75는 group-local 단순 polygon을 값으로 복사하는 mask다. 3..32점/Scene최대8개/한 draw 최대1mask, shared shader discard와 CPU acceptedFloat32 predicate를 정의한다. 참조 기반 PathHandle mask의 수명/순환 계약은 다음 범위로 남긴다. [상세 계약](Canvas2D-Product-Specification#c2d-75-copied-simple-polygon-mask-on-a-group).
 
 ### 단계 C — 공개 API를 통한 작은 앱 완성
 
@@ -94,7 +94,7 @@
 
 **사용자 결과:** 화면 효과를 넣어도 리소스 한도, dispose와 복원 동작이 명확하다.
 
-**우선순위 후보:** 실제 앱 필요에 따라 blend 확장, Path mask, render texture, 제한된 filter 순서로 선정한다. 현재 normal/additive 지원은 각 이슈 기록을 따른다.
+**다음 독립 계약:** C2D-75 copied polygon mask. 검증된 #983 c731a0fd 위에서 구현할 수 있고 pending #985/#994/#995/#996/#1011에 의존하지 않는다. concave group crop, frame 교집합, glyph/image/vector paint·hit, 경계/한도/복원/종료를 정의했다. 기존 stencil clear/winding을 바꾸지 않고 bounded shader discard를 사용한다. 아직 코드와 실행 증거는 없다. render texture/filter와 추가 blend는 실제 필요에 따라 다음 계약으로 판단한다.
 
 각 이슈는 texture/FBO/stencil 자원, 최대 크기·개수·총 bytes, 상태 복원, 기존 Scene과 document 호환, semantic hit 정책과 실패 원자성을 정한다. 반투명 대상 위의 합성은 실제 픽셀로 확인한다. 효과가 다음 일반 객체의 GPU 상태에 영향을 주는지도 확인한다.
 
@@ -123,10 +123,12 @@
 | 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | 검증된 #983 c731a0fd | native c632c5a5 검증 완료, 별도 통합 대기 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
 | 병렬 독립 | [#1011](https://github.com/barocss/barocss/issues/1011) C2D-73 브라우저 font 텍스트 소비자 | 이미 검증된 #976 f217cd70 | native c4ee321a 검증 완료, 별도 통합 대기 | 실제 glyph/space 픽셀·hit, v1 bytes Open/편집·PNG |
 | 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | 검증된 #983 c731a0fd | native15fcd7a5 검증 완료, 별도 통합 대기 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
+| 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | 별도 verified #1011 merge | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
+| 다음 독립 E | [#1025](https://github.com/barocss/barocss/issues/1025) C2D-75 copied polygon group mask | verified #983 c731a0fd | 계약d19afaf 선게시/Issue1025 생성; 독립 ready, 아직 코드없음 | concave crop paint/hit·frame교집합·파일복원·contextrestore |
 
 세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 검증된 #983 c731a0fd에서 독립 native 검증을 마쳤고 별도 통합 대기다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
 
-다음 단계 D는 #1011의 C2D-73 스펙 `47150e7`을 이슈 전에 게시했다. 고정 ASCII/browser font/raster 소유권과 후보 swap·문서·PNG 계약이 준비되어 독립 구현 가능하다. Planner에게 새 번호 #1011만 공유했다. 텍스트 native c4ee321a는 실제 font 측정/픽셀·포인터·v1 전체 아틀라스 비교/재편집·PNG/종료 검증을 마쳤다. [native receipt](https://github.com/barocss/barocss/issues/1011#issuecomment-6081227989); 별도 통합 대기다. 차트 native c632c5a5도 실제 clip/panzoom/선택/편집/v1 새 캔버스 재열기·핸들 편집 검증을 마쳤다. [native receipt](https://github.com/barocss/barocss/issues/995#issuecomment-6081537422). 별도 통합 대기다. 다이어그램 native15fcd7a5도 실제 glyph/clip/capture·3,976-byte v1 새 캔버스 재열기/전체768bytes·복원 drag/label 편집·11,147-byte PNG 디코딩/종료를 통과했다. [native receipt](https://github.com/barocss/barocss/issues/996#issuecomment-6081834702). 별도 통합 대기다. 다음 owned ready 이슈가 없으므로 단계 D/E의 실제 라이브러리 갭을 조사해 다음 계약을 준비한다. 단계 E의 Path mask는 참조·순환·GPU 자원과 semantic hit 계약을 먼저 정한다. 현재 준비 큐를 실행 가능한 작은 작업으로 유지하고, 근거가 없는 넓은 기능 이슈를 쌓지 않는다. C2D-74 Text helper는 #1011 통합 뒤의 다음 구현 계약이다. Path mask는 stencil fill state와 CPU semantic predicate의 실제 제약을 먼저 조사한다.
+다음 단계 D는 #1011의 C2D-73 스펙 `47150e7`을 이슈 전에 게시했다. 고정 ASCII/browser font/raster 소유권과 후보 swap·문서·PNG 계약이 준비되어 독립 구현 가능하다. Planner에게 새 번호 #1011만 공유했다. 텍스트 native c4ee321a는 실제 font 측정/픽셀·포인터·v1 전체 아틀라스 비교/재편집·PNG/종료 검증을 마쳤다. [native receipt](https://github.com/barocss/barocss/issues/1011#issuecomment-6081227989); 별도 통합 대기다. 차트 native c632c5a5도 실제 clip/panzoom/선택/편집/v1 새 캔버스 재열기·핸들 편집 검증을 마쳤다. [native receipt](https://github.com/barocss/barocss/issues/995#issuecomment-6081537422). 별도 통합 대기다. 다이어그램 native15fcd7a5도 실제 glyph/clip/capture·3,976-byte v1 새 캔버스 재열기/전체768bytes·복원 drag/label 편집·11,147-byte PNG 디코딩/종료를 통과했다. [native receipt](https://github.com/barocss/barocss/issues/996#issuecomment-6081834702). 별도 통합 대기다. 다음 owned ready 이슈가 없으므로 단계 D/E의 실제 라이브러리 갭을 조사해 다음 계약을 준비한다. 단계 E의 Path mask는 참조·순환·GPU 자원과 semantic hit 계약을 먼저 정한다. 현재 준비 큐를 실행 가능한 작은 작업으로 유지하고, 근거가 없는 넓은 기능 이슈를 쌓지 않는다. C2D-74 Text helper #1024는 #1011 통합 뒤의 다음 구현 계약이다. #1025 C2D-75는 #983 c731a0fd 위에서 먼저 진행할 수 있는 독립 core 작업으로 선택했다. Planner에게 새 #1024/#1025 번호만 공유했다. Path mask는 stencil fill state와 CPU semantic predicate의 실제 제약을 먼저 조사한다.
 
 ## 5. 연속 실행과 Wiki 관리 규칙
 
