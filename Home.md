@@ -1,3 +1,5 @@
+[CAD and Render Editor architecture proposal](3D-Editor-Architecture) — source-backed roles and first workflows in #1029.
+
 [Development source and published entry conventions](3D-Library-Development-Conventions) — owner-approved #1010 conversion, implementation pending.
 
 [Module-owned Issue selection](3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification) · [Canvas2D product roadmap](Canvas2D-Product-Roadmap)
