@@ -578,7 +578,7 @@ The public `ContainerHandle` adds atomic `setHitArea(rect | null)`. `null` remov
 
 **Bounded acceptance.** Start from a separately verified #933 merged head. Run Node 22 library build, strict compiled consumer types and a focused schema/renderer probe for v17 compatibility, v18 exact cap fields, default `butt`, open/closed subpaths, atomic invalid style and resource-limit refusal. In actual Chromium/WebGL2 at DPR2, draw the same open two-segment path with each cap, sample beyond both endpoints and beside an interior join, compare semantic hits and one real pointer route, then edit a public path handle and confirm a rejected edit keeps the previous frame. Test a transformed path and the conservative world/local bounds. Save v1 Scene v18 to a real file, Open on a fresh canvas/renderer/tree and edit the restored handle. Record separate native and merged-head receipts. One path does not prove general stroke accuracy or SVG compatibility.
 
-### C2D-62: authored round path stroke joins
+### C2D-62: authored round path stroke joins ([#944](https://github.com/barocss/barocss/issues/944))
 
 **Problem and user.** A route or chart stroke with a sharp turn currently has a fixed bevel join. A host cannot keep one path identity while making the turn round for paint, selection and later document edits.
 
@@ -657,7 +657,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-59 bounded polygon path builder | Accept authored polygon vertices atomically for concave filled graphics | Canvas2D path builder/consumer; requires separately verified #925 merged head | [#932](https://github.com/barocss/barocss/issues/932) CLOSED; specification first at `ef343b5`; native `f5d31763` [verified](https://github.com/barocss/barocss/issues/932#issuecomment-6074117590); local develop merge `e9da0734` [separately verified](https://github.com/barocss/barocss/issues/932#issuecomment-6074228429) |
 | C2D-60 bounded open polyline path builder | Author chart and route strokes atomically from point lists | Canvas2D path builder/consumer; requires separately verified #932 merged head | [#933](https://github.com/barocss/barocss/issues/933) CLOSED; specification first at `c55a757`; native `3dcf7a56` [verified](https://github.com/barocss/barocss/issues/933#issuecomment-6074262655); local develop merge `9c378714` [separately verified](https://github.com/barocss/barocss/issues/933#issuecomment-6074376185) |
 | C2D-61 authored path stroke caps | Choose butt, square or round endpoints on one editable path object | Canvas2D Scene v18/schema/renderer/tree/consumer; requires separately verified #933 merged head | [#938](https://github.com/barocss/barocss/issues/938) OPEN; specification first at `37b8726`; native `ca163532` [verified](https://github.com/barocss/barocss/issues/938#issuecomment-6074447413); Integration pending |
-| C2D-62 authored round path stroke joins | Round visible and selectable path turns without splitting the object | Canvas2D Scene v19/schema/renderer/tree/consumer; requires separately verified #938 merged head | Specification first; Issue pending |
+| C2D-62 authored round path stroke joins | Round visible and selectable path turns without splitting the object | Canvas2D Scene v19/schema/renderer/tree/consumer; requires separately verified #938 merged head | [#944](https://github.com/barocss/barocss/issues/944) OPEN; specification first at `ce1ed69`; implementation pending |
 
 ## 5. Delivery rules and open decisions
 
