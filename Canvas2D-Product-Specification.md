@@ -704,7 +704,7 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-71: public clipped chart consumer
 
-**Issue:** [#995](https://github.com/barocss/barocss/issues/995). Contract `0495e61` preceded Issue creation. Implementation selected on exact separately verified #983 merge `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`; separate clean worktree, pending native branches preserved.
+**Issue:** [#995](https://github.com/barocss/barocss/issues/995). Contract `0495e61` preceded Issue creation. Native single child `c632c5a53dd52a6b451d703ff4247d839059e9a8` on exact verified #983 `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`. Node22 build/types/focused probe and actual Chromium155/WebGL2 clip/panzoom/hitstack/pointer/edit, 6,353-byte v1 fresh Open/21IDs/sixsamples/restored edit and Dispose passed. [native receipt](https://github.com/barocss/barocss/issues/995#issuecomment-6081537422). Integration pending; native worktree preserved.
 
 **Product result.** A small chart host assembles existing Path builders, a clipped Frame, view conversion, bounded hit stack and public handle editing. A user can pan/zoom, select an overlapping series, change one data point and reset. This is a fixed chart composition, not a plotting library.
 
@@ -718,7 +718,7 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-72: public glyph diagram consumer
 
-**Issue:** [#996](https://github.com/barocss/barocss/issues/996). Contract `0495e61` preceded Issue creation. Ready on separately verified #983 merge `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`. No source implementation yet.
+**Issue:** [#996](https://github.com/barocss/barocss/issues/996). Contract `0495e61` preceded Issue creation. Implementation selected on exact verified #983 merge `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`; use a separate clean worktree and preserve pending native branches.
 
 **Product result.** A small editable diagram combines grouped boxes, host-shaped glyph runs, a connector Path, pointer capture, v1 document Save/Open and PNG export. It proves an app can reopen and resume public-handle edits with host resources.
 
@@ -828,8 +828,8 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-68 bounded transformed frame clipping | Rotate a clipped frame while child pixels and spatial hits remain inside every ancestor rectangle | Canvas2D Scene v24/schema/tree/common and image renderer/consumer; requires separately verified #970 merged head | [#983](https://github.com/barocss/barocss/issues/983) CLOSED; specification first at `68346bb`; native `207aa7ee` [verified](https://github.com/barocss/barocss/issues/983#issuecomment-6079737764); merge `c731a0fd` [separately verified](https://github.com/barocss/barocss/issues/983#issuecomment-6080678028) |
 | C2D-69 current public-tree solid SVG export | Export a current group/path snapshot and reopen its declared geometry/paint/hit/IDs | Canvas2D svg-export/consumer only; requires separately verified #983 merged parent | [#985](https://github.com/barocss/barocss/issues/985) OPEN; existing Issue reused, contract prepared before code; native `acb129d5` on accepted parent `c731a0fd`, Integration pending |
 | C2D-70 public atlas game consumer | Compose animation, ticker and captured drag with explicit teardown | Consumer only; verified #976 merge f217cd70, independent of pending #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; native 2771ecf9 verified, Integration pending |
-| C2D-71 public clipped chart consumer | Pan/zoom, overlap selection and restored series editing | Consumer only; separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; ready on verified merge `c731a0fd`, no code yet |
-| C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; ready on verified merge `c731a0fd`, no code yet |
+| C2D-71 public clipped chart consumer | Pan/zoom, overlap selection and restored series editing | Consumer only; separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; native c632c5a5 verified, Integration pending |
+| C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; implementation selected on exact c731a0fd |
 | C2D-73 bounded browser-font raster text | Prepare a browser-font label, swap atomically, reopen saved bytes and edit | Consumer only; verified #976 f217cd70, no #983 dependency | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; native c4ee321a verified, Integration pending |
 
 ## 5. Delivery rules and open decisions
