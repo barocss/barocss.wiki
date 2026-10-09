@@ -704,7 +704,7 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-71: public clipped chart consumer
 
-**Issue:** [#995](https://github.com/barocss/barocss/issues/995). Contract `0495e61` preceded Issue creation. Ready on separately verified #983 merge `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`. No source implementation yet.
+**Issue:** [#995](https://github.com/barocss/barocss/issues/995). Contract `0495e61` preceded Issue creation. Implementation selected on exact separately verified #983 merge `c731a0fd2c3795c85dd2c566e0ec41662ca4b17f`; separate clean worktree, pending native branches preserved.
 
 **Product result.** A small chart host assembles existing Path builders, a clipped Frame, view conversion, bounded hit stack and public handle editing. A user can pan/zoom, select an overlapping series, change one data point and reset. This is a fixed chart composition, not a plotting library.
 
@@ -732,7 +732,7 @@ Flattening visibility/display alpha preserves current painted pixels and semanti
 
 ### C2D-73: bounded browser-font raster text consumer
 
-**Issue:** [#1011](https://github.com/barocss/barocss/issues/1011), OPEN; implementation selected on exact #976 f217cd70; contract `47150e7` published before Issue/code. Planner received the new Issue number only.
+**Issue:** [#1011](https://github.com/barocss/barocss/issues/1011), OPEN; native `c4ee321a729b7b0143c92c3612dd02250ce61954` on exact verified #976 `f217cd70`; contract `47150e7` published before Issue/code. Native Node22 build/types/focused probe and actual Chromium155/WebGL2 pixels/pointers, 17,907-byte v1 Open/all12,672 atlas bytes, restored edit, 5,405-byte PNG decoding and late/Dispose suppression passed. [native receipt](https://github.com/barocss/barocss/issues/1011#issuecomment-6081227989). Separate Integration verification pending. Planner received the new Issue number only.
 
 **Product result and existing gap.** Roadmap stage D needs an actual consumer text preparation path. #704 and #996 supply manually authored H/I glyph atlases; this slice instead measures/rasterizes a browser-prepared font string and submits its copied bytes through the existing public glyph-run API. It is a package-local host adapter example, not a new core text layout engine. Existing #691/#787 glyph rendering and v1 document/PNG paths are reused.
 
@@ -830,7 +830,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-70 public atlas game consumer | Compose animation, ticker and captured drag with explicit teardown | Consumer only; verified #976 merge f217cd70, independent of pending #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; native 2771ecf9 verified, Integration pending |
 | C2D-71 public clipped chart consumer | Pan/zoom, overlap selection and restored series editing | Consumer only; separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; ready on verified merge `c731a0fd`, no code yet |
 | C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; ready on verified merge `c731a0fd`, no code yet |
-| C2D-73 bounded browser-font raster text | Prepare a browser-font label, swap atomically, reopen saved bytes and edit | Consumer only; verified #976 f217cd70, no #983 dependency | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; implementation selected on exact #976 f217cd70 |
+| C2D-73 bounded browser-font raster text | Prepare a browser-font label, swap atomically, reopen saved bytes and edit | Consumer only; verified #976 f217cd70, no #983 dependency | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; native c4ee321a verified, Integration pending |
 
 ## 5. Delivery rules and open decisions
 
