@@ -842,7 +842,7 @@ Planner received newly created #1024/#1025 numbers only. Both contracts preceded
 
 ### C2D-78: Application adoption in the existing atlas game
 
-**Issue and stage.** Prepared Stage C consumer followup; no code yet. Execute Canvas2D owns only package consumer/docs files. Existing #994 is the original low-level atlas game; #1037 provides the Application. This followup changes the existing game after both are accepted. It does not duplicate either native implementation or add a second game host. All-state Application/atlas searches found only #994/#1037 as relevant prior cards.
+**Issue and stage.** [#1052](https://github.com/barocss/barocss/issues/1052), OPEN / dependency waiting; contract `a75a4d6` was published before Issue/code. Prepared Stage C consumer followup; no code yet. Execute Canvas2D owns only package consumer/docs files. Existing #994 is the original low-level atlas game; #1037 provides the Application. This followup changes the existing game after both are accepted. It does not duplicate either native implementation or add a second game host. All-state Application/atlas searches found only #994/#1037 as relevant prior cards.
 
 **Exact prerequisite.** Start from one clean, separately verified local develop head whose ancestry includes accepted #994 native2771ecf9 and #1037 native5f24d057, with both Issues CLOSED and their own merged-head receipts. Record that exact parent before code. Do not build on unaccepted native branches or overwrite their current worktrees. Pending #1025 mask, #1024 text and deferred #1032 package acceptance are not prerequisites.
 

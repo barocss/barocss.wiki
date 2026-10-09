@@ -76,7 +76,7 @@
 
 **완료 조건:** 코드 예제와 공개 타입이 일치한다. 소비자가 내부 파일이나 편집기 전용 모듈을 import하지 않는다. 사용한 API와 지원 한도를 설명한다. 기능별로 불필요한 전체 검증을 반복하지 않는다.
 
-**사전 준비 C2D-78:** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 별도 검증된 통합 head가 모두 준비된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
+**사전 준비 C2D-78 / [#1052](https://github.com/barocss/barocss/issues/1052):** 기존 atlas 게임에 Application을 채택한다. #994와 #1037의 별도 검증된 통합 head가 모두 준비된 뒤 기존 game.mjs를 작은 범위로 변경한다. 두 pending 원본을 보존하고 새 게임 호스트를 복제하지 않는다. 자동 update 후 한 번 render, 성공 뒤 관찰, callback 바깥 수동 Step/Reset/drag와 host load/capture/animation 종료 경계를 [상세 계약](Canvas2D-Product-Specification#c2d-78-application-adoption-in-the-existing-atlas-game)에 기록했다. 실제 RAF/픽셀/포인터/자동 admission 거부·복구를 확인한다. 아직 코드가 없다.
 
 ### 단계 D — 소비자가 사용할 수 있는 텍스트 경로
 
@@ -128,6 +128,7 @@
 | 후속 D | [#1024](https://github.com/barocss/barocss/issues/1024) C2D-74 public browser text raster | 별도 verified #1011 merge | 계약56f644e/Issue 준비; 구현은 통합 검증 뒤 | public API/types, 실제DPR/font/bytes/file/PNG |
 | 통합 대기 E | [#1025](https://github.com/barocss/barocss/issues/1025) C2D-75 copied polygon group mask | accepted common ab81aac / verified #983 runtime | 계약d19afaf 선게시; nativee4e188c7 검증 완료, 별도 통합 대기 | concave crop paint/hit·frame교집합·파일복원·contextrestore |
 | 다음 기능 C | [#1037](https://github.com/barocss/barocss/issues/1037) C2D-77 Application | accepted #1010 ab81aac | 계약e05a671 선게시; native5f24d057 검증 완료, 별도 통합 대기 | update→snapshot→admission→single render/lifecycle/실제pixel·hit |
+| 후속 C | [#1052](https://github.com/barocss/barocss/issues/1052) C2D-78 기존 atlas 게임 Application 채택 | 별도 verified CLOSED #994/#1037가 함께 있는 exact parent | 계약a75a4d6 선게시/Issue 생성; 의존성 대기, 코드 없음 | 실제 RAF/update→one render·Step/Reset/capture·자동 거부/복구·종료 |
 | 후속 단계 F 보류 | [#1032](https://github.com/barocss/barocss/issues/1032) C2D-76 installed tarball acceptance | accepted #1010 ab81aac | 계약7be7ec7 선게시/Issue 생성; 검증 캠페인 보류, source 초안 보존 | 실제pack/offline설치/installed ESM·types/외부 browser Save·Open |
 
 세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 검증된 #983 c731a0fd에서 독립 native 검증을 마쳤고 별도 통합 대기다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
