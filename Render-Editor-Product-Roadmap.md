@@ -51,7 +51,7 @@ Each row states the current user task and its real boundary. Native implementati
 | Native file lifecycle | Native picker, File.size precheck, download, fresh Open/re-edit; actual dirty Apply/Discard/Cancel | Original authored JSON only; late read refuses after a new draft; browser download does not prove unrestricted disk persistence | #1047 native verified |
 | Error / recovery | Separate counted Source errors and Preview notice; retained Retry versus unavailable Restore; optional machine Details | Live refusal preserves dimensions/pixels/focus; loss preserves CPU authority, not old pixels; first receipts remain | #1058/#1060/#1066 native verified; adoption pending |
 | Reusable distribution | Pure session/controller; React viewport/panels/slots/callbacks; explicit CSS | Public src defaults, full dist publishConfig; existing GPU engine remains external; no app router/files in module | #1047 native verified; #1051 shared registration |
-| Original native CAD assets | Preserve complete CAD documents/source/revisions; qualified asset tree and selected1..4display refs | CAD/Loader validation, actual Viewer admission, explicit units/frame/display poses; no degree5 preview retagging | #1048 planned; whole-replacement contract #1061 |
+| Original native CAD assets | Preserve complete CAD documents/source/revisions; qualified asset tree and selected1..4display refs | #1061 author-native replacement; CAD/Loader rebuild, explicit units/poses; GPU1072 Face mode is a distinct later route | #1048 schema/app consumer planned; serial provider availability separate |
 | Qualified appearance | Material source and bounded declared uniforms, light and view controls; contextual Surface target | Actual opaque profile; visible qualified Surface,1..4objects, selection-highlight restrictions; no SDF material claim | #1049 planned after qualified native admission |
 | Rigid preview | Edit/play/pause/step/reset; save initial proxy/configuration and recreate world on Reset | Actual Physics/Viewer; host fixed clock; transient state never overwrites original CAD; no engineering-load certification | #1050 planned |
 | True combined view | Shared-depth SDF and native mesh composition in one provider context | GPU author reports bounded one-Sphere/one-Surface native249c0a6c; original CAD stays host authority; serial availability and editor asset/facade contract remain required | GPU #1059 native author receipt6084434984; editor consumption planned |
@@ -363,6 +363,19 @@ Dependencies: actual public CAD document/source APIs, accepted Loader wrappers a
 | `spec(render-editor): freeze atomic document scene replacement across Viewer settings` | Source-backed missing whole-scene transaction | Freeze candidate scene/pose/material/camera API or supported restriction; provider implements a needed minimal seam before a whole-document atomicity promise. |
 
 The last candidate is a real contract task. Viewer `loadDocument` followed by pose/material calls is not one transaction. Do not hide transition failure with a second canvas or reproduce private Viewer dispatch. Any provider seam stays Viewer-owned.
+
+### Provider readiness update — original native replacement and qualified Faces
+
+Viewer author [#1061 native f19bb2c7](https://github.com/barocss/barocss/issues/1061#issuecomment-6085043693) implements the explicit Source0/canonical-document replacement with rebuilt exact bindings and initial motion/visibility/camera. Its1..4Surface/Curve subset/options/excluded modes remain binding. This is author-native availability; actual serial Integration and Render Editor next-schema/file/history acceptance are separate.
+
+GPU author [#1072 native fc0ed9b8](https://github.com/barocss/barocss/issues/1072#issuecomment-6085106477) supplies a DISTINCT2..6source-qualified-forward-Face scene, inspected read-only at that exact SHA. Each original Model0 has five geometry objects, not schema version5. Original Source0/whole Face geometry are bit-compared through Object.is; sourceId qualifies repeated local IDs and private packets retain original Surface identity. Full native/source/UV data stay separate from derived display. Complete updateScene/resize and copied getScene are the new GPU boundary. Author first build discriminator failure/repair and one actual flow remain its immutable evidence, not editor replay.
+
+No six-Face editor or Viewer facade is implemented by these receipts. That profile has no individual pose/visibility/picking/material input, no global closure/Solid/Boolean certificate, and no certified context restoration consumer. Keep existing #1048 Viewer1..4 composition, source1 v0 files and mixed one-Sphere/one-Surface #1059 mode separate. A future Face mode needs a frozen authoring schema/qualification/facade/lifecycle contract and actual saved-file cold reconstruction; do not silently retag or hide an incomplete display subset.
+
+| User task | Provider boundary | Editor status |
+| --- | --- | --- |
+| Replace an original native document with saved pose/visibility/camera | #1061 native Source0/canonical document, selected1..4Surface/Curve, current10-field binding pins | #1048 schema/consumer work planned; serial availability separate |
+| Inspect a complete source-qualified forward-Face set | #1072 native2..6 full Model0-five-object/Face assets, common camera/native depth; qualified source/Face/Surface/loop identity | Later explicit Face-mode contract; no app/picking/material/pose/visibility adoption claim |
 
 ## 8. Stage 3 — opaque materials, uniforms, light and view controls
 
