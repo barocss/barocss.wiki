@@ -108,5 +108,7 @@ Canvas2D owns `packages/barocss-canvas2d/**` and `examples/canvas2d-scene/**`. S
 | C2D-70 public atlas game | Verified #976 f217cd70; independent of #983/#985 | [#994](https://github.com/barocss/barocss/issues/994) OPEN; contract 0495e61 before Issue; native [2771ecf9 verified](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010), Integration pending |
 | C2D-71 public clipped chart | Separately verified #983 merge | [#995](https://github.com/barocss/barocss/issues/995) OPEN; contract 0495e61 before Issue; dependency pending |
 | C2D-72 public glyph diagram | Separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; contract 0495e61 before Issue; dependency pending |
+| C2D-73 bounded browser-font raster text | Verified #976 f217cd70; independent of pending clipping/SVG | Contract prepared before Issue; consumer-only, no implementation yet |
 
 See [roadmap preparation queue](Canvas2D-Product-Roadmap#4-사전-준비-큐와-의존성-대기-작업). Preparation does not imply implementation or integration. During dependency waits, update real missing contracts and prepare Issues; preserve native handoffs.
+

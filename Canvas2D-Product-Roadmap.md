@@ -82,7 +82,9 @@
 
 **현재 기반:** semantic text와 호스트가 제공한 glyph atlas/quad를 표시한다. 현재 증거는 일반 Unicode shaping 또는 자동 font layout을 인증하지 않는다.
 
-**다음 설계 후보:** 브라우저 font를 사용하는 제한된 Text adapter. 입력 text, font/style, logical size, DPR과 줄바꿈 정책을 계약으로 정한다. font loading은 호스트가 명시적으로 준비한다. adapter가 생성한 raster/atlas bytes의 크기와 소유권을 정의한다. 기존 image/glyph 자원 API를 재사용한다.
+**사전 준비:** C2D-73 bounded browser-font raster text 소비자를 [제품 스펙](Canvas2D-Product-Specification#c2d-73-bounded-browser-font-raster-text-consumer)으로 구체화한다. 검증된 #976 f217cd70에서 독립 구현 가능하다. 1..32 단일행 ASCII, 고정24px monospace/DPR2, 브라우저 측정·RGBA와 하나의 semantic glyph quad, 원자적 후보 swap, v1 저장된 bytes 재열기/수정과 PNG 기준이다. #983 통합을 기다리지 않는다.
+
+**후속 설계 후보:** 소비자 결과에서 필요가 확인되면 재사용 가능한 Text adapter를 판단한다. 입력 text, font/style, logical size, DPR과 줄바꿈 정책을 계약으로 정한다. font loading은 호스트가 명시적으로 준비한다. adapter가 생성한 raster/atlas bytes의 크기와 소유권을 정의한다. 기존 image/glyph 자원 API를 재사용한다.
 
 **필요한 결정:** browser raster text와 host-shaped glyph run의 사용 목적, font 준비 실패, 지원 문자열/길이, multiline/측정 정책, texture 갱신 시점, dispose, 저장 문서에서 font와 raster의 관계를 명시한다. 각 결정은 구현 전에 Wiki와 이슈에 기록한다.
 
@@ -119,6 +121,7 @@
 | 1 | #985 현재 트리 단색 SVG 내보내기 / C2D-69 | #983 별도 통합 검증 | 기존 계약과 exporter/importer 용량·오류 검토 | 실제 SVG Save/Open, 픽셀·hit·ID, 원본 핸들 재편집 |
 | 병렬 독립 | [#994](https://github.com/barocss/barocss/issues/994) C2D-70 atlas 게임 소비자 | 이미 검증된 #976 f217cd70 | 독립 native2771ecf9 검증 완료, 통합 대기. #983 원본 보존 | Play/Pause/Step/Reset, 실제 capture drag, 종료 후 callback 없음 |
 | 2 | [#995](https://github.com/barocss/barocss/issues/995) C2D-71 clipped 차트 소비자 | #983 별도 통합 검증 | 고정 데이터/좌표 변환/선택·거부·Open 계약 준비 | 실제 pan/zoom·clip·stack 선택, 문서 재열기와 series 편집 |
+| 병렬 독립 | C2D-73 브라우저 font 텍스트 소비자 | 이미 검증된 #976 f217cd70 | 측정·font 준비·후보 swap·파일 계약 준비 후 독립 구현 | 실제 glyph/space 픽셀·hit, v1 bytes Open/편집·PNG |
 | 3 | [#996](https://github.com/barocss/barocss/issues/996) C2D-72 glyph 다이어그램 소비자 | #983 별도 통합 검증 | glyph atlas/후보 swap/자원·PNG 기준 준비 | 실제 drag·connector·glyph, v1 새 캔버스 Open/재편집과 PNG 디코딩 |
 
 세 이슈는 스펙 `0495e61`을 먼저 게시한 뒤 생성했다. Planner에게 #994/#995/#996 번호만 공유했다. #994는 native `2771ecf9`에서 구현·Node22·타입·집중 timing probe·실제 Chromium155/WebGL2 pixel/pointer/종료 검증을 마쳤다. [검증 기록](https://github.com/barocss/barocss/issues/994#issuecomment-6080616010). 별도 통합 검증 대기다. #995/#996은 준비된 의존 작업이다. 세 소비자는 기존 공개 API를 조립한다. 자동으로 새로운 엔진 API나 facade를 만들지 않는다. core 결함이 나오면 재현 조건과 최소 수정 범위를 별도 이슈로 기록한다. game은 #776 Physics 작업을 포함하지 않는다. chart와 diagram은 #985의 제한된 SVG export에 의존하지 않는다. chart/diagram은 서로 선행 조건이 아니므로 공통 소스·빌드 산출물 쓰기를 분리할 수 있으면 병렬 실행 가능하다.
