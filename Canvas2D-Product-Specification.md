@@ -528,7 +528,7 @@ The public `ContainerHandle` adds atomic `setHitArea(rect | null)`. `null` remov
 
 **Bounded acceptance.** Start from the separately verified #918 merged head. Run the affected Node 22 build, strict compiled consumer types and one focused v0–v17 schema/handle/refusal probe. In actual Chromium/WebGL2, keep a visible lower rectangle and two separated painted children. Verify the gap pixel remains the lower rectangle's color: before the area it hits lower, after the area it hits the group and routes a real pointer to group then stage. At a painted child point, `hitTestAll` must return child, group, lower in that order; a child outside its parent area must still hit. Check nested-group ordering, negative scale plus pivot, inherited frame clip, alpha zero and `hitMode: none`, malformed edit rollback, world-limit refusal and `null` removal. Save a real v1 Scene v17 document, chooser-Open on a fresh canvas/tree, compare pixels/hits/area and edit the restored container handle. Record native and separate merged-head receipts; one fixed browser case does not establish broad device support.
 
-### C2D-57: renderer viewport and world point conversion
+### C2D-57: renderer viewport and world point conversion ([#923](https://github.com/barocss/barocss/issues/923))
 
 **Problem and user.** A host maps DOM pointer coordinates to viewport logical pixels and asks `renderer.hitTest(point)` for the target. With pan and zoom, it must also convert that viewport point to Scene-world coordinates before calling a handle's `toLocal(worldPoint)`. Repeating the renderer's view formula in each host can send a visually correct hit and a wrong local drag point to the same object.
 
@@ -602,7 +602,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 
 | C2D-55 bounded sprite interaction rectangle | Select or drag a sprite through transparent padding without repainting it | Canvas2D Scene v16/schema/renderer/tree/consumer; requires separately verified #917 merged head | [#918](https://github.com/barocss/barocss/issues/918) CLOSED; specification first at `98b5fdf`; native `7fda0eaa` [verified](https://github.com/barocss/barocss/issues/918#issuecomment-6072388623), local `develop` merge `d3b9498c` [separately verified](https://github.com/barocss/barocss/issues/918#issuecomment-6072477928) |
 | C2D-56 bounded container interaction rectangle | Select a group in the gap between painted children without drawing a background | Canvas2D Scene v17/schema/renderer/tree/consumer; requires separately verified #918 merged head | [#921](https://github.com/barocss/barocss/issues/921) OPEN; specification first at `bbda3ca`; native `fa5376ac` [verified](https://github.com/barocss/barocss/issues/921#issuecomment-6073543052); Integration pending |
-| C2D-57 renderer viewport/world point conversion | Keep drag coordinates aligned with pan, zoom and semantic hits | Canvas2D renderer/consumer; requires separately verified #921 merged head | Specification first; Issue pending |
+| C2D-57 renderer viewport/world point conversion | Keep drag coordinates aligned with pan, zoom and semantic hits | Canvas2D renderer/consumer; requires separately verified #921 merged head | [#923](https://github.com/barocss/barocss/issues/923) OPEN; specification first at `59f9e4a`, corrected `7ff2904`; native pending |
 
 ## 5. Delivery rules and open decisions
 
