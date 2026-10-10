@@ -900,3 +900,7 @@ Native first records/limits remain separate from current Root/consumer checks. A
 ## Integration adoption checkpoint — 2026-10-10
 
 [#1230](https://github.com/barocss/barocss/issues/1230) adopted once at `6f53e1be54685bd493f1fa390182bda03fa638e5`, native `9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e` → `81e04552a220c0fc224cd6c076dba3ce159b3318`. Named RGBA sprite atlas shelf packing; Scene29/capture/blur retained. [Adoption receipt](https://github.com/barocss/barocss/issues/1230#issuecomment-6096388790). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.
+
+## Integration #1240 adoption — 2026-10-10
+
+Owned alpha shadow adopted once at `65acf4cb3218ae5889f1efa48a08e10e5c0dce49`, exact `f0870fdf` → `1fc2d2c9`, one commit/sixteen paths. [Receipt](https://github.com/barocss/barocss/issues/1240#issuecomment-6096509782). Same-size square alpha kernel/radius0..8/offset±64/input1MiB/3MiBtypedpayload, existing Canvas providers/Scene29/capture/blur/packing retained. Native first build/types/611byte comparisons/129refusals and one actual Save/Open/PNG/lifetime flow remain native scope. **Merged; integration validation pending.** Exact notices accepted immediately; current composed Root checks unrun. Continue next owned work without integration waits.
