@@ -1,3 +1,13 @@
+## Native Surface spatial material programs — required future #1049 provider seam
+
+Current native material programs use `MeshMaterialExpression = MaterialExpression<never>` and have no coordinate inputs. Native uniform/material/light authoring is the current active #1049 result. Existing EngineScene UV/repeating expressions1256/1262/1267/1269 and their Engine material-ID bindings cannot be used as a native MeshMaterialBinding. Shell1018 is a separate appearance scope. A shader compiler exists; this is missing native coordinate binding and lowering, not absence of all shader work.
+
+Required future result: coordinate-varying opaque gradients/patterns on qualified original native Surfaces. GPU owns the actual native attribute/binding/expression/lowering contract; Viewer/Render consume it and persist authored material intent after exact provider adoption. Preserve original native U/V domains and source IDs. Define any normalized coordinates explicitly. Interpolated tessellation/display parameter coordinates are approximate display data and do not replace exact native queries. Keep geometric authority, material IDs, positions, original parameters and pixel output separate.
+
+Freeze concrete API/schema/coordinate variables, precision/work/resource/refusal and ownership before an implementation child. Actual Engine UV support alone is not start readiness. One permitted genuine Surface-rendering flow must observe spatially distinct material pixels, nonunit-domain behavior and staged update/refusal/lifetime retention. Original first-mount denial1375 and current1254/674 acceptance remain separately preserved. No new trial, provider code or graphics pass occurred in this planning audit. Current uniform-native Canvas stage is not interrupted or widened.
+
+---
+
 ## Forward indexed-geometry parameter profile — existing #1236
 
 Read-only currentRoot e7ab6475 audit: ParametricSceneSourceV2 supports six kinds (Box, Plane, Sphere, Torus, Cylinder, Cone). Capsule remains the existing future subclaim; add indexed RoundedBox #1414 to the same #1236 parent rather than creating another language/Scene card. GPU1414 is active with affected build success; its actual functional flow and local adoption are still required before consumer implementation. Existing Source1/SDF RoundedBox #593 is a separate function.
