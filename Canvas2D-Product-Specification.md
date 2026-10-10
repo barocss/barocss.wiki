@@ -1,3 +1,11 @@
+## #1225 C2D90 author freeze before code
+
+Functional Wiki30cfd074b94d56fbe5665e98d8bd964c96a9c519 preceded directIssue1225. Parent13ec5948f8665a3f31f20aaf584b03d5dfe4521b, branchcodex/canvas2d-1225, cleanmanaged /Users/user/.codex/worktrees/canvas2d-box-blur/barocss. Own src/image-blur.ts,index.ts,README.md,consumer/README.md,existingcapture-image.html,mjs,consumer/image-blur-types.ts,tsconfig.image-blur.json,evidence/image-blur/{probe.mjs,focused.json,browser-flow.js,browser-observations.json,saved-document.json,exported.png,screenshot.png,observation.md}. Preserve originalcapture-image types/config/evidence unchanged. Radius0..8,1MiBinput,6MiBtransient payload, exactsquare premultiplied integer sums/constanttransparentoutside/zeroalphaRGB0 forpositive radius. Frozen browsertolerance2/port31225/oneactualflowSave-ONEphysicalOpen-restoredmove-PNG-Dispose. Buildcommon/scopedsourcehost+compiledroottypes/focused independent naive oracle. Source29/currentcapturealphaMaskallpreserved/schema-tree-renderer-document-image-shader-manifest-rootlock0. Worker only owns focusedprobe/types/config; rootsourceexports-host-docs-browser-dist. Firstcontractpushrace614f88b repairedfetch-rebase30cfd07 beforeIssue. InitialwrongWikiGitdevelop andoldprimarymissingCanvaspathsread-only correctedintegrationroot. Temporaryguessedbranch1230 beforeactualnumber renamed1225 beforeanyproductcode. GitHubauthotherhosttimeout irrelevantgithubeasylogic verified.
+
+[Implementation Issue #1225](https://github.com/barocss/barocss/issues/1225).
+
+---
+
 ## #1220 actual adoption — merged; integration validation pending
 
 Integration announced immutable native d70038282aafa05c55599302a3155bd4103e97e7 → a0a1c497c30594dd9c551a2ae6e5e11bd8f82173, adopted at 13ec5948f8665a3f31f20aaf584b03d5dfe4521b. First parent193ea203c054565c2d1b243dfd3b0eefdef81c3f, second native. Author independently verified one native commit, all15 owned paths,12 exact native child blobs, both exact additive README suffixes, current develop native/merge ancestry, and retained managed HEAD/branch/clean/evidence8. Renderer reconciliation preserves Scene29 type additions and alphaMask; public capture method retained.
