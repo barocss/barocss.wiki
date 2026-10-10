@@ -1,3 +1,20 @@
+## Four earlier Canvas2D natives actually adopted and owner closed (2026-10-11 KST)
+
+Root independently accepted exact Integration notices while THREE new implementation workers concurrently develop1355Unicode/1356extrusion/1357matte. No completed author flow replay or source change.
+
+| Issue | Native parent -> native | Adopted / ONLY parent | Owner receipt |
+| --- | --- | --- | --- |
+|1346 trim|7e96b959 ->f739ebaf0b37b79a600be1bfdaa7b23e36cb8130|b9ecc2c6aad92c2f50bcfda8b551eae0578915c2 /de93ee6e8747fe21a43bafed4ac0eea625484a1f|[6099430804](https://github.com/barocss/barocss/issues/1346#issuecomment-6099430804)|
+|1335 padding|c07e56a2 ->b8df580ee6e9b8ac47ea9832e2362159ef8f1bb9|aa12643bb5faed31b762976597e97b9f96bb6b62 /b9ecc2c6aad92c2f50bcfda8b551eae0578915c2|[6099458803](https://github.com/barocss/barocss/issues/1335#issuecomment-6099458803)|
+|1336 RGB bake|c07e56a2 ->1166cc054d0a2fd1e154acea7f90948b6bf7c6b0|d5a10f90d50f82a02c6f775350ef763f7bbaff1d /aa12643bb5faed31b762976597e97b9f96bb6b62|[6099463074](https://github.com/barocss/barocss/issues/1336#issuecomment-6099463074)|
+|1347 source-color alpha|7e96b959 ->fd56fe0622b0bd4bbeb4f9a322fa5e269c7b9f90|c41a5d08939cebcbf94f4ded1a8c94d398a19b56 /d5a10f90d50f82a02c6f775350ef763f7bbaff1d|[6099463610](https://github.com/barocss/barocss/issues/1347#issuecomment-6099463610)|
+
+EACH actualone-parentpatchtopology/all16ownedbase-native-currentparent-adoptedblobs independently verified:13exactbase/final plus3exactFULLcurrentparent+native additiveindex/README suffixes; currentadoptedancestry/originalmanagednamedbranch-exactHEAD-clean/all16workingblobs/priorimmutableproof retained. Nativeancestry NOT assumed. /tmp/c2d1346-adopted-proof.json,/tmp/c2d1335-adopted-proof.json,/tmp/c2d1336-adopted-proof.json,/tmp/c2d1347-adopted-proof.json. ActualGH ALL4CLOSED; scopedimplementationcomplete underownerlifecycle. SVG985/mirror1324/composition1317/currentexports preserved.
+
+Nativefirstfailures remainattributed:1335originalfrozenphase1 FAILEDafteracceptedPadbeforeSavewrongflatIDs, singleSAMEPAGErecursiveIDcontinuation ONLYremainingSave; noPad/pointer/refusalreplay orapproveddriveredit. Initialruntime127/typeassemblyerrors1335/1336/1347 retained;1346requiredproductgatesFIRSTPASS. FourReadPixelswarnings each retained. Original1296aggregateFAILED/uploads2/gen3/bind3-unbind2/pageclosurecleanup unchanged; corrected1296/separate1304PASS separate. No newbuild/types/probe/browser/SaveOpenPNG byclosureaudit; broadercurrent1254/674RootacceptanceUNRUN. New1355/1356/1357frozenparentc6d45418+independentdelta remains its ownauthorrange, no latercurrentRoot runtimeclaim.
+
+Pending1283/1284/1285/1296evidenceff6ce96/deferred1032/cleanuprefs remainseparate. No productpush/PR/npmrelease/install/fullproducer/performanceGC/contextloss/newpermanentchat/model/automationcadencechange. Earlierpending wording below is historical and superseded for these four scopedIssues only.
+
 ## #1355 C2D112 existing ready Unicode labels — author freeze BEFORE code (2026-10-11 KST)
 
 Existing #1355 supplied byPlanner was selected FIRST before new1356/1357code. Wiki Canvas2D-Unicode-Browser-Labels ebaf744/published390f0ff precededIssue. Third worker owns FULL independentUnicode lane alongside simultaneousedgeextrusion1356 andmatte1357; root+THREEmax. Exactadoptedparentc6d45418e64cec2a3d8db3d1be9b7d0933cbcf9c, cleanmanaged /Users/user/.codex/worktrees/canvas2d-unicode-labels/barocss branchcodex/canvas2d-1355. Rootbeforebaseline /tmp/c2d1355-before.json hasexact15ownedpaths/all659baselineblobs/205source-host-config hashes. No newIssue/Plannernumber for1355. No sourcewrite yet.
