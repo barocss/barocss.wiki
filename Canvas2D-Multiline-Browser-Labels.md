@@ -4,6 +4,8 @@
 
 Owner: Execute Canvas2D. Stage D of the Canvas2D design-tool library roadmap. A diagram or design node needs an original title and a second status line, for example `Balance\n-$20`, while remaining one selectable object and one saved document label.
 
+Tracked implementation: [#1186](https://github.com/barocss/barocss/issues/1186), assigned to `easylogic`. Functional Wiki content `af2ea6d` was published as `3d495bc` before Issue creation. The author chooses its ready work and final before-code freeze.
+
 At shared `38cab806709d99568ec2b64e70b39ffbe1900ff6`, `rasterizeBrowserText` rejects LF and performs one `fillText` call. Adopted #1170 adds printable punctuation, not line layout. Existing #1011, #1024 and #1150 exclude multiline. A fresh all-state Issue audit found no matching multiline implementation card. Native evidence and pending integrated validation for those deliveries remain separate.
 
 ## Bounded functional contract
