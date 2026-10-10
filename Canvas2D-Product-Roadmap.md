@@ -1,3 +1,7 @@
+## C2D86 이슈 연결
+
+Wiki 계약 `d132b2b`를 먼저 게시한 뒤 [#1192 — align explicit multiline browser labels](https://github.com/barocss/barocss/issues/1192)를 직접 생성했다. Planner에게 새번호1192만 공유했다. 상태는 **contract prepared / ready for author freeze**다. 코드와 실행 증거는 아직 없다. 기존 여러 줄 helper의 missing horizontal alignment를 보완한다. 다음 구현에서는 clean adopted parent/API 이름/실제 소유 경로를 먼저 고정한다.
+
 ## 2026-10-10 C2D86 준비 — 여러 줄 라벨의 수평 정렬
 
 **사용자 결과:** 한 selectable 라벨 안에서 제목과 짧은 금액 줄을 left/center/right로 정렬한다. 원문을 저장하고 새 canvas에서 같은 pixels/layout을 연 뒤 현재 host 설정으로 정렬을 다시 편집한다. Stage D의 명시적 multiline 측정·배치 기능이다.
