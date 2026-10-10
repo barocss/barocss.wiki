@@ -28,9 +28,9 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; code adoptedd8a1bbcd; native build/types/Fetch browser passed; shared lock/integrated validation pending |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; code adopted1e11372a; shared lock/integrated validation pending; composed native Runtime passed |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; code adopted22604a9b; native fixture/Compiler composition passed; shared lock/integrated validation pending |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; code adoptedd8a1bbcd; native build/types/Fetch browser passed; lock registered618d9dca; integrated validation pending |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; code adopted1e11372a; lock registered618d9dca; integrated validation pending; composed native Runtime passed |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; code adopted22604a9b; native fixture/Compiler composition passed; lock registered618d9dca; integrated validation pending |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -163,6 +163,22 @@ No current integrated build/browser/storage/production CSP/hostile-code/live-pro
 acceptance is inferred. Protected dirty Render/kiosk files remain visible and unchanged by these
 three owned code adoptions. #1254/#674 integrated acceptance and package author follow-ups remain
 separate. Active authors continue independent ready work using available code dependencies.
+
+### Shared workspace lock registration available
+
+Integration committed618d9dca3ce5b87df6f3ca57ff33a37f3bbee9fb, adding only the three new package
+importers to pnpm-lock.yaml (19→22). Coordinator read the exact diff: Stream links Render/Server
+and records React19.2.3; Compiler links Render/Server and reuses esbuild0.25.12/TypeScript5.9.3/
+React19.2.3/ReactDOM19.2.3(React19.2.3); Runtime importer is empty. Workspace packages/* already
+covers discovery. Root manifest and protected dirty Render/kiosk work remain unchanged.
+Lock SHA2568056c304729a749461d2209514d7ea841cfbc242087ff73938fe10238034d916. Historical lock
+pins stay attached to their old receipts rather than being rewritten.
+
+All three owned package code scopes and their shared lock registration are now available locally.
+No dependency install or currentRoot package build/flow ran for this registration receipt. The next
+required gate is the authors' scoped integrated build/consumer follow-up at an exact adopted
+checkpoint, tracked in existing1366/1367/1368 and #674/#1254. Native proofs remain valid for their
+own immutable ranges; they do not supply current integrated or publication acceptance.
 
 ## Shared definition native result — #1126
 
