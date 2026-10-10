@@ -1,3 +1,25 @@
+## 2026-10-10 현재 실행 상태 — C2D84 완료
+
+로드맵 단계 D의 숫자·상태 라벨 범위를 [#1170](https://github.com/barocss/barocss/issues/1170)에서 구현했다. 사전 계약5704059와 이슈 링크8ee09a0, 시작 기록6094232090 뒤에 코드 변경을 시작했다. 정확한 parent는 `94f8aecdfd761c4b8f6777c6748e5590a86520a9`, single native는 `f86322f8a5b09fc1371853116b042f1b708342f1`이다. branch는 `codex/canvas2d-1170`, clean checkout은 `/Users/user/.codex/worktrees/canvas2d-printable-text/barocss`다. 19개 package 경로만 변경했다. schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock 변경은 없다.
+
+| 작업 | native 상태 | 통합 상태 | 근거 |
+|---|---|---|---|
+| #1150 기존 font 소비자의 공개 helper 채택 | 완료31e1321c | 대기 | 기록6093985362 |
+| #1167 Sprite screen 혼합 | 완료68183c0c | 대기 | 기록6094161574 |
+| #1170 출력 가능한 ASCII 라벨 | 완료f86322f8 | 대기 | [기록6094271549](https://github.com/barocss/barocss/issues/1170#issuecomment-6094271549) |
+
+`BrowserTextOptions.textPolicy`와 `BrowserTextPolicy`를 추가했다. 기본값/명시적alphanumeric은 기존 문자·숫자·공백과 오류를 유지한다. 명시적printable-ascii만 U+0020..U+007E의 1..128자와 적어도 한 비공백 문자를 허용한다. undefined/null/알 수 없는 정책/accessor/control/DEL/Unicode/개행/공백 전용 문자열은 scratch 전에 거부한다. 기존 font/DPR/복사/layout/1024x256·1MiB 제한과 호스트 font 준비 책임은 유지한다. 기존 browser-text 소비자를 재사용했다. 새 example 호스트는 만들지 않았다.
+
+Node22.22 최종 영향 빌드233.9KiB, 공통 및 전용 source/compiled-root 타입 검사가 통과했다. 집중 검사37개 거부와104개 DOM 없는 입력 수용 조건을 확인했다. Node의 입력 수용은 UNSUPPORTED_FEATURE로 끝나며 실제 raster 증거가 아니다. getter 호출은0이다.
+
+실제 Chromium148/softwareANGLEWebGL2, 320x144/DPR2에서12단계와 포인터9회를 확인했다. 기본Canvas2D에서12.5/DPR2, FPS:60/DPR1.5, -$20/DPR2로 바꿨다. 흰 Label과 투명 틈의 Back 픽셀·hit가 맞았다. 95개 printable 문자를 한 번에 준비한 결과는679x17/46172bytes였으며 text/textEnd95가 유지됐다. 모든 개별 문자 픽셀 품질을 인증한 것은 아니다. 실제 잘못된 정책·문자6건은 scratch0 증가와 수용 상태 유지를 확인했다.
+
+실제29945-byte v1 Scene27 Save와 별도 물리 chooser의1회 Open을 실행했다. 새 canvas/tree/renderer에서 -$20/text/layout/Back·Label ID/context와 모든21712RGBAbytes, 픽셀·hit3개가 같았다. font/helper/scratch를 다시 준비하지 않았다. 복원한 공개 helper와 glyph.setLayout 편집이 통과했다. 실제8317-byte PNG640x288을 브라우저에서 decode했고3개 픽셀이 정확히 같았다. bitmap을 닫고 screenshot을 확인했다.
+
+표시 renderer6개 생성·dispose와 binding6개 해제가 일치했다. Dispose 뒤 물리 포인터 수는9로 유지됐다. 마지막 화면의 실제GLcontext7개(표시6+PNG1)는 각각shader4/program2/buffer3/VAO2/texture1/FBO0의 생성·삭제가 같고 nativeis*live0/GLerror0/cap4096이다. 최종 application console0/0. 초기 버린 화면의 ReadPixels driver warning4개와 invalidated context는 명시적 삭제 일치 대상에서 제외했다. 자기 browser/server를 닫았다. 첫 Wiki Git query 경로 오류와 button 삽입 no-op, 기본 overlength 오류문 보존 후 재빌드를 관찰 기록에 남겼다.
+
+[단일 native handoff6094271685](https://github.com/barocss/barocss/issues/674#issuecomment-6094271685). 상태는 **native complete; Integration pending**, IssueOPEN이다. 정확한 병합 공지·ancestry·원본 증거를 확인한 뒤 merged; integration validation pending으로 기록한다. 새 통합 화면/파일/PNG/수명 실행은 별도로 추적한다. 완료 native1150/1167/1170을 다시 구현하지 않는다. pending1115/1052/SVG/chart/diagram과 deferred1032, 의도적으로 정리한 checkout의 recovery refs를 보존한다. Planner에는 새번호1170만 공유했다. 제품 push/PR/npm/릴리스와 Unicode/shaping/contextloss/device/performance/pack/install 검증은 없다. 이 최신 기록이 #1170의 prepared/시작 상태를 대체하며 이전 기록과 실패는 보존한다.
+
 ## 2026-10-10 C2D84 / #1170: printable ASCII numeric and status labels
 
 Stage D public browser text has an actual input gap: adopted `browser-text.ts` rejects `12.5`, `-$20`, `FPS:60` before browser allocation. Original alphanumeric helper and its default errors stay fixed. Existing host-shaped glyph APIs can display these labels only after a host repeats its own browser raster pipeline; the public helper itself cannot prepare them. All-state punctuation/printable searches found no matching library leaf (#704 is historical fixed host editing). Native1167/1150 and deferred1032 remain preserved; neither is a runtime prerequisite.
