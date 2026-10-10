@@ -1,3 +1,32 @@
+## Current original Arc consumer roadmap - 2026-10-10
+
+| Step | Product result | Status and next action |
+| --- | --- | --- |
+| CAD1176 | Admit an unchanged original artifact with a separate portable report | Code merged at be6a902f. Original strict validator unchanged. Current integration checks remain separate. |
+| Three1162 | Read original mm/rad intent, native Curve observations and approximate line | Native source/emitted browser flow passed. Code merged at73a979d8; current validation pending. |
+| Babylon1193 | The same original artifact scenario in a real right handed Scene | Contract6095275380 and Wiki beb3d45 fixed before code. Real private ten-curve WebGL2 preparation passed. Two disjoint helpers implement the48ownedpaths. Product source/cold/emitted gates pending. |
+| Pixi3D1200 | The same original artifact scenario with caller-owned renderer/stage | Planned [Issue1200](https://github.com/barocss/barocss/issues/1200), [detailed inputs and start conditions](Loader-XY-Angle-Arc-Pixi3D). Existing1176/1142APIs are available. Native1193 completion precedes preparation; exact real Pixi camera/target/refusal counts need private proof and final before-code freeze. |
+
+All three engine consumers use the same40originalfiles/124357bytes and keep saved construction data separate from portable numerical association. Engine resources and real browser acceptance are proved separately. Code availability permits progress while Integration records current UI/file/recovery in existing674. #801 packed consumer remains held; no npm/publication claim.
+
+---
+
+## 2026-10-10 - #1193 before-code contract fixed
+
+[#1193](https://github.com/barocss/barocss/issues/1193#issuecomment-6095275380) has fixed actual merged parent61e14d8d/35maps/48ownedpaths. Private realBabylon9.29/Chrome155/WebGL2 preparation rendered all10unchanged originals with separate portable authority,129vertices/256pairedArrayindices/identityline/nullquaternion and actualfixedRHSorthographic camera. Tenprivatecapturedtriples destroyedonce/caller0/31GL0/97green3Dmarker. Product11/16sync5async/cold/emitted UNRUN. Implementation follows thisfreeze in isolated1193branch. See [detailed contract](Loader-XY-Angle-Arc-Babylon). #1162/#1178 adopted/currentverificationpending; #801held.
+
+---
+
+## #1162 code adopted; #1193 private CPU preparation — 2026-10-10
+
+[Independent exact1162ack6095177175](https://github.com/barocss/barocss/issues/1162#issuecomment-6095177175): merge**73a979d8efd3ed8db9323cac1579eb5ececc608b**, parents2b6fbd8a760381ea75ed8c9860273607bcf9bc82/native9785a3767df693897929afa0c23a13985b41a701. All47newnativeblobs andwholepriorREADME+native suffix exact; manifest/source+published35maps unchanged. Actual1176artifact/oldstrictArc/nativeuniform/Threeuniformproviderblobs unchanged fromnativebe6;40originalfiles124357bytes/SHA preserved. Native6095082281/sole674handoff6095082470 remainseparate. **Merged; currentbuild/types/source+emittedThree/cold/file/recovery checksUNRUN, IssueOPEN, unpublished.** Existing1017/1162targetedguardfollowup: nativecompiledverifier exactfrozenbe6mapcount34 nowshared35; soleIntegration reconciles actualcurrentmapcontract beforecurrentcompiledreceipt. This is astaticreadfollowup, notexecutedcurrentfailure/pass ornewfeatureissue.
+
+Nextexistingnew [#1193](https://github.com/barocss/barocss/issues/1193), [detailed plan](Loader-XY-Angle-Arc-Babylon), cleanmanagedactualparent61e14d8db80619153a94adba40bdefe757639a1d/branchcodex/issue-1193-xy-angle-arc-babylon,actualbaseline**9493trackedfiles**,48plannedownedpaths/owndistabsent/producttreeclean. Node22hoistedofflinefrozenignore-scriptsinstallFIRST0/5.393s/download0/stderr0. Root privateactualpublicartifact+wholevalidator/originalnative+existingBabylonwrapper probe FIRST0/.756s/stderr0:40byteSHApins124357bytes/10originals/genuineBabylon9.29NullEngine/129vertices/actual256pairedindices/initialdisabledregisteredLine/realGeometry+explicitShaderMaterial/F32distinctcopyexact/nativeModel-domain/artifactbits retained;10PRIVATEline-geometry-materialsets eachcapturedactualdispose1/doublecleanup/nativeCPUreadable. Scene/NullEngine teardown privatecaller afterward. Rawreceipt/metafile/bundle/commands `/Users/user/.barocss-ai/v3/evidence-arc-babylon-loader-plan` and `evidence-1193-loader`. No browser/shadercompilation/realEngine/WebGL2/pixels/camera/producthost11/transport/cold/emitted acceptance; notfakeDOM/Engine/Math.
+
+Next actual SOURCE headedBabylonWebGL2 privateprimitive/camera/all10traces/caller/resource proof whileproductclean; freezefinalactualparent/API/attributes/indices/camera/errors/counts/gates/48paths/40pins in1193+Wiki BEFOREproductcode. Sameold40rawartifacts/freshsame-runtime controls/legacyChrome9of10OWNED/SEPARATEportableverification remain. Rootdirectroadmap/Issue/Wiki;Plannernewcard/majorresults only/noassignmentapproval. #1178merged61e14/currentverificationpending; #801held/soleIntegration sharedwriter/no productpush/PR/npm/release.
+
+---
+
 ## Next bounded external-engine Arc consumer #1193 — preparation
 
 [Issue1193](https://github.com/barocss/barocss/issues/1193), [detailed realinput/API/owner/dependencies/start/acceptance plan](Loader-XY-Angle-Arc-Babylon). Duplicate audit actualopenLoader/allArc titles/Wiki found no BabylonoriginalArc/portableconsumer card.1162 is Three/nativecomplete9785a376,1138uniformsectioncontext and1160selectedmixedCurveedit are different owned requirements.1176newAPIactualmergedbe6/rootfourblobaudit and1138Babylonuniformactualadoptede642/current61e14source inspected; #801held. Sourceoriginal same40files10cases124357bytes, four source/request/owned/witness filespercase/pinsunchanged. NativeThree receipt is a pattern, notBabylontargetproof; no requirementtocherry-pickunmerged1162example.

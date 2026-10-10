@@ -2,6 +2,19 @@
 
 ## Owner target: Plasticity-level CAD engine — 2026-10-10
 
+Current owner check: the sequence still targets Plasticity-level solid and surface modeling. [#1190](https://github.com/barocss/barocss/issues/1190) is native complete at9030c619: FIRST build/new actual flow8batches/57points/67refusals/getter0. It establishes restricted stored curved material classification after1177 embedded-Solid qualification. General curved Boolean and commercial modeling remain incomplete. Next work must advance curved operand intersection, original UV trimming, split Faces and material operations.
+
+| Plasticity target outcome | Current checkpoint | Remaining completion condition |
+|---|---|---|
+| Valid curved material |1177 restricted embedded plate-hole family;1190 exact XYZ predicates | Broader supports, ordinary chart tolerances, embedding and self-intersection policy |
+| Useful general Boolean | Planar linear and integer axis-box operations | Curved/rotated operands, intersections/UV trims, split/classified Faces, contact/cavity cases and rebuilt valid bodies |
+| Part details | Existing bounded constructions | Fillet/chamfer corners, hollow/thicken/offset, draft and repaired neighboring topology |
+| Direct Face editing | Geometry/source edits | Push/pull/delete/replace Face with valid trim and Body regeneration |
+| Surface quality | NURBS derivatives, curvature and bounded loft/sweep | Guide/transport/caps, blend/extension and whole-boundary G1/G2 checks |
+| Editable delivery | Scoped native files;1176 actual Arc Node/browser verification | Persistent naming, mixed feature rebuild, STEP Solid round trip and actual consumer flows |
+
+A small child passing is progress within its declared family. It does not satisfy an entire row above. Preserve all129 requirement IDs and the eight stages. Keep native completion, shared execution, display and product quality receipts separate.
+
 The owner requires a CAD engine at the level of [Plasticity](https://www.plasticity.xyz/). Current native capabilities remain restricted foundations; general curved Solid Boolean and commercial part/surface operations are incomplete. [Capability gaps, execution order and acceptance scenarios](CAD-Plasticity-Engine-Target) now guide this roadmap.
 
 Prioritize curved embedded material, intersections/trims/classification, general Solid Boolean, then fillet/chamfer/hollow/thicken and direct Face edits. Surface quality, persistent naming, editable exchange and actual consumer inspection remain required outcomes. Preserve all 129 requirements and all eight stages. A closed child or attractive mesh does not complete the engine target. [#1177](https://github.com/barocss/barocss/issues/1177), [stored-rational plate-hole Solid qualification](CAD-Stored-Plate-Hole-Solid), is native complete at8b330536 (first build/flow4cases59refusals/getter0); shared execution remains separate. It is merged at18c0dda8 with integration validation pending. [#1176](https://github.com/barocss/barocss/issues/1176), [original Arc artifact portability](CAD-XY-Angle-Arc-Portability), is native complete and merged atbe6a902f with integration validation pending: actualNode24/Node22/Chrome155 source/emitted all10originals pass with40fileSHAs unchanged. Next is [#1190](https://github.com/barocss/barocss/issues/1190), [stored curved Solid XYZ classification](CAD-Stored-Plate-Hole-Point-Classification), created after the Wiki-first specification. The owned checkout is ready for contract preparation.
@@ -632,3 +645,29 @@ Actual1168 selected-Line solver drive and1177 restricted stored-coefficient plat
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1176 portable original-artifact API adopted; old strict rules/failures and original40 files preserved. First36 negative scope correction is explicit; consumer1162 still pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+
+## Immediate local adoption — #1190, 2026-10-10
+
+Exact `be6a902fe4e5bb9f915a93da6e23a8f8249aa071` → `9030c619884c14788dcd5f3e2495adf7992f3f6a` adopted once at **96e9c260de6687cce587b3b6a57f04de53a26e8c**, one commit / 4 owned paths. Exact XYZ material classification for qualified stored curved plate-hole Solid. All current scoped bases and final native blobs match without conflict or dirty overlap. Complete qualified Solid/7 original Source0 Models/query -0/native topology provenance remain. Exact nonzero conic rounded D0 is not boundary; no ideal-circle/general Boolean/manufacturing acceptance. Native first build/flow8 batches/57 points/67 refusals/getter0 remain native evidence. [Adoption receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095244978), [pending integrated checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095265187). Immediate assigned-author/Planner notices were accepted by delivery tools; read acknowledgment is separate. **Merged; integration validation pending.** Current Root build/runtime/UI/file checks were not run. Native proof and first failures remain at their exact heads. Protected render/kiosk WIP and staged-empty state remain. No product push/PR/npm/deploy/release.
+
+
+## Continuous Plasticity roadmap checks — owner request on 2026-10-10
+
+The existing ten-minute Execute monitor now checks the CAD Issue queue and actual source/build/file/consumer receipts against this roadmap and CAD-Plasticity-Engine-Target. Its cadence, target, name, status and prior prompt are preserved. No duplicate monitor was created. It remains quiet for unchanged progress and reports meaningful completions, failures, direction changes or required actions.
+
+#1190 is adopted at96e9c260 with all native paths/blobs checked. Shared execution remains pending. Before creating its next child, CAD checks existing637/638 circle-wall sections and1069 exact single-Bezier sections so the next task fills a real curved-intersection/UV-trim gap. A roadmap requirement stays open until its complete declared outcome is verified.
+
+
+## Next actual curved-intersection child — #1201
+
+[#1201](https://github.com/barocss/barocss/issues/1201), [original multi-span V-linear Surface–Plane section](CAD-Multispan-VLinear-Plane-Section), was created after source and duplicate checks. It extends the single-Bezier whole-model-gap provider to original piecewise Surfaces and global World/dual-UV curves. Existing637/638 circle-wall sections are preserved and are not counted as missing. A noncircular warped Surface is the independent construction control. Exact derived-weight representation and global work limits remain explicit admission constraints.
+
+This follows1190 material classification and advances BREP-03/04/09 toward original UV trims, split Faces and material Boolean. General Boolean remains open. #1201 is in contract preparation; no intersection result or consumer support is claimed yet.
+
+
+## Bounded current #1190 completed while merge queue had no ready handoff
+
+At local develop **63aeed09c67ffdbc481756bd727d687007993c2a**, actual Node22.22.0 CAD library build FIRST exit0/3.797s and ONE existing source/exact-material/whole-parent/query/proof/file/cold/public-emitted flow FIRST exit0/6.163s passed. Eight batches/57 original points/67 refusals/getter0/one actual rounded D0 fixture retain whole qualified Solid/7 Source0 Models/original query bits/native provenance/full owned files. Native first proof is unchanged. [Current receipt](https://github.com/barocss/barocss/issues/1190#issuecomment-6095358320), [#674 scoped record](https://github.com/barocss/barocss/issues/674#issuecomment-6095358600). #1190 is CLOSED for this bounded source/file/public-runtime scope; renderer/UI/general Boolean/ideal circle/manufacturing/STEP/parity remains unclaimed. CAD and Planner received the material result. Authors continue without waiting for it.
+
+Latest readiness: no new completed fixed handoff in the last scan. Viewer1195 passed its first native build and is checking its actual screen; Render1196 is preparing build/screen proof; Loader1193 prepared unchanged40files and is checking Babylon loading/retention/cold files/resources; Physics1197 traces its saved step14–16 event. CAD Editor1198/Canvas1199/Loader1200/GPU1184 are existing preparation candidates; GPU1183 still lacks required actual graphics proof. None is labelled complete from code existence. No duplicate issue/new approval gate or broad campaign.

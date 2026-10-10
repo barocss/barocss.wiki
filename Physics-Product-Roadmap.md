@@ -14,7 +14,7 @@ The completed first target was **bounded interactive assembly preview**, followe
 
 ## Current core priority — 2026-10-10
 
-The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence is adopted atd2ad and scoped1185is CLOSED with numericalNO-GO retained. Native1188phase diagnostic is complete: unchanged raw outputs plus actual reopening chain; exact adoption pending. Next1191position-relaxation model is planned behind that adoption and its own algorithm/hash/cost freeze. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
+The owner asked whether Physics is developing toward Box3D-level capability. [Core target](Physics-3D-Engine-Target) now leads the order. Actual1179 admission reference is adopted at38cab. Actual1185 cap-only eight-box contact model fails the2mm gate atstep6in all three scenes; full engineGO is false. Its native evidence is adopted atd2ad and scoped1185is CLOSED with numericalNO-GO retained. 1188phase diagnostic is adopted at8df9b338 and scopedCLOSED: unchanged raw outputs plus actual reopening chain; physical modelNO-GO retained. Native1191position-relaxation model is NO-GO: all3scenes leave the finitefloor before8s despite pairpenetration<=2mm. 1191native768042e2 is adopted at63aeed09 and scopedCLOSED with NO-GO retained. Existing1197responsevelocitydiagnostic is running after exact adoption and observationalfreeze6095298824. See the current rigid-core result below. Extension proofs remain separate; scoped hosts981/1065are closed with current integrated validation pending674. Proposed826work-budget experiment stays planned.
 
 ## Roadmap checkpoint and extension ledger
 
@@ -577,3 +577,34 @@ Later pair correction reopening a solved contact is a direct bounded causal obse
 ## Immediate local adoption — #1188, 2026-10-10
 
 Exact native `d2ad0f050c302e1d8082aedc48474064b625353b` → `a43b0a4a84de2fc8b74009a6fd56ae10b39ac18b` adopted once at **8df9b338c9f18e1bb295ef8bf80e5fa7dfcb787a**, 3 commits / 50 owned paths. Private rigid-contact phase diagnostic; physicalModelGO=false preserved. Current provider/imports and all50 native blobs match. Copied recorder observations retain diagnosticValid=true, physicalModelGO=false, original step6/raw/accepted bytes. No solver/public cap change. [Adoption receipt](https://github.com/barocss/barocss/issues/1188#issuecomment-6095154228), [pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095154845). Assigned author and Planner received the exact notice immediately after adoption; delivery-tool acceptance is separate from read acknowledgment. **Merged; integration validation pending.** No current Root scoped runtime/UI/file execution is claimed. Native proof and first failures are unchanged. Protected render/kiosk WIP and empty staged state remain. No product push/PR/npm/deploy/release.
+
+
+## Actual position-stage result and next diagnostic
+
+[1191 native NO-GO6095243303](https://github.com/barocss/barocss/issues/1191#issuecomment-6095243303): exact8df9b338 -> clean **768042e2**,2commits/37NEWownedexamplepaths. Measured26a4966a/frozenworld3ac5de63/module484abee2; actual CAD/Physicsbuilds/private strict types0. ONErootcampaign0:9source/repeat/compiled-helpercases and6,087acceptedstates match raw13LEFloat64/signbits/publicmetadata/projectionstats/independentgeometry/firstfailure. Source39src/0dist; compiled0src/21dist, privateworld/module sourceboth. Original65geometry and6two-boxanalyticcontrols plus actualcopy/refusal/disposal/two-boxownflowsPASS.
+
+| Scene | First failed acceptedstep / time | Largest observed pair depth throughfailure | Decision |
+| --- | --- | --- | --- |
+| ALIGNED | 913 /7.608333333s | 1.711412096mm | finitefloorfootprintNO-GO |
+| OFFSET | 495 /4.125s | .710090310mm | finitefloorfootprintNO-GO |
+| YAW | 618 /5.15s | 1.064816062mm | finitefloorfootprintNO-GO |
+
+Positioncorrection meets the observed2mmceiling but does notqualify stable10sstacks. Noexact8sbaseline/last2ssettling/refinement/cost/Chrome/Viewer executed; no tuning. Allraw/fullreports/hashes/graphs/logs/controls/manifest retained atnativeevidence/native-26a4966a. 1191isOPEN/nativecomplete; exactsoleadoptionpending, then **merged; integration validation pending** under674. No publicsolver/cap/API/modelGO or publication.
+
+[Next1197 responsevelocitydiagnostic](https://github.com/barocss/barocss/issues/1197), [detailedplan](Physics-Rigid-Velocity-Diagnostic), isPLANNED from savedOFFSETsteps14/15/16: b3angularspeed.017613/.187241/.002257rad/s with Zsignreversal, b3/b4tangentimpulsenorm.002011/.034402/.000703Ns. Independentacceptedstate maximum pairdepth<=.366mm; producerencounteredcontactdepth~1mm has a differentmeaning. These are descriptive pre8sevents, notsettledfailures or proof ofwarmstartdefect/escapeorigin. Trace onlyunchangedcopied warmstart/pointresponse/positionphases, all36pairs/8passes at3selectedsteps and exactoriginal496acceptedOFFSETsnapshot/rawparity; no solverchange. Exact1191adoption/retainedproof and precisehook/hash/count/refusal/precisionfreeze requiredbeforecode. PublicCPU/GPU/Viewer remainconditional on futurephysicalmodelGO/interfaceadoption. Full1179/family660OPEN. Planner sent only1197number/title.
+
+
+## Owner direction: authors continue without integrated-validation waits — 2026-10-10
+
+The human explicitly instructed authors to continue their owned next issues without waiting for Integration validation. This instruction was delivered to all nine assigned Execute chats and Planner; delivery-tool acceptance is recorded separately from read acknowledgment. Native authors retain scoped builds/flows, first failures and immutable handoffs. Integration adopts completed scopes serially and immediately sends exact local commit/range/scope. Actual missing APIs remain dependencies; pending integrated UI/file/recovery checks alone are not code-availability gates. Existing #674 tracks them. No new Work/monitor/model/publication authority follows.
+
+## Immediate local adoption — #1191
+
+Exact `8df9b338c9f18e1bb295ef8bf80e5fa7dfcb787a` → `768042e2c5c38e07a9ce1bd598b92e11c44b4368` adopted once at **63aeed09c67ffdbc481756bd727d687007993c2a**, two commits /37 new reference paths. Current bases and all native blobs match without conflict or WIP overlap. Actual Physics providers/imports remain unchanged. All three private-model scenes remain NO-GO with finite-floor first violations and raw parity; campaign exit0 is measurement completion. No public solver/cap change. [Adoption receipt](https://github.com/barocss/barocss/issues/1191#issuecomment-6095289036), [pending checks and owner direction](https://github.com/barocss/barocss/issues/674#issuecomment-6095289225). Exact Physics/Planner notices followed immediately. **Merged; integration validation pending.** Actual code is available for existing #1197; no integrated-validation wait. Protected render/kiosk WIP and staged-empty state remain. No current Root execution or release acceptance is inferred.
+
+
+## Current delivery: position reference adopted, velocity diagnostic running
+
+Physics independently verified [#1191 adoption and scoped closure](https://github.com/barocss/barocss/issues/1191#issuecomment-6095298473) at **63aeed09c67ffdbc481756bd727d687007993c2a**. Its second parent is native768042e2; all37owned file modes/blobs and current ancestry match. The original build, own numerical flow, raw parity and three finite-floor failures remain recorded. The private model is **NO-GO**. No public solver, cap or API was added. Current integrated checks remain **merged; integration validation pending** in#674.
+
+The next existing issue[#1197](https://github.com/barocss/barocss/issues/1197) is now running from actual63aeed code. [Pre-code freeze6095298824](https://github.com/barocss/barocss/issues/1197#issuecomment-6095298824) fixes source hashes733a197c/2f7258d1/484abee2, OFFSET steps14–16, copied cache/phase fields and exact3489frames pergraph. Onlynewownedexamples/physics-rigid-velocity-diagnostic paths are used. Original CAD/Physics builds and strict private types pass. Producer and independent offline analysis are separate; no phase result is claimed yet. Pending integrated screens/files do not stop this work.
