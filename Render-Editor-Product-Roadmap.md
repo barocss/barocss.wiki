@@ -566,3 +566,7 @@ Native1540byte genuine file/GL/depth/history/refusal/Retry/Help/disposal evidenc
 ## Native original-source import child — #1113
 
 [#1113](https://github.com/barocss/barocss/issues/1113#issuecomment-6089538346) is native verified atclean `beb947f95dda87586b74613c6346d5602c5bb6a1` → `f9489699deca8943f36c8d54e87d9282f1d3499c`, nineownedpackage/appfiles. The [Native Source Import manual](Render-Editor-Native-Source-Import) records exact pure compilation/atomicdraft APIs, shadcnnativepicker/fullinventory/explicitSurface/confirmation/stale/cancel/Help-focus states and executed688byteSource→1771byteSave→freshOpen→re-editSave proof. Same shortflow consumed actual1103Float32admission refusal with acceptedpixelsretained. Original1099limitedrestoration and native/merged/pending-validation stages remain separate. NoViewer1061/1075/picking gate, provider/root/dependency edit, newengine, broadcampaign orpublication. SoleIntegration receives oneimmutablehandoff; actualmergeavailability and laterintegratedUI/file/recovery are recorded separately.
+
+### #1113 merged code notice
+
+Nativef9489699 was adopted once atlocal `6a04c2bfea969c438fa6453e98dd54881a414d0a`. Exactnativeancestry and9/9ownedfileblobs were confirmed. Status is **merged; integration validation pending**; the [native source import manual](Render-Editor-Native-Source-Import) separates original actual receipts from this read-only merge check and later1113/674current-provider checks. Existing previews and failure records are preserved. No newcompiled reader,1099recovery or1107pose execution is claimed.
