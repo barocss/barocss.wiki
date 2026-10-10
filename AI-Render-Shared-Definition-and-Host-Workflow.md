@@ -1,0 +1,39 @@
+# AI Render Shared Definition and Host Workflow
+
+Status: owner-authorized implementation preparation, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
+
+## Actual source and reusable evidence
+
+Planner read local Integration commit `1713840d7d0b34239580dbcac29aab3635b79ee0`. Current `contract.mjs` has five fixed component definitions, fixed style choices, host-declared text bindings/actions and strict graph/size rules. `examples/ai-ui/scenario.mjs` separately copies the same component/prop/style/limit declarations into SCREEN_DECLARATIONS. The concrete gap is duplicated renderer-definition metadata, not a missing host binding/action contract.
+
+Reuse completed #488 host declarations, #489 repeated session/revision/cancellation, #490 actual browser host and #491 generation-boundary preparation. Do not rebuild those systems from an older /name-save summary. Historical #460 two-turn form/save/confirmation evidence and its invalid props.on sample stay immutable. #497's retired AG-UI adapter direction remains closed; no protocol adoption follows from reading OpenIntelligentUI.
+
+## First bounded implementation contract
+
+- Keep Renderer/validateSpec/classesFor and host-owned React components, state access, actions, transitions, transport and session authority.
+- Establish one renderer-owned definition for the existing five components, prop requirements, finite style options, event placement, graph/size/text/ID rules. Runtime validation/style mapping and a serializable copied public definition consume that same data.
+- Tentative additive API `getRenderSpecDefinition(contract?)` and a typed descriptor. The primary freezes exact exported names/shape/version, paths and compatible source/compiled graph before code. The descriptor describes existing permissions; generated screens cannot add component types, permissions or arbitrary props/styles.
+- Replace duplicated renderer metadata in scenario SCREEN_DECLARATIONS with the public descriptor plus host-owned scenario fields/TRANSITIONS. Stage semantics and business exact-text checks remain host rules. Explicitly describe Button.on at node level; props.on still fails. No silent repair/normalization of historical model output.
+- Preserve default /name/save, configured bindings/actions, existing accepted screens, error locations, CSS mappings and callable-action guards. Returned metadata is detached; caller mutation cannot modify validation or rendering. Type declarations and docs must agree with the actual admitted shape.
+- No new component family, state interpreter, arbitrary JS/HTML/CSS, external runtime dependency, partial patch/streaming engine, CLI/model run, transport rewrite or CAD command layer.
+- Owned paths: package src definition/contract/index/declarations/README and narrowly necessary package build config; examples/ai-ui/scenario.mjs plus one new bounded contract-catalog-flow.mjs and example README. Historical scripts/barocss-render-loop and raw evidence remain unchanged. Root/shared/lock/dev/policy belong to Integration; inherited package.json WIP is preserved and any proposal reported separately.
+
+## One observable source/API/browser workflow
+
+Build the affected package with Node22 and run one short real local flow using controlled complete-screen fixtures through the existing host. Proposed command: `node examples/ai-ui/contract-catalog-flow.mjs`; author freezes the exact driver/host/commands before code. No new model dispatch.
+
+Check a valid default form -> enter name -> registered save -> confirmation, then a configured name/topic screen with typed values retained across a compatible complete-screen label/layout update and existing review/edit/confirm path. The fixture/generator mode must be labeled authored/offline, not actual AI generation. Same stable IDs/host state preserve input; the result does not imply focus survives arbitrary reparent/remount.
+
+Record public descriptor/validator agreement, legal node-level on versus rejected props.on, unsupported component/action, truncated response, canceled late result and stale revision through current host guards. Refusal preserves the last accepted screen/input. Reach actual public compiled import after affected build; source versus compiled graphs and browser UI evidence remain distinct. Use the existing host/session behavior, not a new orchestration framework or broad old-suite replay. Honor any actual tool/policy denial.
+
+Exact immutable parent/child and clean owned delta, actual first failures, affected build/flow and limits go in the Issue. Integration adopts once and immediately reports code availability; later current integrated screen/recovery checks are tracked separately. No npm/product push/PR/deploy or release permission.
+
+## Useful next directions, chosen by the owner
+
+1. Complete definition/AI-description alignment above.
+2. Audit existing #489 typed host events/session/revision/duplicate/cancel boundaries for a concrete remaining gap before a new child; already delivered behavior is not missing.
+3. Full-screen input/focus continuity across named allowed updates, with actual reconciliation/host-state limits.
+4. Additional registered component or property family only after a real user workflow and native renderer contract justify it.
+5. Partial patch/streaming only after complete-screen correctness and an observed user need; historical deferred research is not implementation approval.
+
+[OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) is a generative UI product reference. Its UI/product patterns do not authorize importing its arbitrary generated execution or AG-UI/runtime architecture. Our contract and host semantics come from our code and evidence.

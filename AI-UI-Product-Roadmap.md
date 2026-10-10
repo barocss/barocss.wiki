@@ -4,6 +4,10 @@ Research checkpoint: **2026-10-01, Asia/Seoul**. Planner inspected committed loc
 `ae9e3fb9c8ae4df48667b4f5b480670871f254b3`. This page records product direction and executable
 work. Publication and deployment results remain in [Release Status](Release-Status).
 
+## Current owner implementation direction — 2026-10-10
+
+Reuse existing Execute Render for the AI-generated UI package, preserving completed #488–#491. The first new gap is shared renderer definition versus duplicated scenario AI declarations. [Current bounded contract](AI-Render-Shared-Definition-and-Host-Workflow) records paths, observable source/API/browser flow and separate evidence stages. Complete-screen validation remains first; no new model run, AG-UI adapter, partial streaming, 3D editor scope or publication is authorized.
+
 ## Intended product
 
 A user requests a screen. AI returns structured UI. The application validates and displays it
