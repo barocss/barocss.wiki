@@ -972,3 +972,7 @@ Native first records/limits remain separate from current Root/consumer checks. A
 ## Integration #1240 adoption — 2026-10-10
 
 Owned alpha shadow adopted once at `65acf4cb3218ae5889f1efa48a08e10e5c0dce49`, exact `f0870fdf` → `1fc2d2c9`, one commit/sixteen paths. [Receipt](https://github.com/barocss/barocss/issues/1240#issuecomment-6096509782). Same-size square alpha kernel/radius0..8/offset±64/input1MiB/3MiBtypedpayload, existing Canvas providers/Scene29/capture/blur/packing retained. Native first build/types/611byte comparisons/129refusals and one actual Save/Open/PNG/lifetime flow remain native scope. **Merged; integration validation pending.** Exact notices accepted immediately; current composed Root checks unrun. Continue next owned work without integration waits.
+
+## Integration #1245 adoption — 2026-10-10
+
+Owned nearest/encoded-premul linear resize adopted once at `85b8b4e3fafb01896e0dbbf0782c18f4e7c3fdcf`, exact `65acf4cb` → `3c5594c0`, one commit/sixteen paths. [Receipt](https://github.com/barocss/barocss/issues/1245#issuecomment-6096666717). Existing providers/Scene29 contracts unchanged; pixel-center/clamped sampling and1MiB input/output each/2MiB payload. Native first build/types/190 BigInt comparisons/72 refusals, first old-crop refusal/host-only repair and all eight contexts retained. One accepted twelve-stage Save/Open/PNG/lifetime is native proof. **Merged; integration validation pending.** Current composed Root checks unrun; exact notices accepted immediately. Continue next owned decoder work independently.
