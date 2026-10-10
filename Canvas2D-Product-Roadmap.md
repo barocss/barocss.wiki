@@ -820,3 +820,10 @@ Exact `cb061d89ae1acc5b74557ba4b58633fe9163b823` → `23c8b6ecc5ad6804032385fdc5
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
 
 CurrentSourceScene29/alphaMask is preserved in1220 capture composition. NativeScene28 capture is historical, not composedScene29 acceptance; no automatic recapture/original geometry-ID/hit reconstruction.
+
+
+## Immediate local adoption — 2026-10-10
+
+- [#1225](https://github.com/barocss/barocss/issues/1225#issuecomment-6096229745): `9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e`, exact `13ec5948f8665a3f31f20aaf584b03d5dfe4521b` → `5ee362cbbe5133f61c28b8703c6f032a5055e980`, 1 commits/16 owned paths. Bounded straightRGBA8 box blur; Scene29/capture/resources retained. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
+
+Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
