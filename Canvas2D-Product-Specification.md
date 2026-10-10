@@ -1,3 +1,7 @@
+## C2D96 Issue link
+
+Wiki d9b65ee82bd6c0da7ac4ef073c8d6bb29359d931 preceded direct Issue [#1266](https://github.com/barocss/barocss/issues/1266). Planner received only #1266. Single-line browser text scratch cleanup contract is ready for exact author freeze; no product edits or acceptance yet.
+
 ## C2D96 contract — release single-line browser text scratch backing
 
 No existing unimplemented ready owned Issue was found. At adopted65deaed23712cb1ca64a5d213cc899ee6b5225e1, browser-text.ts finally zeros its private canvas only when lineAdvance is present. Public rasterizeBrowserText therefore leaves its scratch backing at default or raster size on success/error; multiline/wrapped paths release it. Existing1024/1170/1186/1192/1199 are completed. All-state canvas2d text scratch and rasterizeBrowserText cleanup searches found no matching single-line cleanup fix. This is missing explicit backing reset, not a measured permanent leak or GC guarantee.
