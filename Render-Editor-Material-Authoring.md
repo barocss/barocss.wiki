@@ -1,4 +1,4 @@
-# CPU material authoring
+# Material authoring
 
 Existing [#1049](https://github.com/barocss/barocss/issues/1049) now has a qualified independent CPU authoring increment. It uses actual compileMeshMaterial and adopted [#1331](https://github.com/barocss/barocss/issues/1331) at99b94bae. Full material binding/light/camera/rendering remains open; this page does not claim Source1 pixel materials or completed whole-scene Open.
 
@@ -21,3 +21,18 @@ First failures remain separate: initial New falsely used an imported saved basel
 Integration adopted the exact four-commit/thirteen-path aggregate ate95eaedaabd6f453ce49d8a81da72ab015089243 and sent its immediate merge notice. Local Git confirms13 changed paths,11 exact native blobs, with README and the two React exports composed to preserve existing50fd guarded1332/context/public entries. Public document/session and optional MaterialEditor exports are available in the current shared source.
 
 Status: merged; integration validation pending. Native CPU authoring evidence remains unchanged; no native replay, second handoff or closure of full1049 follows. Popup download limitation, true geometry/material/light/camera rendering,1048whole-scene Open,1332identity and current1254/674 remain pending. Shared adoption does not change the preserved user preview's checkout automatically.
+
+
+## Rendered qualified Surface increment (2026-10-11)
+
+Native `d9a4a6203b5c9f4f2114b7fb329a1a024083551a` → `549e5dd2f02ea6c4d6692c3b82d38f575d49e19b`, one commit/eleven owned paths in `/Users/user/.codex/worktrees/render-editor-surface-material/barocss`. Existing actual Viewer model-set/Surface material APIs present the authored source and overrides before CPU acceptance through the new synchronous material controller facade. Dense Source/Canvas/inspection layout has actual719×513.5 CSS Canvas at unchanged default1280×720 IAB; no responsive tests. Native pointer camera controls work.
+
+The original322-byte Source0 mm NURBS `reference_panel` in `cloth_reference_981` is copied unchanged from the existing cloth reference fixture, SHA256 `8d3c423e8031bfa76d1606a982819b5e9a8d28c4915d4de2a86879f2f8d0af20`. Display alias `cloth_reference` is separate. Actual .25→.75 rendered material changed Surface screenshot color; CPU sample remains separately labelled. Native camera drag changed real camera without authoring source/history changes.
+
+Actual native flow: Hide explicitly clears binding and detaches the controller; hidden Apply refuses and retains CPU sample/history/draft. Show rebinds accepted material; Apply .5; invalid1.2 refuses before rendering; Discard; rendered Undo/Redo; genuine423-byte rev5 .75 Save → fresh ordinary managed-tab Open on the same fixed native source → .5 Apply rev6 → genuine422-byte Save. New creates unsaved rev0 with fresh qualified preview. Package/app builds0; source/emitted actual compile/evaluate/controller protocol7groups0; native-head cold genuine-file2groups0; console errors/warnings0.
+
+First failures and repairs are preserved: premature build before helper file; callback types and actual resize(width,height) signature; default300×150 Canvas buffer corrected to CSS×DPR; a real reentrant-controller failure where rejected inner commit cleared outer pending, fixed by cleanup inside admitted transaction; development HMR interrupted first UI run, then fixed-head flow passed. Optional screenshot verifier corrections did not change product code. Screenshot pixel evidence is actual color change only, not GPU precision or object identity.
+
+Manifest `/Users/user/.barocss-ai/v3/render-editor-1049-surface/handoff-549e5dd2.json`, SHA256 `0c4c743c816cb0b482dc7cb42844f06d2943b7257ed8239db3f3612cc475fca8`,44artifacts. Native authoring COMPLETE; one aggregate handed to sole Integration, exact adoption and later integrated validation pending. User-facing tab54 at `http://127.0.0.1:52097/material.html`, server PID2434/PTY22874 retained; prior tab52 preserved.
+
+Full1048/1049 remain OPEN. Material-only eight-field files preserve shader/overrides but do not save or pin geometry, light or camera; the host supplies the fixed asset/view/light on fresh Open. Full scene+appearance transaction depends on unavailable [Viewer #1369](https://github.com/barocss/barocss/issues/1369), not sequential setters or this fixed-preview increment. Hidden refusal is the detached route, not an actual hidden GPU setter/recovery-failure proof. Source1 identity1095/1332 original52215 gate and prior popup download limitation remain separate; no bypass or blanket retained-pixel claim. Shared app dependency lock reconciliation remains Integration-owned.

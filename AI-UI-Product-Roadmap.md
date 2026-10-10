@@ -29,7 +29,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; emitted package/build/types/independent Fetch browser flow passed; Integration pending |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; emitted package/build/independent browser flow passed; Integration/composed runtime pending |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; code adopted1e11372a; shared lock/integrated validation pending; composed native Runtime passed |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; emitted JS/types, fixture and actual Compiler-artifact flows passed; Integration pending |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
@@ -133,6 +133,21 @@ Their #674 native handoffs remain available; current merged availability must be
 sole Integration author, not inferred from the composed native result. Authors continue the next
 ready owned Issue under the existing duplicate-check/frozen-scope rules; no routine approval wait
 or broad successful-flow replay is introduced.
+
+### Integration availability update — policy and UI Compiler
+
+Integration verified the original human package-split instruction and recorded the exact three
+lane ownerships in AGENTS.md at57ca567b99b04448161cdd8d29f6add9fa6cbc40 (35lines/one policy path).
+This acknowledges the new lane authority; it is not a package runtime result.
+
+UI Compiler code was then adopted locally at1e11372a03a1509d480acafaf3504439556ee009 from exact
+native8c551eaf31e192bc82a5095dded957fa68fe5eb6. The seventeen package/example paths match the native
+blobs; code is available. Existing workspace packages/* covers discovery, while shared lockfile
+registration and current integrated validation remain pending. Protected dirty Render manifest
+stays untouched. The earlier native Compiler/Runtime composition receipt remains distinct from
+this code adoption; current Root #1254/#674 and publication are not passed by the merge notice.
+Stream/Runtime code adoption is not yet established at this coordinator checkpoint. Native authors
+continue owned work without waiting for the unrelated global integrated acceptance queue.
 
 ## Shared definition native result — #1126
 
