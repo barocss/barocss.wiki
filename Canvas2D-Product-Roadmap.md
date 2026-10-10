@@ -1,3 +1,22 @@
+2026-10-11 LATEST #1386 NATIVE COMPLETE / THREE EARLIER1370+1371+1372 EXACT ADOPTED CLOSED:
+## Latest scoped adoption correction (2026-10-11 KST)
+
+This supersedes the preceding1370 OPEN/unadopted wording only. #1386 remains native complete/OPEN pending sole exact adoption; no completed author flow was replayed. Existing ready1386 was implemented first with root plus THREE transient exporter/host-browser/probe-type workers and exact disjoint ownership; sole root native8869c4fb3911896ef009f97b2cab9288a28b6ae2 has ONLYparent7a41ab5e9cb58a1fcbc3dfe25049ac4b6abe61c9. Clean managed /Users/user/.codex/worktrees/canvas2d-svg-linear-1386/barocss, branchcodex/canvas2d-1386,16owned/all873unowned/229protectedSHA/driver9498384a exact; root proof/tmp/c2d1386-native-proof.json. Author6100658832/sole handoff6100663114. Full affected305.2KiB/type/16322probe/ONE10stage browser/SVG975+JSON1887/two physicaluploads/ALL2GL/exact2callbacks/screenshot-beforeDispose and first failure details remain in the immediately preceding native completion entry, immutable. Offline peer216/raw41field consistency/root source-blobs checks add no runtime. Actual native sample maximum1 at fixedtol2 is selected interior evidence, not wholeframe SVG parity. CurrentRoot1254/674 remainsUNRUN.
+
+ALL THREE previous concurrent natives were actually adopted and independently owner-verified:
+
+| Issue | Native | Adopted / ONLY parent | Exact / additive | Owner receipt |
+| --- | --- | --- | --- | --- |
+|1370 path controls|87a40c15b7ba795fcf81bd9718966cb2e087c650|5a45c1d3951b1471371731b818c642fabbf8cdac / af214fcca8e444c6bec9833a503b1b71e28245a2|15 NEW /0|[6100680483](https://github.com/barocss/barocss/issues/1370#issuecomment-6100680483)|
+|1371 ellipsis|f7a783c819887aa768e6dc15ddeb14d222af2b89|b3b305ef59ae7228a13ea1b8263960454ff04366 / d856419794af916a5d3168daf755626e2282f70f|14 /3|[6100606740](https://github.com/barocss/barocss/issues/1371#issuecomment-6100606740)|
+|1372 outline|c7cab3ee5bdd18c930ab491ec7ff06079b0c6f46|8fc5d6c46776f750d1c3a4222e255aea5d6aaaf7 / b3b305ef59ae7228a13ea1b8263960454ff04366|13 /3|[6100613539](https://github.com/barocss/barocss/issues/1372#issuecomment-6100613539)|
+
+Each native ONLYparenta3f00b98f703892f2fd271c59367cbba17f5e79e. Root verified actual single-parent patch topology/all owned base-native-currentparent-adopted blobs/FULLcurrentparent+exactnative additive index/README suffixes/current adopted ancestry/original named branches-clean working blobs-retained native proof. Native ancestry is not assumed. Proofs/tmp/c2d{1370,1371,1372}-adopted-proof.json. ActualGH ALL3CLOSED, scoped implementation complete. No build/types/probe/browser/SaveOpenPNG was run in closure audits. Original1370 initialFontFaceSet setup FAILED plus corrected9 =ALL10GL and both14callbackpopulations stay attributed;1371 first atlas-error fixture/setup and1372 donor-host/probe failures unchanged. Manual diagram-label/currentRoot runtime acceptance remains separateUNRUN. Updated original sole #1386 handoff6100663114 includes these notices without a duplicate handoff.
+
+Prior1355/1356/1357/1360 and earlier scopedCLOSED histories, original1296 aggregateFAILED/corrected1296/separate1304PASS, pending1283/1284/1285/ff6ce96, deferred1032 and cleanup references remain intact. Original managed/native source/driver/file proof is preserved; no completed native redo or current integrated UI waiting gate. Shared dirty Render package and kiosk recordings remain untouched. No product push/PR/npm release/install/full producer/performanceGC/contextloss/new permanent chat/model/automation cadence change.
+
+Next select existing ready owned work first. If none, investigate a meaningful current source/roadmap gap and all-state duplicates, publish Wiki contract BEFORE direct Issue and freeze ownership/parent/claims BEFORE code, then implement independent slices concurrently. Open audit had no other unimplemented ready Canvas2D-owned slice;776 is Physics-owned. Do not redo completed natives or create unchanged waiting cards. Original automation ACTIVE10-minute cadence/target/history preserved; notify only material completion/failure/user action.
+
 2026-10-11 LATEST #1386 NATIVE COMPLETE / #1371+#1372 EXACT ADOPTED CLOSED / #1370 OPEN UNADOPTED:
 ## #1386 linear SVG export: native complete, adoption pending
 
