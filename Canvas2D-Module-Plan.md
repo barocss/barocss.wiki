@@ -1,5 +1,7 @@
 ## C2D-82 prepared ownership: public helper in existing text-raster consumer
 
+Prepared Issue [#1150](https://github.com/barocss/barocss/issues/1150) was created after contract Wiki `a656e41`. Planner received only #1150. No implementation or new execution evidence.
+
 Contract published before Issue. Source audit: #1011 nativec4ee321a private text-raster-host.mjs raster pipeline and text-raster.mjs manual layout overlap #1024 native8ca9aaf1 public rasterizeBrowserText. All-state searches found no adoption Issue. [Contract](Canvas2D-Product-Specification#c2d-82-public-browser-text-helper-adoption-in-the-existing-font-consumer).
 
 Own existing text-raster consumer/host/HTML if needed, strict type config/docs/scoped adoption evidence only. Reuse public result asset/layout, host fonts+timeout/generation/stage lock/candidate swap/file/PNG/pointer disposal. Current-generation check before helper allocation, narrower accepted512KiB check after helper's bounded1MiB scratch, cold Open helper/font calls0 and restored helper/setLayout edit. No core/schema/tree/renderer/manifest/envelope/root/lock changes. Start only from exact clean announced adoption of #1011 and #1024 with ancestry/original proof. Pending integrated UI alone does not block. Native and merged receipts separate; no implementation yet. Preserve originals/deferred1032 and prior evidence.

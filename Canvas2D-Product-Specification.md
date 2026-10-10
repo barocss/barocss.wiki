@@ -1,5 +1,7 @@
 ## C2D-82 public browser-text helper adoption in the existing font consumer
 
+Prepared Issue [#1150](https://github.com/barocss/barocss/issues/1150) was created after contract Wiki `a656e41`. Planner received only #1150. No implementation or new execution evidence.
+
 **State: contract prepared; no implementation or execution evidence.** The source audit compares immutable #1011 native `c4ee321a729b7b0143c92c3612dd02250ce61954` with #1024 native `8ca9aaf105d9829a6f1872b8340dce4c5313e5d6`. No new Issue existed at this contract publication. All-state Canvas2D title search and `rasterizeBrowserText` search found the existing provider #1024, the original consumer #1011, and no adoption issue.
 
 **Observed gap.** #1011 `consumer/text-raster-host.mjs` implements a private Canvas2D measure/draw/readback/copy pipeline. `text-raster.mjs` separately constructs the whole-label glyph quad. #1024 now supplies public synchronous `rasterizeBrowserText` and copied asset/layout results. Leaving the existing example on its private pipeline creates two policies for the same measured label. Stage D requires examples to use the public text path. This slice adopts the provider in the existing example; it adds no new example or core API.

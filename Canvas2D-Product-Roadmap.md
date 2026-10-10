@@ -1,5 +1,7 @@
 ## 2026-10-10 C2D-82 contract prepared: existing font consumer uses the public helper
 
+Prepared Issue [#1150](https://github.com/barocss/barocss/issues/1150) was created after contract Wiki `a656e41`. Planner received only #1150. No implementation or new execution evidence.
+
 Stage D source audit found the original #1011 example still has private measure/draw/readback code in text-raster-host.mjs and hand-built glyph layout in text-raster.mjs. Public #1024 now provides that raster/layout contract. All-state duplicate searches found no existing adoption Issue. [C2D-82 contract](Canvas2D-Product-Specification#c2d-82-public-browser-text-helper-adoption-in-the-existing-font-consumer) was published before Issue creation.
 
 Adopt the helper in the existing example after actual #1011/#1024 adoption, exact ancestry and retained proof. Preserve host font readiness/timeout/generation, ASCII1..32 and accepted1024x128/512KiB limits; helper scratch allows its existing1MiB before the narrower host check. Reuse candidate swap and byte-only cold Open, then public helper/setLayout restored editing. No new core/example/Scene/package campaign. State contract prepared; no code or execution evidence. Preserve every pending native and deferred #1032.
