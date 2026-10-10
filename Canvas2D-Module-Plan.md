@@ -1,5 +1,16 @@
 # Canvas2D module plan and current status
 
+## 2026-10-10 C2D-80 native 완료 — Sprite RGB matrix
+
+기존 [#1109](https://github.com/barocss/barocss/issues/1109)는 exact accepted parent `5783b0236c0e1d5f18d48d3db80749e3b7d12d36` 위 single native `5c07610ccdaa237d4036fcc74a69dd03d7c7a233`로 완료했다. branch `codex/canvas2d-1109`, clean managed worktree `/Users/user/.codex/worktrees/canvas2d-rgb-matrix-1109/barocss`, owned package43paths다. 사전 계약95dad31/claim6092376977/병합확인7ee93f8 뒤 구현했다. [Native 영수증6092498786](https://github.com/barocss/barocss/issues/1109#issuecomment-6092498786). 상태 **native complete; Integration pending**이다. 아래 이전 #1109 dependency waiting/implementation in progress는 현재 상태가 아니다.
+
+Scene27 image-only copied12-value rgbMatrix/exportedtypes/setRGBMatrix(null clear), sample→matrixclamp→tint→alpha와 image3vec4/매drawidentity reset을 구현했다. Old0..26 거부/alpha-hit-assetbytes/두mask-Frame/SVGimage refusal/자원category/v1envelope/manifest/root/lock은 보존했다. 기존 mask 소비자의 Open/type 범위가 자신의 최신 Scene27 snapshot을 받도록 수정했다.
+
+Node22 affected226.9KiB/source·consumer·compiledroot types/focused78refusals/invalidupload GLwrite0·getter0를 통과했다. 실제 HeadlessChromium148/softwareANGLE WebGL2 DPR2 16stages/35interiors/31oracle±2/실제pointer7/identity-swap-averagegray-bias·halfblue tint order·partialalpha·alpha0·normal-add·linear·nine-slice·tile·followingglyph/plain reset/retention을 확인했다. 실제6909-byte v1 Save/physicalchooserOpen/freshcanvas·renderer·tree/15IDs·allmatrix·all44RGBAbytes/복원gray-clear-reapply,11573-byte PNG640×480/35sample 정확 decode/contextrestore/Dispose2=2live0/binds8=8/latepointer 유지가 통과했다. 세fixture context의 실제 GPUlive0와 normal 생성삭제 일치/FBO0를 기록했다. Contextloss-invalidated 옛 객체의 명시적 삭제 일치를 주장하지 않는다.
+
+실제capacity4096/link/activeuniforms에서 vertex-only 제외 common126/image122를 확인했다. Reported127 injection은 shader/program0이며 물리127GPU 증거가 아니다. 초기CLI 기본1247 미설치→available1223 설정, vector label/Python/config/cwd 실패와 수정, post-run unusedhelper/status문구 정리를 영수증에 보존했다. RGB pageconsole0/errors0/warnings0, screenshot검토, ownbrowser/server닫음. 새merged검증/성능/pack·설치·배포를 주장하지 않는다. #1024는 #1011 actual merge 대기이며 #1115/#1052 원본과 deferred1032를 보존한다.
+
+
 ## 2026-10-10 C2D-79 병합 — C2D-80 구현 시작
 
 #1054 native `343941b6f85efa08024dc79f9d0d1f2b3c93d13a` → `e63258e097554853711b08f2effded7b64bcdf64`는 first parent `49372f4885ebe95f381dfb8e039be76a356b1399` 뒤 local develop `5783b0236c0e1d5f18d48d3db80749e3b7d12d36`에 병합됐다. Integration 공지, local native ancestry, package 전체 파일 일치와 clean 원본을 확인했다. 40 package 경로이며 metadata/root/lock 변경은 없다. 원본 영수증6087208628과 Outer 후속6087314870을 보존한다. 상태 **merged; integration validation pending**이다. 이번 확인은 Git 증거이며 새 통합 build/UI/Save/Open/복구 실행이 아니다. 후속 검증은 #674에서 exact merge SHA로 추적한다.
