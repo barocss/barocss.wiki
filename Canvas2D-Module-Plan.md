@@ -1,4 +1,4 @@
-## 2026-10-10 C2D84 prepared: printable ASCII numeric and status labels
+## 2026-10-10 C2D84 / #1170: printable ASCII numeric and status labels
 
 Stage D public browser text has an actual input gap: adopted `browser-text.ts` rejects `12.5`, `-$20`, `FPS:60` before browser allocation. Original alphanumeric helper and its default errors stay fixed. Existing host-shaped glyph APIs can display these labels only after a host repeats its own browser raster pipeline; the public helper itself cannot prepare them. All-state punctuation/printable searches found no matching library leaf (#704 is historical fixed host editing). Native1167/1150 and deferred1032 remain preserved; neither is a runtime prerequisite.
 
@@ -10,7 +10,7 @@ Reuse existing `consumer/browser-text.{html,mjs}` with numeric/status label cont
 
 Ready independently on exactadopted `94f8aecdfd761c4b8f6777c6748e5590a86520a9` with actual1024+1011 providers and no Canvas delta after75d6469. Owned `src/browser-text.ts`, `src/index.ts`, README2, existingconsumerbrowser-texthtml/mjs/types and new scoped `consumer/tsconfig.printable-text.json`, `consumer/evidence/printable-text/**`. No schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock. One Node22affectedbuild, current/scopedstrictsource+compiledroottypes, focusedpolicy/getter/olddefaultretention, actualChromium148softwareANGLEWebGL2/DPR2 shortlabel/file/PNG/pointer/lifetime flow. No full119producer replay/pack/install/performance/contextloss/integratedhead/release.
 
-This contract is published BEFORE Issue and code. Execute chooses ready order. Native/merged/integrated validation stay separate. First read-only Wiki query mistakenly used productGit origin/master; corrected to the Wiki checkout without writes. No dependencywaiting duplicates.
+Contract5704059 was published BEFORE [#1170](https://github.com/barocss/barocss/issues/1170) and code. Planner received only the newnumber1170. Execute chooses ready order. Native/merged/integrated validation stay separate. First read-only Wiki query mistakenly used productGit origin/master; corrected to the Wiki checkout without writes. No dependencywaiting duplicates.
 
 ## 2026-10-10 C2D83 Sprite screen native complete
 
