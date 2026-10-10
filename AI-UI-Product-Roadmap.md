@@ -8,6 +8,21 @@ work. Publication and deployment results remain in [Release Status](Release-Stat
 
 Reuse existing Execute Render for the AI-generated UI package, preserving completed #488–#491. The first new gap is shared renderer definition versus duplicated scenario AI declarations. [Current bounded contract](AI-Render-Shared-Definition-and-Host-Workflow) records paths, observable source/API/browser flow and separate evidence stages. Complete-screen validation remains first; no new model run, AG-UI adapter, partial streaming, 3D editor scope or publication is authorized.
 
+## Shared definition native result — #1126
+
+[Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
+`d2227e884417caa2cc386969f7046ae3f7e12fa8`, parent `235164d3e0200ada546b82e03cd33559346533d4`.
+The renderer now owns one definition consumed by runtime validation/style mapping and detached
+`getRenderSpecDefinition(contract?)` metadata. AI scenario declarations use the compiled public
+export; host transitions/state/actions remain authoritative. The affected build and one authored
+source/API/TypeScript/browser flow passed, including five configured displays, retained typed values
+and invalid/cancelled/stale response rejection. Zero model calls and no publication.
+
+Status: **native complete; Integration #674 adoption pending**. Integrated merge/current UI
+validation are separate. First failures, exact commands, scope and limits are in #1126.
+Next work needs a concrete gap in current session boundaries or named full-screen continuity;
+no adapter, streaming work or repeated model run follows automatically from this result.
+
 ## Intended product
 
 A user requests a screen. AI returns structured UI. The application validates and displays it

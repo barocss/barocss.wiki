@@ -1,6 +1,6 @@
 # AI Render Shared Definition and Host Workflow
 
-Status: owner-authorized implementation preparation, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
+Status: native implementation complete; serial integration pending, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
 
 ## Actual source and reusable evidence
 
@@ -40,3 +40,34 @@ Exact immutable parent/child and clean owned delta, actual first failures, affec
 
 
 Tracking: [#1126](https://github.com/barocss/barocss/issues/1126). Existing Execute Render received the implementation handoff once; startup is not native completion.
+
+## Native receipt — #1126, 2026-10-10
+
+[Actual completion receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302)
+binds clean range `235164d3e0200ada546b82e03cd33559346533d4..d2227e884417caa2cc386969f7046ae3f7e12fa8`
+on `codex/render-definition-1126`. Eight owned files; no manifest/root/lock/policy changes.
+Integration's inherited manifest/kiosk data and old TanStack evidence are preserved.
+
+Public `getRenderSpecDefinition(contract?)` and typed `RenderSpecDefinition<Binding, Action>`
+return detached serializable metadata with `definitionVersion: 1`. Validation, finite styles and
+scenario AI declarations use one private frozen renderer definition. The host still owns state,
+permissions, callbacks, transitions, transport and session authority. Button.on remains node-level.
+The new descriptor changes prepared declaration digests; historical packets are not rewritten.
+
+Affected build and ONE focused authored/offline API/browser driver passed on Node22.19.0 and
+Chromium148.0.7778.96. Source graph contains the shared definition; actual consumer graph imports
+the compiled public root, without renderer source fallback. New declaration types, detached mutation,
+finite mappings and representative error paths passed. Actual default name/save confirmation and
+configured five-display review/edit/confirm retained Alice 민지 / Tea 차. Changed labels/layout,
+invalid props.on/component/action, truncated JSON, cancelled late result and stale revision were
+observed through existing host guards. Page errors/external requests/CSP violations were zero.
+First driver path/type-environment/revision-wait failures and repairs remain in the Issue.
+
+This is native authored evidence, not a new model observation, general focus/remount guarantee,
+performance/release acceptance or current integrated UI proof. Integration #674 adopts the exact
+native delta once. Record merge SHA before calling it available on integrated develop; later
+integrated checks remain pending until actually run. No product push/PR/npm/deploy occurred.
+
+Next candidate remains a bounded audit of existing session/revision/duplicate/cancel boundaries,
+or a named complete-screen continuity requirement supported by an observed failure. No new child
+is claimed from this receipt, and delivered #488–#491 behavior is not relabeled missing.
