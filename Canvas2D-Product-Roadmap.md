@@ -1,3 +1,18 @@
+## 2026-10-10 실제 채택 확인 — 통합 검증 대기
+
+Integration 공지 뒤 로컬 Git ancestry와 원본 증거를 확인했다. 네 작업은 **merged; integration validation pending**이다. 각 native는 한 커밋이며 원본 checkout은 깨끗하다. 전체 변경 경로와 병합 부모가 맞고, 아래 수의 파일 blob은 native와 같다. README와 현재 consumer 설정의 조정은 기존 내용을 보존한다. core 변경은 #1115의 application.ts에만 있으며 current Scene6..27 재구성 경로를 사용한다. #1052/#995/#996은 소비자 범위다. root/lock/manifest 변경은 없다.
+
+| 작업 | 원본 native | 정확한 병합 SHA | 소유 경로/동일 blob |
+|---|---|---|---|
+| #1052 | `aec8935fc6860a89e318a20b948f2ce3b69609ac` | `00376b7a5a2470ccd30e2d0355d7054effa3bf2e` | 10/8 |
+| #1115 | `2618770a1c6425de00aec5d2b561f10e735c8a3a` | `096764bfde789b365cb41499d52aee2e087cdad5` | 20/17 |
+| #995 | `c632c5a53dd52a6b451d703ff4247d839059e9a8` | `f7185e9c19a3d06e941c4173fdd300e09840e0ff` | 10/7 |
+| #996 | `15fcd7a5860dbf91af1b58fb556dff35618bd34c` | `bb0cf1d027483350b6ab54380d8cf98d643f4d76` | 11/8 |
+
+#1052는 기존 atlas 게임의 Application 채택이다. #1115는 기존 Application의 initialScene이다. #995는 차트 소비자이며 #996은 다이어그램 소비자다. 원본 native 실행 기록과 첫 실패는 보존한다. 이 확인은 새 빌드나 브라우저 실행이 아니다. #1115의 native Scene25 실행은 current Scene27 실행 증거가 아니다. 현재 chart/diagram의 파일 버전 수용도 별도 확인 대상이다.
+
+정확한 위 merge에서 영향 빌드, current source/compiled-root 타입, 실제 소비자 controls/거부 유지, 물리 Save/Open, 복원 편집, 지원되는 PNG, Dispose와 late input을 #674에서 추적한다. 작성자와 Integration은 해당 merged head의 검증을 아직 실행하지 않았다. Issue는 OPEN이며 전체 완료·배포로 표시하지 않는다. 완료 native를 다시 구현하지 않는다. #1150/#1167/#1170 pending native와 SVG 원본, deferred #1032와 cleanup refs를 보존한다.
+
 ## 2026-10-10 현재 실행 상태 — C2D84 완료
 
 로드맵 단계 D의 숫자·상태 라벨 범위를 [#1170](https://github.com/barocss/barocss/issues/1170)에서 구현했다. 사전 계약5704059와 이슈 링크8ee09a0, 시작 기록6094232090 뒤에 코드 변경을 시작했다. 정확한 parent는 `94f8aecdfd761c4b8f6777c6748e5590a86520a9`, single native는 `f86322f8a5b09fc1371853116b042f1b708342f1`이다. branch는 `codex/canvas2d-1170`, clean checkout은 `/Users/user/.codex/worktrees/canvas2d-printable-text/barocss`다. 19개 package 경로만 변경했다. schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock 변경은 없다.
