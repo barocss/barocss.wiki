@@ -1,3 +1,9 @@
+## C2D121/#1406 pre-navigation evidence count correction (2026-10-11 KST)
+
+Source/probe/driver review found that the five controlled cancellation witnesses each begin with pointerdown before first movement. The planned capture/release population is therefore EIGHT: two completed anchor drags, one real Escape gesture, and five controlled pre-move cancellations. Earlier capture3 wording counted only the three moved gestures and is superseded for this count only. All five cancellation witnesses remain; expected eight GL contexts and fifteen exact callback identities are unchanged. No browser navigation or accepted gesture has occurred at this correction. Source/helper contract, owned paths, parent, claims, one Save/physical Open and PNG0 remain fixed.
+
+Root approved the path helper/source/probe and reviewed driver SHA25689c099ee70410a409bb589671b39369dc3bde7215f4259cb242fde3afd740771. Final source and driver hashes must be frozen before navigation. Diagram label source review also hardened primitive key/text admission, bootstrap controls, all nine node kinds, drag retention rollback and partial callback setup cleanup before its first focused probe/browser. These are pre-acceptance corrections, not accepted-flow replay.
+
 ## C2D121/#1406 and C2D122/#1407 author freeze BEFORE claims/code (2026-10-11 KST)
 
 Functionalcontract17aef20df0dd03e4fa29da3b6d54d79a71526763 preceded both directIssues. Independentcontractreview GO; pending-font-to-drag race/5sfonttimeout/exactcoldglyphpolicy were fixed BEFOREpublication. All-constant fullpath M0,L0 is schemaINVALID_SCENE; constant selected L insideotherwise drawablepath is UNSUPPORTED_FEATURE, preservingfullvalidationprecedence.
