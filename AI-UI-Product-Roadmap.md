@@ -194,6 +194,33 @@ API/currentRoot runtime proof. Integration is recording bounded research lifecyc
 no closure or integrated PASS is inferred solely from this code-availability checkpoint. Current
 #1254/#674/storage/live-model/production-CSP/hostile-code/publication gaps remain separate.
 
+### Owner continuation — three scoped adopted-checkpoint follow-ups
+
+The owner asked to continue. Initial package1366/1367/1368 leaves are CLOSED for bounded native
+implementation plus exact local adoption, with current integrated checks retained in1254/674.
+[Current follow-up dispatch](https://github.com/barocss/barocss/issues/1254#issuecomment-6103305058)
+freezes adopted checkpointc5e009d6a4df543e0f9b6b23e28d234e728102cc for three independent authors.
+Stream owns one emitted/types/Fetch preview-final-cancel-invalid-tail flow; Compiler owns one emitted/
+types/opaque-frame flow and shares exact current-checkpoint compiler artifacts with Runtime. Runtime
+owns its emitted build plus one actual composed lifecycle/Save/disposal flow. No global1254 campaign,
+provider invocation or new package feature is started by this gate. The result must name exact
+candidate, source/emitted hashes, first failures, commands and limits in the existing tracker.
+
+At this checkpoint Compiler/Runtime source/example paths match their original native code. Stream
+includes the separately adopted four-file host-run-ownership example9aac98fd (#1387 CLOSED).
+No claim of identical whole Stream example trees is made. All three authors are active; dispatch
+acceptance is not runtime completion.
+
+Operational first failure: Wiki fetch failed ENOSPC on object creation, then origin/HEAD.lock.
+Compiler also failed full checkout, sparse metadata creation and even mkdir before any affected
+build. [Compiler setup result](https://github.com/barocss/barocss/issues/1254#issuecomment-6103306125)
+records read-only source/dependency hashes; it is not adopted-checkpoint PASS. All old owned research
+checkout directories are already absent; root deleted no reports/WIP to recover space. Subsequent
+read-only df showed250Mi available and Wiki fetch succeeded; authors were notified that one minimal
+isolated setup retry may be possible. Fluctuating available space does not establish a completed
+resource fix, package build or browser run. Preserve original ENOSPC receipts and separate operational
+limits from functional failures. Native successes remain historical until scoped current results arrive.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
