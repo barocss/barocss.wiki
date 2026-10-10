@@ -484,3 +484,10 @@ Actual1171usageobservation-onlypacketreport code adopted; acceptance/stop/public
 ## Immediate local adoption — #1175, 2026-10-10
 
 Exact native `9e76d317b3eaaf18014c4503c8603bbb3c40334a` → `6977e25a4e6914082815ea754f5cff55ab333c6b` adopted once at **2b6fbd8a760381ea75ed8c9860273607bcf9bc82**, 1 commits / 3 owned paths. Same-page remount input draft restoration; current usage/provider retained. All3 native blobs and current bases match. Restoration requires matching session/revision/request/form/baseline. Existing #1171 usage/transport/run-packet remain; no reload/crash storage. [Adoption receipt](https://github.com/barocss/barocss/issues/1175#issuecomment-6095154387), [pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095154845). Assigned author and Planner received the exact notice immediately after adoption; delivery-tool acceptance is separate from read acknowledgment. **Merged; integration validation pending.** No current Root scoped runtime/UI/file execution is claimed. Native proof and first failures are unchanged. Protected render/kiosk WIP and empty staged state remain. No product push/PR/npm/deploy/release.
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1202](https://github.com/barocss/barocss/issues/1202#issuecomment-6095681654): `86123f3923050e3e7d5dd67a896056f8a6ea2fb8`, exact `63aeed09c67ffdbc481756bd727d687007993c2a` → `4b67c5f030edf0b85c34f07e01671a0ae80baef9`, 1 commits/7 owned paths. Catalog-bound native v2 readiness; no actual inference/access certificate. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
