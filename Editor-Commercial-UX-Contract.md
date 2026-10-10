@@ -184,6 +184,10 @@ Each completed slice updates its current coverage row and manual topic. Keep nor
 - CAD #1116 measurement copy remains Volume estimate and Geometric centroid for its actual construction profile; do not imply certified Solid volume or a mass center.
 - Owners maintain their full feature inventory and choose their next ready Issue from real dependencies. No global FIFO, second assignment, new engine or extra permanent Work follows from this clarification.
 
+### Object and asset management coverage
+
+Track rename, duplicate, remove and asset replacement explicitly as commercial user workflows under existing Render #1029/#1048 and the owning roadmap. Distinguish a human-readable display label from original native identity. Each operation needs actual selection, reference repair, draft conflict, history and file semantics before implementation. Existing source-text add/remove/reorder or a bounded original-source import does not prove a structured asset-management UI. Mark unsupported workflows planned and open a bounded child only when a real executable contract is ready; do not expand #1122 or assume a new AST writer.
+
 ### Reference decisions checked for this clarification
 
 Official documentation was read; no external application UI run is claimed. [Onshape Feature Basics](https://cad.onshape.com/help/Content/PartStudio/feature_basics.htm) describes selection-aware dialogs, keyboard traversal, accept/cancel and contextual Help. Adopt those task principles only for our admitted native operations. [Babylon Editor scene composition](https://editor.babylonjs.com/documentation/basics/composing-scene) documents scene hierarchy, central preview, selection-specific inspector and assets. Adapt the information hierarchy to our Render workflow; gizmos, formats and renderer capabilities require our own tracked implementation. These references guide UX, not engine adoption or commercial parity.
