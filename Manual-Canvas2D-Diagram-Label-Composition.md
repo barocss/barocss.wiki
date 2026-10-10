@@ -17,3 +17,7 @@ Saved native documents retain complete text/layout/assets/bytes. Font/width poli
 ## One actual guide flow
 
 One app-owned guide/example shows width-limited display and decoration, full semantic text and actual GlyphRun hit. Invalid width is refused with accepted label retained. Actual Save/fresh Open restores complete original text/layout/asset bytes without rerasterization; declared preparation status is unknown where not persisted. One affected docs build and navigation/browser/file flow, original failures and exact pins. No original producer replay, new package API, font/IME/device campaign, general text engine or publication claim.
+
+## Actual dependency availability — guide still planned
+
+1371 is adoptedb3b305ef59ae7228a13ea1b8263960454ff04366 and1372 adopted8fc5d6c46776f750d1c3a4222e255aea5d6aaaf7. Their public exports are available and Manual received exact availability once. Freeze one actual sourceprofile after bothadoptions and the measured bitmap-to-logical quad before guidecode. Nativeproducerproof does not prove new guide alignment/hit/filebehavior; no producer replay is requested. Unicode guide1247 is separately adoptedd8564197 and proves in-memory Save/Restore, not physical fileOpen.
