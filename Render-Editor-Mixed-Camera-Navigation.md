@@ -2,7 +2,7 @@
 
 Feature key: RE-V01. Issue: [#1169](https://github.com/barocss/barocss/issues/1169). [Native receipt](https://github.com/barocss/barocss/issues/1169#issuecomment-6094539488).
 
-Status: **native verified; not merged; integration validation pending**. This is one common view camera. Camera objects and a complete 3D production workflow remain separate work.
+Status: **merged; integration validation pending**. Exact availability `9e0815ec3caa01af6e8f15dddb2beccdf8903460`; native receipt unchanged. This is one common view camera. Camera objects and a complete 3D production workflow remain separate work.
 
 ## Use the camera
 
