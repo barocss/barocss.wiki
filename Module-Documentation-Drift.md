@@ -36,3 +36,16 @@ Actual authenticated GitHub commit lookup for frozen Manual source snapshot `5f5
 Public operation groups and symbol references should navigate to actual site-local generated API/declaration anchors. Display exact source SHA and declaration path as provenance text. A pinned GitHub source link is valid only when that exact commit is present remotely. Moving main or an older same-version contract is not proof of this snapshot; source publication is not authorized as a workaround.
 
 The affected1259 build and one short actual browser flow should exercise one previously external declaration-group link and confirm its exact site-local signature anchor. Existing1248 first build/browser/source snippet receipts remain immutable. This is a bounded docs link fix, not an all-page/all-API/current-root/registry acceptance claim or a broad external crawl.
+
+## Native complete #1260 — Canvas2D README Scene consistency
+
+Exact adopted parent **9b439af896ac707c0fa23c5d2f8b749d2d62c92f → single native b85c1947c6c33558f95db7303de66a04cc53b4dd**. Clean managed `/Users/user/.codex/worktrees/canvas2d-readme-1260/barocss`, branch codex/canvas2d-1260. ONLY package README,13 corrected paragraphs; base133955e3a20bcc8fb375d5b9a1ff8ad5694f4912 → childcf358854a6d7a2897dea62974f22f6105ea993e5. Existing ready shared1260 selected after1258 native completion. Wiki7c984a7/claim6096835081 before edits; no new Issue/Planner number.
+
+Pinned source: validateScene0..29 preserves input version; create/snapshot29; editable reconstruction6..29 refuses0..5 and creates fresh handles. Application initialScene delegates. Scene25 nested mask refusal remains; two inherited masks start26, RGB27/screen28/alphaMask29 gates retained. Corrected current admission/snapshot/reconstruction/Frame/mask/Application/screen and related current version statements, preserving historical introductions and native proof. Original display-tree-reopen saved file is Scene6; first uncommitted draft repeated stale19 then actual saved.json/observation review corrected6 before sole native commit. Broad query output truncation and absent guessed role-prompt read were read-only; no product execution failure.
+
+Bounded source/prose and changed-word review, static version/mask predicate checks, git diff --check, one-path/one-commit/base-child blobs and clean checkout passed. Reused1025 native6082690102/1054 native6087208628/1207 native6095903404/retained observations. No new build/types/browser/GL/file/PNG/runtime campaign is required or claimed for frozen prose-only1260. Native receipt [6096849885](https://github.com/barocss/barocss/issues/1260#issuecomment-6096849885); sole Integration handoff [6096850024](https://github.com/barocss/barocss/issues/674#issuecomment-6096850024).
+
+Status **Canvas2D subclaim native complete; Integration pending**. Shared1260 stays OPEN until both Canvas/CAD README deltas are adopted. Integration alone adopts immutable one-file delta, reconciling later additive README content if needed. Composed runtime remains unrun1254/674. No source/API/export/schema/root/lock/manifest/consumer evidence change or product push/PR/npm/release. Prior1249/1258unadoptednative,1245CLOSED,985/deferred1032/cleanup refs retained. Existing ready owned work first; no integratedUI/OPEN wait.
+
+---
+
