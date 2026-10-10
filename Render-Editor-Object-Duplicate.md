@@ -21,3 +21,7 @@ Actual 1838/1972/1971-byte V1 files, revisions 11/15/16, passed independent cold
 [Native receipt6098024860](https://github.com/barocss/barocss/issues/1315#issuecomment-6098024860). Manifest /Users/user/.barocss-ai/v3/render-editor-1315/handoff-6230d0c2.json, SHA256 9e642ca2930487d439239dcf1e2e65e83ce830a6e973dba3873a10f8722214de, contains 25 artifacts. Sent once to sole Integration. Native complete; integration validation pending. Preview: http://127.0.0.1:52089/.
 
 Picking #1095 and generic material graphics #1183 remain separate. This feature does not claim general mesh/CAD duplication, full editor parity or publication.
+
+## Exact adoption
+
+Native #1315 was adopted once at 7f0094a8f10c2604b41a7d88fe665304fafafb7f. The local commit was checked. Status: merged; integration validation pending. No current Root screen/file replay or publication followed. The next prepared consumer is [Source camera framing](Render-Editor-Source-Framing-Plan).
