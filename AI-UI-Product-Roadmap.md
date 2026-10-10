@@ -248,8 +248,9 @@ A concrete next Compiler defect is confirmed: same source/options/versions and C
 27765ede.../614060bytes from the Compiler checkout cwd, but354f18d0.../614220bytes from Runtime's
 /tmp cwd. The owner compared outputs: twenty differing dependency path labels emitted by esbuild,
 not different behavior/source/CSS. Both digests correctly identify their own bytes; these artifacts
-are NOT byte-identical. Compiler is duplicate-checking/freezing the minimal owned reproducibility
-follow-up. Stable bundle identity matters to same-module retention/cache and must not be inferred
+are NOT byte-identical. Compiler opened/froze [#1413 reproducible bundle identity](https://github.com/barocss/barocss/issues/1413)
+after duplicate-checking; owned scope remains compiler package/example paths only. New implementation
+uses separate checkout/base74333e3d79781183224389676836941c7ef96c3f, with current c5 stage preserved. Stable bundle identity matters to same-module retention/cache and must not be inferred
 from the passed v0 execution gate. Bridge/artifact schema remains unchanged. No hostile-code/CPU/
 production-CSP/storage/mobile-native/live-provider/performance/publication acceptance is claimed.
 
