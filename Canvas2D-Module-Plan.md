@@ -1,3 +1,23 @@
+## 2026-10-10 #1150·#1167 실제 병합 — 통합 검증 대기
+
+Integration 공지 뒤 exact parent/native/merge, 현재 develop ancestry, 한 native 커밋, 전체 소유 경로와 동일 blob을 확인했다. 상태는 **merged; integration validation pending**, IssueOPEN이다.
+
+| 작업 | 원본 native | 정확한 merge | 소유 경로/동일 blob |
+|---|---|---|---|
+| #1150 | `31e1321cfa5784b3bf1b9f8bf8f96de95abbef17` | `81045f110d72ec37f2a8a8e32f8949d9080c5fd6` | 20/18 |
+| #1167 | `68183c0c4f245a242494cf0e1069793c9e3e5f2f` | `2a3ee559d301f05d151b55d4003095c81febd867` | 40/38 |
+
+#1150의 first parent는 ba0f26cefdf795bf37ba11533edde10971ea1001이다. 기존 font 소비자가 공개 helper를 채택하며 core/schema는 그대로다. #1167 first parent는 81045f110d72ec37f2a8a8e32f8949d9080c5fd6이다. Scene28 Sprite screen을 추가하며 이전 Scene0..27, RGB와 current Application initialScene을 보존한다. README2 조정은 현재 게임·차트·다이어그램·text 문서를 유지한다. root/lock/manifest 변경은 없다.
+
+작성자와 Integration은 merged build/types/runtime/UI/font/pixels/file/PNG/context/lifetime을 아직 실행하지 않았다. native1150 Scene27 파일 증거는 current28 실행이 아니다. native1167 Scene28 실행도 합성된 merged Application/소비자 검증은 아니다. exact merge의 영향 빌드, current source/compiled-root 타입, 실제 text/screen 흐름, 물리 Save/Open와 복원 편집, 지원되는 PNG와 리소스 종료를 #674에서 추적한다. 원본 기록6093985362/6094161574와 첫 실패는 유지한다. 완료 native를 다시 구현하지 않는다. 새 Issue/Planner번호/productpush/PR/npm/릴리스는 없다.
+
+### 원본 경로 변경
+
+managed #1024/#1150/#1167/#1170 checkout은 현재 없고 root에 `.codex-worktree-name`만 남았다. 제거 원인은 확인하지 못했다. attachment는 archived가 아닌 worktree로 남아 있다. 원본 named branch/commit과 tracked evidence는 보존됐다. 위 세 merged native의 현재 checkout clean을 주장하지 않는다.
+
+아직 통합 대기인 #1170만 같은 `f86322f8a5b09fc1371853116b042f1b708342f1`에서 새 plain detached worktree `/Users/user/.barocss-ai/v3/wt/canvas2d-printable-1170-native`로 복구했다. exact parent94f8aecdfd761c4b8f6777c6748e5590a86520a9, HEAD, clean 상태, tracked delta0와 원본 evidence11개를 확인했다. named branch `codex/canvas2d-1170`도 같다. ignored build/runtime은 재생성하지 않았다. 복구는 새 빌드·브라우저·파일 검증이 아니다. missing managed attachment와 공유 checkout은 수정하지 않았다. 의도적으로 정리한 이전 plain1037/1054/1109/1011은 계속 historical이며 반복 복구하지 않았다.
+
+
 ## 2026-10-10 실제 채택 확인 — 통합 검증 대기
 
 Integration 공지 뒤 로컬 Git ancestry와 원본 증거를 확인했다. 네 작업은 **merged; integration validation pending**이다. 각 native는 한 커밋이며 원본 checkout은 깨끗하다. 전체 변경 경로와 병합 부모가 맞고, 아래 수의 파일 blob은 native와 같다. README와 현재 consumer 설정의 조정은 기존 내용을 보존한다. core 변경은 #1115의 application.ts에만 있으며 current Scene6..27 재구성 경로를 사용한다. #1052/#995/#996은 소비자 범위다. root/lock/manifest 변경은 없다.
