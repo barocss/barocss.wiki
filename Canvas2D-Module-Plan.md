@@ -1,3 +1,11 @@
+## 2026-10-10 #1170 실제 병합 — 통합 검증 대기
+
+Integration 공지 뒤 정확한 native parent `94f8aecdfd761c4b8f6777c6748e5590a86520a9` → single native `f86322f8a5b09fc1371853116b042f1b708342f1`의 실제 merge **`487625615681b3f8c74eb42a1b60ffd8a5114d6d`**를 확인했다. first parent는 `18c0dda83df38f019d5550f1bea9fcd013866727`, second parent는 원본 native다. current develop ancestry와 19개 소유 경로, 16개 동일 native blob을 확인했다. README2/index 조정은 current Scene28 exports와 Application initialScene·game·chart·diagram·text-helper 내용을 유지한다. index에는 BrowserTextPolicy만 추가됐다. schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock 변경은 없다.
+
+명시적 printable-ascii 정책 코드가 실제 채택됐다. 기본 alphanumeric 제한은 유지한다. 상태는 **merged; integration validation pending**, IssueOPEN이다. 작성자와 Integration은 해당 merge의 build/types/font/browser/pixels/file/PNG/context/lifetime을 아직 실행하지 않았다. native 기록6094271549의 Scene27 Save/Open은 current Scene28 실행 증거가 아니다. exact merge의 영향 빌드, current source/compiled-root 타입, 실제 기본·숫자·금액·상태 라벨, 거부 후 유지, physical Save/Open28와 복원 helper/setLayout 편집, PNG decode와 Dispose/late input을 #674에서 추적한다.
+
+원래 managed 경로는 없으며 원인 미확인 상태다. 앞서 복구한 plain detached `/Users/user/.barocss-ai/v3/wt/canvas2d-printable-1170-native`는 현재 exact f86322f8/parent94f8/clean/tracked delta0/evidence11개와 named branch 일치를 다시 확인했다. Integration의 원래 checkout absent 기록과 이 복구본 현재 상태를 구분한다. 경로 기록6094655838과 native 첫 실패는 보존한다. 복구·Git ancestry/blob 확인은 새 실행 검증이 아니다. #1150/#1167와 #1052/#1115/#995/#996은 이미 merged pending이고, #985 원본과 deferred #1032/cleanup refs를 보존한다. 새 Issue/Planner번호/제품 push/PR/npm/릴리스는 없다. 완료 native를 다시 구현하지 않는다.
+
 ## 2026-10-10 #1150·#1167 실제 병합 — 통합 검증 대기
 
 Integration 공지 뒤 exact parent/native/merge, 현재 develop ancestry, 한 native 커밋, 전체 소유 경로와 동일 blob을 확인했다. 상태는 **merged; integration validation pending**, IssueOPEN이다.
