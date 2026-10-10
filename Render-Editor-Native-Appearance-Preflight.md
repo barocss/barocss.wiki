@@ -31,3 +31,20 @@ Nativecheckpoint/exactIntegrationadoption/currentRoot1254/674/later1369backend/f
 ## Storage recovery before code
 
 First managedcreation failed ENOSPC, notproviderfailure. Only completedclean owned CPU worktrees096fdf2d/c0b80676/e30e4a7a archived throughrecoverableCodextool, originalcommits/source/codecfiles/evidence retained. Box/V1 ignoredSDKdist49/52files copiedoutsidecheckout (602089/626776B) beforearchive. Native1380 originalsource/emittedconsumer bundles/files survive; its ignoredcache wasregenerable. No user/liveSurface worktree, sharedRootWIP or peerdata removed. RetrycreationatSAMEa833 succeeded, available1.1GiB observed; no source/provider/headerclaim followsfromenvironmentrepair.
+
+
+## Native completion: 49b44fdf (integration adoption pending)
+
+Native commit `49b44fdf13e35edf02059b9eb63b8f4a4a11dc94` has exactly the seven frozen editor paths, with parent `a833201e3b5d03f07dc9a46bb7ef407619e2de0b`. No app, provider, old codec/session, root or lock file changed. The isolated checkout is clean. The declared direct Viewer dependency requires Integration's own shared link/lock reconciliation.
+
+Node 22.22.0 fresh own GPU, CAD, Interop, Viewer and affected editor builds passed. The first bounded source/emitted run passed five groups and seven recorded provider/input refusals per graph. Source resolved 314 own source files and zero own dist files; emitted resolved zero source files and 216 own dist files. Actual Viewer preparation agreed with direct public primitive-frame re-admission and independent transformed positions, normals, bounds and byte totals. The original two assets, revisions 2/7, six bodies, source text, ten binding fields, negative zero and omitted uniform defaults remained intact.
+
+Actual X translation 10000 mm at scale .15 refused the scene coordinate bound. Actual Y translation 1e-50 refused Float32 underflow. Hidden selected geometry did not bypass either full-frame admission. Empty visibility used the actual viewport-v2 preparation. Session ownership/getter/history fencing, synchronous hook failure/retry, async/thenable and caught reentry passed. A noncallable then property is accepted, consistent with the original session. Viewer non-invocation before base refusal follows the actual callback ordering in source; no mocked provider call counter is claimed.
+
+The original source byte-history refused entry 43 with 42 accepted entries totaling 16686840 bytes and next entry 397306 bytes, before the unchanged 64-entry cap. No eviction or limit widening occurred.
+
+FIRST actual codec file: revision 1, 6778 bytes, SHA256 `f9280a3f1728323f570bad858447084b0be07f1ea00050cef27f82a5a4cff8c4`. Both material amounts changed to .75/.35 with nested revisions, together with camera, lighting and pose. Fresh emitted child PID19710 reopened and prepared it, then edited both amounts to .5/.65 and lighting/pose. SECOND file: revision 2, 6776 bytes, SHA256 `5552369e3490a8dcac8c1f114446a7bf09ffa7674caaa0776fd7adbeb5dbbd07`. A short native-head cold file run, PID20184, also passed. No browser download or GUI Open is inferred.
+
+The contract is CPU-frame-prepared and not-presented. No Canvas, retained backend replacement, graphics, selection, gizmo, resource or recovery execution occurred. The future mounted adapter must compare file scale/background with actual mounted Viewer context before presentation and CPU acceptance; mismatch refuses and retains prior state. Full1048/1049/1369/1375 remain separate.
+
+Receipt `/Users/user/.barocss-ai/v3/render-editor-1402-native-appearance/handoff-49b44fdf.json`, SHA256 `1a38effaa678e7553af531ca7e1d0b43660e5905e824b746db668a7c89a9be4b`, records 16 artifacts. No first-execution failure occurred. Read-only peer review corrected a then-property false refusal before the first run. Actual user servers 52097/PID2434 and 52095/PID68878, plus the original denied52215/PID53235, remain live and unchanged.
