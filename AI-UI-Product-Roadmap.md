@@ -30,7 +30,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; emitted package/build/types/independent Fetch browser flow passed; Integration pending |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; emitted package/build/independent browser flow passed; Integration/composed runtime pending |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Active; reports base be10f2ec and confirms bridge/lifecycle scope |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; emitted JS/types, fixture and actual Compiler-artifact flows passed; Integration pending |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -109,6 +109,30 @@ Runtime's latest compact progress now reports that both its authored fixture flo
 flow using actual native compiler8c551eaf emitted artifacts passed. Its source/result commit is being
 prepared; an immutable Runtime native receipt is not yet recorded by this coordinator checkpoint.
 This is native package composition, not a current Integration/deployed/released acceptance claim.
+
+### Third package result — UI Runtime #1368 and native composition
+
+[Native receipt](https://github.com/barocss/barocss/issues/1368#issuecomment-6099876370) binds exact
+parent`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`aa8492ba65a34ebc032b8126a834df040dfde81a`. Twelve new files, runtime package/example paths only.
+Node22.19 TypeScript affected build emitted JS/declarations. One authored fixture Chrome155 flow
+passed six milestones/one Save callback/page errors0. The first assertion expected initial state
+for a same-module error preview; actual retained state was correct. Original failure and corrected
+pass remain preserved. A separate composed flow consumed exact compiler8c551eaf emitted package,
+compiled authored JSX and passed the same six milestones/one Save/page errors0. Base bundle digest
+27765ede184ade6ad761098057b1b50421998c213991e589ccc716d2d94c5421,614060bytes; changed digest
+4df208664bdb735a1c6ba3a8b89f8a81fe91f5191e9f99097fd109405aebaf4f. Artifact/bridge v0 stayed frozen.
+No provider calls/downloads; host authentication/resource/CSP/action/idempotency remain host-owned.
+Hostile-code/CPU/mobile-native/persistence/release claims remain unsupported.
+
+All three new packages now have native implementation/build/actual-consumer evidence. Compiler and
+Runtime are also qualified together using exact native emitted artifacts. At current local
+Integration92b6f7efb8357ac68f1e6ff758274e457abb9156, none of these three native commits is an ancestor;
+therefore serial package/root-lock adoption and scoped integrated follow-ups are still pending.
+Their #674 native handoffs remain available; current merged availability must be reported by the
+sole Integration author, not inferred from the composed native result. Authors continue the next
+ready owned Issue under the existing duplicate-check/frozen-scope rules; no routine approval wait
+or broad successful-flow replay is introduced.
 
 ## Shared definition native result — #1126
 
