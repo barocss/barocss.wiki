@@ -1,5 +1,12 @@
 # Canvas2D module plan and current status
 
+## 2026-10-10 C2D-79 병합 — C2D-80 구현 시작
+
+#1054 native `343941b6f85efa08024dc79f9d0d1f2b3c93d13a` → `e63258e097554853711b08f2effded7b64bcdf64`는 first parent `49372f4885ebe95f381dfb8e039be76a356b1399` 뒤 local develop `5783b0236c0e1d5f18d48d3db80749e3b7d12d36`에 병합됐다. Integration 공지, local native ancestry, package 전체 파일 일치와 clean 원본을 확인했다. 40 package 경로이며 metadata/root/lock 변경은 없다. 원본 영수증6087208628과 Outer 후속6087314870을 보존한다. 상태 **merged; integration validation pending**이다. 이번 확인은 Git 증거이며 새 통합 build/UI/Save/Open/복구 실행이 아니다. 후속 검증은 #674에서 exact merge SHA로 추적한다.
+
+기존 #1109 C2D-80의 Scene26 의존성이 준비됐다. 위 exact parent의 isolated worktree `/Users/user/.codex/worktrees/canvas2d-rgb-matrix-1109/barocss`, branch `codex/canvas2d-1109`에서 사전 계약95dad31에 따라 구현을 시작한다. #1024의 #1011 native는 아직 develop 조상이 아니다. #1115/#1052 원본과 deferred #1032를 유지한다. #1109는 **implementation in progress**이며 실행 완료를 주장하지 않는다.
+
+
 ## 2026-10-10 C2D-81 native 완료 — Application initialScene
 
 [#1115](https://github.com/barocss/barocss/issues/1115)는 사전 계약78d8abb/claim6088536081 뒤 exact accepted parent `343941b6f85efa08024dc79f9d0d1f2b3c93d13a` 위 단일 native `2618770a1c6425de00aec5d2b561f10e735c8a3a`로 완료했다. branch `codex/canvas2d-1115`, clean managed worktree `/Users/user/.codex/worktrees/canvas2d-initial-scene/barocss`, owned package20paths다. [Native 영수증6090879621](https://github.com/barocss/barocss/issues/1115#issuecomment-6090879621). 상태 **native complete; Integration pending**이다.
