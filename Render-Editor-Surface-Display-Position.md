@@ -25,3 +25,6 @@ Use the current actual imported original Model with two Surfaces and retained Cu
 Exercise partially typed negative/empty/bad/range input, cancel/discard/import/route transitions and a genuine reached candidate/GPU refusal, checking accepted history/live pixels/rawfocus. Keep field errors distinct from source diagnostics/presentation unavailable. Scope actual keyboard/focus checks to this same user workflow; no OS-wide IME claim or additional visual campaign.
 
 Affected package/app build and ONE new source/API/file/actual permitted browser flow, proposed new apps/render-editor/surface-position-flow.mjs or a scoped existing driver extension. Primary records exact driver/host/compiled-map scope before code; proposed commands are not already executed. Preserve first failures. Native implementation/verified scope, exact local code merge, later current-provider integrated UI/file/recovery and full commercial validation/publication remain separate. No broad suites/readers/packed/parity/Review/old-producer replay or product publish.
+
+
+Tracking: [#1122](https://github.com/barocss/barocss/issues/1122). UX: [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract).

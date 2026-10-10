@@ -8,8 +8,8 @@ Both products target commercial authoring workflows. The initial executable chec
 
 | Product | Reusable module | Full shadcn application | Current milestone |
 |---|---|---|---|
-| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | [#1043](https://github.com/barocss/barocss/issues/1043): native Surface edit, accepted document, Save/Open |
-| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | [#1047](https://github.com/barocss/barocss/issues/1047): scene source, camera, accepted history, Save/Open |
+| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | [#1121](https://github.com/barocss/barocss/issues/1121): native IGES export review; startup #1043 is historical |
+| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | [#1122](https://github.com/barocss/barocss/issues/1122): native Surface display Position XYZ; startup #1047 is historical |
 
 The module owns reusable sessions/controllers, React bridges, panels, slots and callbacks. The application owns menus, routes, file transport, workspace layout and complete task composition. Engine algorithms remain with CAD/GPU/Viewer/Physics/Loader. Integration alone owns common root/lock/dev registration [#1051](https://github.com/barocss/barocss/issues/1051).
 
@@ -154,7 +154,36 @@ Inspect ordinary menus-closed authoring and a relevant failure state during the 
 
 | Product | Actual availability | Current work / pending scope |
 |---|---|---|
-| CAD Editor | #1043 startup merged `338d586c08909459b02e3d42bcefe25d6d12d904`, with actual Integration receipt [6085003067](https://github.com/barocss/barocss/issues/1043#issuecomment-6085003067). Whole-source edit #1093 merged `0aa5ee031d2afd8aee0ae4461d179e9c38f218a0`. | #1097 active length-parameter lifecycle and explicit repairs. Later merged screen/file/recovery checks remain tracked under #674; no commercial completion claim. |
-| Render Editor | #1047 startup merged `7ba424b6cf2657a5c69db09acc716c71d104812a`, with actual Integration receipt [6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634). Refined error UI #1066 merged `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e`; original-source mixed foundation #1092 merged `475791e5fb2a42dd27cf446c1c86727f29497a7e`. | #1099 active mixed session and shadcn application. Its actual mixed viewport/file UX is not proved by #1092 pure data/API evidence. Later integrated checks remain under #674. |
+| CAD Editor | #1043 startup merged `338d586c08909459b02e3d42bcefe25d6d12d904`, with actual Integration receipt [6085003067](https://github.com/barocss/barocss/issues/1043#issuecomment-6085003067). Whole-source edit #1093 merged `0aa5ee031d2afd8aee0ae4461d179e9c38f218a0`. | #1097 length lifecycle merged `bf8114e4be163050e9d44f9eed1ae729fcb09478`; #1116 selected construction properties merged `7ff00c2b9d59ff089f06916474bfe8e258bd9446`. #1121 native IGES export review is active; its runtime result is not yet claimed. Later merged screen/file/recovery checks remain tracked under #674; no commercial completion claim. |
+| Render Editor | #1047 startup merged `7ba424b6cf2657a5c69db09acc716c71d104812a`, with actual Integration receipt [6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634). Refined error UI #1066 merged `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e`; original-source mixed foundation #1092 merged `475791e5fb2a42dd27cf446c1c86727f29497a7e`. | #1099 bounded actual mixed viewport/file native flow is available and merged `04613b328e01d0efe802cac56de2d791f424361c`. #1113 original native-file import is available and merged `6a04c2bfea969c438fa6453e98dd54881a414d0a`. #1122 Position XYZ is active; its runtime result is not yet claimed. Later integrated checks remain under #674. |
 
 The historical startup table above preserves what was known at those native handoffs. This current summary supersedes its old next-task and pending-Integration wording, without upgrading unrelated native or pending checks.
+
+
+## Commercial feature coverage and screen records — owner clarification, 2026-10-10
+
+The complete product scope stays in the two owning roadmaps. Do not narrow either commercial product to its current prototype. Maintain one compact coverage row per user capability: stable feature key, user outcome, entry/inspector, native provider and limits, existing or linked child Issues, delivered subset, remaining scope, UX design state, native status, merged availability and actual product evidence. These columns are independent: available engine code does not mean a usable editor workflow exists. Historical receipts remain below the current summary.
+
+Before implementing a selected feature, record its short screen specification in its existing Issue or linked Wiki section. Use a compact wireframe or annotated current screenshot when placement is unclear. Record the ordinary task view, edited/invalid draft and relevant failure/recovery view; empty/loading states only when applicable. Name visible controls, units, defaults, primary action, contextual Help and focus return. Reuse existing shadcn controls, spacing, typography and panel behavior. This is part of the functional contract, not a new review or approval gate.
+
+| Information | Task workspace | Contextual Help or expandable details | Development records |
+|---|---|---|---|
+| Current task | Concise command, selected object, relevant properties, units, Apply/Cancel and state | Usage example and advanced options | User story and interaction contract |
+| Input failure | Field correction and preserved draft | Relevant supported range or correction guidance | Exact provider error and first failure |
+| Export decision | Format, selection, consequential loss/estimate and explicit download action | Full entity mapping, provenance, loss report and technical certification details | API, byte checks and executed evidence |
+| Engine capability | Actual admitted controls | Supported profile and limits | SHA, dependencies, build/source graph and planned support |
+
+Do not insert a feature-description paragraph, algorithm tutorial, roadmap card or benchmark/test badge into normal authoring panels. A concise restriction remains visible when it changes the user's decision. For example, an estimated construction volume must remain labeled as an estimate; a geometry export that omits feature history must state that loss at export review. Hiding such information in Help alone would make the operation misleading.
+
+Each completed slice updates its current coverage row and manual topic. Keep normal authoring and failure-state observations within the already-required short real flow. Record the relevant viewport, layout, labels, input retention and keyboard/focus result from that flow. Create or reuse a bounded defect Issue for a concrete failure. Commercial acceptance across accessibility, recovery, representative models, scale and supported devices remains separate tracked work; do not run a broad campaign on this instruction.
+
+### Current feature application
+
+- CAD [#1121](https://github.com/barocss/barocss/issues/1121): concise Export IGES flow with format/selection and actionable losses. Use human-readable body names first; qualified identity and editable export IDs belong in secondary Details or advanced naming. A short decision summary may state Geometry only, History excluded and Names shortened/collisions when the actual report supports them. Never turn geometryLoss:none into a generic No loss claim. Full identity mappings, entity codes, signed-zero diagnostics and certification details belong in expandable report/Help surfaces. Preserve meaningful warnings, captured native bytes, raw fields and focus. Existing source/geometry limits remain honest.
+- Render [#1122](https://github.com/barocss/barocss/issues/1122): Position with X/Y/Z and scene-unit labels. Original-mm conversion, source-versus-display semantics and numerical profile belong in the Surface position Help topic. Invalid raw input stays editable; no rendering or hidden Apply while typing.
+- CAD #1116 measurement copy remains Volume estimate and Geometric centroid for its actual construction profile; do not imply certified Solid volume or a mass center.
+- Owners maintain their full feature inventory and choose their next ready Issue from real dependencies. No global FIFO, second assignment, new engine or extra permanent Work follows from this clarification.
+
+### Reference decisions checked for this clarification
+
+Official documentation was read; no external application UI run is claimed. [Onshape Feature Basics](https://cad.onshape.com/help/Content/PartStudio/feature_basics.htm) describes selection-aware dialogs, keyboard traversal, accept/cancel and contextual Help. Adopt those task principles only for our admitted native operations. [Babylon Editor scene composition](https://editor.babylonjs.com/documentation/basics/composing-scene) documents scene hierarchy, central preview, selection-specific inspector and assets. Adapt the information hierarchy to our Render workflow; gizmos, formats and renderer capabilities require our own tracked implementation. These references guide UX, not engine adoption or commercial parity.
