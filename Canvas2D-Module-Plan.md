@@ -1,3 +1,81 @@
+## #1392 C2D118 + #1393 C2D119 + #1394 C2D120 author freeze BEFORE code (2026-10-11 KST)
+
+No existing unimplemented ready owned Issue was found. Functional three contracts838ecc40ac6c9b57ad87ed2079aaa0ba93a188da preceded these direct Issues. Planner received ONLY new numbers/titles1392/1393/1394. ExactlyadoptedparentALLb946e045bdbfbde73986bbf2fdad0440b69e26ed; prior1370/1371/1372 exactadoptions alreadyclosed,1386native8869c4fb stayscomplete/unadopted/unchanged and is not a runtime prerequisite. Shared Integration Render/kiosk dirt is untouched. Root+THREE transient FULL execution workers use distinct source/host/evidence/worktrees/builds/browserports; each owns its complete native scope. Root reviews source/probe/driver, inspects actual screenshot BEFOREterminal, independently verifiesblobs/hashes/receipts and makes the sole commit/handoff.
+
+- #1392: cleanmanaged `/Users/user/.codex/worktrees/canvas2d-area-downsample/barocss`, branch `codex/canvas2d-1392`, EXACT16owned paths;915baselineCanvas+exampleblobs/318initialsource-host-configSHA. Complete module/examples remain checked out; othermodule skips are per-worktree metadata only/commonGitconfigunchanged. Baseline `/tmp/c2d1392-before.json`.
+- #1393: cleanmanaged `/Users/user/.codex/worktrees/canvas2d-convex-intersection/barocss`, branch `codex/canvas2d-1393`, EXACT15owned paths;915baselineCanvas+exampleblobs/318initialsource-host-configSHA. Complete module/examples remain checked out; othermodule skips are per-worktree metadata only/commonGitconfigunchanged. Baseline `/tmp/c2d1393-before.json`.
+- #1394: cleanmanaged `/Users/user/.codex/worktrees/canvas2d-browser-paragraph/barocss`, branch `codex/canvas2d-1394`, EXACT17owned paths;915baselineCanvas+exampleblobs/318initialsource-host-configSHA. Complete module/examples remain checked out; othermodule skips are per-worktree metadata only/commonGitconfigunchanged. Baseline `/tmp/c2d1394-before.json`.
+
+### Frozen names and actual flows
+
+#1392: downsampleImageAsset inimage-downsample.ts/requiredwidth-heightwithininput/currentasset1MiB preflight/copy+output2MiBceiling/identityONEcopyexacthiddenRGB/shrinkintegercoverage-alphaweightedencodedRGB/finalhalfup/no scratch. Largestnonidentity4096x64→4095x64 has2096896bytes, not claimedexact2MiB. Existing sampling?area=1/fixed4x2BlueRedRedBlue→1x1literal[128,0,128,255]/100x80DPR2/back200x160/explicit40x30at20,20/whole128000frame/refusals/copies/ONEgenuineSavefullRETURN→separatephysicalchooserupload1/freshALL4bytes-currentScene29-IDs-context-crop/file/restore8,0/ONEPNGpublicdecodewholeframe/screenshotBEFOREDispose/allGL+exactcallbackidentities/native0/disabled-late-repeat/CPUafterDispose. Ownbrowserc2d1392/server31392/build-dist onlythisWT.
+
+#1393: intersectConvexPolygons(newconvex-intersection.ts) reusesPolygonContour/PolygonBooleanResult/operationintersection/[]orONEfixedResultContour1/outer/sourceIds BOTHcallerIDs callerorder asOPERATIONprovenance, notboundary-edge lineage. Exactplain3..32pointinteger±4096 IDs64/eitherwinding/strictsimple+convex/getter0; contacts/overlap UNSUPPORTED_FEATURE, propercrossings/strictcontainment/disjoint admitted. Fullcopy beforegeometry; exactBigInt normalizedrational/canonicalpositivearea(ClockwiseYdown)/lexicographicstart/no duplicatecollinear/outputNumberonce. Maximum64output/1024interoperandtests/2048clipvisits; every numerator/denominator intermediate512bitceiling includingrawproducts, normalizedafteroperations. No manufactured valid bit-overflow refusal claim; serializedbinary64 is notrendererFloat32/CADexact. Existingboolean-v5.html/mjs?convex=1, logical260x240DPR2/full998400; fixeddiamond[(40,80),(80,40),(120,80),(80,120)] andtriangle[(65,51),(155,57),(65,141)] independentlyexpectedfractions; restoredrightx65→72 givessecondfixedrationaloracle. Bothoperands authoredasScene29Pathcommands/stroke; blueResult/greenMarker; oneCompute/refusalretained/ONEgenuineScene29SaveRETURN→physicalupload1/freshALLcommands-paints-IDs-fullframe/helperOpen0/publicrestoredsourceedit+recompute/physicalpointers/screenshot-beforeDispose/all4GLtex0/exact4callbacks/native0. PNG0 required/run. Existing709 resultfile/default/API unchanged. Ownbrowserc2d1393/server31393/WT-dist.
+
+#1394: rasterizeBrowserParagraphText/BrowserParagraphTextOptions-Raster; requireddirectionltr|rtl,breakPolicygrapheme,maxWidth,lineAdvance,font,atlasId,text/optionalDPR1andphysicallineAlignleft|center|right. UTF16wellformed1..128/LFhardlines<=4eachnonblank/no otherC0-DEL-C1-U2028-U2029/keepallspaces+clusters/no normalization. NativeIntl.Segmenter('und',grapheme) actualresolvedlocale; missingfacilityUNSUPPORTED_FEATUREbeforecanvas; noUAX14/ownedshaping/BiDi-conformance/caretclaim. ALLremainingprefixcandidates→greatestfit/cachedmetrics/no monotonicassumption/max512measure4draw/>4line-nofitASSET_LIMITbeforeDraw. OriginalUTF16rangesexcludeonlyhardLF; whitespace-onlySOFTline allowed/preserved/counts4. Whole-labelquad/originaltext/currentfiniteink-outwardpadding2-DPRceil-1024x256-1MiB/finally0x0 preserved. NativeCanvasdirection usedmeasure+draw. Existingolddefaults/shapes/errors/unicode-singleline/ASCIILF-wrapped-ellipsis stayfixed. No Scene/documentpolicy fields.
+Actualexistingbrowser-textlogical320x144DPR2/back640x288/newParagraphprofile24pxsystem-ui/width120/lineAdvance30/ltr/left/exact26-unit'설계 圖面 é 👩‍👩‍👧‍👦 A1\n국제'. RetainedMacChrome155 setup is reverifiedcurrentversion/fontprofile beforeflow, nofontdownload/namedfacecertificate. Independentnativefullcandidate/grapheme/range/metrics/RGBA/reference visualHangul-CJK-combining-familyemoji MUSTreadable/nottofu beforefirstacceptedparagraph. ONEacceptedParagraph/actualearlyrefusals and nofit/fifthline retaincorrectivedraft/canonical/fullframe/ONE SavefullyRETURN→separatephysicalchooserupload1/freshoriginal26UTF16+ALLRGBA/layout-IDs-context-fullframe/nohelperfontSegmenterOnOpen/profileNULL. RestoredpublicSAMEtext reflowwidth240+setLayout andsecondreadablescreenshot, ONEPNGpublicdecodewhole737280frameoracle±2. Samepage directpublicRTL'مرحبا A1'/width160 comparednativeRTLfullRGBA/metrics/range; no extra renderer/file. No extraRTLpreview was approved: keep it a direct facility witness unless actualnative reference itself is briefly inspected thenreset0x0. Rootbothscreenshots beforefinalDispose/allGL+exactcallbacks/ALL2DbitmapsURLs closed; no acceptedreplay/source-driveredit. Ownbrowserc2d1394/server31394/WT-dist.
+
+### Exact owned paths
+
+#### #1392
+
+- packages/barocss-canvas2d/src/image-downsample.ts
+- packages/barocss-canvas2d/src/index.ts
+- packages/barocss-canvas2d/README.md
+- packages/barocss-canvas2d/consumer/README.md
+- packages/barocss-canvas2d/consumer/sprite-sampling.html
+- packages/barocss-canvas2d/consumer/sprite-sampling.mjs
+- packages/barocss-canvas2d/consumer/image-downsample-types.ts
+- packages/barocss-canvas2d/consumer/tsconfig.image-downsample.json
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/probe.mjs
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/focused.json
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/browser-flow.js
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/browser-observations.json
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/saved-document.json
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/exported.png
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/image-downsample/observation.md
+
+#### #1393
+
+- packages/barocss-canvas2d/src/convex-intersection.ts
+- packages/barocss-canvas2d/src/index.ts
+- packages/barocss-canvas2d/README.md
+- examples/canvas2d-scene/boolean-v5.html
+- examples/canvas2d-scene/boolean-v5.mjs
+- examples/canvas2d-scene/convex-intersection-README.md
+- examples/canvas2d-scene/convex-intersection-types.ts
+- examples/canvas2d-scene/tsconfig.convex-intersection.json
+- examples/canvas2d-scene/evidence/convex-intersection/probe.mjs
+- examples/canvas2d-scene/evidence/convex-intersection/focused.json
+- examples/canvas2d-scene/evidence/convex-intersection/browser-flow.js
+- examples/canvas2d-scene/evidence/convex-intersection/browser-observations.json
+- examples/canvas2d-scene/evidence/convex-intersection/saved-document.json
+- examples/canvas2d-scene/evidence/convex-intersection/screenshot.png
+- examples/canvas2d-scene/evidence/convex-intersection/observation.md
+
+#### #1394
+
+- packages/barocss-canvas2d/src/browser-text.ts
+- packages/barocss-canvas2d/src/index.ts
+- packages/barocss-canvas2d/README.md
+- packages/barocss-canvas2d/consumer/README.md
+- packages/barocss-canvas2d/consumer/browser-text.html
+- packages/barocss-canvas2d/consumer/browser-text.mjs
+- packages/barocss-canvas2d/consumer/browser-paragraph-types.ts
+- packages/barocss-canvas2d/consumer/tsconfig.browser-paragraph.json
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/probe.mjs
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/focused.json
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/browser-flow.js
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/browser-observations.json
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/saved-document.json
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/exported.png
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/restored-screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/browser-paragraph/observation.md
+
+All other package/example/root/lock paths remainunchanged. ONE affectedNode22build/scopedactualsource+compiledtypes/ONEpairedfocusedprobe each, no fullproducer/packed/installation/performanceGC/contextlosscampaign/productpushPRnpmrelease. Keepallfirstfailurelogs/resources/sourceguards and originalnative proof; nativecomplete staysOPENpendingexactIntegrationadoption; currentRoot1254/674UNRUN. Notifyonlymaterialcompletion/failure/useraction; no newpermanentchat/model/cadence.
+
 ## Three independent Canvas2D continuation contracts BEFORE Issues/code (2026-10-11 KST)
 
 Existing open owned audit found no unimplemented ready slice; completed1386 stays immutable. Current adopted sourceb946e045bdbfbde73986bbf2fdad0440b69e26ed has no Canvas delta since9d8cb20e except already verified1371/1372 providers. All-state duplicate checks found no matching area-downsample/convex-intersection/grapheme-paragraph contract. These new library capabilities are disjoint and may be implemented concurrently by root plus THREE transient full workers in separate managed worktrees/builds/browserports. Publication precedes direct Issues; exact owner branches/paths/baselines and claims follow BEFORE any code. Native completion, actual adoption and broaderRoot1254/674 remain separate.
