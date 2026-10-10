@@ -1,6 +1,6 @@
 # AI Render Shared Definition and Host Workflow
 
-Status: native implementation complete; serial integration pending, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
+Status: merged; integration validation pending, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
 
 ## Actual source and reusable evidence
 
@@ -71,3 +71,9 @@ integrated checks remain pending until actually run. No product push/PR/npm/depl
 Next candidate remains a bounded audit of existing session/revision/duplicate/cancel boundaries,
 or a named complete-screen continuity requirement supported by an observed failure. No new child
 is claimed from this receipt, and delivered #488–#491 behavior is not relabeled missing.
+
+## Local adoption and current minimum compatibility — 2026-10-10
+
+Sole Integration adopted the exact native range once at **3751c01ae6d71c5d4028479cca0ea20880a5399b**. Eight current bases matched; all merged owned blobs equal native d2227e88. Inherited private render manifest/kiosk/root/lock/policy remain. [Current adoption receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229), [focused pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6092797276). Execute Render and Planner immediately received exact SHA/range/code notices; delivery tools accepted, read acknowledgment not observed.
+
+Actual Root Node22.22.0 affected build and actual compiled public descriptor/scenario import passed first. The duplicate metadata gap described in the earlier source checkpoint is now implemented. Host permissions/transitions remain authoritative. Current added type consumer/browser/session flow acceptance is pending; native Node22.19.0 authored evidence above and first failures remain separate. No model call, release, streaming or general focus/remount guarantee follows.

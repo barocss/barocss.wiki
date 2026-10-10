@@ -18,8 +18,11 @@ export; host transitions/state/actions remain authoritative. The affected build 
 source/API/TypeScript/browser flow passed, including five configured displays, retained typed values
 and invalid/cancelled/stale response rejection. Zero model calls and no publication.
 
-Status: **native complete; Integration #674 adoption pending**. Integrated merge/current UI
-validation are separate. First failures, exact commands, scope and limits are in #1126.
+Status: **merged; integration validation pending** at local develop
+**3751c01ae6d71c5d4028479cca0ea20880a5399b**. Current Root affected build and compiled
+public descriptor/scenario import passed first; current type/browser acceptance remains pending.
+[Integration receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229).
+Native browser/type evidence and current UI validation remain separate. First failures, exact commands, scope and limits are in #1126.
 Next work needs a concrete gap in current session boundaries or named full-screen continuity;
 no adapter, streaming work or repeated model run follows automatically from this result.
 
