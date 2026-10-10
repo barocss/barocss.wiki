@@ -1,3 +1,22 @@
+## Six Canvas deliveries actually adopted and CLOSED (2026-10-10)
+
+Integration notices and independent author local Git audits verified these exact serial adoptions. Each is one single-parent patch adoption, not a two-parent merge or native-SHA ancestry claim. All owned base/final blobs, exact additive reconciliations, original clean managed HEAD/namedbranch/working blobs and retained native evidence passed. Adopted SHAs are current develop ancestors. Shared1260 and all five implementation leaves are actually CLOSED; no composed runtime replay occurred.
+
+| Issue | Native parent -> child | Adopted SHA / only parent | Exact owned scope |
+|---|---|---|---|
+|1260 Canvas|9b439af896ac707c0fa23c5d2f8b749d2d62c92f -> b85c1947c6c33558f95db7303de66a04cc53b4dd|8a744dadf52cd941303463df405d9da315f24c8c / ceba65bd38df88d51e284183fc9d24ecf02e48f8|README1/base133955-finalcf3588 exact; CAD7523e4a alsoadopted|
+|1249|5f5ad866205a21510ac69552e704cc162fa253b5 ->4915469a20775312287733de3ea43a0ef82820cb|7a5adbccdd0c0d6f053052398bc804feea2aeb3a /8a744dad|13paths/11exactnativeblobs+README2 exactsuffixes;1260correction retained|
+|1258|02bf0206a5850649cdba6f58d7523f48ea3738ff ->9bc23a24fc03ab2e4ca09cbf979ff6d50b484e8e|643bf081331396b6dddcb27e6edbfd26fb169a3e /7a5adbcc|13paths/11exact+README2suffixes;1249decoder retained|
+|1266|65deaed23712cb1ca64a5d213cc899ee6b5225e1 ->6913f89c72f6ee4aa090b57db660517e02c9ab7c|934d7f03f7195b0523bb8d965081583c17d70e3a /643bf081|13paths/11exact+README2suffixes;URL/decoder retained|
+|1273|6bd3376d6943a8d84b83ca62b0031a9ec8927bea ->ff64038fd16705b7e0e5fd880adb19b5ac3330d2|6a69467eebfdfe3778d9e002e35abcd39d97155b /934d7f03|16paths/14exactincludingindex+README2suffixes|
+|1275|6bd3376d6943a8d84b83ca62b0031a9ec8927bea ->e58940be69dbff7933c179ead2117569dfb44ee2|de64434d6f4cbdac7280e15d848f92ea5ed03c81 /6a69467e|16paths/13exact+README2/indexsuffixes;crop export retained|
+
+Author receipts1260=6097255931,1249=6097318601,1258=6097319015,1266=6097319438,1273=6097319869,1275=6097320295;674followups6097256065 and6097320638. Shared1260 closure6097246534 includes bothCAD+Canvas. Other five leaves closed under owner lifecycle after exact adoption and retained frozen author builds/actualflow. Native firstfailures, old saved Scene6/29 files, allGL populations, olddecoder observations and proof boundaries remain historical. Git verification does not upgrade old nativeproof to current composedRoot acceptance;1254/674 exact current build-types-browser-filePNG-lifetime UNRUN. Known corrections1283/1284 remain linked separate owned unadopted natives;1285/985 also pending. Deferred1032/cleanup refs preserved. No broad suite/pack-install/productpush/PR/release.
+
+Next existingowned1296 is frozen at934d7f03 with actual hostSave/Open defect. Root+threeworkers execute host+README, boundedprobe, actualbrowser in disjointninepaths; no sourceafteracceptedflow, source/types/build review precedes accepted browser. Cache cancellation eightcombination controlled audit atimmutable1285 found no contractviolation; text audit foundonlyalreadyfixed1266. No duplicateIssue from those audits. Ignored newWT dependency symlink was missing: first buildENOENT/esbuild and probeERR_MODULE_NOT_FOUND retained, root linked existingdeps withoutinstall/config/productchange before retry. No functional result claimed at this ongoing stage.
+
+
+
 ## Author freeze #1296 C2D102
 
 Contract Wiki7643114 preceded directIssue1296. Exact clean adopted parent934d7f03f7195b0523bb8d965081583c17d70e3a; managed /Users/user/.codex/worktrees/canvas2d-atlas-reopen/barocss; branchcodex/canvas2d-1296; effective Git easylogic/cyberuls verified without configwrites. Own nine paths from C2D102, no additional core/API/schema/manifest/root/lock edits. Existing staged validation/error identities stay unchanged.
