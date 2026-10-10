@@ -1,3 +1,13 @@
+## #1230 C2D91 author freeze before code
+
+Functional Wiki72c1153f9595b7af34a16f4f7a40446b03d784c5 preceded directIssue1230. Exact clean adoptedparent9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e, branchcodex/canvas2d-1230, managed /Users/user/.codex/worktrees/canvas2d-pack-atlas/barocss. Own src/sprite-atlas-pack.ts,index.ts,README.md,consumer/README.md,existing sprite-atlas.html,mjs,newpack-atlas-types.ts,tsconfig.pack-atlas.json,evidence/pack-atlas/{probe.mjs,focused.json,browser-flow.js,browser-observations.json,saved-document.json,exported.png,screenshot.png,observation.md}. Preserve original sprite-atlas/game/capture/blur evidence unchanged.
+
+Root packSpriteAtlas(imageId,images,maxWidth) and exportedSpriteAtlasImage/PackedSpriteAtlas follow C2D91 exact shelf/copy/budget contract. Max16 images/aggregate1MiB/output1MiB/dims<=1024/max2MiBtypedpayload. Sameinputorder,no rotate/sort/trim/gutter,transparentpadding. Existing createSpriteAtlas catalog owns copied metadata, existing animation/ticker and files reused. Browser port31230, defaultmanualbaseline then generated Red3x2/Blue2x3/Clear1x2/Gold4x1/maxWidth5/output5x5-all100bytes; fixedtolerance2/realcontrolledframes/pointers/refusalretention/ONEphysicalSaveOpen/restoredGoldedit/PNG/Dispose. Oneworkerprobe-types-config only; rootsource-host-docs-browser-dist. SharedIntegrationread-only; schema-tree-renderer-image-shader-document-Scene-envelope-manifest-rootlock0. Stopkeyword is historical hostcontrol; cancelskill found no OMX state for currenttask session, noautomation/task cancellation. Firstread-onlywrongWiki/productcwd andguessedatlas.mjs path failedcorrectedsprite-atlas.mjs beforeanywrite; no browser/build claims from those reads.
+
+[Implementation Issue #1230](https://github.com/barocss/barocss/issues/1230).
+
+---
+
 ## #1225 actual adoption — merged; integration validation pending
 
 Integration announced parent13ec5948f8665a3f31f20aaf584b03d5dfe4521b → single native5ee362cbbe5133f61c28b8703c6f032a5055e980, adopted at9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e. First parent5964c276c90c8537df246def5d6346ce55006c05, second native. Author independently checked one native commit, all16 owned package paths, all16 exact native child blobs, native base equality on existing paths, current develop native/merge ancestry, and retained managed HEAD/branch/clean/evidence8. No conflict or shader/schema/tree/renderer/Scene change.
