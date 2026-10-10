@@ -8,8 +8,8 @@ Both products target commercial authoring workflows. The initial executable chec
 
 | Product | Reusable module | Full shadcn application | Current milestone |
 |---|---|---|---|
-| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | #1128 derivatives/curvature merged `262b83c7`; #1133 friendly names merged `dc6f5006`. #1135 original Curve length is a queued UI workflow; broader commercial scope remains open. |
-| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | #1130 contextual inspector merged `b92dae92`; #1136 scene title merged `0013d25d` (exact native `b92dae92`→`1db90e7b`,6owned blobs checked). Current integrated build/UI/file/recovery remains pending; #1143 native Surface point is the owner's selected next workflow. |
+| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | #1128 derivatives/curvature merged `262b83c7`; #1133 friendly names merged `dc6f5006`. #1140 unsaved replacement is native complete `1781f45c`; #1135 original Curve length is native complete `740251d8`, with source/compiled seven-stage author flows. Their serial adoption and later integrated checks remain separate; broader commercial scope is open. |
+| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | #1130 contextual inspector merged `b92dae92`; #1136 scene title merged `0013d25d` (exact native `b92dae92`→`1db90e7b`, six owned blobs checked). #1143 applied Surface point is native complete `c776e14e`; #1153 independent scene duplication is native complete `80e3516c`. Serial adoption and later integrated checks remain pending. |
 
 The module owns reusable sessions/controllers, React bridges, panels, slots and callbacks. The application owns menus, routes, file transport, workspace layout and complete task composition. Engine algorithms remain with CAD/GPU/Viewer/Physics/Loader. Integration alone owns common root/lock/dev registration [#1051](https://github.com/barocss/barocss/issues/1051).
 
