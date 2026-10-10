@@ -1,3 +1,20 @@
+## #1296 native delivery: saved named atlas crop
+
+Exact adopted parent934d7f03f7195b0523bb8d965081583c17d70e3a -> single native c5242eda232e92f38b28c22843e9229f2c1bbb99. Clean managed /Users/user/.codex/worktrees/canvas2d-atlas-reopen/barocss, branchcodex/canvas2d-1296. Root independently verified onecommit/singleparent/all9ownedbase-native-workingblobs/cleanbranch/priorproof unchanged. Own host1/README1/newevidence7 only; core/schema/Scene29/document/index/manifest/rootlock0. Contract Wiki7643114 and freeze27ceb10/claim6097302085 preceded code.
+
+Private catalog selector matches numeric crop coordinates across Red/Blue/Clear; savedGold appends catalogGold with initialindex3. ValidGold reopens paused, firstdelta0 remainsGold and80ms wrapsRed. Existing bytes/dimensions/IDs/kind/refusals retained; same-session catalog metadata is not persisted tickerprogress.
+
+Node22 affected264.2KiB/common/scopedsourcehost+explicitcompiledroot types and source+compiled actualselector probes passed: each7admissions/18refusals plusGoldwithoutmetadata refusal. Initial missingesbuild/ENOENT setup recorded, ignoredruntime symlink prepared, standardbuild thenpassed. Rootreview beforebrowser; sourceguard hashes before/afterunchanged.
+
+ONE original actual148SwiftShader flow completed10stages: Pack->Gold->ONESave1054byteScene29 SHA256c00e318d8ee4d56d6082d5bc037197d3032184d4cc774939f2d0d5928316bb09 -> firstphysicalOpen freshpausedGold/full100RGBA/IDs/context/crop/canonicalfile -> unknowncrop refusalretention/candidatecleanup -> firstdelta0Gold/Tick80Red -> two realpointers -> Dispose. Full128000byte Gold/Red GL independentliteral tolerance2/max0. Originalgeneration2 all3GLdeleteequal/native0error0 andbinding2/2. Rootinspected gen2Red screenshot.
+
+AGGREGATE FIXTURE FAILURE preserved, NOTwholeflowPASS: asyncrun-code continued aftermodal and uploaded itself; missed preuploadcheck then a secondCLIupload reopenedafterDispose. ActualONEchooser/TWOaccepteduploads/ONESave overall, extra fourthGL andbinding3/unbind2. All4actualGLexplicitpubliccleanup deleteequal/native0/error0, but latebinding/controller cleanup is NOTAPI-proved; pageclosure terminated latebinding as fixturecleanup only. Browser/serverclosed. App0error/rejection; CLI4driverwarnings retained. No productsourcechange afteracceptance, noflowreplay, noPNGexport.
+
+Inherited concrete lateOpen/Dispose defect is separately owned #1304, contractWiki1a3ddaf published beforeIssue, freezef3fdb81/claim6097429234. #1296 remains immutable. SoleIntegration adopts1296FIRST, then1304 correctionSECOND. Both implementationnativeOPEN until exactserialadoption. Do not upgrade failed aggregate lifetime evidence. CurrentcomposedRoot acceptance1254/674UNRUN; no currentmergedvalidation/release/packinstall claims.
+
+Native receipt6097439746 / #674handoff6097439953; Integration informed once. #1304 is executing with exactnativeparent and three workers.
+
+
 ## C2D103/#1304 author freeze (2026-10-10)
 
 Contract Wiki1a3ddaf38e07f3d9d5c19eb21e7c0f7d2cfac01a precedes Issue1304. Exact immutable1296 parent c5242eda232e92f38b28c22843e9229f2c1bbb99; clean managed /Users/user/.codex/worktrees/canvas2d-atlas-open-dispose/barocss branch codex/canvas2d-1304. Own exactly8 paths from contract /tmp/c2d-atlas-open-dispose-contract.md: host1 README1 newevidence6 only. Node22 affectedbuild/common/scopedatlas source+compiledtypes; three workers split source+README/build, actualfunctionprobe/focused, focusedbrowser/evidence. Browser c2d1304/server31304. Root solecommit/Wiki/GH. Ignorednode_modules symlink prepared before any sourcewrite. No sharedcheckout/config writes. Original1296 remains immutable and honest aggregate fixturefailure; no1296flow replay. EntryafterDispose no canvas/stage/GL/bind; Dispose during nativehash maycreatecandidateGL thenclose, no swap/bind. Allfirstfailures/contexts retained. NativeOPEN until soleIntegration1296first/1304second; composed1254/674UNRUN.
