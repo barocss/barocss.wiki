@@ -1,3 +1,14 @@
+## C2D106/#1335 and C2D107/#1336 author freeze
+
+Wiki contract16c320e2fa4467fc34ae331a19372c7f08727717 preceded direct Issues1335/1336. Planner received only new numbers. Parent BOTH c07e56a2c8aba59f167aecc062eb6eefd4b3e2f9; no Canvasdelta since9174fbf3, actualadopted code ready. Native1324/1317 and original985 remain immutable/unadopted; Integration's newScene29SVG985 increment is separate. No completed flow replay.
+
+Clean managed padding /Users/user/.codex/worktrees/canvas2d-image-padding/barocss branchcodex/canvas2d-1335; color /Users/user/.codex/worktrees/canvas2d-image-color/barocss branchcodex/canvas2d-1336. Each exact16 paths and APIs/limits/oneflow are in the published contract above. Source/execution worker1 owns padding twelve files+ignoredbuild+browserc2d1335/server31335; source/execution worker2 owns color twelve files+ignoredbuild+browserc2d1336/server31336. Probe worker3 owns ONLY four perWT: image-{pad,color}-types.ts,tsconfig.image-{pad,color}.json,evidence/image-{pad,color}/probe.mjs,focused.json. Root alone Wiki/GH/commit/handoff. Root+THREEmax; no shared directory/build/source writes, no workercommits.
+
+Padding existing crop colour buttons must select retained original Atlas before original crop; coldOpen restores missing defaultAtlas without replacing referenced loaded assets. CPU snapshots separate fromrenderer; helper refusal precedescandidate/draw/read. Both updatedhost entries refuse afterDispose; an asyncOpen latecandidate closes before swapping. These checks protect ownedterminal lifetime, no generalcompetingOpen policy.
+
+Build/types/focusedprobe beforeactualflow; root source+driver review GO before acceptedPad/Bake. Freeze source+approveddriver hashes; no accepted replay or changes afterward. Common/scoped currenthostsource and explicit emitted public types required, no broadproducer/pack. ONE Save fullyreturned then separatephysicalchooser/ONEupload; freshfullbytes/tree/IDs/context/crop/file; restoredposition8,0; PNG1/publicdecode; allcontexts+exactcallback cleanup beforepageclosure. Retain first errors/limits. NativeOPENuntilsoleIntegrationadopts immutable16-pathdelta and additiveindex/README suffixes; currentbroad1254/674UNRUN. No productpush/PR/npmrelease/install/permanentchat/model/automation cadencechange.
+
+
 ## C2D106 and C2D107: concurrent owned asset preparation (2026-10-10)
 
 The owner requests concurrent IMPLEMENTATION. Existing open owned work contains completed unadopted natives1324/1317/1283/1284/1285/985 and deferred1032; none is an unimplemented ready child. Preserve all original receipts. Integration is independently reserving a new current-Scene29 SVG increment under985; these asset helpers do not touch its exporter. Three transient helpers plus root, separate worktrees/build/browser outputs, no permanent chat/model/cadence change.
