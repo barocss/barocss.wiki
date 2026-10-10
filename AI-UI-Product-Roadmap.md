@@ -317,6 +317,22 @@ It does not qualify later0f49268a source-open recovery or global currentRoot1254
 hostile-code/mobile-native/provider/publication. That independent native recovery proof remains in
 #1416; any remaining scoped integrated follow-up must keep its exact later checkpoint distinct.
 
+### Continuation: adopted source-open recovery and host-run ownership
+
+The owner again requested continuation. Runtime1416 is CLOSED for bounded native delivery plus
+adoption; its required scoped adopted-checkpoint source-open recovery proof is still outstanding.
+Runtime was asked to freeze current adoptedfb295ad30d5ee09cac79c45c98391a32fbde91f2 (1416 source
+matches0f49268a) for one affected emitted build and one short actual throwing-source/same-frame-state
+restore/later-valid-module flow. Label authored bridge evidence and avoid rerunning unrelated c5
+negative/cancel/global campaigns. Existing1416/1254/674 retain the result; no new feature Issue is
+needed for this gate. Source/schema/native failures and the separate435 Compiler new-digest result
+remain immutable. Current Compiler source still matches435 at this checkpoint.
+
+Stream is independently checking existing1387 delayed host-run ownership's adopted-checkpoint flow.
+Compiler is checking for concrete ready owned work after1413; no speculative feature is selected by
+this coordinator update. All package lanes were observed active. The next receipts must distinguish
+these two exact bounded follow-ups from whole moving-HEAD or global1254/674 acceptance.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
