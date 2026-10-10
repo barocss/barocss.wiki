@@ -288,3 +288,7 @@ Canvas2D의 소유 경로는 `packages/barocss-canvas2d/**`와 `examples/canvas2
 ## #1109 local availability and current library build
 
 Exact adoption **783f14493b9b42c042a9e807bac6adf7299e0bf2**, native5783b023→5c07610c/43 exact blobs;1054 prerequisite present. Current Node22 library tsc/esbuild build first0/226.9KB. [Root receipt](https://github.com/barocss/barocss/issues/1109#issuecomment-6093337507), [current consumer/GL/file/PNG/context checks](https://github.com/barocss/barocss/issues/674#issuecomment-6093337521). Image-only RGB12/Scene27 identity reset preserves alpha/assets/hit/mask2 and envelope1. Recovered checkout and retained14 native evidence files are not new Root functional proof. Native software ANGLE, interior-color tolerance, resource/context/injected127 limits stay separate. Status merged; integration validation pending.
+
+## Canvas2D historical worktree cleanup — 2026-10-10
+
+The recovered #1037, #1054, #1109 and #1011 directories under `.barocss-ai/v3/wt/` were removed after clean status, exact develop ancestry and inactive-use checks. Their named branches, tracked proof files and exact recovery refs remain. Earlier directory references describe the historical recovery location. See [exact refs and restoration instructions](https://github.com/barocss/barocss/wiki/Worktree-Cleanup-2026-10-10). Pending integrated validation remains pending; cleanup is not an acceptance result.

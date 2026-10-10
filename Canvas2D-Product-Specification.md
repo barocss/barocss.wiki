@@ -1167,3 +1167,7 @@ C2D-17 through C2D-40 are locally integrated with their separate Issue receipts.
 
 
 **#1037 현재 작업 경로:** 두 managed checkout이 연속으로 없어진 것을 확인했다. 각 root에는 이름 파일만 남았다. 제거 원인은 확인하지 못했다. 원본 branch `codex/canvas2d-1037`와 native `5f24d057`는 보존됐다. 같은 브랜치를 별도 Git worktree `/Users/user/.barocss-ai/v3/wt/canvas2d-application-1037-native`에 복구했다. clean 상태, exact parent ab81aac, 원본 커밋과 전체 tracked 파일의 차이 없음, committed evidence 9개를 확인했다. [현재 경로 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6084629804). Integration은 이 경로를 사용한다. 기존 실행 영수증은 유지하며 복구를 새 실행 검증이나 통합 완료로 표시하지 않는다.
+
+## Canvas2D historical worktree cleanup — 2026-10-10
+
+The recovered #1037, #1054, #1109 and #1011 directories under `.barocss-ai/v3/wt/` were removed after clean status, exact develop ancestry and inactive-use checks. Their named branches, tracked proof files and exact recovery refs remain. Earlier directory references describe the historical recovery location. See [exact refs and restoration instructions](https://github.com/barocss/barocss/wiki/Worktree-Cleanup-2026-10-10). Pending integrated validation remains pending; cleanup is not an acceptance result.
