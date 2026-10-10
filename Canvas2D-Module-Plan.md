@@ -1,3 +1,9 @@
+## Author freeze #1249 C2D94
+
+Wiki a5fa1387005bb0d99ffa53af16405f6a1ab742fc preceded directIssue1249 and Planner ONLY1249. Exact clean adopted parent5f5ad866205a21510ac69552e704cc162fa253b5; branchcodex/canvas2d-1249; managed /Users/user/.codex/worktrees/canvas2d-decode-cleanup/barocss. Own13 paths: src/image-decode.ts,README2,decode-cleanup-types.ts,tsconfig.decode-cleanup.json,evidence/decode-cleanup8. Root helper/docs/build/browser; workerprobe-types-config. Existing777host/evidence unchanged. API/index/Scene/schema/tree/renderer/document/root/manifest/lock0. Finally zero privatecanvas width+height on success/error; nestedfinally closesbitmaponce evencontrolledcleanupthrows. Existinglimits/errors/rawidentity preserved. Oneactual consumer flow on31249: physical originalPNGchoose, bytes/pixels/cleanup/refusals(injectionslabeled),oneSave/physicalOpen/PNG/GLdispose. Frozenpixel2. NoGC/memory-performance/release/pack-install claim; noawait integratedUI/OPEN.
+
+Issue https://github.com/barocss/barocss/issues/1249
+
 ## C2D-94 — release the image decoder temporary canvas
 
 ### Source and duplicate audit
