@@ -8,6 +8,15 @@ work. Publication and deployment results remain in [Release Status](Release-Stat
 
 Reuse existing Execute Render for the AI-generated UI package, preserving completed #488–#491. The first new gap is shared renderer definition versus duplicated scenario AI declarations. [Current bounded contract](AI-Render-Shared-Definition-and-Host-Workflow) records paths, observable source/API/browser flow and separate evidence stages. Complete-screen validation remains first; no new model run, AG-UI adapter, partial streaming, 3D editor scope or publication is authorized.
 
+### Subsequent direct owner scope — 2026-10-11
+
+The owner requests thorough OpenAI Intelligent UI/json-render research, permits a new package,
+and asks specifically about JSX and state while quoting the official native-library/compiler
+description. Bounded authored streaming/compilation experiments are now in scope. This supersedes
+the earlier no-streaming-research boundary above. Real inference, public API/release and arbitrary
+untrusted-code acceptance are separate. Existing Execute Render continues with disjoint helpers;
+Integration remains sole serial adopter.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
@@ -50,7 +59,9 @@ native completion, local adoption, integrated checks and publication separately.
 | 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Native complete `f8a9cdb0`; actual flow passed; serial adoption pending | Accepted host input appears without a revision increment; matching local drafts survive equivalent polls; changed baseline invalidates; Review submits visible values. Six authored generations; actual models0. |
 | 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Native complete `a6931127`; actual failure flow passed; serial adoption pending | Retained complete usage events remain reported after stop. Failed browser screen stays unaccepted; original bytes/budget/stop preserved. Ten narrow telemetry controls; actual models0. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
-| 7 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
+| 7 | [#1350 server-compiled component-data stream](https://github.com/barocss/barocss/issues/1350) | Native complete `8e957a7f`; serial adoption/follow-up pending | Actual styled preview after lazy source5/10; final+EOF Save; state/cancel/error/stale/duplicate-final checks. Six authored runs, eight control groups; actual models0. |
+| 7a | [#1352 Fetch transport host](https://github.com/barocss/barocss/issues/1352) | Native complete `fc45aaeb`; serial adoption/follow-up pending | Same compiler/protocol on WHATWG Response; demand-driven reads, abort and final admission. First scoped browser passed:6 authored runs,11 groups,7 milestones. |
+| 7b | [#1354 compiled JSX/native UI/local state](https://github.com/barocss/barocss/issues/1354) | Native complete `57d4de71`; serial adoption/follow-up pending | Actual server JS bundle plus separate initial state; hooks/events execute in opaque frame. Five authored runs, six compile groups, eight browser milestones passed. Counter/input/calculation before terminal; final Save, same-frame state, reset, cancel/error and pending-mount disposal checked. Actual models0. |
 
 The [official exec documentation](https://learn.chatgpt.com/docs/non-interactive-mode) shows
 `turn.completed.usage` counters. It does not establish their scope across resumed processes or
@@ -62,7 +73,8 @@ not an official ChatGPT implementation contract or BaroCSS acceptance evidence.
 ### OpenAI Intelligent UI and server compilation — research, 2026-10-11
 
 The owner asked specifically about OpenAI Intelligent UI alongside json-render streaming. This is
-source research, not approval to implement a new transport or dispatch another model. Two transient
+the initial source-research checkpoint. The subsequent direct owner scope above authorized bounded
+authored implementations; the results below record that later work. Two transient
 helpers independently checked official implementation boundaries and the current local reuse points.
 
 [OpenAI's October7 announcement](https://openai.com/index/gpt-6-for-everyone/) describes a native,
@@ -95,6 +107,68 @@ then splitting transmission does not establish earlier generated content. Existi
 and #469 negative startup evidence remain preserved; synthetic replay proves no native latency gain.
 Compare first useful styled preview, action-ready time and final completion in the same browser clock
 before claiming a benefit. No code, dependency download, protocol adoption or model run in this research.
+
+### Implemented streaming and JSX research — native results, 2026-10-11
+
+The owner subsequently permitted new packages and asked specifically about JSX/state and OpenAI's
+native library/compiler pattern. Execute Render used two transient helpers with disjoint source
+and evidence ownership. Three example-only native commits form the exact chain:
+`0a416403b831cc3e00f2a89768919752e2653522` →
+`8e957a7ffc5e74750cb53185b8a08e539cc4d6f6` →
+`fc45aaeb9158523549c631a59c8cf69839acd6e1` →
+`57d4de71c1c800461157857abeef3c706544178d`.
+
+| Issue and native receipt | Executed result | Serial Integration handoff |
+| --- | --- | --- |
+| [#1350](https://github.com/barocss/barocss/issues/1350#issuecomment-6099195230) | Strict component-data JSONL becomes complete validated RenderSpec snapshots plus actual server CSS. First useful styled preview appears after only5/10 lazy source records are constructed. Six authored runs, eight control groups and seven browser milestones passed. | [Exact native offer](https://github.com/barocss/barocss/issues/674#issuecomment-6099195495) |
+| [#1352](https://github.com/barocss/barocss/issues/1352#issuecomment-6099303497) | The same compiler/protocol runs behind WHATWG Response/ReadableStream with demand-based reads, cancellation and once-only final admission. Six authored runs, eleven groups and seven browser milestones passed. This establishes another transport boundary, not a second deployed framework app. | [Exact native offer](https://github.com/barocss/barocss/issues/674#issuecomment-6099303781) |
+| [#1354](https://github.com/barocss/barocss/issues/1354#issuecomment-6099464555) | Actual authored JSX composes Layout/Card/Text/Input/Button. Server esbuild produces JavaScript; initial count/name JSON is sent separately. Browser useState/events perform counter, price calculation and input before source terminal. Five authored runs, six compile groups and eight browser milestones passed. | [Exact native offer](https://github.com/barocss/barocss/issues/674#issuecomment-6099465029) |
+
+All three scoped flows used actual installed Chrome155.0.8059.39 and actual compiled public BaroCSS
+exports. Page/CSP/external errors0; actual model/provider calls0. Native commits are complete and
+clean. Their serial adoption and scoped integrated follow-up remain separate pending stages.
+At this checkpoint Integration HEAD was `0751dcfa22806f4f2ec4ed6cfb8651f6574ac4f9`.
+No product push, PR, public package, release, real generation latency or design-training result is
+claimed. Failed first runs and their concrete corrections remain in the native receipts/READMEs.
+
+The source comparison pins json-render `fc2a696a50a30cb30c878ab1eb65e102487eea0f`, ChatKit Python
+`dacc133c280b39b9334d06ea73f0f1c199e59927`, ChatKit JS
+`22613848a656077a408788f028c7727e38d10449`, third-party OpenIntelligentUI
+`f6e4388b26a64b9a0714943b08a1ce622b924eec`, and CopilotKit
+`04bc56aeff506d8d529fe3ebd4b1b442c49fdee5`. The checked-in report separates parser/reducer,
+structural validation, host action authority and private/CDN implementation gaps. Public ChatKit,
+React Server Components and third-party OpenIntelligentUI do not establish OpenAI Intelligent UI's
+private wire format.
+
+The executable path is now concrete: JSX → server compiler → JS bundle + initial plain state →
+opaque iframe → local hooks/events → selected plain state → host-authorized Save. JSX is compiler
+input; raw JSX and event closures are not serialized as state JSON. Same mounted module retains
+hooks. A changed module resets from declared initial state. Cancel/error restores the exact prior
+frame/state; the frame stays in its original DOM parent because reparenting actually reset it.
+Final Save requires a valid terminal record, normal stream EOF and successful frame mount. Preview
+local interaction is available earlier. The final flow also checks cancellation after EOF while a
+frame script is blocked, once-only Save, wrong-window messages and owned listener/frame disposal.
+
+The server emits a **complete syntactically valid module** before source termination. Token-fragment
+JSX compilation is not delivered. The unminified bundle includes React19.2.3 and is617126bytes; CSS494bytes,
+module+commit stream620bytes, excluding frame/HTTP/compression. No optimized size target is claimed.
+Import bounds and opaque-frame isolation do not qualify arbitrary generated JavaScript, hostile
+programs, CPU limits, durable actions, reconnect, general state migration or mobile native execution.
+
+Current package candidates are `@barocss/render-stream` for finite component-data/snapshot/CSS/Fetch
+contracts, and `@barocss/ui-compiler` for JSX/library/runtime binding and compiled descriptors. A
+separate execution host owns module loading, local state lifecycle, bridge and action permissions.
+These are proposals, not delivered public packages. Existing Render/CSS/catalog functions remain
+reused. Next work must select a concrete user interaction and freeze the generated-code execution
+contract before stable extraction; the prepared #1206 real-provider packet still needs its own
+specific human approval. The owner quoted OpenAI's native streamable-library/compiler description;
+that source confirms the general pattern, not JSX, server placement or state encoding.
+
+Reproducible sources: `examples/render-stream-research/{README.md,RESEARCH.md,flow.mjs}` and
+`examples/render-jsx-research/{README.md,flow.mjs}` in the exact native chain above. Original final
+reports/screenshots: `/tmp/render-1350-lazy-source-final/`, `/tmp/render-1352-fetch-first/` and
+`/tmp/render-1354-jsx-final/`; ignored copies are retained in the isolated native worktree. The next
+required serial step is exact adoption, then each Issue's single scoped integrated author follow-up.
 
 ### Parallel implementation — direct owner request, 2026-10-10
 

@@ -4,7 +4,7 @@
 
 Prepare readable Hangul/CJK and mixed-language diagram labels through the public Canvas2D browser helper. Existing browser-text.ts admits only alphanumeric/printable ASCII; multiline and wrapping are also ASCII. Existing #1011/#1024/#1170/#1186/#1192/#1199 retain their completed original contracts. A fresh all-state Unicode/CJK/international label audit found no matching executable leaf.
 
-**Planned new capability**, parent #664/#660. Canvas selects ready order. Preserve completed native #1335/#1336/#1346/#1347 and their exact evidence; this feature does not depend on their adoption.
+**Planned new capability**, tracked by [#1355](https://github.com/barocss/barocss/issues/1355), parent #664/#660. Canvas selects ready order. Preserve completed native #1335/#1336/#1346/#1347 and their exact evidence; this feature does not depend on their adoption.
 
 ## Real providers and proposed API
 
