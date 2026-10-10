@@ -1,3 +1,31 @@
+## Author freeze #1266 C2D96
+
+Author freeze #1266 C2D96 before product edits. Wiki d9b65ee contract/eae64e3 Issue link precede this claim.
+
+Exact clean adopted parent65deaed23712cb1ca64a5d213cc899ee6b5225e1. Branchcodex/canvas2d-1266; managed /Users/user/.codex/worktrees/canvas2d-text-scratch/barocss.13 owned package paths frozen in contract: browser-text.ts,README2,text-scratch-types.ts,tsconfig.text-scratch.json,evidence/text-scratch8. Root source/docs/build/unchangedhost actualbrowser/dist; one bounded worker probe/types/config only. Prior1260/1249/1258 immutable natives are not adopted at this parent.
+
+finally resets privatecanvaswidth0 andheight0 independently for single, multiline andwrapped, suppressingcleanupsettererrors without replacingoriginal result/refusal. AllpublicAPI/output/errors/font/DPR/caps remain. No new schema/renderer/Scene29/document/index/root/manifest/lock. Existinghost/evidence unchanged. One accepted actualbrowser flow/independentCanvas2D allRGBA/direct single+retentionrefusal/ONE Save-physicalOpen-PNG/fullactualGLdispose; pending1249decoder scratch not assumedreleased. Staticcontrolledcleanupthrows notphysicalplatformfailure/GCleakproof. No broadproducerpackinstall or release.
+
+---
+
+## C2D96 Issue link
+
+Wiki d9b65ee82bd6c0da7ac4ef073c8d6bb29359d931 preceded direct Issue [#1266](https://github.com/barocss/barocss/issues/1266). Planner received only #1266. Single-line browser text scratch cleanup contract is ready for exact author freeze; no product edits or acceptance yet.
+
+## C2D96 contract — release single-line browser text scratch backing
+
+No existing unimplemented ready owned Issue was found. At adopted65deaed23712cb1ca64a5d213cc899ee6b5225e1, browser-text.ts finally zeros its private canvas only when lineAdvance is present. Public rasterizeBrowserText therefore leaves its scratch backing at default or raster size on success/error; multiline/wrapped paths release it. Existing1024/1170/1186/1192/1199 are completed. All-state canvas2d text scratch and rasterizeBrowserText cleanup searches found no matching single-line cleanup fix. This is missing explicit backing reset, not a measured permanent leak or GC guarantee.
+
+Keep all public signatures, ASCII policies, font validation/readiness, bounds/DPR/1MiB, copiedRGBA/layout/result shapes and existing errors. Once a private canvas is created, finally attempt width0 and height0 independently on all three helper paths, including setup/measurement/draw/read errors. Suppress cleanup setter errors as the existing multiline policy does, preserving the original result or refusal; width-reset throw must not skip height reset. No canvas is created for validation/API preflight refusal. No new API, font loader, retained global or renderer/resource category. Caller bytes and prepared result survive cleanup.
+
+Own ONLY src/browser-text.ts, README.md, consumer/README.md, consumer/text-scratch-types.ts, consumer/tsconfig.text-scratch.json, consumer/evidence/text-scratch/{probe.mjs,focused.json,browser-flow.js,browser-observations.json,saved-document.json,exported.png,screenshot.png,observation.md}. Existing browser-text host and prior observations/probes unchanged. Root source/docs/build/browser; bounded worker probe/types/config only. Exact clean author parent frozen before code. Schema/tree/renderer/index/Scene29/document-envelope/manifest/root/lock unchanged. Prior1249/1258/1260 native deltas stay immutable and unadopted.
+
+Node22 affected build, commoncheckJs, scoped unchanged source host and explicit compiled-root types; bounded independent controlled facilities cover successful copied bytes/layout, default/printable input, single/multi/wrapped, preflight0canvas, setup-nullcontext-invalidfont-unreadyfont-metrics-draw-read-allocation refusals, cleanup width/height throws preserving result/errors and height attempt, concurrent independent calls. One actual Chromium unchanged browser-text flow: direct single preparation independent Canvas2D metrics/fullRGBA oracle, one accepted host label with allbytes/pixelhits/realpointer, actual invalidfont/oversize and controlled read failure retainaccepted serializeddocument and releaseprivatebackings. One actual Save/separate physical chooser ONE Open freshcanvas samebytes/text/layout/IDs/context, no font/helper on coldOpen; restored public helper+setLayout, one PNG download/browser decode/independent samples, screenshot and all actual GL/bitmap/dispose. Track every created context and first failure, no hidden replay or duplicate Save/Open/PNG. Pending1249 is not required; decoder scratch behavior follows frozen parent and must be reported honestly. Existing native proofs remain distinct from future composed1254/674 acceptance. No fullproducer/pack/install/device-performance/GC/contextloss/newtextcapability/release campaign.
+
+Owner lifecycle: native complete remains OPEN until exact serial adoption. After adoption retain author build/actualflow and close scoped implementation; deferred composed checks live1254 under674. Existingreadyfirst; no integratedUI/OPEN wait.
+
+---
+
 ## Native complete #1260 — Canvas2D README Scene consistency
 
 Exact adopted parent **9b439af896ac707c0fa23c5d2f8b749d2d62c92f → single native b85c1947c6c33558f95db7303de66a04cc53b4dd**. Clean managed `/Users/user/.codex/worktrees/canvas2d-readme-1260/barocss`, branch codex/canvas2d-1260. ONLY package README,13 corrected paragraphs; base133955e3a20bcc8fb375d5b9a1ff8ad5694f4912 → childcf358854a6d7a2897dea62974f22f6105ea993e5. Existing ready shared1260 selected after1258 native completion. Wiki7c984a7/claim6096835081 before edits; no new Issue/Planner number.
