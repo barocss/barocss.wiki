@@ -386,8 +386,12 @@ outside-workspace installed bundles compared byte by byte and matched at SHA256`
 214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
 opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
 Integration adopted its exact four-path delta at local develop`e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a`.
-The independent #1419 docs-only child is not included in that merge. Runtime composition of the
-new digest, moving-head/global1254/674 validation, other dependency layouts, publication and release
+The independent #1419 docs-only child is not included in that merge.
+[Runtime's exact-checkpoint consumer receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103533416)
+rebuilt both adopted packages and reproduced bundle`1b26d5a2...` / 214234bytes. One actual Chrome155
+composed flow passed preview Add/input/calculation, matching commit, Save once with the new digest,
+and iframe disposal; source/page errors0. This checks the adopted Compiler/Runtime pair at that fixed
+checkpoint. Moving-head/global1254/674 validation, other dependency layouts, publication and release
 remain separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
