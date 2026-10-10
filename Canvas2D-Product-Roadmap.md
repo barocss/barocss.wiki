@@ -1,3 +1,13 @@
+## Author freeze #1266 C2D96
+
+Author freeze #1266 C2D96 before product edits. Wiki d9b65ee contract/eae64e3 Issue link precede this claim.
+
+Exact clean adopted parent65deaed23712cb1ca64a5d213cc899ee6b5225e1. Branchcodex/canvas2d-1266; managed /Users/user/.codex/worktrees/canvas2d-text-scratch/barocss.13 owned package paths frozen in contract: browser-text.ts,README2,text-scratch-types.ts,tsconfig.text-scratch.json,evidence/text-scratch8. Root source/docs/build/unchangedhost actualbrowser/dist; one bounded worker probe/types/config only. Prior1260/1249/1258 immutable natives are not adopted at this parent.
+
+finally resets privatecanvaswidth0 andheight0 independently for single, multiline andwrapped, suppressingcleanupsettererrors without replacingoriginal result/refusal. AllpublicAPI/output/errors/font/DPR/caps remain. No new schema/renderer/Scene29/document/index/root/manifest/lock. Existinghost/evidence unchanged. One accepted actualbrowser flow/independentCanvas2D allRGBA/direct single+retentionrefusal/ONE Save-physicalOpen-PNG/fullactualGLdispose; pending1249decoder scratch not assumedreleased. Staticcontrolledcleanupthrows notphysicalplatformfailure/GCleakproof. No broadproducerpackinstall or release.
+
+---
+
 ## C2D96 Issue link
 
 Wiki d9b65ee82bd6c0da7ac4ef073c8d6bb29359d931 preceded direct Issue [#1266](https://github.com/barocss/barocss/issues/1266). Planner received only #1266. Single-line browser text scratch cleanup contract is ready for exact author freeze; no product edits or acceptance yet.
