@@ -1,3 +1,7 @@
+## Author freeze #1258 C2D95
+
+Wiki ede62cf preceded Issue1258/PlannerONLY1258; linkded4e64. Exact adopted parent02bf0206a5850649cdba6f58d7523f48ea3738ff, clean managed /Users/user/.codex/worktrees/canvas2d-url-stream/barocss, branchcodex/canvas2d-1258. Owned13 paths frozen in Issue: image-url.ts,README2,typesconfig2,evidence8. Root source/docs/build/browser; workerprobe-types-config. At most one cancellation request per acquired reader on abort/overflow/invalidchunk/readfailure; normalEOF no cancel; latefetchabortedbodycancel. Ignore cleanup errors without replacing refusal. Existing API/errors/fetch/limits/host retained. One actual unchanged URL consumer flow/real controlledstreams labeled/oneSavephysicalOpenPNG/allGLdispose. Native1249 not adopted and untouched; this parent uses old decoder. No composedRoot/release/networkstop claim. #1254 under674 tracks deferred checks. Freeze before code.
+
 ## C2D95 Issue link
 
 Contract ede62cf preceded direct Issue [#1258](https://github.com/barocss/barocss/issues/1258). Planner received only #1258. No code or acceptance yet.
