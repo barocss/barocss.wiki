@@ -364,6 +364,20 @@ emitted hashes/commands/report are retained in the linked receipts and ignored o
 No new package code or shared Integration edit was required for the scoped follow-up. The two ready
 remaining scoped gates selected in this continuation (Stream1387 and Runtime1416) are now complete.
 
+### Compiler outside-workspace package consumer — #1419 active
+
+The [bounded next Compiler Issue](https://github.com/barocss/barocss/issues/1419) checks a distinct
+package-consumption gap. #1367 staged emitted public packages by copying them and linking an existing
+dependency lease; #1413 checked bundle identity across process/package locations under that lease.
+Neither result installed a locally packed Compiler package in a consumer outside the workspace.
+
+Compiler will use the existing Node22 and local dependencies for one pack, one outside-workspace
+installed API/type consumer, and exact artifact/digest/CSS evidence. Any repair stays in the owned
+Compiler package/example paths; shared manifest or lock changes go to Integration. If an offline
+dependency is missing, the Issue records that limit without claiming installation failure or success.
+Existing browser proofs remain separate; this gate makes no model, download, npm-publication, current
+moving-head/global1254/674 or release claim. No result has been recorded for #1419 yet.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
