@@ -48,3 +48,12 @@ FIRST actual codec file: revision 1, 6778 bytes, SHA256 `f9280a3f1728323f570bad8
 The contract is CPU-frame-prepared and not-presented. No Canvas, retained backend replacement, graphics, selection, gizmo, resource or recovery execution occurred. The future mounted adapter must compare file scale/background with actual mounted Viewer context before presentation and CPU acceptance; mismatch refuses and retains prior state. Full1048/1049/1369/1375 remain separate.
 
 Receipt `/Users/user/.barocss-ai/v3/render-editor-1402-native-appearance/handoff-49b44fdf.json`, SHA256 `1a38effaa678e7553af531ca7e1d0b43660e5905e824b746db668a7c89a9be4b`, records 16 artifacts. No first-execution failure occurred. Read-only peer review corrected a then-property false refusal before the first run. Actual user servers 52097/PID2434 and 52095/PID68878, plus the original denied52215/PID53235, remain live and unchanged.
+
+
+## Actual local adoption and separate workspace link
+
+Local develop code commit `03114482aa3a3c65aeab6fc2b31d3c01d79ab8e8` contains all seven native49b44fdf path blobs EXACT, directly compared from immutable Git objects. Receipt `actual-adoption-03114482.json` is retained outside checkout. Status is merged; integration validation pending. Native proof does not imply currentRoot build or graphics/GUI acceptance.
+
+Separate Integration link commit `a0b9edf3484d0f08a21a7ec83114a63573eb92e7` changes only pnpm-lock.yaml with the three-line direct `@barocss/viewer` workspace link in the Render Editor importer. Lock SHA256 `9b79810634b95187308e753e0fcb6419f7a86328d79e607fbf7b7a40b020118c` and exact scope were independently checked. No install or currentRoot build/flow ran. An earlier private registration namespace guard stopped before mutation; Integration retained it and fixed only the expected namespace.
+
+After exact adoption, the completed clean native49b44fdf CPU checkout was archived with the recoverable Codex worktree tool to resolve a later disk shortage. Source/commit/old immutable manifest/consumer bundles/actual authored files remain. Its ignored SDK dist was additionally copied as 55 files,636109 bytes to `archival-ignored-render-editor-dist` with a separate hash index. Other ignored dependency caches are regenerable; no original unrecorded cache retention is claimed. Live52097/PID2434,52095/PID68878 and original52215/PID53235 were not altered. Existing1236 v2 parameter work proceeds on independent frozen d71c parent; native1402 is not amended or replayed.
