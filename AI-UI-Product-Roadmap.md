@@ -44,7 +44,7 @@ native completion, local adoption, integrated checks and publication separately.
 |---|---|---|---|
 | 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Closed; adopted `02e0267fad027b83ecb2312fd0354abd1b6a4978`, required scoped integrated flow passed | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Fresh packet prepared from verified `02e0267f`; direct exact live authority pending | Current scenario/model/settings/budget frozen. After approval, observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. Old candidate/digests remain historical. |
-| 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Native complete `6977e25a4e6914082815ea754f5cff55ab333c6b`; serial adoption/verification pending | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
+| 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 5 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
@@ -110,6 +110,25 @@ adoption requests. Next-ready selection continues from actual receipts: refresh 
 packet after local adoption, preserve its direct exact live authority requirement, and select a
 ready independent owned gap when one is evidenced. A pending dependency does not close an Issue
 or justify repeating completed checks or creating speculative implementation work.
+
+#### #1175 scoped integrated completion
+
+[Final integrated receipt and closed Issue](https://github.com/barocss/barocss/issues/1175#issuecomment-6095155999)
+confirm merge `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, parents
+`8df9b338c9f18e1bb295ef8bf80e5fa7dfcb787a` and native
+`6977e25a4e6914082815ea754f5cff55ab333c6b`. Three merged blobs match the native delta;
+#1171's usage/transport/runner are preserved. In a clean isolated checkout of this exact merge,
+the affected dependency build and one focused remount browser flow passed on the first integrated
+run. Seven authored generations, retained unsent edits, host baseline/Restart invalidation,
+held old polls and own/foreign runtime lifecycle passed. HEAD unchanged; zero page/CSP/external
+errors and **zero actual model calls**. The scoped #1175 debt is complete; broader #674 work and
+publication remain separate.
+
+The next actual-study task remains existing #495. Its pending owner request is still bound to
+candidate `02e0267fad027b83ecb2312fd0354abd1b6a4978`; a later develop merge does not rewrite
+that exact packet or authorize dispatch. The frozen clean checkout and private request remain
+available. No approval response, auth provisioning or model invocation has occurred. Continue
+with the exact approved scope after the owner's decision, preserving the one-run/no-retry limits.
 
 ## Intended product
 
