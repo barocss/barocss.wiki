@@ -849,3 +849,7 @@ CurrentSourceScene29/alphaMask is preserved in1220 capture composition. NativeSc
 - [#1225](https://github.com/barocss/barocss/issues/1225#issuecomment-6096229745): `9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e`, exact `13ec5948f8665a3f31f20aaf584b03d5dfe4521b` → `5ee362cbbe5133f61c28b8703c6f032a5055e980`, 1 commits/16 owned paths. Bounded straightRGBA8 box blur; Scene29/capture/resources retained. **Merged; integration validation pending.** Exact author/Planner notice immediately accepted; current Root scoped execution unrun.
 
 Native first records/limits remain separate from current Root/consumer checks. Authors continue without integrated-validation waits.
+
+## Integration adoption checkpoint — 2026-10-10
+
+[#1230](https://github.com/barocss/barocss/issues/1230) adopted once at `6f53e1be54685bd493f1fa390182bda03fa638e5`, native `9a72255154e4f753ad4d8902a4c5aa32e6ca0a7e` → `81e04552a220c0fc224cd6c076dba3ce159b3318`. Named RGBA sprite atlas shelf packing; Scene29/capture/blur retained. [Adoption receipt](https://github.com/barocss/barocss/issues/1230#issuecomment-6096388790). **Merged; integration validation pending.** Native first results retain their own scope; no current composed Root acceptance or publication claim. Exact author/Planner notices were accepted immediately after adoption; read acknowledgment is separate. Continue owned next work without waiting for integrated validation.
