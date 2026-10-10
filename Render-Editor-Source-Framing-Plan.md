@@ -25,3 +25,9 @@ One unchanged-default desktop flow passed header/menu Frame all/selected and vie
 Three genuine1971-byte V1 files at revision16 are byte-identical before navigation, after Frame and after fresh Open/frame. The clean-head cold checker passed with original source/camera/clip/identity and four object geometries intact. First harness assumed status text Framed scene; the actual successful command reports Framed all applied objects. This assumption was corrected without a product change.
 
 [Receipt6098279220](https://github.com/barocss/barocss/issues/1323#issuecomment-6098279220). Manifest /Users/user/.barocss-ai/v3/render-editor-1323/handoff-7e963ddd.json SHA25684b1784564d36f92f2facd7ce0485162e611a816c3f08d2358088b162f2a14b3,28 artifacts. Sent once to Integration. Native complete; integration validation pending. Preview52091. No responsive tests, protected-target retry, provider/Mixed edits, Source2 or rigorous pixel/culling claim, or publication.
+
+## Actual adoption and next owner request
+
+Integration adopted the exact native range at40da4fe2b0df8a0d3227ff47e5f420db70bb06b0 and sent the merge notice. The current shared tree includes this code; integrated validation remains pending. No native replay or second handoff follows.
+
+The next owner request is plain Canvas object selection, frozen in [#1332](https://github.com/barocss/barocss/issues/1332). CAD Editor's click-versus-drag and retained-draft pattern is reusable. Its actual native Surface/Curve packet raycaster does not query Source1 SDF identity. Source Studio lacks the click route and current GPU lacks adopted #1095 pickObject. Consumer code preparation is proceeding with disjoint helpers; real selection remains dependent on the original provider verification and adoption. Preserve the original administrator-policy denial without alternate-target execution.
