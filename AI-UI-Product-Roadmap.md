@@ -59,6 +59,43 @@ Historical #460 two-response observations remain a separate sample; authored/fak
 not increase live sample counts. External OpenUI reverse analysis can suggest questions, but is
 not an official ChatGPT implementation contract or BaroCSS acceptance evidence.
 
+### OpenAI Intelligent UI and server compilation — research, 2026-10-11
+
+The owner asked specifically about OpenAI Intelligent UI alongside json-render streaming. This is
+source research, not approval to implement a new transport or dispatch another model. Two transient
+helpers independently checked official implementation boundaries and the current local reuse points.
+
+[OpenAI's October7 announcement](https://openai.com/index/gpt-6-for-everyone/) describes a native,
+streamable component library and a compiler processing interfaces during model generation, allowing
+progressive display before response completion. The inspected announcement does NOT specify compiler
+placement, transmitted HTML/JavaScript/JSON/AST, or a public Intelligent UI protocol/compiler API.
+Do not label server-side compilation or downloaded executable components as established OpenAI facts.
+Official developer-domain searches did not find those details; absence in inspected sources is not
+proof that such an internal implementation does not exist. CopilotKit OpenIntelligentUI is a separate
+external reference and cannot establish OpenAI internals.
+
+[json-render Streaming](https://json-render.dev/docs/streaming) publicly specifies JSONL patch
+operations and an incremental compiler assembling the Spec; its React example applies evolving
+data to registered components. [ChatKit advanced integration](https://developers.openai.com/api/docs/guides/custom-chatkit)
+shows server SSE and `stream_widget` with widget nodes and updates. ChatKit is a public comparable
+construction path; no inspected source establishes it as Intelligent UI's internal implementation.
+
+Proposed BaroCSS architecture, explicitly OUR design: incremental model data → server normalization
+and admission → validated component records/snapshot plus generated CSS → correlated stream → client
+registered components and host-owned state/actions. Reuse getRenderSpecDefinition/validateSpec/classesFor
+and ServerRuntime.generateCss/ssrStyleTag. Current ServerRuntime compiles classes into CSS; it does not
+compile JSX. Current Renderer requires a complete valid graph, and missing child references cannot be
+admitted as an ordinary screen. Source audit pinned `198db2659474886ba5679fab214d0e6acb7c1c65`.
+
+Actual missing candidate boundaries: complete-valid preview units; CSS and view revision association;
+stable node identity/local input continuity; cancellation/stale event rejection; separate preview,
+action-ready and final commit. Package validation/CSS functions can be reused, while host/compiler
+delivery rules require a new frozen contract before implementation. Buffering the entire generation
+then splitting transmission does not establish earlier generated content. Existing #461 preparation
+and #469 negative startup evidence remain preserved; synthetic replay proves no native latency gain.
+Compare first useful styled preview, action-ready time and final completion in the same browser clock
+before claiming a benefit. No code, dependency download, protocol adoption or model run in this research.
+
 ### Parallel implementation — direct owner request, 2026-10-10
 
 The owner requested multiple agents for independent implementation. Execute Render assigned two
