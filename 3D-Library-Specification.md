@@ -1,3 +1,58 @@
+## External engine roadmap — three independent target modules
+
+The neutral Body mesh reader is complete in #1325. The next product result is a public API that creates actual engine objects from its six qualified Face chunks. Each engine uses its own optional entry. Existing Source0 loaders remain separate.
+
+| Stage | Issue / module | Input and required result | Start condition | Completion evidence |
+| --- | --- | --- | --- | --- |
+| 1. Neutral authority | #1325, CLOSED | Whole eight-field receipt; six CPU chunks; copied native/report; exact signed files | Exact native314de / adoptbb6f complete | Actual source/emitted/file/DTS/five affected gates and scoped blob audit retained |
+| 2. Three adapter | [#1381](https://github.com/barocss/barocss/issues/1381), PLANNED | Strict text or owned whole receipt → detached Group with six Mesh objects and CPU Face bindings | Clean parent with actual neutral map; private actual typed indices, resources, shader and fixed camera checks | Public source and emitted adapter; native file bits; all Faces; edited pixels; caller preservation; double cleanup; declarations |
+| 3. Babylon adapter | [#1382](https://github.com/barocss/barocss/issues/1382), PLANNED | Same receipt → six owned Mesh objects in caller's live right-handed Scene | Independent actual index representation, scene, material and geometry lifetime checks | Its own source/emitted and headed/file flow; caller Scene/resources unchanged |
+| 4. Pixi3D adapter | [#1383](https://github.com/barocss/barocss/issues/1383), PLANNED | Same receipt → detached Container3D and six Mesh3D objects | Actual WebGL2 eligibility, UInt32 index component5125, Camera/Lighting binding and ownership checks | Its own genuine browser/source/emitted/file flow; no fake DOM or UInt16 narrowing |
+| 5. Host transport / package acceptance | Separate later card if required | Bounded JSON URL lifecycle and actual published package host entry | Target parse/read APIs and real user host need are proven | Transport cancellation/size/error semantics and release owner's package acceptance, separately authorized |
+
+Three target source/example/data paths do not overlap. They can be implemented at the same time when their actual start conditions hold. Root writes only one package/README change at a time in the respective isolated branch. Integration adopts each exact delta once. No target result certifies a different engine.
+
+Current parallel work: #1345 private codec and consumer scripts use two disjoint writers. A third writer prepares the next Three module. After the bounded #1345 reader, #1381 is the next ready external engine slice. Babylon and Pixi3D follow independent readiness. #1374 Surface reader and #1342 Band inspection retain their own complete-source scopes; an unavailable target dependency does not stop those ready CPU tasks.
+
+Each adapter admits the complete receipt through the neutral reader once. It uploads the existing F32 position/facet-normal and U32 triangle arrays. It retains F64 native UV, remaps, native flags and gap measurements in CPU metadata. It does not tessellate full support rectangles or infer a new Body, general Boolean, global error or manufacturing certificate. The first target slice is parse/read only. Existing 256KiB Source0 URL transport cannot be used as a 4MiB JSON contract.
+
+Detailed plans: [Three](Loader-Qualified-Body-Boundary-Mesh-Three-Plan), [Babylon](Loader-Qualified-Body-Boundary-Mesh-Babylon-Plan), [Pixi3D](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Plan). Six original files total11,288,189bytes, fixed by SHA in each plan. First failures and exact native/adoption ranges belong to the Issue and one live #674 receipt. Current composed#1254/#674 and npm/release acceptance are separate. #801 remains HELD.
+
+---
+
+# Current Loader execution status — exact local scoped availability
+
+| Issue | Current owned status | Evidence and next condition |
+| --- | --- | --- |
+| [#1325](https://github.com/barocss/barocss/issues/1325) | CLOSED, native and scoped adoption complete | aa25a365→314de8f3;256714a2→bb6f234b; exact12paths, neutral source/emitted/files/5gates/177DTS and privateThree passed. Public engine adapters are the next distinct gaps. |
+| [#1362](https://github.com/barocss/barocss/issues/1362) | CLOSED, native and scoped adoption complete | d9a4a620→2db81da8;c7e7a596→0f4ae421; exact13paths/current39→40maps, 12success16refusals/5FIRSTgates/177DTS and signed native files passed. |
+| [#1345](https://github.com/barocss/barocss/issues/1345) | ACTIVE, private prerequisite fixed before code | Clean compatible d9a4parent11458tracked/38maps/frozeninstall0, dedicated12MiB4Mcodec +3whole positives4mutants7codecguards. FIRSTfunctions UNRUN. Initialbb6install lock failure retained; shared lock later registered byIntegration. |
+| [#1374](https://github.com/barocss/barocss/issues/1374) | PLANNED, provider dependency now available | Surface1363 exactadopt618d9dca→b8fe1a11; private4MiB1Mcodec and complete tensor8fields remainUNRUN. |
+| [#1342](https://github.com/barocss/barocss/issues/1342) | PLANNED, existing selected-uniform Curve routes specified | NativeBand provider available; degree4cuts use existinguniform129selectedCurve API. WholeSupport+4Curves/camera private flow UNRUN. |
+
+Root owns Loader Issue/spec/roadmap selection and implementation. Root+three scoped agents is the current runtime maximum. Product shareddevelop/root/lock/policy are Integration-owned. Native author completion and exact scoped adoption are confirmed above; current composed#1254/#674 remainsUNRUN. #801HELD, no productpushPRnpmrelease.
+
+
+---
+
+## Planned complete-source Surface knot receipt ingestion #1374
+
+[1374](https://github.com/barocss/barocss/issues/1374) is prepared ahead of actualCAD1363 adoption. Whole8field source/Model/threeASTarraypatch/selectedandotheraxis/stripreceipts/D1C0nulls remain authority. Eight original inputs810965B,1108storedstation Cartesianunion; idealtensor identity vs actualroundednonexact main/secondary/C0 retained. Native4MiB1M differs from oldCurve2MiB1M and mesh4MiB4M, so fullfamilyproposes14paths with dedicatedfixedcodec, unchangedoldprofiles. Startactualadopt→boundedprivatewhole+codecmeasurement→finalIssue/Wikifreeze→12publicread/fileadmissions per source/emitted+frozenrefusals/DTS. No newSurfacewriter/math/tessellation/globalSolid certificate. #1362continues3disjointproductwriters; no Plannerapproval.
+
+## Loader native and next public contract
+
+#1325 native aa25a365→314de8f3 completed and handed to Integration, exact scoped adoption pending. Source+emitted full bits/files match; fiveaffectedgates0/177strictDTS; realprivateThree18Faces passed. Currentcomposed#1254/#674 remainsUNRUN. #1362 public13path contract is frozen beforecode following actualprivate4positive4native5codec readiness. Root ownsfirstgates; threewritersdisjoint. #1342 planned display corrected to existing Surface-only17x9 plus selected-uniform129 originalWorldCurve IDs on completeModel5; adaptive degree1..3cannotadmit degree4cuts. No newSDK/cap widening or invented filledBand certificate. #801HELD/no productpushPRnpmrelease.
+
+## Loader measured readiness: #1325 and #1362
+
+#1325 real private Three flow passed: full six-Face main/edited/single,18 actual visible Faces, fixed-camera2575 changed pixels, owned18 geometry/material disposal events once, caller retained and double cleanup exactRGBA. This is private target readiness; neutral public source passed9reads16refusals after one virtual sourcefile guard repair. Public builds/emitted/DTS/native handoff pending. #1362 first private whole Source0 knot readiness passed4positive/4OWNED/5codecguard attempts; old2MiB1M unchanged. Final public contract required before product write. Original147station union/rounded main exactness false preserved. No new global certificate; composed#1254/#674 remains UNRUN/#801HELD.
+
+## Current parallel private preparation — #1362
+
+Existing1325 neutral SDK writers/RootactualprivateThree firstflow remain active. Root fixed1362 https://github.com/barocss/barocss/issues/1362#issuecomment-6099826097 / [actualbaseline-input-caps-directledger](Loader-Source-Curve-Knot-Insertion-Ingestion-Plan) before externalreadinessscripts: cleand9a4/11458tracked/current38maps/Node22offlineinstall0/DISTabsent; one transienthelperwritesordinarypublicsource/fixed2MiBcodec/4unchangedwhole+4boundednativeownedmutations+5codecguards/signed4files/original+refined128union/ideal-vs-rounded audit, STATICONLYthenSTOP. Root FIRSTfunctions and1362publicproductUNRUN. No duplicatecard/renderer/provider36campaign/current-root/releaseacceptance.
+
+---
+
 ## Current #1325 neutral SDK implementation freeze
 
 Root final measured before-product-code [contract](https://github.com/barocss/barocss/issues/1325#issuecomment-6099713101) / [detailed12paths/API/options/errors/ownership/firstflow](Loader-Qualified-Body-Boundary-Mesh-Plan). Actual private A/B passed; separate privateThree LaneC does not gate this renderer-free SDK. One optional qualified-body-boundary-mesh entry, two combinedparse/readfunctions explicit.001options, complete8native+independentactualreport+frozenprofile+sourceText+sixchunktypedprojection; dedicated4MiB4M family/old2MiBBodycodec unchanged/current38+one39map/FULLREADME+exact28lines/sixpins11288189B. Exactly9positive4native+12earlyrefusal=13actualnativeattempts per source/emittedmode proposed; actualFIRST/product/nativecommitUNRUN. Root owns allfirstgates/commit; three workers finishprivatefiles then splitcodec/reader/verifier+type+literalSDK work, STATICONLYthenSTOP. No new publicengineadapter or globalgeometry/Solid/errorcertificate. #1362planned/#1342/#1345prepared/#801held/current1254/674pending.

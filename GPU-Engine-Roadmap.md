@@ -526,3 +526,48 @@ READYcleande93ee6eparent; rootownspublicadmission/index/manual/finalgates,geomet
 ## Parallel1359genericGeometry nativecomplete
 
 [Receipt6099596974](https://github.com/barocss/barocss/issues/1359#issuecomment-6099596974): cleande93ee6e ->8ac645da,FIVEownedpaths; FIRSTbuild0/860.5KiB/syntax0/ONEsource-emitted-DTS-Scene-file-coldflow0:111namespaces12accepted60refusals/getter0/reflection4/earlybudgetenum0. RootpublicAPI/admission/manual/finalgates andTHREEdisjointreusedhelper scopes implemented inparallel. Actual24vertices12tris840B/source-paramversusF32copies/flatUVseams andtwoSceneinstances pass; no nativeSDF/CAD/GLparityclaim. QualifiedimmutablehandoffsoleIntegrationONCE; actualadoptionpending. DirectenginecoreimplementationcontinuesdespiteindependentSource1policygate. Newactual1353source-knotproducer nowhasboundednextcompatibility preparation, notassumedGPUdegree5supportornewconsumerAPI.
+
+
+## Generic Plane authoring — #1376
+
+[Issue1376](https://github.com/barocss/barocss/issues/1376) and [exact contract](GPU-Plane-Geometry) freeze a READY CPU authoring leaf: original sizeXY and bounded subdivisions to generic TriangleGeometry and existing EngineScene/raycast. Actual clean618d9dca source accepts the manual2x1 grid (6 vertices,4 triangles,216 bytes), rejects parameter-only INPUT and has no preparePlaneGeometry. Existing CAD Plane, SDF primitives, Box1359 and normal generation1272 keep their separate authority. All-state GPU plane/grid/PlaneGeometry searches found no duplicate.
+
+Root implements public admission/barrel/manual and final gates; two workers own distinct lattice and actual-flow files, third private math/budget observations. Segment cap1..128, original operation order, CCW +Z, UV, copies/errors and ONE source/emitted/file/cold/scene/ray acceptance are frozen before code. No renderer/CAD dependency or fake browser acceptance. Native, serial adoption, consumers and publication remain separate. Existing graphics denials remain evidence; no alternate-target bypass.
+
+
+## READY generic Sphere authoring — #1379
+
+[Issue1379](https://github.com/barocss/barocss/issues/1379) / [exact contract](GPU-Sphere-Geometry). Actual618d9dca ordinary source admits manual six-vertex/eight-triangle control240B, rejects parameter-only INPUT and has no prepareSphereGeometry. No equivalent all-state GPU sphere/indexed card; SDF/native Sphere retain different authority. Independently ready TriangleGeometry/EngineScene dependency; no Plane1376 or graphics dependency. Separate checkout/disjoint worker files allow parallel implementation. Exact original radius/trig lattice, seam copies, sector poles, UV/radial normals/outward CCW, caps/copies/error and one CPU/source/emitted/file/cold scene flow are frozen before code. No analytical sphere enclosure, CAD/pixel/error/performance/parity or publication claim.
+
+
+## Native Plane CPU complete — #1376
+
+[Receipt6100156165](https://github.com/barocss/barocss/issues/1376#issuecomment-6100156165): clean618d9dca ->c34c56ba, five frozen GPU/example paths. Root and three helpers kept disjoint implementation/flow/private math responsibilities. Firstbuild0; diagnostic wording refinement then finalbuild0/867.3KiB. Firstsyntax0. First ONEflow1: three non-round negativeX expected literals were incorrect; originaloperation .3*(1/3-.5) evaluates-.05. Qualifier-only correction, no product change. Same repairedflow/freshoutput0:112exports14accepted76refused/getter0/reflection4/earlyenum0. SHA25606d57b5417d9b2253ddfae874b263d7f5e6b3f2bc304be3ef2e7473b2ae84564.
+
+Actual2x1/nonround/max128 geometry/UV/CCW/copies, two shared Scene instances withX-90ground, source-world raytriangle3/d3/UV[.5625,.25] and real Node22 coldsource/emitted files passed. No graphics/nativeCAD/parity claim. Immutable completed handoff delivered once to sole Integration, tool acceptance separate from adoption/read. No new actual external consumer invented. Next independent Sphere1379 implementation has its own firstbuild0; setupfullcheckout failedENOSPC, Git automatically removeditsincompletedirectory, exactsamepath/branch sparseownedpaths8.7MiB recoveredwithout other-lanecleanup. Actual source/file gate pending.
+
+
+## Native CPU Sphere authoring complete — #1379
+
+[Receipt6100188184](https://github.com/barocss/barocss/issues/1379#issuecomment-6100188184): clean618d9dca ->2449de36, five owned GPU/example paths. Root and three helpers implemented public admission, lattice, qualifier and private math in separate responsibilities. FIRST Node22build0/867.1KiB/syntax0/ONE source-emitted-DTS-Scene-original-file-coldflow0:112exports12accepted40refused/getter0/reflection2. SHA2565afa16e059b2dbb0775afc2caecb5328bb4b31b2ecb6c8c5c0103265c9b739a8. No product gate failure or repair.
+
+Actual low W4H2 radius2 control13V8tri464B, predeclared trig tolerance, seam bit copies, sector pole UVs, radial normals versus facets, all triangle winding, max16639V32512tri727520B/U16, nonround scalar/F32 distinction, copies/edit/nullroot/refusals/priorfiles and shared two-instance EngineScene/cold Node22 pass. Native generic sampled mesh and source params remain distinct from SDF/nativeCAD/pixels/analytic enclosure. Exact new leaf/helper/example blobs and additive index/manual handoff delivered once to sole Integration; delivery-tool acceptance is not adoption/read. Native COMPLETE; current1254/674/consumers/publication separate.
+
+Setup failure remains separate: full checkout firstENOSPC/exit128, Git automatically removed incomplete new directory; exact branch/path restored with own sparse8.7MiB checkout, no other-lane/native/evidence cleanup. Actual free space537MiB afterflow; no global cleanup. Existing originalIAB policydenials and user-owned server/tab remain protected. Immediate next readiness assessment covers actual new knot provider composition and generic authoring contracts; no old gate replay or graphics availability invented.
+
+
+## Next generic Torus authoring preparation
+
+[Concrete next contract preparation](GPU-Torus-Geometry-Preparation) records a distinct periodic-ring mesh source gap from the engine goal. Static all-state checks find no equivalent API/card; existing597SDF radius-coefficient rules are separate from sampled triangle execution. Exact proposed double seam copies, outward cell winding[a,d,b,a,c,d], radius relation, UV/normal/copy/cap and one futureScene/ray/file flow are maintained. PLANNED until one actual capability probe and Issue/exactparent/path freeze; no API/implementation or graphics claim. This preparation follows substantive Plane1376/Sphere1379 native delivery rather than timer backlog. Existing engine transforms/rays/frustum/material/source/resource-sharingCPU capabilities already work; no duplicate wrapper selected.
+
+
+## Plane code adopted — exact reconciliation
+
+Sole Integration adopted1376 at472429d3f3bcd6dfc264959d8bdc772a7a34988c from actualbase88f5c33a753f29f334fd3237251425521e23fe26. Read-only fixed-SHA checks confirm exactfivepaths, three native new blobs and complete actual index/manual base plus exact native suffix. No failed inspection or gate replay. Code availability is distinct from current1254/674/UI/GL/consumer/publication. Native c34c56ba and first qualifier failure/repair remain immutable. Sphere1379 separate native2449de36 awaits adoption receipt.
+
+
+## READY pure complete-frame preflight subclaim — #1375
+
+Actual Viewer1369 requires complete qualified native geometry/poses/material/light/camera admission before first presentation. Existing private prepareCompleteFrame depends on live prepareSceneParticles; public constructors cannot present complete materials first. [Issue1375 freeze6100277771](https://github.com/barocss/barocss/issues/1375#issuecomment-6100277771), [exact CPU contract](GPU-Primitive-Frame-Preflight) define preparePrimitiveSceneFrame over existing frame0, particles:null, profiles qualified-v2/viewport-v2. One shared pure native/options/candidate-qualified opaque binder, copied canonical frame plus independently mutable derivedbuffers. Existing native versions/caps/copies/material defaults/+0/errors retained; actual Surface7938triangles budget corrected before code. No duplicateIssue/renderer or graphics-denial bypass.
+
+READY from clean9e00c357 adoptedSphere, own sparsecheckout. Root shared preparation extraction/barrel/manual/final gates; three helpers own public CPU module, one genuine source/emitted/API/file/cold qualifier and private limits/identity assessment. Five exact paths, no overlapping writes or sharedroot/lock/CAD/otherlane change. Future mounts revalidate returned frame; no trusted opaque token or first-mount/rollback promise. CPU native proof will be separate from required1375 first complete presentation/lifecycle and1369/1048/1049 renderedOpen. Current1254/674/consumer/publication stay separate.

@@ -1,3 +1,95 @@
+## External engine roadmap — three independent target modules
+
+The neutral Body mesh reader is complete in #1325. The next product result is a public API that creates actual engine objects from its six qualified Face chunks. Each engine uses its own optional entry. Existing Source0 loaders remain separate.
+
+| Stage | Issue / module | Input and required result | Start condition | Completion evidence |
+| --- | --- | --- | --- | --- |
+| 1. Neutral authority | #1325, CLOSED | Whole eight-field receipt; six CPU chunks; copied native/report; exact signed files | Exact native314de / adoptbb6f complete | Actual source/emitted/file/DTS/five affected gates and scoped blob audit retained |
+| 2. Three adapter | [#1381](https://github.com/barocss/barocss/issues/1381), PLANNED | Strict text or owned whole receipt → detached Group with six Mesh objects and CPU Face bindings | Clean parent with actual neutral map; private actual typed indices, resources, shader and fixed camera checks | Public source and emitted adapter; native file bits; all Faces; edited pixels; caller preservation; double cleanup; declarations |
+| 3. Babylon adapter | [#1382](https://github.com/barocss/barocss/issues/1382), PLANNED | Same receipt → six owned Mesh objects in caller's live right-handed Scene | Independent actual index representation, scene, material and geometry lifetime checks | Its own source/emitted and headed/file flow; caller Scene/resources unchanged |
+| 4. Pixi3D adapter | [#1383](https://github.com/barocss/barocss/issues/1383), PLANNED | Same receipt → detached Container3D and six Mesh3D objects | Actual WebGL2 eligibility, UInt32 index component5125, Camera/Lighting binding and ownership checks | Its own genuine browser/source/emitted/file flow; no fake DOM or UInt16 narrowing |
+| 5. Host transport / package acceptance | Separate later card if required | Bounded JSON URL lifecycle and actual published package host entry | Target parse/read APIs and real user host need are proven | Transport cancellation/size/error semantics and release owner's package acceptance, separately authorized |
+
+Three target source/example/data paths do not overlap. They can be implemented at the same time when their actual start conditions hold. Root writes only one package/README change at a time in the respective isolated branch. Integration adopts each exact delta once. No target result certifies a different engine.
+
+Current parallel work: #1345 private codec and consumer scripts use two disjoint writers. A third writer prepares the next Three module. After the bounded #1345 reader, #1381 is the next ready external engine slice. Babylon and Pixi3D follow independent readiness. #1374 Surface reader and #1342 Band inspection retain their own complete-source scopes; an unavailable target dependency does not stop those ready CPU tasks.
+
+Each adapter admits the complete receipt through the neutral reader once. It uploads the existing F32 position/facet-normal and U32 triangle arrays. It retains F64 native UV, remaps, native flags and gap measurements in CPU metadata. It does not tessellate full support rectangles or infer a new Body, general Boolean, global error or manufacturing certificate. The first target slice is parse/read only. Existing 256KiB Source0 URL transport cannot be used as a 4MiB JSON contract.
+
+Detailed plans: [Three](Loader-Qualified-Body-Boundary-Mesh-Three-Plan), [Babylon](Loader-Qualified-Body-Boundary-Mesh-Babylon-Plan), [Pixi3D](Loader-Qualified-Body-Boundary-Mesh-Pixi3D-Plan). Six original files total11,288,189bytes, fixed by SHA in each plan. First failures and exact native/adoption ranges belong to the Issue and one live #674 receipt. Current composed#1254/#674 and npm/release acceptance are separate. #801 remains HELD.
+
+---
+
+# Current Loader execution status — exact local scoped availability
+
+| Issue | Current owned status | Evidence and next condition |
+| --- | --- | --- |
+| [#1325](https://github.com/barocss/barocss/issues/1325) | CLOSED, native and scoped adoption complete | aa25a365→314de8f3;256714a2→bb6f234b; exact12paths, neutral source/emitted/files/5gates/177DTS and privateThree passed. Public engine adapters are the next distinct gaps. |
+| [#1362](https://github.com/barocss/barocss/issues/1362) | CLOSED, native and scoped adoption complete | d9a4a620→2db81da8;c7e7a596→0f4ae421; exact13paths/current39→40maps, 12success16refusals/5FIRSTgates/177DTS and signed native files passed. |
+| [#1345](https://github.com/barocss/barocss/issues/1345) | ACTIVE, private prerequisite fixed before code | Clean compatible d9a4parent11458tracked/38maps/frozeninstall0, dedicated12MiB4Mcodec +3whole positives4mutants7codecguards. FIRSTfunctions UNRUN. Initialbb6install lock failure retained; shared lock later registered byIntegration. |
+| [#1374](https://github.com/barocss/barocss/issues/1374) | PLANNED, provider dependency now available | Surface1363 exactadopt618d9dca→b8fe1a11; private4MiB1Mcodec and complete tensor8fields remainUNRUN. |
+| [#1342](https://github.com/barocss/barocss/issues/1342) | PLANNED, existing selected-uniform Curve routes specified | NativeBand provider available; degree4cuts use existinguniform129selectedCurve API. WholeSupport+4Curves/camera private flow UNRUN. |
+
+Root owns Loader Issue/spec/roadmap selection and implementation. Root+three scoped agents is the current runtime maximum. Product shareddevelop/root/lock/policy are Integration-owned. Native author completion and exact scoped adoption are confirmed above; current composed#1254/#674 remainsUNRUN. #801HELD, no productpushPRnpmrelease.
+
+
+---
+
+# Current forward roadmap — 2026-10-11 KST
+
+This current section supersedes older status snapshots below. Keep those receipts as history. Three independent Planner auditors inspected CAD/editor, GPU/Viewer/Loader/render and Canvas/Physics/manual branches. The roadmap maps product outcomes and real dependencies; each Execute chooses its own ready work. No Planner FIFO or approval gate is added.
+
+## Actual delivery and remaining dependencies
+
+- CAD #1363 complete-source Surface U/V knot insertion is scoped CLOSED and locally adopted at `b8fe1a11e23b26934df2d6d24e5169b67525b2ff`, native `6be84ff2` → `413df48a`. GPU and Loader received exact native and adopted availability once each. Their actual consumption is separate.
+- Loader #1325 whole qualified Body boundary mesh code is locally adopted at `bb6f234bf51753a917664e4b936b0f1dd7ce4f92`; scoped Issue closure and current composed acceptance are separate. Its actual author's source/emitted and private Three flows retain their original receipts and limitations.
+- Render #1049 fixed native Surface material preview is adopted at `256714a28f92696b5f067178a740e3873af0ee18`. Whole #1048/#1049 scene/files/materials/light/camera remain OPEN. GPU #1375 complete initial frame mount/preflight is a newly identified real dependency of Viewer #1369; existing updateFrame alone does not implement first-mount atomicity.
+- Physics #1349 author receipt reports detached pose/velocity momentum GO at `0e296d1e75c837e767329634f6a2ac6f5832e54f`. Exact adoption is pending; public World, motor, reaction and general physical quality are not established. Earlier physical NO-GO and representation-only first failures remain.
+- Native provider availability, author prototype proof, local adoption, actual downstream consumption and current integrated #1254/#674 checks remain separate. No release/publication or broader quality acceptance follows.
+
+## Module outcomes and next functional increments
+
+| Module | Current functional branch | Next useful outcome | Actual dependency and completion boundary |
+|---|---|---|---|
+| CAD2 | Complete-source Curve/Surface knot operations #1353/#1363 are adopted; [#1378 original Curve interval extraction](CAD-Source-Curve-Interval-Extraction) is active | [#1373 complete-source unlike-basis Loft](CAD-Complete-Source-Knot-Aligned-Loft), followed by an explicit structural refinement feature graph under #533/#537 | Reuse actual #1353/#1139. Three original sources and all patches remain authority; same degree/domain and final U <=16. Scalar #1316/#1341 nodes do not already persist or suppress structural knots. Preserve general B-Rep/intersection/trim/Boolean branches #534–#539. |
+| GPU | [#1376 Plane geometry](GPU-Plane-Geometry) native complete at `c34c56ba` (14 admitted/76 refused, first oracle failure preserved); [#1379 Sphere geometry](GPU-Sphere-Geometry) setup recovered and actual qualification active; #1119 remains separate | #1375 complete first-frame native materials/scene mount and public preflight; actual EngineScene renderer/texture qualification #1183/#1184 | Freeze provider names/fields/mount/resource errors before code. One full first presentation is distinct from empty mount plus update. CPU Box/Plane preparation does not prove pixels; the original target denial remains. |
+| Loader | #1325 whole Body mesh adoption; #1362 complete Curve knot reader adopted at `0f4ae421` with actual author source/emitted/file proof | [#1374 whole Surface U/V knot receipt reader](Loader-Source-Surface-Knot-Insertion-Ingestion-Plan); existing #1342/#1345 independent target/family contracts | #1363 adoption wait is resolved. Measure and freeze dedicated 4MiB/1M codec and exact scope before implementation. Preserve all eight fields, whole native data and ideal-versus-rounded differences. Each external renderer needs actual target evidence; #801 remains HELD. |
+| Canvas2D | [#1370 direct Q/C control editing](Canvas2D-Path-Control-Editing), #1371 ellipsis and #1372 alpha outline are active disjoint claims | Complete path/label edit → history → Save/fresh Open → re-edit; later admitted SVG paint and richer text/layout remain module-owned | Existing path handles/local-world transforms/history/file APIs are real. Stage copied candidates and declare actual rollback; overlays stay out of files. Ellipsis preserves original semantic text; stored bitmap pixels do not imply restored font preparation metadata. |
+| Viewer | Original Face/Curve/Surface inspection examples #1358/#1365 and adopted #1281 area | [#1369 native scene + appearance transaction](Viewer-Qualified-Scene-Appearance-Transaction), existing qualified assembly/Shell branches #997/#998 | #1375 is required for the complete initial presentation profile. Freeze qualified material refs, copied light/camera and 1..4 Surface/Curve admission. Recoverable and fatal presentation failures have different retention guarantees. |
+| Physics | #1344 signed-separation reference active; #1349 detached momentum result native complete | Named future hinge-world pose/velocity integration under #1179, then wider actual public dynamics | Before a new trial freeze exact adopted provider/archive, phase order/count, motor work/reaction units/caps and transactional retention. Closed #1264 translation-only experiment is different; detached GO does not fix a World. |
+| CAD Editor | #1364 native Assembly pose/hierarchy authoring completed at `f2ab6379`, adoption pending; adopted #1341 Loft authoring and #1361 views | [#1377 driving dimensions and selected linear constraints](CAD-Editor-Driving-Dimensions-and-Constraints); real feature/constraint/assembly progression under #1029 | Adopted #1168 bridge exists. Freeze selected Curve display route and copied session transactions. Line/Polyline <=16 points/8 segments/32 constraints; integer-mm driving dimensions and selected-scope DOF. No general nonlinear solver or eight-object preview claim. |
+| Render Editor | [#1380 complete native scene document files](Render-Editor-Native-Scene-Document) active under #1048/#1049; fixed Surface material proof adopted | Combined #1369 consumer, plus independent original Box/EngineScene document-session stage in existing #1236 | Preserve full source/IDs/revisions and original Box parameters; regenerate buffers. CPU authoring/history/file outcome can proceed without claiming rendered mesh support. #1376 Plane is not available until actual delivery. Whole original selection #1332/#1095 and rendered #1183/#1184 stay separately qualified. |
+| Manual | #1247 interactive procedural UV shader/source controls and existing six editable language samples | [Browser Unicode label guide](Manual-Canvas2D-Unicode-Labels-Plan) planned in #1247; executable examples for newly adopted APIs, with actual limits and status | Real public shader compile/prepare/lower plus explicit host clock; malformed source retains accepted program/frame. App fragment proof is not a new public renderer. Keep existing evidence, manuals and native pin boundaries. |
+| Integration | Sole serial shared/root/lock writer; native delivery is merge-first with exact receipt | Reconcile ready immutable deltas once, notify availability, retain current composed validation in #674/#1254 | No product push/PR/npm/deploy or new schedule. Author build/flow remains required; pending integrated UI/file/recovery does not imply a missing code provider. |
+
+## Concrete environment checkpoint — 2026-10-11 KST
+
+GPU #1379 reported ENOSPC during new Sphere checkout setup. Actual Planner df observed 561Mi free on the Data volume at 100% capacity; its Issue preserves the failure and permits only the author's exact incomplete setup artefact recovery. All module handles remain active. No broad cleanup, archived native/evidence deletion or restart is requested.
+
+Loader #1345's preserved ERR_PNPM_OUTDATED_LOCKFILE was on parent bb6f234b: three Render Editor app links were absent from its importer. Later sole Integration c7e7a596 registers them, and current0f4 tracked manifests/importers/peer keys match. Its actual compatible d9a4 setup passed offline/frozen with zero download, preserving the first failure. The ignored installed snapshot is older; this does not establish the historical failure's cause. No current-root install/build was run by Planner, and it does not request changing a valid frozen claim just to use a newer parent. #674 and #1345 record the exact distinction.
+
+## Five named forward branches
+
+1. **Freeform construction and persistent features:** #1373 and structural recipes under #533/#537; progress toward broader CAD without shrinking #503 to fixtures.
+2. **Scene appearance and complete first presentation:** GPU #1375 → Viewer #1369 → Render #1048/#1049, with independent #1236 CPU authoring available in parallel.
+3. **Editable parametric CAD:** #1364 assembly poses and #1377 selected driving dimensions; richer sketch/constraint/assembly requirements remain explicit.
+4. **Original-data interoperability and 2D authoring:** Loader #1362/#1374 and Canvas #1370/#1371/#1372; native authority, saved data and display data remain distinct.
+5. **Coupled physics and usable manuals:** #1349 → named #1179 world contract, independent #1344 and runnable #1247 user examples; no public quality GO from references alone.
+
+Every actual task, bug, deferred validation and consumer adoption belongs in a GitHub Issue. Reuse existing scopes before adding a leaf. The detailed module Wiki and parent Issues record ownership, limits, dependencies, observed commands, original failures, SHAs and next functional outcome. This table does not impose a fixed order.
+
+---
+
+## Preserved earlier snapshots
+
+## Planned complete-source Surface knot receipt ingestion #1374
+
+[1374](https://github.com/barocss/barocss/issues/1374) is prepared ahead of actualCAD1363 adoption. Whole8field source/Model/threeASTarraypatch/selectedandotheraxis/stripreceipts/D1C0nulls remain authority. Eight original inputs810965B,1108storedstation Cartesianunion; idealtensor identity vs actualroundednonexact main/secondary/C0 retained. Native4MiB1M differs from oldCurve2MiB1M and mesh4MiB4M, so fullfamilyproposes14paths with dedicatedfixedcodec, unchangedoldprofiles. Startactualadopt→boundedprivatewhole+codecmeasurement→finalIssue/Wikifreeze→12publicread/fileadmissions per source/emitted+frozenrefusals/DTS. No newSurfacewriter/math/tessellation/globalSolid certificate. #1362continues3disjointproductwriters; no Plannerapproval.
+
+## Loader native and next public contract
+
+#1325 native aa25a365→314de8f3 completed and handed to Integration, exact scoped adoption pending. Source+emitted full bits/files match; fiveaffectedgates0/177strictDTS; realprivateThree18Faces passed. Currentcomposed#1254/#674 remainsUNRUN. #1362 public13path contract is frozen beforecode following actualprivate4positive4native5codec readiness. Root ownsfirstgates; threewritersdisjoint. #1342 planned display corrected to existing Surface-only17x9 plus selected-uniform129 originalWorldCurve IDs on completeModel5; adaptive degree1..3cannotadmit degree4cuts. No newSDK/cap widening or invented filledBand certificate. #801HELD/no productpushPRnpmrelease.
+
 ## Planned next native-family reader — #1362
 
 Root created [1362 complete-source Curve knot insertion ingestion](https://github.com/barocss/barocss/issues/1362) after ALL-state exact-title knot0/refinementonlyclosed792 and native1353consumer audit. Actual1353 code is available at **e95eaeda→d9a4a6203b5c9f4f2114b7fb329a1a024083551a**, nativeed508→6be84ff2 sourceleaf67e06f86 byte-identical. This renderer-free card preserves exact8fieldwholeSource0/Model3/selectedthreeASTpatches/request/provenance/report-onlyvalidator/147stored observations/-0/C0refusals/ideal-versus-rounded difference. Eight authentic result+oracle pins259171B; proposed13paths/fixedold2MiB1McodecREADONLY reuse requires actualprivate measurement. Actual128 capacity stations are ORIGINAL+REFINED union, not refined-only. No new renderer/globalshape/Loftcapacity/G1G2/Solidcertificate.
