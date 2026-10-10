@@ -17,3 +17,7 @@ Firstbuild/firstflow passed. Pre-flowlivevalidation andfinalstale-message/case r
 ## Serial merged availability
 
 Actualmerge `0013d25d826deed9cdc10fadae504732f71692c6` hasparent716e8442 andimmutablechild1db90e7b. Nativeancestry and6/6ownedchildblobs matched. Status: **merged; integration validation pending**. Theoriginal206source0dist/actualGL/file/refusal/rawlabel proof is notnewRootUI/file/recovery/compiledreader acceptance. Current1143nativeSurfacepointinspection isseparate anddoesnotneedTitle setter orunrunUIvalidation; itsfrozen716e8442source remainsconsistent.
+
+## Current local title code and library compatibility
+
+Exact adoption **0013d25d826deed9cdc10fadae504732f71692c6**. [Root receipt](https://github.com/barocss/barocss/issues/1136#issuecomment-6093337508), [current pending app/UI/file checks](https://github.com/barocss/barocss/issues/674#issuecomment-6093337576). Current Node22 library tsc/root/React/CSS build first0 at783f1449. Native source206/dist0/actualGL/title/history/real files remains native evidence. Current app/UI/file/recovery is pending; no entity rename, metadata GL bypass, compiled reader/IME/device acceptance.
