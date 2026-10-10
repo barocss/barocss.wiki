@@ -1,3 +1,14 @@
+## #1296 exact adoption verified; scoped delivery complete
+
+Integration actualnotice: adopted aa036507d4d0465adaf638c1cc5ebb9e4776811a ONLYparentc2fc537c51325a926ed1bed215b6c445a31fb25d. Root localGit independently verified original934d7f03f7195b0523bb8d965081583c17d70e3a -> nativec5242eda232e92f38b28c22843e9229f2c1bbb99 onecommit; all9scopepaths;8exactbase-childblobs and consumerREADMEexactadditivesuffix preservingcurrentcontent; adoptedancestrytrue; originalmanagedexactHEAD/namedbranchclean/allworkingblobs/committed7evidence retained. Single-parentpatchadoption, NOTtwo-parentmerge/nativeancestorclaim.
+
+Scoped savednamedcrop function closes under ownerlifecycle after frozenbuild/types and genuine10-stagegen2fileacceptance plus exactadoption. Originalnative6097439746/#6746097439953 remains attributed: aggregate duplicateupload flow FAILED (actualuploads2/all4GLclean/binding3unbind2 ended bypageclosure, notwholeflowPASS). Do not rewrite that failure. Its inherited terminalDispose gap is owned separate #1304 native4422c9ef4af0f8e4056f5b1ec4dfd66ee1bf9a98 awaitingSECONDadoption.
+
+No new runtime/build/types/browser/SaveOpenPNG executed by this adoption/closureaudit. Exactcurrentcomposedaa036507 acceptance UNRUN, remains #1254 under #674. Gitblobchecks are not runtimevalidation. Completed1296 notredone;1304 exactcurrentadoption verified on itsnotice. Priorpending1283/1284/1285/SVG985/deferred1032/cleanuprefs retained; no productpush/PR/release.
+
+Authorreceipt6097511204/#6746097511624; actualGHstateCLOSEDverified.
+
+
 ## #1304 native delivery: terminal atlas Dispose
 
 Contract Wiki1a3ddaf38e07f3d9d5c19eb21e7c0f7d2cfac01a preceded Issue1304. Authorfreeze f3fdb81460cf169c63c2e680678bc0a7b8e1a157/claim6097429234 preceded code. Exact immutable1296 parent c5242eda232e92f38b28c22843e9229f2c1bbb99 -> single native4422c9ef4af0f8e4056f5b1ec4dfd66ee1bf9a98. Root independently verified onecommit/singleparent/all8base-native-workingblobs/cleanbranch/retainedprior1296evidence. Managed /Users/user/.codex/worktrees/canvas2d-atlas-open-dispose/barocss, branchcodex/canvas2d-1304. Root + THREE transient workers split host/README/build, actualfunctionprobe/focused, and realbrowser/evidence. Independent8ownedpaths: host1README1newevidence6; schema/tree/renderer/core/index/Scene29/document/manifest/rootlock/typeconfig0. Prior1296proof preserved and not replayed.
