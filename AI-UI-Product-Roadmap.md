@@ -45,7 +45,8 @@ native completion, local adoption, integrated checks and publication separately.
 | 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Closed; adopted `02e0267fad027b83ecb2312fd0354abd1b6a4978`, required scoped integrated flow passed | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Closed with observed native startup failure; packet consumed | One reserved/attempted process, zero completed/accepted/useful screens. Named model metadata missing in isolated home; diagnostic stopped the packet before an observed turn start. No retry or live quality/latency/token/billing evidence. |
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
-| 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Claimed; parent `63aeed09c67ffdbc481756bd727d687007993c2a` | Freeze existing selected metadata, verify offline with installed CLI, bind a new catalog digest/path into future packets/argv, stop drift and correct zero-sample evidence labeling. Zero new inference or retry of #495. |
+| 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Native complete `4b67c5f030edf0b85c34f07e01671a0ae80baef9`; serial adoption tracked separately | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
+| 5 | [#1206 catalog-bound actual observation](https://github.com/barocss/barocss/issues/1206) | Exact new packet prepared; additional bounded actual run submitted to owner | Observe the fixed five useful displays once with corrected metadata, retained input/actions, original usage and matched latency. Old #495 packet is spent. |
 | 5 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 6 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
@@ -130,6 +131,39 @@ candidate `02e0267fad027b83ecb2312fd0354abd1b6a4978`; a later develop merge does
 that exact packet or authorize dispatch. The frozen clean checkout and private request remain
 available. No approval response, auth provisioning or model invocation has occurred. Continue
 with the exact approved scope after the owner's decision, preserving the one-run/no-retry limits.
+
+### Actual #495 result and immediate correction — 2026-10-10
+
+The owner directly instructed continuous execution after the concrete packet had been presented.
+Execute recorded that decision and ran the exact command once. [Observed negative result](https://github.com/barocss/barocss/issues/495#issuecomment-6095349820)
+closes #495: native processes attempted1, completed/accepted/useful0. A missing-model-metadata
+diagnostic preceded any observed turn start; the existing stop gate terminated the packet. No
+generated UI, useful latency or billing evidence resulted. The original report's n0
+liveModelEvidence=true reflected authority/mode and is preserved as a reporting defect, not inference.
+Original bytes/digests and first failure remain private; no retry occurred and the isolated auth
+copy was removed while original user auth remained.
+
+Execute immediately created and completed native [#1202](https://github.com/barocss/barocss/issues/1202#issuecomment-6095594106),
+parent `63aeed09c67ffdbc481756bd727d687007993c2a` to child
+`4b67c5f030edf0b85c34f07e01671a0ae80baef9`, seven owned example paths. The affected build,
+one actual browser flow with authored generation, source/snapshot rejection and drift before
+resume passed. An actual CLI0.156.1 decoder accepted the selected0.160.1 metadata/high effort
+under macOS OS network deny and empty unauthenticated homes. --bundled was first found to inspect
+built-ins rather than the supplied catalog; that first assumption and corrected private decoder
+output remain recorded. Corrected preparation itself passed after commit. No inference in #1202.
+
+The new v2 packet fixes model-catalog path/hash, checks bytes before every initial/resume process
+and reports n0 timing evidence as false. [Native #674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6095594285)
+tracks serial adoption independently; wider Root acceptance is not an execution wait gate.
+The [new bounded study #1206](https://github.com/barocss/barocss/issues/1206) freezes candidate
+`4b67c5f030edf0b85c34f07e01671a0ae80baef9`, packet
+`87992268b94fae7c8a09897744c0766aa3f60baa4ba0fc0c6892ceb72deeef51`, catalog
+`279b86ceb2e94966c7c0d7632fdc077036b4060c399f4370945ae4d8ce296859` and experiment
+`8540df1ab4fe9605ccc5dd2be48877636a3902b50d15c97407ac94e7b2ee893a`.
+Its fresh private command/run/scenario is reviewable. An additional once-only maximum-five/900s/
+zero-retry actual invocation has been submitted to the owner because the previous exact allowance
+ended at its first failure. No new approval/auth/inference is inferred from preparation. Offline
+metadata compatibility is not actual account/model access, UI quality, latency or billed cost.
 
 ## Intended product
 
