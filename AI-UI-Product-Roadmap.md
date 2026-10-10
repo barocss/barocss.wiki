@@ -378,6 +378,22 @@ dependency is missing, the Issue records that limit without claiming installatio
 Existing browser proofs remain separate; this gate makes no model, download, npm-publication, current
 moving-head/global1254/674 or release claim. No result has been recorded for #1419 yet.
 
+### Stream JSONL duplicate-member refusal — #1420 active
+
+[Issue #1420](https://github.com/barocss/barocss/issues/1420) records a measured protocol gap at
+adopted Stream source `fb295ad3`: the emitted JSONL decoder accepted one raw root line with both
+`"streamId":"other"` and `"streamId":"good"`, then reported only the last value. Parsed exact-field
+and identity checks cannot see the first member. This is ambiguous input, not an observed production
+exploit. RFC 8259 section 4 recommends unique object names for interoperable receivers.
+
+Execute Render Stream owns a bounded repair from clean local parent `de3b6536`, limited to its
+protocol source/docs and one new focused public-package consumer example. The decoder will refuse
+duplicate decoded member names at any object depth in input and output lines before callbacks,
+including literal/JSON-escaped equivalents and split byte delivery. Equal names in separate sibling
+objects remain valid. Existing limits, valid records and public API stay intact. A focused emitted
+package/Fetch flow will record refusal before final admission and normal valid EOF. No code result,
+serial adoption, current integrated qualification or publication is claimed yet.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
