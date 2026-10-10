@@ -1,3 +1,25 @@
+## C2D123 / #1410 author freeze BEFORE code
+
+Exact ONLY parent `7e6c7d97bdf9c783f3ed16bfa00faf99dddff8c1`, original immutable1407 native with disclosed reset/caption/explicit-zero policy gaps. Clean new plain sparse checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-diagram-open-reset-native`, branch `codex/canvas2d-1410`; all936 package/example baseline working blobs and326 protected source/host/config hashes verified before edits. Common Git config SHA256 unchanged3a063086a1bb05dec4a79002664d015604a80d6ce7e4628ac7873fb6cf500246; sparse skips are new per-worktree metadata only. Existing Node22 dependency runtime will link directly to primary; no install. Source/driver frozen again before browser.
+
+Exactly11 owned paths:
+
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/diagram.html`
+- `packages/barocss-canvas2d/consumer/diagram.mjs`
+- `packages/barocss-canvas2d/consumer/diagram-host.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/diagram-label-open-reset/observation.md`
+
+Root owns two additive READMEs, Wiki/GH, source/driver review, readable screenshot review and sole commit/handoff. Worker /root/parallel_ready_audit owns remaining9 full source/probe/types/build/browser/evidence lane, isolatedport31410/browserc2d1410/dist. No original1407/1406 source/evidence/build changes. Root plus three transient maximum; reviewer read-only. Correction requirements are the published75bbddc,5af7a4f,f1fc43d contracts above, not post-code requirements.
+
+One build/reusedtypes/focused extracted Open and source/emitted zero-pivot admission checks; ONE actual physicalOpen original genuine45082file after2expectedHOST_LABEL refusals, acceptedApply0/dragSavePNG0; all saved Scene/layout/bytes/full1382400 observed-original-frameSHA c4453c3770da63129ca5b7f0a2291cceeeba9f8d3d9f3bf903ba5e349ab92e35, controlreset/profileNULL/fonthelper0; root accurate/readable screenshot before ALL2GL/10callbacks/bootstrap2scratch cleanup. Preserve failures/no accepted replay/source-driver edits after first Open. Sole Integration1407FIRST1410SECOND onceeach, additiveREADME preserveFULLcurrentparent; currentRoot1254/674UNRUN. No productpush/PR/npmrelease/install/pack/performanceGC/contextloss/newpermanentchat/model/cadence.
+
 ## C2D123 / #1410 pre-code zero-pivot admission addition
 
 Independent static review found one more original1407 contract discrepancy: a saved label pivot may be absent or explicit `{x:0,y:0}`, but `readBrowserDiagram` compares against an absent-pivot template and rejects the explicit-zero form. This is a static unexecuted admission limitation; the actual original native file has absent pivots and its runtime receipts stay unchanged.
