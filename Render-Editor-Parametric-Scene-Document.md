@@ -42,3 +42,10 @@ Original XYZ and one node transform/camera changed as one history unit; FIRST ac
 Manifest `/Users/user/.barocss-ai/v3/render-editor-1236-box-document/handoff-c0b80676.json`, SHA `b89e26ef5b6800df7ca316d1c69df3acb3f23f2e6f1586ab6884aa850858b8d8`,21artifacts. Native independent Box stage COMPLETE; one exact aggregate handed to sole Integration, actual adoption/later currentRoot acceptance pending. Public document/data/session additions are separate from Native1380 and earlier Surface1049; current exports/README must be composed. No new dependency/root/lock edits.
 
 Full1236 and actual1183/1184 original52215 graphics gate remain OPEN/unqualified. Box-only/unlit linearRGB profile, no Plane/Sphere auto-admission or nativeCAD/SDF/occupied-volume claims. Renderer admission explicitly not-presented; mutable derived execution is not a backend token. No viewport/gizmo/picking/materialshader/animation/raster proof, alternate execution, responsive/broad campaign or publication follows. Existing userSurface54/52097/prior52 and native1380/source1/popup receipts preserved.
+
+
+## Actual local Box stage adoption
+
+Sole Integration adopted nativec0b80676 at `af214fcca8e444c6bec9833a503b1b71e28245a2`. Direct blob comparison verifies all seven final path blobs equal native. Integration applied five new files exactly and appended the native13-line README/two-line index suffix to currentRenderEditor, preserving1380/Surface1049; current base made those resulting bytes exact. No lock/Render/kiosk edits or provider change. Status merged; integration validation pending. Original native build/source/emitted/DTS/two-file/cold/refusal receipts remain immutable, not currentRoot GUI proof.
+
+Full1236/1183/1184/original52215 raster gate/currentRoot1254/674 remain OPEN. Box parameter file availability is CPU/data only. Plane/Sphere profile expansion and real viewport consumer are subsequent separately frozen stages, not implicit currentBox support.
