@@ -1,6 +1,6 @@
 # Duplicate an authored Canvas2D subtree
 
-Status: PLANNED new functional candidate; no helper implementation or run. Owner: Execute Canvas2D, under #664/#703/#660. Owner selects ready order and freezes exact names, paths and clean native parent before code. Do not interrupt current work or repeat already completed1392/1393/1394/1406/1410 flows.
+Tracking: [#1425](https://github.com/barocss/barocss/issues/1425). Status: PLANNED new functional candidate; no helper implementation or run. Owner: Execute Canvas2D, under #664/#703/#660. Owner selects ready order and freezes exact names, paths and clean native parent before code. Do not interrupt current work or repeat already completed1392/1393/1394/1406/1410 flows.
 
 ## Actual gap and providers
 

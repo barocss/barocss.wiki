@@ -10,7 +10,7 @@ Freeze concrete API/schema/coordinate variables, precision/work/resource/refusal
 
 ## Forward indexed-geometry parameter profile — existing #1236
 
-Read-only currentRoot e7ab6475 audit: ParametricSceneSourceV2 supports six kinds (Box, Plane, Sphere, Torus, Cylinder, Cone). Capsule remains the existing future subclaim; add indexed RoundedBox #1414 to the same #1236 parent rather than creating another language/Scene card. GPU1414 is active with affected build success; its actual functional flow and local adoption are still required before consumer implementation. Existing Source1/SDF RoundedBox #593 is a separate function.
+Read-only currentRoot e7ab6475 audit: ParametricSceneSourceV2 supports six kinds (Box, Plane, Sphere, Torus, Cylinder, Cone). Capsule remains the existing future subclaim; add indexed RoundedBox #1414 to the same #1236 parent rather than creating another language/Scene card. GPU1414 now has actual native74333e3d→8becc7e3 and local adoptiond48d97282092c38b02724c2f6fd563651747e3f0. Author FIRST build/flow0 with14admissions46refusals/two coldchildren-four rows is retained. Provider code is available; this Render consumer implementation/flow remains separate. Existing Source1/SDF RoundedBox #593 is a separate function.
 
 The owner freezes a distinct new parameter-profile discriminator and actual public factories when dependencies are available. Preserve old V0/V1/V2 authored files. Retain original size/radius/segments and shared EngineScene references as authority; regenerate display buffers through the real public geometry factory and Scene admission. No private alternative caps/second Scene model. One future parameter edit→Apply/history→Save→fresh Open→re-edit with genuine refusal retention is the useful scoped result.
 
