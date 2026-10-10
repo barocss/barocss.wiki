@@ -1,6 +1,6 @@
 # Native Surface Display Position on Three Axes
 
-Status: READY bounded Render Editor authoring candidate, not implemented or executed. Parent #1048/#1099, over actual native-file import #1113. Owner selects ready order; no Planner approval gate.
+Status: native verified at740c998e; serial merge and later integrated validation remain separate. Parent #1048/#1099, over actual native-file import #1113. Owner selects ready order; no Planner approval gate.
 
 ## Actual source gap and public dependency
 
@@ -28,3 +28,13 @@ Affected package/app build and ONE new source/API/file/actual permitted browser 
 
 
 Tracking: [#1122](https://github.com/barocss/barocss/issues/1122). UX: [Commercial Editor UI and UX Contract](Editor-Commercial-UX-Contract).
+
+## Native completion and exact observed scope
+
+[Native1122 receipt](https://github.com/barocss/barocss/issues/1122#issuecomment-6092205955): clean accepted parent `1713840d7d0b34239580dbcac29aab3635b79ee0` → child `740c998e87a0c8e8adc0b479ee078f5eb01a429b`, branchcodex/render-editor-surface-position-1122, attached managed worktree. Exactly7owned package/appfiles,1commit; no publicAPI/session/schema/provider/root/dependency edit. Older52047/52049/52051previews/nativefailures are preserved.
+
+Private raw-text NativeSurfacePosition controls use existing setDraftDisplay. Invalid syntax/nonfinite drafts becomeNaN, finite out-of-range values staynumeric; existing dirty/preparation/Apply-and-continue guard refuses, in-panelApplydisabled. Rawtext/focus stays through otheraxis/source/import/Help changes; Discard/Open/history sync acceptednumbers. Axis-specific errors are separate from source/previewnotices. Position/XYZ/sceneunits stay in taskcontrols; conversion/nativeauthority/limits stay in collapsed/menuHelp/manual. No geometrycoordinates/sourceassociation revision change follows displayplacement.
+
+First affectedpackagebuild0, appbuild0 and first actualsource/API/nativefile/ChromeGLflow0 atcleanchild; firstfailures:none. Bundle204source/0dist, fivepurecandidate refusals. Actual1771-byte1113file holds2Surfaces/Curve/rear. X.7Apply4 andY.4Apply5 independentlymoveSurfacepixels; Z-.3Apply6, Undo7/Redo8. Drafts do notrender. Rawminus/empty/bad/Infinity/1001/partialexponent retain8/livepixels/focus; physicalminuscorrection and SaveApplyrefusal/Cancel/Help/import/projectCancel/Discard/return preserve the correct raw/acceptedauthority. Axis1000passesfieldbounds thenreachestransformedmeshboundsrefusal, retaining8/frame/raw. Actualthirdbuffer allocation refusal atX-.9 retains8/fullpixels; Retry9 andY.6Apply10 succeed. Ratio.1/source/camera/Sphere/fullasset/source-revision1 remainexact. Genuine1780-byteSave10→freshnativepickerOpen→XYZrestore→X-.5Apply11→Save/coldpreparation retainsfull3objects/weights/native signedzero. Bothpageerrors[]. Actualnormal/coordinatefailure/retainedfailure screenshots were inspected inside this sameflow; ownedbrowser/serverclosed.
+
+Immutable manifest `/Users/user/.barocss-ai/v3/render-editor-1122/handoff-740c998e.json` records7nativeblobs/log/file/imagehashes. Actualfiles/screens/receipt are under `render-editor-1122/evidence/first-native-flow/`. This is nativeactualsource/app proof plus emittedbuild, not compiledreader, globalgeometry/device/IME/recoverycertification. Newrawstrings are editingpresentation only; files continue the current numericdocumentformat. Whole1048multiassetViewer/1049appearance and plannedcommercialrename/duplicate/remove/assetreplacement remain separate scopes.
