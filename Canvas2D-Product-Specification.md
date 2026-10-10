@@ -1,3 +1,49 @@
+## C2D121/#1406 and C2D122/#1407 author freeze BEFORE claims/code (2026-10-11 KST)
+
+Functionalcontract17aef20df0dd03e4fa29da3b6d54d79a71526763 preceded both directIssues. Independentcontractreview GO; pending-font-to-drag race/5sfonttimeout/exactcoldglyphpolicy were fixed BEFOREpublication. All-constant fullpath M0,L0 is schemaINVALID_SCENE; constant selected L insideotherwise drawablepath is UNSUPPORTED_FEATURE, preservingfullvalidationprecedence.
+
+ExactadoptedparentBOTH `572ca35de6581b634c11919de9a1881bf5a72d28`. #1406 branchcodex/canvas2d-1406 NEWplain `/Users/user/.barocss-ai/v3/wt/canvas2d-path-split-native`; #1407 branchcodex/canvas2d-1407 NEWplain `/Users/user/.barocss-ai/v3/wt/canvas2d-diagram-browser-labels-native`. Eachclean/all925ownedpackage+examplebaselineblobs/all324protectedsource-host-config hashes frozen in /tmp/c2d{1406,1407}-before.json (actualcollectorcounts authoritative). Root+twoFULLworkers plus independentthirdreview; sources/consumers/buildoutputs/browserports31406/31407 are disjoint. Commonindex/packageREADME may be changed only by root in their ownseparatecheckouts; no sharedsourcewrite. Workerowns14 remainingpaths perIssue, rootowns2 additivepackage/docs paths perIssue.
+
+Exact16paths each follow. Ownershipclaims MUST follow this publishedfreeze BEFOREanyproductcode. Rootreviews source/probe/approveddriver before navigation; SavefullRETURN→rootnativefileproof→SEPARATEphysicalupload1 and screenshotRETURN→rootinspect→terminalAPIcleanupBEFOREclose. ONE affectedbuild/finaltypes/focusedprobe/actualflow each; allfirstfailures retained/no acceptedreplay. Rootsolecommit/handoff; soleIntegrationexactadoption/current1254/674UNRUN. Original1392/1393/1394pending and1386CLOSEDproof remainimmutable. No productpush/PR/npmrelease/install/newpermanentchat/model/cadence.
+
+### #1406 exact owned paths
+
+- packages/barocss-canvas2d/src/path-split.ts
+- packages/barocss-canvas2d/src/index.ts
+- packages/barocss-canvas2d/README.md
+- examples/canvas2d-scene/path-control-editing/main.mjs
+- examples/canvas2d-scene/path-control-editing/controls.mjs
+- examples/canvas2d-scene/path-control-editing/index.html
+- examples/canvas2d-scene/path-control-editing/README.md
+- examples/canvas2d-scene/path-control-editing/public-types.ts
+- examples/canvas2d-scene/path-control-editing/tsconfig.json
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/probe.mjs
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/focused.json
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/browser-flow.js
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/browser-observations.json
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/saved-document.json
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/screenshot.png
+- examples/canvas2d-scene/path-control-editing/evidence/path-split/observation.md
+
+### #1407 exact owned paths
+
+- packages/barocss-canvas2d/README.md
+- packages/barocss-canvas2d/consumer/README.md
+- packages/barocss-canvas2d/consumer/diagram.html
+- packages/barocss-canvas2d/consumer/diagram.mjs
+- packages/barocss-canvas2d/consumer/diagram-host.mjs
+- packages/barocss-canvas2d/consumer/diagram-label-types.ts
+- packages/barocss-canvas2d/consumer/tsconfig.diagram-label.json
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/probe.mjs
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/focused.json
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/browser-flow.js
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/browser-observations.json
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/saved-document.json
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/exported.png
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/restored-screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/diagram-browser-labels/observation.md
+
 ## Two independent Canvas2D continuation contracts BEFORE Issues/code (2026-10-11 KST)
 
 Fresh ready audit found no unimplemented Canvas2D-owned slice. Completed1392/1393/1394 remain immutable/pending;1386 actualadoption572ca35 is verifiedCLOSED. Currentlocaldevelop1614fdf9 has no Canvas2D/example delta since572ca35. Both new tasks use that fixed adoptedparent and available public APIs, with no siblingnative dependency or integratedUI wait. Source/roadmap/all-state duplicates and independent contract review precede this publication. Root will create direct Issues, freeze exactparent/ownership/claims BEFOREcode, then run two full transient workers concurrently plus independentreview in disjoint source/build/browser outputs. No native completion or acceptance is claimed by these contracts.
