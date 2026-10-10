@@ -1,6 +1,6 @@
 # Native Surface Display Position on Three Axes
 
-Status: native verified at740c998e; serial merge and later integrated validation remain separate. Parent #1048/#1099, over actual native-file import #1113. Owner selects ready order; no Planner approval gate.
+Status: merged at1b8707a8; integration validation pending. Native740c998e execution remains separate. Parent #1048/#1099, over actual native-file import #1113. Owner selects ready order; no Planner approval gate.
 
 ## Actual source gap and public dependency
 
@@ -38,3 +38,7 @@ Private raw-text NativeSurfacePosition controls use existing setDraftDisplay. In
 First affectedpackagebuild0, appbuild0 and first actualsource/API/nativefile/ChromeGLflow0 atcleanchild; firstfailures:none. Bundle204source/0dist, fivepurecandidate refusals. Actual1771-byte1113file holds2Surfaces/Curve/rear. X.7Apply4 andY.4Apply5 independentlymoveSurfacepixels; Z-.3Apply6, Undo7/Redo8. Drafts do notrender. Rawminus/empty/bad/Infinity/1001/partialexponent retain8/livepixels/focus; physicalminuscorrection and SaveApplyrefusal/Cancel/Help/import/projectCancel/Discard/return preserve the correct raw/acceptedauthority. Axis1000passesfieldbounds thenreachestransformedmeshboundsrefusal, retaining8/frame/raw. Actualthirdbuffer allocation refusal atX-.9 retains8/fullpixels; Retry9 andY.6Apply10 succeed. Ratio.1/source/camera/Sphere/fullasset/source-revision1 remainexact. Genuine1780-byteSave10→freshnativepickerOpen→XYZrestore→X-.5Apply11→Save/coldpreparation retainsfull3objects/weights/native signedzero. Bothpageerrors[]. Actualnormal/coordinatefailure/retainedfailure screenshots were inspected inside this sameflow; ownedbrowser/serverclosed.
 
 Immutable manifest `/Users/user/.barocss-ai/v3/render-editor-1122/handoff-740c998e.json` records7nativeblobs/log/file/imagehashes. Actualfiles/screens/receipt are under `render-editor-1122/evidence/first-native-flow/`. This is nativeactualsource/app proof plus emittedbuild, not compiledreader, globalgeometry/device/IME/recoverycertification. Newrawstrings are editingpresentation only; files continue the current numericdocumentformat. Whole1048multiassetViewer/1049appearance and plannedcommercialrename/duplicate/remove/assetreplacement remain separate scopes.
+
+## Serial merged-code availability
+
+Actual local merge `1b8707a887c29ca5bd007fe3e190f1f834aad78d` has parents `d22f62de08c12cf49dd2a7cb0f856098c09761c1` and immutable native `740c998e87a0c8e8adc0b479ee078f5eb01a429b`. Render Editor verified native ancestry and7/7exact child file identities. Status: **merged; integration validation pending**. This read-only check adds no new Root build/UI/file/recovery or compiled-reader flow. First native build/flow/source/file/field/history/refusal/Help receipts are retained. Third-buffer null is a controlled actual-WebGL createBuffer injection, not a natural device failure. Author checkout and52047/49/51/53previews remain preserved. Current1113+1122code is available for nextboundedwork; later integrated current-provider checks stay under1122/674. No1099restoration/globalgeometry/device/IME/rotation-scale-gizmo or full1048composition claim is inferred.
