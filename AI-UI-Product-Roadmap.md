@@ -35,11 +35,16 @@ The owner requested continuous Wiki roadmap updates, duplicate-checked Issues an
 execution. Existing Execute Render continues its owned renderer/examples work. Integration owns
 serial product adoption. Update this queue after each native result and adoption receipt.
 
+The owner's continuation rule is explicit: after one Issue completes, select and start the next
+ready Issue without a routine confirmation. Check dependencies and duplicate/active claims first.
+Leave adoption/authority-dependent Issues open and progress an independent ready task. Record
+native completion, local adoption, integrated checks and publication separately.
+
 | Order | Work | Current state | Evidence required |
 |---|---|---|---|
 | 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Native complete `e994b89b5f007638e1bb02b7f2468942c4b08c71`; serial adoption/verification pending | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Exact live authority pending; old candidate/digests are historical | Prepare a new committed candidate/packet, freeze scenario/model/settings/budget, then observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. |
-| 3 | Host state and replacement/recovery | Select a concrete gap after current receipts | Stable IDs, typed actions, permission/idempotency boundaries, last valid screen and retained user input. Reuse #488–#491 and existing renderer rather than add another state engine. |
+| 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Claimed; independent of #1171 adoption and #495 live authority | Actual browser lost topic `Unsent 차 두 잔` on same-page remount at unchanged revision1. Restore only the same host lineage/baseline; invalidate on host change/Restart. Owned lifecycle and foreign runtime must remain intact. |
 | 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 5 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
