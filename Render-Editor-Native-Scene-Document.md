@@ -44,3 +44,10 @@ Source/emitted each passed21own-data/native/ref/visibility/material/camera/light
 Manifest `/Users/user/.barocss-ai/v3/render-editor-1380-native-document/handoff-096fdf2d.json`, SHA256 `11ee08782a65c7589726f53d29e50f02ef75a375242e2bcdb83fbd9263de0662`,21artifacts. Native leaf COMPLETE; oneaggregate handed to Integration, exact localadoption and later integratedvalidation pending. @barocss/cad-interop library link/lock reconciliation and currentindex/README composition remain solelyIntegration-owned. Parent618 does not include the separately adopted renderedSurface549/256714a2; do not replace newer exports.
 
 Full1048/1049 and realViewer1369 transaction remain OPEN. No posedGPUcoords/frame/pixels/recovery/wholeOpen or source-family/widening claim. Original52215 denial/Source1identity/popup-save limits and current1254/674 remain separate. Currentuser Surface preview54/52097 and prior52 are retained.
+
+
+## Actual local adoption
+
+Code adoption `74667264d54061e6ffd851ad8fcc53245c72b892` reconciles native618→096fdf2d, onecommit/eightpaths. Six ownedfiles match exact nativeblobs; currentindex/README compose native suffix with adoptedSurface1049. Separate lock registration `7a41ab5e9cb58a1fcbc3dfe25049ac4b6abe61c9` adds only the declared cad-interop library link; existing lock bytes/Render/kiosk remain preserved. [Actual receipt6100394824](https://github.com/barocss/barocss/issues/1380#issuecomment-6100394824).
+
+Status merged; integration validation pending. Native CPU/filesystem evidence unchanged; realViewer1369 and full1048/1049/wholeGPUOpen/currentRoot1254/674 remain separate. Next independent existing1236 original Box/EngineScene CPU document stage preserves this native CAD authority and does not bypass the denied mesh renderer.
