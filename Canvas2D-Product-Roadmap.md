@@ -448,3 +448,7 @@ First read-only common checkJs found17 existing consumer annotations ending at S
 ## Prepared Stage D continuation: explicit multiline labels
 
 [Multiline browser labels](Canvas2D-Multiline-Browser-Labels) fills the actual LF/layout gap left by #1170. One title/status block remains one original saved label and one selectable node. The additive helper reuses host-ready font and RGBA/layout APIs; no scene version change. A fresh all-state audit found no matching implementation Issue. Exact API/math/budgets/owned files are frozen by Canvas before code, followed by one affected build and a short actual label/file/edit/refusal flow. This is a substantive reusable text capability, not a replay of completed single-line receipts. Module order is autonomous; broader design-tool text capabilities remain open.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual995/996/1052/1115/1150/1167/1170 adopted. Current Scene28/initialScene/game/publictext/printable coexist; old contracts and includes retained. Current types/fonts/GL/file/PNG pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.

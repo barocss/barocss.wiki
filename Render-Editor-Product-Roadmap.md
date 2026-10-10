@@ -797,3 +797,7 @@ General selection additionally needs [#1187 original-scene triangle ray queries]
 A future executable editor child must retain original geometry, node/resource IDs and references, local transforms and declared scene/color profile; provide task-focused object tree and Add/Remove/Duplicate; distinguish tree selection from actual pointer selection; and connect drafts, complete Apply/history and Save/Open/re-edit to actual renderer admission. Mutable prepared buffers are not original authoring data. CAD source remains native authority and the reusable package stays separate from the shadcn app. Freeze exact APIs/paths/dependencies and one real authoring/file flow when those provider contracts are actually ready.
 
 Status: **planned dependency refinement**, not an implemented generic editor or a commercial acceptance result. This supports the full Blender-level workflow above; the current prototype does not redefine that target.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. CurrentcameraUI/UseCancel/refusal/file/recovery pending; nextstructuredauthoring staysactualprovider-bound. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.

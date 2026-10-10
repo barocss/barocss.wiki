@@ -409,3 +409,7 @@ decision ends AG-UI research at these findings. Adapter/package work and fixed-e
 are deferred: no further investigation, implementation, experiment or automatic follow-up assignment. Default SSE cannot resume a broken stream; Spec validation, host data/action authority,
 request/revision checks and cancellation continuity remain application responsibilities.
 No new dependencies, model calls, product integration or release changes occurred.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1171usageobservation-onlypacketreport code adopted; acceptance/stop/publicstatus unchanged,no calculatedcost/aggregatetokens. Nativeinjectedmodelcalls0,currentreportflowpending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
