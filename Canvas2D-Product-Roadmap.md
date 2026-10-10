@@ -270,3 +270,7 @@ Canvas2D의 소유 경로는 `packages/barocss-canvas2d/**`와 `examples/canvas2
 
 
 **#1037 현재 작업 경로:** 두 managed checkout이 연속으로 없어진 것을 확인했다. 각 root에는 이름 파일만 남았다. 제거 원인은 확인하지 못했다. 원본 branch `codex/canvas2d-1037`와 native `5f24d057`는 보존됐다. 같은 브랜치를 별도 Git worktree `/Users/user/.barocss-ai/v3/wt/canvas2d-application-1037-native`에 복구했다. clean 상태, exact parent ab81aac, 원본 커밋과 전체 tracked 파일의 차이 없음, committed evidence 9개를 확인했다. [현재 경로 기록](https://github.com/barocss/barocss/issues/1037#issuecomment-6084629804). Integration은 이 경로를 사용한다. 기존 실행 영수증은 유지하며 복구를 새 실행 검증이나 통합 완료로 표시하지 않는다.
+
+## #1109 local availability and current library build
+
+Exact adoption **783f14493b9b42c042a9e807bac6adf7299e0bf2**, native5783b023→5c07610c/43 exact blobs;1054 prerequisite present. Current Node22 library tsc/esbuild build first0/226.9KB. [Root receipt](https://github.com/barocss/barocss/issues/1109#issuecomment-6093337507), [current consumer/GL/file/PNG/context checks](https://github.com/barocss/barocss/issues/674#issuecomment-6093337521). Image-only RGB12/Scene27 identity reset preserves alpha/assets/hit/mask2 and envelope1. Recovered checkout and retained14 native evidence files are not new Root functional proof. Native software ANGLE, interior-color tolerance, resource/context/injected127 limits stay separate. Status merged; integration validation pending.
