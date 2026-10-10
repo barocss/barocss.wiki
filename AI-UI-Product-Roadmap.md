@@ -385,9 +385,10 @@ narrower whitespace-only failure remain in the Issue. Node22 emitted build passe
 outside-workspace installed bundles compared byte by byte and matched at SHA256`1b26d5a2...` /
 214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
 opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
-its new digest has been offered to serial Integration. Runtime composition of this digest,
-moving-head/global1254/674 validation, other dependency layouts, publication and release remain
-separate.
+Integration adopted its exact four-path delta at local develop`e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a`.
+The independent #1419 docs-only child is not included in that merge. Runtime composition of the
+new digest, moving-head/global1254/674 validation, other dependency layouts, publication and release
+remain separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
