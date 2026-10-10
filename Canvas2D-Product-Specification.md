@@ -1,3 +1,7 @@
+## Latest implementation lifecycle / #1245 closed
+
+Verified owner lifecycle in [[Issue-Delivery-and-Validation-Lifecycle]] and Planner relay: close a scoped delivery after frozen function, actual affected author build, one meaningful actual flow and exact serial adoption. Deferred integrated checks belong to #1254 under #674. Do not close missing functions or unadopted native work. Integration closed #1245 with receipt6096745013 after exact85b8 adoption/all16 blobs/retained native6096598537. CLOSED is verified; composed runtime checks remain unrun. No new validation ran in closure audit. #1258/#1249 remain unadopted native complete; Integration pending. This replaces old1245OPEN wording only.
+
 ## Native complete #1258 C2D95 — rejected URL response stream release
 
 Exact adopted parent **02bf0206a5850649cdba6f58d7523f48ea3738ff → single native9bc23a24fc03ab2e4ca09cbf979ff6d50b484e8e**. Branch codex/canvas2d-1258; clean managed /Users/user/.codex/worktrees/canvas2d-url-stream/barocss. All13 owned package paths: URL loader1, README2, types/config2, evidence8. Existing #785 URL host/proof and decoder/schema/tree/renderer/index/Scene29/document/envelope/manifest/root/lock unchanged. Wiki ede62cf before directIssue1258/Planner ONLY1258; author freeze c997dec/6096740194 before code.
