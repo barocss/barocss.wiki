@@ -818,3 +818,10 @@ Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. Currentcamera
 Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
 
 1196 qualification6095643530 separates the no-op build from the actual build:library pass.1205 evidence is current1280x720 desktop only; no further responsive/minimum campaign was run.
+
+
+## Immediate shared code availability — 2026-10-10
+
+- [#1210](https://github.com/barocss/barocss/issues/1210#issuecomment-6096069744): `d70038282aafa05c55599302a3155bd4103e97e7`, exact `f0be3eaf38873e66e45bd1fcb822e36ef60d46d4` → `dcdf665fc38878e43c27b868872a2f7fb8421fd0`, 2 commits/14 owned paths. Compiler-backed structured6kind Source tools and hidden invalid guard. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
+
+[Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
