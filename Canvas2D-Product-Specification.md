@@ -1,3 +1,8 @@
+## #1220 author freeze before code
+
+Wiki functional4833031 preceded directIssue1220/PlannerONLY1220. Exact clean adopted parent d70038282aafa05c55599302a3155bd4103e97e7; branchcodex/canvas2d-1220; managed /Users/user/.codex/worktrees/canvas2d-capture-1220/barocss. Public method captureImageAsset():ImageAssetInput follows frozen C2D89 math/budgets/errors. Own src/renderer.ts,README.md,consumer/README.md,consumer/capture-image.html,mjs,capture-image-types.ts,tsconfig.capture-image.json,evidence/capture-image/{probe.mjs,focused.json,browser-flow.js,browser-observations.json,saved-document.json,exported.png,screenshot.png,observation.md}. Source/default and compiledroot declarations checked, no new index export required. ExistingPNG/document/sourceScene retained. Browser port31220; source64x32DPR2/target128x64DPR1, transparent/opaque/partialRGBA asymmetric quadrants, independent premultiplied conversion and derived asset reupload oracles. One source capture and repeated independent capture, asset copy mutation isolation, known perSpritehits, actual derived Save/freshphysicalONEOpen/restoredSpriteedit/PNGdecode/resources0. Disposal/lost/backing mismatch/oversize beforedrawread probes and actual loss/restoration. No1207 runtime dependency/schema version conflict. Firstfailures retained; native and composed merged proof separate. FunctionalWiki firstpushrace repairedfetch/rebase4833031 beforeIssue.
+
+
 ## C2D89: capture an accepted renderer as an owned image asset
 
 ### Result and source gap
