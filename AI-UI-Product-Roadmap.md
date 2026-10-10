@@ -28,7 +28,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/types/Fetch browser PASS; global checks separate |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped c5e009d6 package PASS; delayed host-run ownership1387 scoped fb295ad3 PASS; global checks separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f/adopted4355910f; narrow new-digest Runtime consumer PASS |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped integrated recovery separate |
 
@@ -332,6 +332,20 @@ Stream is independently checking existing1387 delayed host-run ownership's adopt
 Compiler is checking for concrete ready owned work after1413; no speculative feature is selected by
 this coordinator update. All package lanes were observed active. The next receipts must distinguish
 these two exact bounded follow-ups from whole moving-HEAD or global1254/674 acceptance.
+
+### Delayed host-run ownership #1387 — scoped adopted-checkpoint PASS
+
+[Exact follow-up receipt](https://github.com/barocss/barocss/issues/1254#issuecomment-6103409658) and
+[#1387 result](https://github.com/barocss/barocss/issues/1387#issuecomment-6103410898) qualify fixed
+fb295ad30d5ee09cac79c45c98391a32fbde91f2. Fresh Stream emitted build, syntax/public export staging/
+type consumer and one actual Chrome host-run flow passed: A reached validEOF but final callback was
+held; B superseded and saved once; released A refused before host write; invalid-tail C never entered
+final admission. Owned response/listeners removed, server active0/page errors0/external0/provider0.
+Isolated tracked source clean. The first launch stopped before browser start because an older
+Playwright path was absent; installed1.62.0 supplied the passing flow with no download. Original setup
+failure is retained. This is bounded in-memory host current-run admission, not durable transaction,
+current movingHead/global1254/674/provider/CSP/release acceptance. Runtime1416's independent scoped
+recovery gate at the same frozen checkpoint is still executing at this coordinator update.
 
 ## Shared definition native result — #1126
 
