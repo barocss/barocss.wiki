@@ -1,3 +1,16 @@
+## #1304 exact SECOND adoption verified; scoped delivery complete
+
+Integration actualnotice: adopted12a9b264ff7ba3c1779caa5286ab021c368039db ONLYparentaa036507d4d0465adaf638c1cc5ebb9e4776811a, after #1296 FIRSTadoption. Root independently verified nativec5242eda232e92f38b28c22843e9229f2c1bbb99 ->4422c9ef4af0f8e4056f5b1ec4dfd66ee1bf9a98 onecommit/all8scopepaths/7exactbase-childblobs + consumerREADMEexactadditivesuffix preserving1296andearliercontent. Adoptedancestrytrue/originalmanagedexactHEAD/namedbranchclean/allworkingblobs/prior1296committedevidenceexact. Single-parentpatchadoption, NOTtwo-parentmerge/nativeancestorclaim.
+
+Frozen terminalDispose correction delivered under scopedownerlifecycle: affectedNode22build/common/scopedtypes, sourcecompiled14controlledcases, ONEactual7-stage nativehashDisposeflow and exactserialadoption. Originalnative6097493807/#6746097493996 retains twoactualGLcontextscreateddeleteequal/native0/error0 and exactpointeridentity1add1removeactive0. In-flightnativehashcandidateCANallocatebeforeguardcloses; lateentryalloc0. CONTROLLEDFileDOMevent is not physicalchooser/latencyproof.
+
+#1296 originalaggregate duplicateupload failure staysFAILED: actualuploads2/all4GLclean/binding3-unbind2 ended bypageclosure, NOTAPIwholeflowPASS. This correction is a separate focused flow, not originalsavedframe replay. #1296 scopedCLOSEDauthor6097511204/#6746097511624 retained.
+
+NOnewbuild/types/browser/runtime/SaveOpenPNG executed by this closureaudit. ExactcurrentRoot12a9b264 composed acceptance #1254/#674 UNRUN. Close1304scopedimplementation; originalproof/failures/currentvalidationboundary preserved. Pending1283/1284/1285/SVG985/deferred1032/cleanuprefs remain; no productpush/PR/release.
+
+Author6097518220/#6746097518715; actualGHstateCLOSEDverified. Both1296and1304scopedCLOSED, originalfailuresretained; currentcomposedUNRUN.
+
+
 ## #1296 exact adoption verified; scoped delivery complete
 
 Integration actualnotice: adopted aa036507d4d0465adaf638c1cc5ebb9e4776811a ONLYparentc2fc537c51325a926ed1bed215b6c445a31fb25d. Root localGit independently verified original934d7f03f7195b0523bb8d965081583c17d70e3a -> nativec5242eda232e92f38b28c22843e9229f2c1bbb99 onecommit; all9scopepaths;8exactbase-childblobs and consumerREADMEexactadditivesuffix preservingcurrentcontent; adoptedancestrytrue; originalmanagedexactHEAD/namedbranchclean/allworkingblobs/committed7evidence retained. Single-parentpatchadoption, NOTtwo-parentmerge/nativeancestorclaim.
