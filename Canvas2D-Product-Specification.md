@@ -1,3 +1,17 @@
+## 2026-10-10 C2D85 / #1186 native 완료 — 명시적 여러 줄 라벨
+
+기존 READY #1186을 선택했다. Wiki 기능 계약af2ea6d→3d495bc와 작성자 API freezefbd6580/댓글6094792794를 코드 전에 게시했다. exact adopted parent `405997eb6ac55644139646af26ffd0e0c32ad8da` 위 single native **`d54063cde6a1955d19c1f110e278a1ad59666b00`**다. branch `codex/canvas2d-1186`, cleanmanaged `/Users/user/.codex/worktrees/canvas2d-multiline-1186/barocss`. 17개 소유 package 경로, 그중 evidence9개다. [실행 기록6094871053](https://github.com/barocss/barocss/issues/1186#issuecomment-6094871053). 상태는 **native complete; Integration pending**, OPEN이다. 이전 prepared/noimplementation 문구는 이 실행 결과가 대체한다.
+
+공개 synchronous `rasterizeBrowserMultilineText`와 옵션/결과/line 타입을 추가했다. LF로 나눈 printableASCII1..4줄, 총128UTF16(LF 포함), 줄별 nonspace와 required positive finite lineAdvance를 검사한다. 줄별 baseline/원본문자범위/measuredadvance와 maxadvance를 반환한다. 전체 ink를 outwardround+2padding/DPRceil로 묶고 기존1024x256/1MiB 한도를 적용한다. 한 copiedRGBA/wholelabelquad/원본문자열이다. 겹치는 양의 간격은 source-over 순서대로 그린다. 하나의 multiline scratch는 finally0x0로 종료한다. 기존 단일 줄의 입력·기본 오류·출력은 유지한다. 기존 font/candidate/generation/host와 복원 publicglyph.setLayout을 재사용했다. schema/tree/renderer/Scene28/document/envelope/shader/manifest/root/lock 변경은 없다.
+
+Node22.22 영향 빌드238.0KiB, scopedsourcehost checkJs+compiledroottypes, 집중62거부/무DOM admission·syntheticmetrics·복사·cleanup/getter0 통과. 무DOM admission과 syntheticmetrics는 실제 raster 실행이 아니다. 기존119producer/pack캠페인은 실행하지 않았다.
+
+실제 Chromium148/softwareANGLEWebGL2,320x144DPR2/640x288, 한 기존host 흐름9stages/9realpointer. Canvas2D→Balance LF -$20을 한Label/208x126RGBA104832bytes로 표시했다. 두 줄 interior white255/Label과 interline32,40,56,255/Back을 확인했다. 실제12invalid/font/oversize 호출은 기존tree/text/allbytes/layout/frame/candidate를 유지했다. 그중9개는 scratch 전이고 getter0이다. 나머지3개는 scratch0x0/drawdelta0이다. 거부는 Save 전에 실행했으므로 별도 serialized-file-history 시험을 주장하지 않는다. 같은page의1/4줄/fractionalDPR/0.5overlap 준비와 singlehelper와의1줄RGBA/layout/bounds/advance 동일도 확인했다.
+
+실제140784-byte v1Scene28 Save SHA abcf69554626df51b999dccbd7f9c1cc90b6d1d25a3bac22340330725b82db24, 별도 physicalchooserONEupload/freshcanvas-tree-renderer에서 원문LF·전체104832RGBA·layout·IDs·context·pixelhits가 같았다. Open은 font/helper/scratch를 호출하지 않았다. 복원 publichelper+glyph.setLayout은 Balance를 유지하고 둘째줄-$20→-$25만 변경했다. 첫63232bytes가 같고 secondportion1010bytes가 바뀌었다. 실제13414-bytePNG640x288을 브라우저decode하여 두줄/interline/background4samples exactequal/bitmapclosed로 확인했다. screenshot을 검사했다.
+
+Display4created=4disposed/live0/bind4=4/latepointer9유지. final5actualGLcontexts(4display+PNG1)는 각shader4program2buffer3VAO2texture1FBO0 생성=삭제/nativeis*live0/error0/cap4096이다. RGB/alpha ONE/ONE_MINUS_SRC_ALPHA 유지. Applicationconsole0/0과 CLI4ReadPixelsdriverwarnings를 구분해 보존한다. discardedcontext 제외 없이 한page의 population이다. Ownbrowser/server는 종료했다. 첫 guessedtypepath read실패와 wrongcwd문서write전실패는 수정·기록했다. Native와 merge/currentvalidation/release를 구분한다. Unicode/shaping/namedface/contextloss/performance/pack/install/currentmerged/release는 주장하지 않는다. Integration alone이 exact single native를 채택한다. 이전1170/1167/1150 및 모든 증거/cleanuprefs/deferred1032를 보존한다.
+
 ## #1186 author freeze before code
 
 Selected existing READY #1186. Exact clean adopted parent **405997eb6ac55644139646af26ffd0e0c32ad8da**, including #1170 merge48762561 and #1167 Scene28. Canvas package unchanged since48762561. Branch `codex/canvas2d-1186`; clean managed `/Users/user/.codex/worktrees/canvas2d-multiline-1186/barocss`. Wiki functional contractaf2ea6d→3d495bc preceded Issue; this final author freeze precedes code. Earlier native and merged validation boundaries remain preserved.
