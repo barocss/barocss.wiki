@@ -1,6 +1,6 @@
 # Mixed Object Contextual Inspector
 
-Status: native verified ate30b0bc8; serial merge and later integrated validation remain separate. Bounded child of #1048/#1029. Actual #1122 native740c998e is merged1b8707a8 with later integrated validation pending.
+Status: merged atb92dae92; integration validation pending. Nativee30b0bc8 proof remains separate. Bounded child of #1048/#1029. Actual #1122 native740c998e is merged1b8707a8 with later integrated validation pending.
 
 ## Real user gap and current code
 
@@ -44,6 +44,10 @@ First actualflow stopped because retainedFileCancel app-error overlay intercepte
 ## Local author environment recovery
 
 Later read-only observation found prior Render Editor authorcheckouts absent from productGitworktrees (attachments still listedoldpaths);1130commit and all1130/1122manifest-listedreceiptfiles remainedpresent with unchangedmanifest hashes. Old52055returned404. Cause isnotinferred. One current managedcheckout was recreated at `/Users/user/.codex/worktrees/render-editor-current/barocss`, exactnativee30b0bc8 andclean trackedsource, with existinginstalledexternalpackages/ignoredownworkspace links. After correcting initialmissingaliases and restartingonlyowned52055host, HTML/main/appmoduleHTTP200 confirmed. This is environment/servingreadiness, not newbrowser/GPU/file/recovery execution or duplicateIntegration/nativehandoff. Oldpaths/nativeevidence remain historical; previouslyremovedcheckout previews are not currentlyoperational claims. The ownercapability map and READYtitle1136candidate preservecurrentrole/order/sourceauthority.
+
+## Serial merged availability
+
+Actuallocalmerge `b92dae929e687db4cbbdb620e680fe5ca16d8b98` hasparents `befc7d36f360639d83cd97e5244f8034d34af03f` andimmutablechild `e30b0bc8d65f5883e8a401476e8677fa2a46f8d4`. Nativeancestry and6/6ownedchildblobs matched. Status: **merged; integration validation pending**. Thisreadonlycheck isnotnewRootUI/file/recovery/compiledreader proof. Prioroverlayfailure/driverrepair/source205dist0/actualGL/nativefile receipts remainintact. Restoredauthor currentcheckout stayscleane30b0bc8 and52055HTTPready; thisisservingreadinessonly. NoAPI/session/schema/provider/rootdependency ormixedprofile expansion;1126separate. Nextready1136titleworkflow mayconsumeactualmergedcode, withlater1130/674currentintegratedchecks trackedseparately.
 
 ## Current local availability — #1130
 
