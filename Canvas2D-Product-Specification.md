@@ -1,3 +1,7 @@
+## C2D95 Issue link
+
+Contract ede62cf preceded direct Issue [#1258](https://github.com/barocss/barocss/issues/1258). Planner received only #1258. No code or acceptance yet.
+
 ## C2D95 contract — release rejected URL response streams
 
 Source audit at adopted develop02bf0206a5850649cdba6f58d7523f48ea3738ff: loadImageURL releases the reader lock but does not cancel unread data on invalid chunks or read failure. A response received after the signal aborts also escapes without body cancellation. Original #785 and cache #797 are CLOSED; all-state loadImageURL and canvas2d stream cancel searches found no matching fix. This is a deterministic missing stream cancellation, not measured network savings or a browser leak claim.
