@@ -1,3 +1,15 @@
+## 2026-10-10 #1192 actual merge verified — integration validation pending
+
+Integration adopted exact parent **8edacc932572a1ec97b2d5e463396b7b7efdb2d9 → single native bfd13fee8d9d5edf1161966bc564b197e9f02212** at **1220a073d3c5e358f8de754a5eecc82c5896216a**. First parent **9ffa2208d6bd3a9fea80668b0c58901d6b003249**; second parent is the native. Author local Git independently verifies one native commit, current develop native/merge ancestry, all17 owned package paths, all17 unchanged bases and exact final native blobs. Nine committed evidence files are retained.
+
+Original managed `/Users/user/.codex/worktrees/canvas2d-align-1192/barocss` remains at exactbfd13fee/parent8edacc93, named branchcodex/canvas2d-1192, clean/tracked delta0. [Native receipt6095198757](https://github.com/barocss/barocss/issues/1192#issuecomment-6095198757), original failures, before-code functional/final freeze and English prose correction are preserved. Git/retained evidence audits are not new runtime validation.
+
+Optional multiline lineAlign/typeexport is additive. Absent/explicitleft, singleline/resultshape/Scene28/Application/document/renderer contracts remain. Alignment follows measured advance boxes, not visibleinkedges. Byte-only Open does not infer preparation policy. No schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock delta. Integration record `/Users/user/.barocss-ai/v3/merge-first-20261010/1192/merge.json`.
+
+Status **merged; integration validation pending**, OPEN. Both author and Integration current Root build/types/font/browser/GL/Save/Open/restoredalignment/PNG/lifetime checks remain UNRUN. Native softwareANGLE proof does not certify composed merged head. Track exact1220a073 affectedbuild/scopedsourcehost+compiledroottypes/currentleft-center-right pixels/defaultretention/freshphysicalfilebytes-layout-IDs-context/restoredpublichelper-setLayout/serializedrefusalretention/PNG/disposal in #674. Do not redo completed1192 or revive preparation/dependency waiting. Existing next owned ready Issue audit found no unimplemented child;985nativepending and1032deferred remain preserved. No newIssue/Plannernumber/productpush/PR/npm/release.
+
+[Author adoption6095249234](https://github.com/barocss/barocss/issues/1192#issuecomment-6095249234). [Exact merged follow-up6095249411](https://github.com/barocss/barocss/issues/674#issuecomment-6095249411). This latest status supersedes native-only Integration pending; native execution scope stays historical.
+
 ## 2026-10-10 C2D86 / #1192 native complete — multiline alignment
 
 Exact clean adopted parent **8edacc932572a1ec97b2d5e463396b7b7efdb2d9 → single native bfd13fee8d9d5edf1161966bc564b197e9f02212**. Branch `codex/canvas2d-1192`; clean managed `/Users/user/.codex/worktrees/canvas2d-align-1192/barocss`. Seventeen owned package paths/nine committed evidence files. Functional contractd132b2b and final authorfreeze1e513ae /6095128947 preceded code. No schema/tree/renderer/Scene28/document/envelope/shader/manifest/root/lock delta. Sourcecode/host/rootexports/types/docs/evidence only. Integration alone adopts this native once.
