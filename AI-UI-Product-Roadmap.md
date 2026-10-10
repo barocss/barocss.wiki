@@ -406,8 +406,21 @@ Node22 emitted Stream build, public package staging and declaration consumer pas
 Fetch/decoder flow refused five top-level, escaped and nested duplicate controls before delivery,
 retained valid sibling names and split UTF-8, and completed three valid snapshots with one final
 admission; invalid Fetch had zero final admissions. Model calls0. No browser campaign was repeated.
-The original accepted-duplicate probe remains the before evidence. Sole serial Integration adoption,
-current integrated verification and publication are still pending.
+The original accepted-duplicate probe remains the before evidence. Integration adopted this exact
+four-path native delta as local `ebae6a1409467638b3c2aeaac7049991c368180e`; current integrated
+screen/Save/Open/recovery verification and publication remain separate.
+
+### Stream outside-workspace installed consumer — #1424 active
+
+[Issue #1424](https://github.com/barocss/barocss/issues/1424) freezes the next Stream-owned
+qualification from clean native parent `15210cce85f757e72485ac33df3f04144748f08d`. Prior
+Stream examples used staged emitted packages; they did not install a packed Stream tarball in a
+consumer outside the workspace. This check will use Node22, local public Render/Server/Kit tarballs
+and an offline install, then exercise installed protocol/server/Fetch imports and one TypeScript
+declaration consumer. Only `examples/render-stream-package/installed-consumer-flow.mjs` and
+`examples/render-stream-package/INSTALLED-CONSUMER-EVIDENCE.md` are in the frozen edit scope.
+Package-source repair requires a separate scope if the installed consumer finds a defect. No
+installed-consumer result, current integrated acceptance or publication is claimed yet.
 
 ## Shared definition native result — #1126
 
