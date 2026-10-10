@@ -392,7 +392,17 @@ duplicate decoded member names at any object depth in input and output lines bef
 including literal/JSON-escaped equivalents and split byte delivery. Equal names in separate sibling
 objects remain valid. Existing limits, valid records and public API stay intact. A focused emitted
 package/Fetch flow will record refusal before final admission and normal valid EOF. No code result,
-serial adoption, current integrated qualification or publication is claimed yet.
+serial adoption, current integrated qualification or publication was claimed at selection.
+
+[Native #1420 receipt](https://github.com/barocss/barocss/issues/1420#issuecomment-6103466002)
+now binds clean local parent `de3b6536748a9eda9e5e33a847021d7d81c940b5` to clean native
+`15210cce85f757e72485ac33df3f04144748f08d`. Exactly four Stream package/example paths changed.
+Node22 emitted Stream build, public package staging and declaration consumer passed. The focused
+Fetch/decoder flow refused five top-level, escaped and nested duplicate controls before delivery,
+retained valid sibling names and split UTF-8, and completed three valid snapshots with one final
+admission; invalid Fetch had zero final admissions. Model calls0. No browser campaign was repeated.
+The original accepted-duplicate probe remains the before evidence. Sole serial Integration adoption,
+current integrated verification and publication are still pending.
 
 ## Shared definition native result — #1126
 
