@@ -111,6 +111,20 @@ Read-only checkpoint: committed local Integration `dc6f5006a4603ff9729c867deae34
 
 Currentdependency distinction: ViewerloadNative/setView/pick/visibility/material methods exist in thiscommitted source, but public`replaceNativeScene` from native1061 is absent. Its author implementation and serialcodeavailability are different; it is not an unrunUI validationgate. Material/highlight restrictions remain actual: visiblequalifiedSurface,1..4totalobjects, clearselectedSurface beforebinding. Mixedframe exactfields have no material/lighting/visibility/per-objectpose inputs. These are profile/adoption/authoring gaps, not permission to display invented support or copy provider kernels.
 
+### Exposure type and reusable host/component entries
+
+At the samefixeddc6f5006checkpoint, reuse actual `apps/render-editor/src/app.tsx`/`index.html` for originalsource mode and `mixed-app.tsx`/`mixed.html` for mixed mode. Package`mixed-react.tsx`, `NativeSurfacePosition`, existing session/controller and nativeimport APIs remain reusable; shadcnFile/Edit/Help/guard dialogs are host-owned. Native1130Inspector references are to its immutablee30b0bc8, not currentmergedsource atthischeckpoint.
+
+| Exposure | Current reusable entry | User context / gap |
+| --- | --- | --- |
+| Source-only editing | SourcePanel/actual originalSource1compiler and file/sessioncontroller | Shape creation/coefficients/rotation/colors/background in source; do not imply a structuredproperty writer |
+| Structured authoring | MixedSurface selector/NativeSurfacePosition/color/assetsettings/commonCamera, existingcompleteApply | Originalsource/ref/displayguarded fields;1130nativecontextshows onlyproperties ofselectedkind |
+| Editor workflow | HostFile/Edit/workspace/dialogs; nativeimport; Undo/Redo/codecs/candidatehistory | Maintain select→edit/inspect→preview/Apply→Undo→Save/freshOpen/reedit as one coherent flow |
+| API-only elsewhere | GPUopaquecompiler/qualifiednative rendering/lighting, Viewerfit/pick/visibility, CADqueries/exports | Reuse1048/1049/1029 qualifiedmode/refs/file/limits; missingcallerbridge differs frommissingengine |
+| Current-profile engine prerequisite | Mixedexactframe oneSphere/oneSurface, no Curve/material/visibility/lighting/individualpose inputs | Additionalsame-framefunction needs namedproviderextension; don'thide anotherbackend behindunsupportedUI |
+
+Sourceanchors: GPU`src/index.ts`56–65 and`mixed-depth-frame.ts`16–20,83; CAD`src/index.ts`161–169,186–196; Viewer`src/index.ts`941–963(material),1205(visibility),1229(fit),1477(camera),1506(pick),21/282–298(lightingconstruction options). `setView` takescamera; constructorlighting options are not a claimedliveViewerlightsetter. Editor`mixed-frame.ts`33–60 shows actualsourcequalification/tessellation/preparation;1130`mixed-react.tsx`localtarget/hiddencontrols are nativeauthorUI. Theseanchorsgroup validators/helpersintotasks ratherthanproposeonecontrolperexport. No newpubliccapabilityorbrowserpolicy support is inferred.
+
 ### Next narrow editor workflow candidate — display title only
 
 All-state title searches forrender-editor rename/title found no executableleaf; broader1048/1029 already record plannedrename/duplicate/remove/replacement. Proposed smallchild: rename a mixed document's existing title without changing documentId, asset/model/Surface IDs, original sources, camera, display or assetrevision. Reuse existing titlecodec and guarded draft/history/wholecandidate/file workflow; freeze a narrow ownedsetter/UI lifetime beforecode. Use a concise Rename action/dialog with rawlabel, validation/Cancel, existing Apply/Discard/Save guards and Help/focus. Title is hostdisplaymetadata, not nativeentityrename/source rewriting. Oneaffectedbuild+actualrename/Undo/Save/freshOpen/refusal flow; no engine/provider/rootdependency or1130restart. Duplicate/remove/fullassetreplacement remain separateplannedcontracts. This is preparedcandidate content, not implemented functionality.
