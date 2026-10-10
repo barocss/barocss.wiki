@@ -29,7 +29,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Active; reports isolated worktree at be10f2ec |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Active; reports isolated worktree at be10f2ec and freezes API before build |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; emitted package/build/independent browser flow passed; Integration/composed runtime pending |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Active; reports base be10f2ec and confirms bridge/lifecycle scope |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
@@ -63,6 +63,29 @@ Immutable research57d4de71c1c800461157857abeef3c706544178d remains in local Git,
 render-stream-research checkout is now absent. Read via git show or an isolated exact checkout;
 preserve native receipts and do not reset another author or merge the whole research ancestry.
 Current authors use actual local Integration base rather than the stale shared primary checkout.
+
+### First package result — UI Compiler #1367
+
+[Native receipt](https://github.com/barocss/barocss/issues/1367#issuecomment-6099860813) binds parent
+`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`8c551eaf31e192bc82a5095dded957fa68fe5eb6`. Seventeen new files, compiler package/example paths only.
+Emitted compileUi JS/declarations and the frozen artifact/bridge v0 are delivered locally. Actual
+compiled public Render/Server/Kit exports supply CSS; there is no example .build import in the package.
+Node22.19 affected build and one independent actual Chrome opaque-frame flow passed: counter2→3,
+price3600→5400, nameMin→Lee and selected state{count:3,name:'Lee'}, page errors0. Malformed JSX and
+foreign/dynamic imports refused output. Bundle614060bytes/CSS494bytes, React/ReactDOM19.2.3,
+esbuild0.25.12; exact source/bundle/runtime hashes are retained in the native receipt/EVIDENCE.md.
+First native browser flow passed. Actual provider calls0. Save was disabled in this compiler-only
+consumer; it is not business-action or composed Runtime acceptance.
+
+Compiler has delivered its exact native artifact reference to Runtime and Integration. A compact
+progress observation also shows Runtime's authored fixture flow passed and it is composing against
+this exact compiler native package; that composed result is not yet claimed. Stream reports its
+independent actual Fetch/browser flow passed, preserving its initial declaration failure/correction;
+its immutable native receipt is still awaited at this checkpoint. The initial activation table's
+startup observations remain historical; no completed check is rerun by this coordinator update.
+Integration adoption/root-lock registration, composed Runtime qualification and publication remain
+separate from compiler native completion. Each active lane continues its bounded owned work.
 
 ## Shared definition native result — #1126
 
