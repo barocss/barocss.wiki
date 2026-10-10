@@ -31,3 +31,13 @@ Freeze a bounded first Issue with exact parent, owned app paths/routes/content/A
 Actual affected docs build must pass; ONE short real browser run checks home→package overview→quickstart→API/example, package switch, local search and internal anchor/link navigation, keyboard navigation/basic layout and no live page errors. Execute one meaningful selected existing public-API snippet/consumer at a declared available source/emitted version; do not replay all module suites/galleries or treat successful Markdown generation as API validation. Record first failures and concrete repairs, exact native SHA and actual limitations in the Issue; hand one immutable completed delta to sole Integration and continue next ready docs Issue.
 
 No product push/PR/npm/deploy/Pages workflow activation/domain change, broad units/readers/packed/archive/fullrepo/wholegallery/Review, model/supervisor/schedule change. Local site preview plus real supported documentation is the initial prototype checkpoint; publication is separate.
+
+## Manual execution checkpoint — 2026-10-10
+
+- First bounded child [#1248](https://github.com/barocss/barocss/issues/1248) freezes M0/M1 before code, from clean local Integration commit `5f5ad866205a21510ac69552e704cc162fa253b5`.
+- Isolated managed checkout: `/Users/user/.codex/worktrees/library-docs/barocss`. Only `apps/library-docs/**` is owned. Shared dirty Render metadata and kiosk recordings are excluded.
+- Exact clean-parent Render manifest is `0.12.0`, dist-only. The inherited shared working-file prototype version is not the source snapshot.
+- Actual reusable VitePress runtime is `1.6.4`; Node `22.22.0`. No framework upgrade or dependency installation. Sole Integration will reconcile the minimal app importer separately.
+- M0 manifest inventory exists for all12packages. M1 content/build/browser evidence is in progress. Source material compiler/validation/lowering and syntax refusal ran with222own source inputs and0dist; that CPU flow does not prove rendering.
+- First VitePress build correctly refused24links while content helpers were still writing pages. Complete content before retry; retain normal dead-link enforcement.
+- No local adoption, site publication or registry release is claimed by this progress note. Next ready documentation scope is exact public-symbol reference and bounded drift maintenance after the portal checkpoint.
