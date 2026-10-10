@@ -40,3 +40,10 @@ FIRST real authored codec file: revision1,5637 bytes,SHA256 `bc43e6c47c5b80a28b7
 Five legacy files were independently parsed with original APIs and reread hash/bytes unchanged: Box fixture2165B, V1 fixture3872B, real Box FIRST2199B, V1 FIRST3861B and SECOND3862B. Explicit V1ToV2 changes only version/profile; V0 requires explicit old conversion composition. Parsers and session candidate domains do not implicitly accept another version.
 
 Receipt `/Users/user/.barocss-ai/v3/render-editor-1236-primitives-v2/handoff-65092e47.json`, SHA256 `3c568d0f5df2f67d846cf5692afc402d040ff668c1404764cdbe68e0e4178a8c`, indexes21 artifacts and exact native blobs. Peer read-only reviews found no concrete source/document/session defect. Native verified and not-presented; Integration adoption, currentRoot build/GL/GUI/file/recovery, full1236/1183/1184/1369/1375/1254/674 and publication remain separate. Existing live previews and denied52215 remain unmodified; no responsive test or provider bypass occurred.
+
+
+## Actual local adoption: 58b281b2
+
+Develop `58b281b27c0f4f0b1355c07c32823e6cbc9c13bf` adopts native65092e47 once. Five new path blobs are exact; README is the current base plus the native15-line suffix, and index inserts only the two V2 exports before the fixed V1 type anchor. Immutable direct comparisons verified these compositions while retaining1402/1380/Surface1049/V0/V1. Receipt `actual-adoption-58b281b2.json` is outside checkout. Status is merged; integration validation pending. No currentRoot build/GL/GUI flow is inferred. Shared9b798 lock/Render/kiosk remain unchanged.
+
+After adoption, the completed clean CPU checkout is being archived with the recoverable Codex worktree tool for disk space. Original native commit/manifest/consumer bundles/actual files remain. The ignored SDK dist was copied separately with a hash index; other caches are regenerable. Live user previews and original denied52215 remain untouched. Next independent composition commands will use a separate frozen58b281b2 parent and will not amend this immutable native.
