@@ -1,6 +1,6 @@
 # Edit a mixed Sphere without writing source by hand
 
-Feature key RE-G01; prepared child of1029/1048. Before-code native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status prepared, not implemented. Direct owner targets a Blender-level 3D tool; this is the next functional authoring slice after merged camera1169.
+Feature key RE-G01; [#1180](https://github.com/barocss/barocss/issues/1180), child of1029/1048. Before-code native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status implementation in progress; not verified. Direct owner targets a Blender-level 3D tool; this is the next functional authoring slice after merged camera1169.
 
 ## User task and screen
 
@@ -22,7 +22,9 @@ Private inspector stores source baseline/output binding plus raw field text. Val
 
 ## Owned paths and one actual flow
 
-Package: new mixed-sphere-source.ts and mixed-sphere-inspector.tsx; mixed-session.ts, mixed-react.tsx, index.ts, style.css, README.md. App: mixed-app.tsx, README.md and new sphere-properties-flow.mjs. TEN owned paths. CPU helper owns source/session; UI helper owns component/React/style/app Help; primary owns barrel/manual/README/source-and-file flow, affected final builds, actual CUA browser, commits and immutable handoff. Helpers do not commit/run final builds. They are not alone and preserve each other's changes and prior Title/Unsaved/Point/Duplicate/Camera code.
+Package: new mixed-sphere-source.ts and mixed-sphere-inspector.tsx; mixed-session.ts, mixed-controller.ts, mixed-react.tsx, index.ts, style.css, README.md. App: mixed-app.tsx, README.md and new sphere-properties-flow.mjs. ELEVEN owned paths. CPU helper owns source/session; UI helper owns component/React/style/app Help; primary owns the one controller compatibility comparison, barrel/manual/README/source-and-file flow, affected final builds, actual CUA browser, commits and immutable handoff. Helpers do not commit/run final builds. They are not alone and preserve each other's changes and prior Title/Unsaved/Point/Duplicate/Camera code.
+
+Before first build/flow, [scope refinement](https://github.com/barocss/barocss/issues/1180#issuecomment-6094693845) adds the camera Use comparison for the new Sphere guard. A synchronous observer changing that guard without changing document source must not bypass baseline validation. One CPU-only reentrant assertion belongs to the same focused flow. The original TEN-path freeze remains historical; no provider/API/schema expansion follows.
 
 One focused source/API/actual CUA-WebGL2/file flow with genuine complete original two-Surface+Curve saved document: effective defaults/cascade/CRLF/comments/signed zero/source bytes; radius/XYZ/color draft stays unrendered, Apply changes actual frame; hidden minus/empty/range preserves raw input and blocks Source Apply, File and camera Use; external source correction/rebase and field correction; actual oversized/clipping Sphere admission refusal keeps scene/history/frame; Undo/Redo/Discard; Help focus/minimum layout; actual Save → fresh native picker Open → re-edit → actual Save, cold whole-native-model/camera/display/asset/source invariance. Public typed/accessor/foreign/patch/no-op refusals and local guard generation/stale checks are CPU-only, distinct from actual browser. Preserve first failures. No broad reader/packed/recovery/device/IME/global accuracy/render picking/material/light/multishape/parity/publication campaign.
 
