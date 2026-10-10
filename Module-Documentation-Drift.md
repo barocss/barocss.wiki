@@ -16,3 +16,15 @@ Canvas2D owns only its package README correction. CAD Editor owns only its packa
 Acceptance is a small source/README consistency review against a pinned current parent, using existing original implementation/run receipts. No additional product runtime or broad test campaign is needed for these prose corrections. Scope the current supported profile and historical limitations accurately; documentation must not promote public types or native proof into unrun consumer/physics/graphics acceptance.
 
 Manual's app-local drift tooling may detect these inconsistencies, but does not take module ownership. This work does not authorize npm/site/product publication.
+
+## Canvas2D frozen subclaim #1260
+
+Canvas2D subclaim for shared #1260, frozen before product edits.
+
+Exact clean adopted parent 9b439af896ac707c0fa23c5d2f8b749d2d62c92f; branch codex/canvas2d-1260; managed checkout /Users/user/.codex/worktrees/canvas2d-readme-1260/barocss. Own ONLY packages/barocss-canvas2d/README.md. CAD owns its separate README. Native1249/1258 remain immutable and unadopted; prior1245 closure and1254/674 deferred acceptance remain recorded.
+
+Pinned source evidence: schema.ts validateScene admits integer versions0..29; display-tree.ts createDisplayTree and snapshot emit29; createDisplayTreeFromScene validates then admits6..29, creates fresh handles and refuses0..5. application.ts initialScene delegates to that API. schema.ts mask admission preserves Scene25 nested UNSUPPORTED_FEATURE and allows at most two inherited masks from26;27 adds RGB matrix,28 screen,29 alphaMask.
+
+Correct stale current-version statements throughout this one README: top admitted version list, display snapshot/reconstruction summary, signed-scale/hit-mode/tint reconstruction ranges, transformed-clip current snapshot, Application initialScene range, consumer current snapshot wording and screen latest snapshot. Correct mask introduction26 rather than27. Keep historic introduction/refusal contracts and native fixture versions explicit. Clarify old stroke-cap18 and tint10 snapshots as historical, retain masks25/26 and native proof links. No capability or API change.
+
+Acceptance: bounded source-to-prose review and git diff --check, one clean immutable documentation commit. Reuse native1025 receipt6082690102,1054 receipt6087208628,1207 receipt6095903404 and existing README-linked observations. No new build/browser/runtime/broad suite for this prose-only task, as frozen by Issue1260. Exact serial adoption remains Integration-owned; shared1260 stays OPEN until both owner deltas are adopted. Composed runtime acceptance remains unrun1254/674, no release/publication.
