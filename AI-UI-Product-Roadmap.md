@@ -18,11 +18,14 @@ export; host transitions/state/actions remain authoritative. The affected build 
 source/API/TypeScript/browser flow passed, including five configured displays, retained typed values
 and invalid/cancelled/stale response rejection. Zero model calls and no publication.
 
-Status: **merged; integration validation pending** at local develop
-**3751c01ae6d71c5d4028479cca0ea20880a5399b**. Current Root affected build and compiled
-public descriptor/scenario import passed first; current type/browser acceptance remains pending.
-[Integration receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229).
-Native browser/type evidence and current UI validation remain separate. First failures, exact commands, scope and limits are in #1126.
+Status: **completed; required scoped integration checks passed**. Local merge
+`3751c01ae6d71c5d4028479cca0ea20880a5399b`; focused current flow at unchanged Integration
+`6cb37048c08ee5c99266111d4fd710636b38e25f`. The actual compiled API, new descriptor types and
+current default-save/configured five-display browser/session-retention checks passed on the first
+follow-up run. [Final receipt and closed #1126](https://github.com/barocss/barocss/issues/1126#issuecomment-6093520283).
+Earlier [build/import receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229)
+and native first failures remain historical evidence. No actual AI/latency, arbitrary remount focus,
+broad Root/Save/Open recovery or release/publication result is claimed. #674 retains its other work.
 Next work needs a concrete gap in current session boundaries or named full-screen continuity;
 no adapter, streaming work or repeated model run follows automatically from this result.
 

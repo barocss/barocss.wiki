@@ -1,6 +1,6 @@
 # AI Render Shared Definition and Host Workflow
 
-Status: merged; integration validation pending, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
+Status: completed; required scoped integrated checks passed, 2026-10-10. Product is `@barocss/render` in `packages/barocss-render`; existing Execute Render `01a10fde-6879-7c31-ab5c-8055d9fe3158` is the suitable owner. Its prior TanStack Start result proves a bounded authored host, not AI generation. This scope is distinct from the 3D Render Editor and from the barocss-editor repository.
 
 ## Actual source and reusable evidence
 
@@ -77,3 +77,24 @@ is claimed from this receipt, and delivered #488–#491 behavior is not relabele
 Sole Integration adopted the exact native range once at **3751c01ae6d71c5d4028479cca0ea20880a5399b**. Eight current bases matched; all merged owned blobs equal native d2227e88. Inherited private render manifest/kiosk/root/lock/policy remain. [Current adoption receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092797229), [focused pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6092797276). Execute Render and Planner immediately received exact SHA/range/code notices; delivery tools accepted, read acknowledgment not observed.
 
 Actual Root Node22.22.0 affected build and actual compiled public descriptor/scenario import passed first. The duplicate metadata gap described in the earlier source checkpoint is now implemented. Host permissions/transitions remain authoritative. Current added type consumer/browser/session flow acceptance is pending; native Node22.19.0 authored evidence above and first failures remain separate. No model call, release, streaming or general focus/remount guarantee follows.
+
+## Focused integrated completion — 2026-10-10
+
+[#1126 final current receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6093520283)
+closes the scoped follow-up. Actual Integration HEAD before/after the one existing driver was
+`6cb37048c08ee5c99266111d4fd710636b38e25f`; renderer source/scenario/driver match native child
+`d2227e884417caa2cc386969f7046ae3f7e12fa8`, adopted at `3751c01ae6d71c5d4028479cca0ea20880a5399b`.
+No second adoption or product edit occurred. Prior integration build/import smoke is retained.
+
+The focused current compiled API/type/browser flow passed on its first run, Node22.19.0 and
+Chromium148.0.7778.96. Default typed name/save confirmation and configured five authored displays
+preserved Alice 민지 / Tea 차. Metadata copy mutation, invalid props.on/component/action/truncated
+JSON, cancellation with late response and stale revision were checked with current host/session
+retention. Actual public compiled entry and standalone descriptor types passed. Page errors,
+external requests and CSP violations were zero. Owned resources were closed.
+
+Status: **merged; required scoped integrated checks passed; #1126 closed**. This is authored/offline
+UI evidence, not actual AI quality/latency, arbitrary remount focus, broad Root/Save/Open recovery,
+registry/release or streaming acceptance. #674 remains open for other integration scope. No new
+feature Issue is claimed; the next direction still needs an observed gap in existing session
+boundaries or a named full-screen continuity requirement.
