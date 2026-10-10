@@ -1,3 +1,12 @@
+## Author freeze #1296 C2D102
+
+Contract Wiki7643114 preceded directIssue1296. Exact clean adopted parent934d7f03f7195b0523bb8d965081583c17d70e3a; managed /Users/user/.codex/worktrees/canvas2d-atlas-reopen/barocss; branchcodex/canvas2d-1296; effective Git easylogic/cyberuls verified without configwrites. Own nine paths from C2D102, no additional core/API/schema/manifest/root/lock edits. Existing staged validation/error identities stay unchanged.
+
+Root Wiki/Issue/handoff. Worker1 owns ONLY consumer/sprite-atlas.mjs and consumer/README.md plus ignored package build outputs. Worker2 owns ONLY evidence/atlas-saved-frame/probe.mjs and focused.json; runs source-bundle/compiled bounded actual host selector/public catalog/controller checks after host source is ready. Worker3 owns ONLY evidence/atlas-saved-frame/browser-flow.js,browser-observations.json,saved-document.json,screenshot.png,observation.md; prepares flow while source/probe compile, then executes ONE actual compiled host after root source review and passing build/types. Separate CLIbrowserc2d1296/server31296; no source or evidence crosswrites. Product source completes before first accepted actual flow. No commit until all owned evidence is ready; root creates sole native commit and verifies blobs. No completed native claim at freeze.
+
+Gold Open: paused reconstructed four-frame controller initial3; firstdelta0 retainsGold, Tick80 wrapsRed. Red/Blue/Clear retain original three-frame sequence matching0/1/2. One actual Pack/Gold/Save/physicalOpen/unknowncrop refusal/Start firstzero-Tick80/pointer/Dispose. All100bytes/exactfile/Scene29/IDs/context/crop/pixels/hits/noPackOnOpen/retention/allGL/lifetime recorded. No PNG export replay; original1230 proof remains separate. Composed1254/674UNRUN; unadoptednativeOPEN. No productpush/PR/release/deferred1032campaign.
+
+
 ## C2D102 contract: reopen the saved named atlas crop
 
 At adopted source934d7f03f7195b0523bb8d965081583c17d70e3a, existing sprite-atlas.mjs Open accepts only frames[2] (Clear) and constructs initialFrameIndex2. Save is enabled for Red, Blue and packed Gold, so this host rejects valid files it just saved. The host blobac712b6a611c79c69d4f545b6e56939a69ad6b24 is unchanged through the latest adopted source. Source audit and all-state atlas/Open/saved-frame searches found completed843/1230/838 but no matching correction. This is a concrete consumer workflow defect, independent of pending pixel-crop/rotation/cache natives.
