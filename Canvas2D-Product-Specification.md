@@ -1,3 +1,190 @@
+## Three independent Canvas2D continuation contracts BEFORE Issues/code (2026-10-11 KST)
+
+Existing open owned audit found no unimplemented ready slice; completed1386 stays immutable. Current adopted sourceb946e045bdbfbde73986bbf2fdad0440b69e26ed has no Canvas delta since9d8cb20e except already verified1371/1372 providers. All-state duplicate checks found no matching area-downsample/convex-intersection/grapheme-paragraph contract. These new library capabilities are disjoint and may be implemented concurrently by root plus THREE transient full workers in separate managed worktrees/builds/browserports. Publication precedes direct Issues; exact owner branches/paths/baselines and claims follow BEFORE any code. Native completion, actual adoption and broaderRoot1254/674 remain separate.
+
+Actual free disk907MiB was smaller than three full379.5MiB checkouts. Root uses three new managed worktrees with per-worktree sparse checkout of the COMPLETE Canvas2D package/examples plus root files; existing worktreeConfig was alreadyenabled, commonGitconfig and shared dirtysource stay exact. This changes fresh checkout metadata only, not product/root/lock or historical native checkouts. Each worktree uses existing ignoredruntime links, noinstall.
+
+### C2D118 — Coverage-area downsampling
+
+# Private coverage-area downsampling plan — no implementation
+
+## Exact16 owned package paths
+
+All paths below have prefix `packages/barocss-canvas2d/`.
+
+1. src/image-downsample.ts
+2. src/index.ts
+3. README.md
+4. consumer/README.md
+5. consumer/sprite-sampling.html
+6. consumer/sprite-sampling.mjs
+7. consumer/image-downsample-types.ts
+8. consumer/tsconfig.image-downsample.json
+9. consumer/evidence/image-downsample/probe.mjs
+10. consumer/evidence/image-downsample/focused.json
+11. consumer/evidence/image-downsample/browser-flow.js
+12. consumer/evidence/image-downsample/browser-observations.json
+13. consumer/evidence/image-downsample/saved-document.json
+14. consumer/evidence/image-downsample/exported.png
+15. consumer/evidence/image-downsample/screenshot.png
+16. consumer/evidence/image-downsample/observation.md
+
+No image-resize/schema/renderer/display-tree/document/Scene/shared root/lock changes. Library export and both README sections are additive suffixes. Preserve every prior sampling/extrude/retention proof. Runtime/build outputs remain ignored; no install.
+
+## Required public API and admission
+
+`downsampleImageAsset(asset: ImageAssetInput, width: number, height: number): ImageAssetInput`, synchronous, required dimensions, no options/mode/alias/default.
+
+Validate the complete asset shape and BOTH requested dimensions before any budget test or typed copy. Ordinary Object.prototype/null-prototype asset only; exactly three enumerable own data fields width/height/pixels; source dimensions integers1..4096; reject -0. Exact ordinary Uint8Array.prototype pixels, nonshared exact RGBA8 extent; check only own overrides buffer/byteLength/byteOffset/length. No indexed pixel key scan or unrelated iterator/getter evaluation. Required output dimensions must be integer1..source.width/height, no -0, no enlargement. Malformed shape/metadata/extent/dimensions or enlargement: INVALID_ASSET. Once all shape/dimension admission passes, source or output>1MiB: ASSET_LIMIT. All refused preflight cases getter0/typedalloc0. Existing resize semantics/error precedence stay unchanged.
+
+One owned source copy and one output RGBA Uint8Array at most; each1MiB, combined≤2097152 bytes. Identity(width==source.width AND height==source.height) returns the independent source copy directly, with exact hiddenRGB and ONEtypedcopy. No pixel scratch, DOM, GPU, async work, registration or persistent global state.
+
+## Exact shrinking algorithm
+
+For source(sw,sh), target(dw,dh), target cell(x,y):
+
+- Horizontal footprint in integer units is [x*sw,(x+1)*sw]; source column sx covers [sx*dw,(sx+1)*dw]. wx is their nonnegative overlap length. Vertical wy uses y*sh and sy*dh analogously.
+- Weight=wx*wy. Every full target footprint has totalWeight=sw*sh.
+- Sum A=ΣsourceAlpha*weight. Sum C=ΣsourceChannel*sourceAlpha*weight for each encoded8-bit RGB channel.
+- Output alpha=floor((2*A+totalWeight)/(2*totalWeight)). If rounded alpha==0, all output RGBA bytes are0.
+- Otherwise each RGB=floor((2*C+A)/(2*A)), rounding only once after the entire footprint; no intermediate pass quantization. Source alpha0 hiddenRGB contributes no color during shrinking.
+
+Scalar Number arithmetic is exact: sourcePixels≤262144, largest C≤65025*262144<2^35 and doubled numerators<2^36. Only nonzero overlaps are visited. The source/target grid intersection count≤(sw+dw-1)*(sh+dh-1)<4*sourcePixels. No floating boundary drift, separable scratch, gamma conversion or quality/performance claim. Identity is explicitly exact-byte copying, unlike shrinking zero-alpha normalization.
+
+## Independent bounded probe
+
+ONE paired source-bundle/emitted-root run, after ONE affected build. Independent BigInt oracle intersects source/target rational rectangles or integrates expanded common-coordinate cells; it must not mirror the provider loop. Whole output bytes, fixed noninteger3→2/5→3 footprints, two-axis/thin/asymmetric shapes, alpha0/1/127/128/255, half ties, source-copy independence, identity exacthiddenRGB, supplementary constant/opaque-energy witnesses, and deterministic bounded random cases. Full metadata/accessor/dimension/extent/enlargement/oversize refusals getter0/typedalloc0/no indexedkeyscan. Measure exact1MiB source/output identityONEcopy and maximum2MiB nonidentity source/output payload using an admitted shrinking shape; output cannot independently exceed input when enlargement is forbidden, so do not fabricate such a case. Record real first setup/probe/type failures; no successful rerun.
+
+Note: exact2MiB nonidentity cannot occur under monotone strictly smaller pixel count and source≤1MiB; the2MiB ceiling is the conservative upper bound, not an equality witness. Measure the largest attainable nonidentity shape (e.g.4096×64→4095×64 gives1048576+1048320=2096896 typedbytes). This mathematical distinction must stay honest in acceptance evidence.
+
+## Existing consumer and ONE actual flow
+
+Use existing sprite-sampling.html/mjs with explicit ?area=1 mode and an inline4×2 fixture. Default mode, Nearest/Linear/Invalid/Extrude controls and original proof remain unchanged; old successful flows are not replayed.
+
+The area-mode Atlas has two literal rows Blue,Red,Red,Blue, every cell opaque. Source bytes32; original Sprite at20,20, logical40×30/anchor0/full4×2 crop/nearest. Original Back remains yellow10,10/70×60, SamplingConsumer logical100×80/DPR2/backing200×160. ONE Downsample to1×1 gives exact owned [128,0,128,255]. Public copied tree sets newimageID Downsampled/full1×1 crop and explicit same40×30 geometry. Prepare before clone/canvas/admission; admit new renderer with original Atlas and Downsampled before swap. Host cache uses separate renderer-owned snapshots so mutation of actual helper-return pixels cannot alter registration or postDispose canonicalserialization. Increment successful preparation only after admission.
+
+Freeze helper/source/host/types/probe and browser driver; root review/hash GO precedes acceptance. One page only:
+
+1. Default area fixture observation; ONE physical Downsample click; all4 output bytes/oldsource32/current IDs/fullcrop/geometry, candidate identities and oldrenderer disposal. One actual returned-helper mutation isolation check. Independent whole128000 premultiplied frame and deep hit samples from literal purple Sprite/yellow Back/transparent remainder. Real canvas pointers.
+2. Getter/malformed/extents/enlargement/validoversize preflight through the actual host wrapper: getter0/typedalloc0/newcanvas0/candidate0/drawread0 before diagnostic observations. Complete stable scene/frame/assets/hits/canonical/identities retained.
+3. ONE genuine JSON Save fully returned before a SEPARATE physical chooser/ONEupload. Actual native download file mtime/SHA/canonical bytes. Fresh canvas/tree/renderer, Scene29/context/BackSprite IDs/fullcrop/ALL4 and document intent exact; no downsample preparation on Open. Restore missing host Atlas without replacing the loaded referenced Downsampled.
+4. Restored public position8,0. Whole128000 moved-frame oracle and physical pointer routes. ONE native PNG export; public decode and independent whole128000 premultiplied RGBA≤2; decoder scratch/bitmap cleanup. Screenshot returned and inspected before Dispose.
+5. API Dispose before page closure, every actual GL context tracked before imports: default/Downsample/Open/PNG, textures1/2/2/1, native created/deleted equality/is*live0/error0/no loss. Exact three pointer callback target/function/capture ledgers ADD3/REMOVE3/active0. Late real pointer, disabled controls, repeated Dispose, owned CPU downsample/canonical afterDispose. Close own browser/server. Preserve all first errors/logs; no accepted replay/source or driver edits after acceptance.
+
+No general minification/mipmap chain/GPU filtering/seam/gamma/perceptual-quality/device/contextloss/pack/install/release claim. Save stores prepared resource bytes/current scene, not the downsampling recipe. Ready for Wiki-first author contract/claim; no product code/build/probe/browser/Issue/Wiki work has run.
+
+
+### C2D119 — Convex non-orthogonal intersection
+
+# Proposed bounded convex intersection native contract (private; no product work)
+
+## Public API and provenance
+
+New src/convex-intersection.ts exports intersectConvexPolygons(left: PolygonContour, right: PolygonContour): PolygonBooleanResult. Existing exported PolygonContour/PolygonBooleanResult are reused from boolean.ts. Result operation is intersection; inputIds left/right each have their single caller ID. contours is [] or one {id:'ResultContour1',orientation:'outer',sourceIds:[left.id,right.id],points}. sourceIds is ordered operation provenance, never a boundary-edge lineage claim. ResultContour1 is a fixed result-record ID, not automatic reservation of IDs in a caller Scene. Caller owns display ID admission. The existing booleanOrthogonalPolygons body/result/errors remain unchanged.
+
+Inputs are exact ordinary enumerable own-data records {id,points}; ASCII IDs follow existing1..64 grammar and are unique across operands. points is a dense ordinary Array with3..32 own indexed data points, built-in length, no extras/symbols/accessors. Each exact ordinary point has integer x/y in[-4096,4096], no negative zero, no getters/foreign prototypes. Fully inspect/copy BOTH arguments before geometry calculations. Malformed/unsupported data uses UNSUPPORTED_FEATURE; valid budget excess uses SCENE_LIMIT. Point-count min failure is malformed; max failure is budget. Either winding is accepted. Reject repeated vertices, zero edges, zero area, collinear vertices, nonsimple and non-strictly-convex rings. Every input must be checked for simplicity, not inferred solely from adjacent-turn signs (self-crossing stars can have equal turn signs).
+
+Before clipping, inspect all interoperand edge pairs with exact BigInt orientations. Any endpoint on another segment, vertex contact or collinear overlap refuses; proper crossings, strict containment, and strictly disjoint input are admitted. Parallel disjoint edges are allowed. BigInt/normalized rational intersections avoid intermediate binary64 classification. Rational points use positive reduced denominators. Final canonical output has positive shoelace area (clockwise in Y-down), lexicographic x then y start, and no repeated/collinear consecutive output vertices. Empty or zero-area intersection produces[] only if no forbidden contact was admitted. Convert each exact rational coordinate to finite Number once at output; renderer Float32/source/CAD exact-coordinate equality is not claimed. Preserve rational ordering and fail unsupported if conversion collapses distinct vertices or invalidates the promised strictly-convex output.
+
+Bounds:32vertices per operand/64 aggregate; <=1024 interoperand edge-pair tests; each ring <=496 nonadjacent pair candidate checks; clip work<=2048 point-halfplane visits and output<=64vertices; normalized rational arithmetic derives from bounded original edge intersections and must carry an explicit intermediate numerator/denominator bit ceiling (512bits). Count visits before each clip point visit; fail SCENE_LIMIT before retaining an excess intermediate polygon. No DOM/GPU/fetch/importer/schema/renderer/path flattening/native resources.
+
+## Fixed native fixture and independent oracle
+
+Explicit existing boolean-v5.html?convex=1 mode; old default remains. Logical260x240, DPR2/backing520x480, identity view:998400 GL frame bytes. Back white. Source paths IDs LeftOperand and RightOperand are stroke-only M/L/Z, identity transforms, layer1/2. ResultContour1 is opaque[0,128/255,1,1] layer3. Marker is unrelated green20x20 rect at180,80/layer4. All node IDs/order/paints/transforms remain explicit. Input IDs equal source path IDs; source contours are reconstructed from their copied M/L/Z data after Open, no hidden private field or extra document envelope.
+
+Left: [(40,80),(80,40),(120,80),(80,120)].
+Right: [(65,51),(155,57),(65,141)].
+Initial canonical exact rational result (x,y):
+[(65,55),(275/4,205/4),(650/7,370/7),(120,80),(80,120),(65,105)].
+The fractions are independently derived from diamond x+y=120 / y=x-40 and right upper y=x/15+140/3. Compare helper Number output with those rational values, not a production clipping oracle. Evaluate independent exact input-halfplanes for selected points.
+
+Restored edit changes Right to[(72,51),(155,57),(72,141)], preserving left+Marker. New exact rational result:
+[(72,51),(7121/77,4041/77),(120,80),(80,120),(72,112)].
+
+Selected interiors: (85,80) and(100,80) blue/result; (68,80) initially blue/result then restored edit white/Back; (50,80),(145,80),(20,20) white/Back; Marker(190,90) green/Marker. Sample device pixel centres away from edges; fixedtol2. Source strokes must stay far from declared samples. Refusal draft Right[(80,40),(155,57),(65,141)] touches an original left vertex and returns UNSUPPORTED_FEATURE; prior complete scene/frame/canonical/IDs/geometry/renderer/canvas and corrective draft remain.
+
+## ONE actual flow and lifetimes
+
+Initial sources/Marker with no result/helper invocation -> ONE public intersection Compute and fresh copied tree/renderer admission before swap -> trusted result/Back/Marker pointers -> one real contact refusal and retained full998400 frame -> genuine v1Scene29 Save once, phase fully RETURNED/native completed download exactbytes/freshmtime -> separate physical chooser/upload1 -> fresh complete originalScene29 commands/IDs/order/paints/transforms/assets[]+every998400 frame byte; NO helper recomputation on Open -> explicit restored operand edit + public recomputation and fresh candidate admission -> independent new rational geometry and changed region pixel/hit, original left+Marker unchanged -> restored trusted result/Back pointers -> screenshot -> Dispose/repeat/late pointer/disabledcontrols. No PNG route is present in the existing Boolean host; choose PNG0 for this contract.
+
+Expected4 actual GL contexts: initial, calculated, freshOpen, restored recalculation; texture0 each. Include every actual failure context if any. Each successful canvas gets one native pointerdown handler: exact callback/target/capture identities ADD4/REMOVE4/active0 before pageclose; five accepted clicks plus late1 planned. All shaders/programs/buffers/VAOs/textures/FBOs/native is* counts/error/context-loss and host-bound controls/file listeners/URLs must be recorded before closure. Existing public setPath and createDisplayTreeFromScene are used; no acceptance/state commit before candidate updateScene/render success. Host file entry/await disposal guards and listener removal prevent late adoption. CPU result/provenance remains copied after disposal.
+
+## Proposed exact15 paths
+
+Prefix packages/barocss-canvas2d/: src/convex-intersection.ts; src/index.ts; README.md.
+Prefix examples/canvas2d-scene/: boolean-v5.html; boolean-v5.mjs; convex-intersection-README.md; convex-intersection-types.ts; tsconfig.convex-intersection.json; evidence/convex-intersection/{probe.mjs,focused.json,browser-flow.js,browser-observations.json,saved-document.json,screenshot.png,observation.md}.
+
+Independent source review is private; no unused PNG/eighth evidence file. Source/type/build/host/default wrappers must stay within frozen paths. schema/renderer/boolean.ts/history/importer/manifest/root/lock and original709 evidence are unchanged.
+
+Readiness: public polygon builder/path handles/Scene29/tree reconstruction/document/renderer available at auditedIntegration b946e045. No dependency on unadopted1386 native SVG. Root owns Wiki/Issue/freeze/exactparent/claims/solecommit/handoff; this plan creates no issue and runs no code. One Node22 affected build, strict actualhost-source and emitted public types, one paired source/emitted independent rational geometry/refusal/copy probe, then root source/driver GO before sole browser flow. Preserve first failures, source/driver freeze, all native contexts and separate runtime/native/integrated status.
+
+
+### C2D120 — Grapheme-safe browser paragraph
+
+# Private Stage D paragraph plan — before Issue/author freeze
+
+Functional contract published before Issue/code. No implementation or runtime acceptance yet. Source audited at adopted `b946e045bdbfbde73986bbf2fdad0440b69e26ed`. Root publishes the final contract/Issue and author freeze before implementation.
+
+## Required public interface
+
+Add `rasterizeBrowserParagraphText(options: BrowserParagraphTextOptions): BrowserParagraphTextRaster`.
+Options require `text`, `font`, `atlasId`, `maxWidth`, `lineAdvance`, `direction: 'ltr'|'rtl'`, `breakPolicy: 'grapheme'`; optional existing `dpr` (default1), `lineAlign` (left/center/right, defaultleft). Alignment remains physical advance-box alignment. Direction selects the native Canvas base paragraph direction; it does not promise a library-owned bidi engine or visual caret mapping.
+
+Result extends existing whole-label BrowserTextRaster with `maxWidth`, `lineAdvance`, `lineAlign`, `direction`, `breakPolicy`, `segmenterLocale`, and `lines: BrowserMultilineTextLine[]`. Preserve exact original text in `layout.text`; one complete atlas/one glyph quad/range0..original.length. Line ranges are original UTF16 offsets, excluding hard LF only. Derived soft lines do not replace the semantic original with inserted LF.
+
+## Admission and algorithm
+
+Require ordinary enumerable own data options; reject unknown/symbol/hidden/accessor fields without getter reads. Text is well-formed UTF16 length1..128, at most4 LF hard lines, each hard line has non-whitespace content. LF is the only permitted C0 control. Reject other C0, DEL/C1, U+2028/U+2029 and unpaired surrogates BEFORE segmentation or canvas allocation. Preserve every other original space/scalar/cluster; no trim, normalization or case conversion. Existing font declaration<=256/DPR1..4/atlasID/finite coordinates<=1e6 apply.
+
+Use native `Intl.Segmenter('und',{granularity:'grapheme'})`; record actual resolved locale. Missing Segmenter/native browser APIs =>UNSUPPORTED_FEATURE beforecanvas. A cluster is indivisible; this explicit cluster-wrap policy is not CSS/UAX14 linguistic line breaking. Each hard line is segmented with original UTF16 offsets. Each output line measures ALL complete remaining prefixes ending at cluster boundaries, selects the greatest fitting end index, and caches chosen TextMetrics. Never assume width monotonicity or early-refuse the first cluster before checking longer prefixes. No fitting prefix or need>4 output lines =>ASSET_LIMIT BEFORE drawing. At most512 complete candidate measurements and4 fillText calls. Preserve spaces even if this yields a whitespace-only SOFT line; it counts toward4. Hard lines remain nonblank. The whole paragraph must produce ink. Root should retain this explicit soft-space rule when publishing.
+
+Reuse the private browser-text raster pipeline with a new explicit input mode; retain all old helper defaults, options, errors and return shapes. Use direction during both measure and draw; configure font/alphabetic baseline/spacing consistently before and after backing resize. Existing finite ink/baseline checks, outward rounding/padding2, DPRceil,1024x256/1MiB copiedRGBA and finally scratch0x0 remain. Do not save font/policy/direction/segmentation/reflow metadata in Scene/document. Cold Open restores bytes and semantic ranges, with preparation profile unknown until explicit current-profile reflow.
+
+## Exact proposed17 package paths
+
+1. src/browser-text.ts
+2. src/index.ts
+3. README.md
+4. consumer/README.md
+5. consumer/browser-text.html
+6. consumer/browser-text.mjs
+7. consumer/browser-paragraph-types.ts
+8. consumer/tsconfig.browser-paragraph.json
+9. consumer/evidence/browser-paragraph/probe.mjs
+10. consumer/evidence/browser-paragraph/focused.json
+11. consumer/evidence/browser-paragraph/browser-flow.js
+12. consumer/evidence/browser-paragraph/browser-observations.json
+13. consumer/evidence/browser-paragraph/saved-document.json
+14. consumer/evidence/browser-paragraph/exported.png
+15. consumer/evidence/browser-paragraph/screenshot.png
+16. consumer/evidence/browser-paragraph/restored-screenshot.png
+17. consumer/evidence/browser-paragraph/observation.md
+
+Prefix all paths with packages/barocss-canvas2d/. No schema/tree/renderer/Scene/document/manifest/root/lock delta and no new example.
+
+## Retained actual1355 platform setup
+
+Retained consumer/evidence/unicode-text/observation.md and browser-observations.json identify installed Chrome155.0.8059.39, Darwin24.6.0/arm64 macOS, ANGLE SwiftShader WebGL2,24px system-ui/DPR2, native AppleSDGothicNeo/Hiragino Sans GB availability, no matched-face claim. Prior readable glyph proof is ONLY `설계 圖面 A1` and restored `수정 圖面 C3`, not combining/ZWJ/Arabic coverage.
+
+Retained `/tmp/c2d1355-browser.json`: executable `/Applications/Google Chrome.app/Contents/MacOS/Google Chrome`, headless, args `--use-gl=angle`, `--use-angle=swiftshader`, `--enable-unsafe-swiftshader`; viewport1100x850,deviceScaleFactor2. Reverify actual executable version/locale during the future approved flow; retained data is not a current-version guarantee. Instrument actual document.fonts.load, not an assumed FontFaceSet global. Font readiness, widths and alpha do not certify intended glyph coverage. An independent native-reference bitmap/visual coverage check BEFORE first accepted paragraph must inspect Hangul, CJK, decomposed accent and family emoji; tofu cannot pass. No downloaded/registered fonts or silent fallback profile claim.
+
+## ONE meaningful flow proposal
+
+Reuse current browser-text host: logical320x144,DPR2/backing640x288, Back32-40-56-255, Label24,40. Preserve existing ordinary bootstrap and oldcontrols/proof. New Paragraph uses exact `설계 圖面 e\u0301 👩‍👩‍👧‍👦 A1\n국제` (26 UTF16 units),24px system-ui,DPR2,directionltr,breakPolicygrapheme,lineAdvance30,maxWidth120,lineAlignleft. Native reference derives actual boundaries/line selection/metrics/ink/fullRGBA independently before accepted operation; no guessed line count. Width120 should force meaningful soft wrapping while LF produces a separate hard line; all26 units/range, combining6..8 and family9..20 must remain unbroken.<=4 lines/assetcap is required; any pre-acceptance profile correction must preserve the first reference record and be frozen before first acceptance.
+
+One accepted Paragraph, independent complete-prefix selection/fullRGBA/line ranges, readable initial screenshot, whole737280 premultiplied frame/hits/pointers. Same-page direct public RTL witness `مرحبا A1`,directionrtl,maxWidth160/lineAdvance30, compared to an independent native RTL reference for wholeRGBA/metrics/range0..8; no second renderer adoption or file replay. Record native direction/bounds and semantic source, without universal Arabic/bidi/caret claim. A small labelled2D RTL preview may be included in the existinghost screenshot if root freezes it; its backing must be reset and its exact resources counted.
+
+Malformed control/unpairedsurrogate/getter/badwidth beforeSegmenter/canvas; controlled missingSegmenter; actual nofit and>4line requests beforeDraw retain corrective textarea/JS draft, accepted identities/tree/layout/allRGBA/fullframe/hits/canonical file. Synthetic Segmenter/Canvas probe checks nonmonotonic widths, cluster indivisibility, offsets, measures/draws/budgets/cleanup and old-path witnesses once. Controlled facilities are not native glyph evidence.
+
+ONE Save fully RETURNED before separate physicalchooser/upload1. Genuine fresh nativeJSON/canonicalUTF8mtimeSHA; freshcanvas/tree/renderer/Scene29/BrowserTextConsumer/BackLabel/original26text-range/fullbytes/frame/file, with no helper/font/segmentation onOpen and preparationprofileNULL. Restored public paragraph helper reflows SAME originaltext atwidth240 and GlyphRun.setLayout, preserving IDs/context, all original ranges and readable restored screenshot. ONE PNG export/publicdecode whole737280 frame after reflow; independent native-reference source-over Back, fixedtolerance2. ALL createdGL/2D/reference/provider/RTL-preview/decoder/bitmap/host-control-canvas-callback/URL resources accounted; nativeAPIcleanup BEFOREpageclose, latepointer/disabled/idempotence, browser/serverclosed. No broad producer/shaping/caret/IME/UAX14/font/device/GC/performance/contextloss/release claim.
+
+Initial plan-only lookup records: a guessed browser-unicode folder glob and guessed browser-text-host.mjs were absent; actual unicode-text receipts/current browser-text.mjs and c2d1355-browser.json were found. No runtime or product effect.
+
+
+### Delivery boundary
+
+Each task needs exactly ONE affectedNode22build, final common/scoped actual ownedsource+explicit compiledtypes, ONE bounded paired source/emitted probe, rootsource/probe/approveddriverreview+hashGO BEFORE actualflow, ONE meaningful actualflow with a fully RETURNED Save before separatephysicalchooser/ONEupload, root actualscreenshot inspection BEFORE terminalDispose, all created nativeGL/callbacks/private2D/bitmaps/URLs cleanup BEFOREpageclose. Retain each firsterror/repair; no completed native replay, acceptedaction replay, source/driveredit afteracceptance, duplicateSaveOpenPNG or excludedcontext. Root alone commits/handoffs; Integration alone adopts immutableexactdeltas and full-current-parent/additive index/README suffixes. Source/API/refusals/limits stay explicit. No productpush/PR/npmrelease/install/fullproducer/performanceGC/contextloss/newpermanentchat/model/cadence change. Planner receives ONLY newly created Issue numbers/titles.
+
 2026-10-11 LATEST #1386 NATIVE COMPLETE / THREE EARLIER1370+1371+1372 EXACT ADOPTED CLOSED:
 ## Latest scoped adoption correction (2026-10-11 KST)
 
