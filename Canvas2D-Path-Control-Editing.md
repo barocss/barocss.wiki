@@ -1,5 +1,7 @@
 # Canvas2D: direct quadratic and cubic path control editing
 
+Tracked implementation: [#1370](https://github.com/barocss/barocss/issues/1370). Planned scope and actual implementation receipts remain separate.
+
 ## Product outcome and evidence
 
 Select an authored quadratic or cubic path, drag its control points, undo/redo the completed drag, save/open and edit the restored original commands. This is a real design-tool interaction rather than another detached image filter.
