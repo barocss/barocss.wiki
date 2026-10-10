@@ -364,7 +364,7 @@ emitted hashes/commands/report are retained in the linked receipts and ignored o
 No new package code or shared Integration edit was required for the scoped follow-up. The two ready
 remaining scoped gates selected in this continuation (Stream1387 and Runtime1416) are now complete.
 
-### Compiler installed consumer #1419 complete; cross-layout bundle identity #1422 active
+### Compiler installed consumer #1419 and cross-layout identity #1422 — native complete
 
 [Native #1419 receipt](https://github.com/barocss/barocss/issues/1419#issuecomment-6103464646)
 binds local parent`de3b6536` to clean docs-only child`c2a9f36a`. Node22 emitted Compiler build and
@@ -378,10 +378,16 @@ qualification; its docs-only child was offered to Integration, with adoption sep
 The same source, moduleId, declared React/ReactDOM/esbuild versions and CSS yielded a 613020-byte
 `698e9e8b...` staged-lease bundle versus a 613556-byte `8e89a42a...` installed-layout bundle.
 Direct comparison found six ReactDOM/Scheduler esbuild labels containing pnpm store paths. This is
-outside #1413's one-layout proof. [#1422](https://github.com/barocss/barocss/issues/1422) freezes
-the next Compiler-owned correction and a two-layout byte comparison plus one short opaque-frame
-browser flow. No cross-layout fix, moving-head/global1254/674 validation, provider call, package
-publication or release is claimed by the completed #1419 check.
+outside #1413's one-layout proof. [Native #1422 receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103503777)
+binds the same local parent`de3b6536` to clean child`2eb762a8`, four Compiler package/example paths
+only. Esbuild now minifies browser output and preserves authored names. The original mismatch and a
+narrower whitespace-only failure remain in the Issue. Node22 emitted build passed; staged and
+outside-workspace installed bundles compared byte by byte and matched at SHA256`1b26d5a2...` /
+214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
+opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
+its new digest has been offered to serial Integration. Runtime composition of this digest,
+moving-head/global1254/674 validation, other dependency layouts, publication and release remain
+separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 active
 
