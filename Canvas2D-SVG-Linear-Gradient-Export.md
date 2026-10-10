@@ -1,5 +1,7 @@
 # Canvas2D: export linear path fills to native SVG
 
+Tracked candidate: [#1386](https://github.com/barocss/barocss/issues/1386). Planned; owner freezes exact contract before code and selects ready order.
+
 ## Actual gap and scope
 
 Planned child of #664/#660, related completed #965 and #985. At inspected Integration472429d3 the renderer supports two-stop linear fills, but exportSceneSVG rejects all gradient fills. #985 is CLOSED for its actual solid group/path subset; preserve that receipt. The module roadmap already names the missing paint export proposal; all-state searches found no matching executable leaf.
