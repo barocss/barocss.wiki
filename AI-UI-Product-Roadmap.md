@@ -364,19 +364,24 @@ emitted hashes/commands/report are retained in the linked receipts and ignored o
 No new package code or shared Integration edit was required for the scoped follow-up. The two ready
 remaining scoped gates selected in this continuation (Stream1387 and Runtime1416) are now complete.
 
-### Compiler outside-workspace package consumer — #1419 active
+### Compiler installed consumer #1419 complete; cross-layout bundle identity #1422 active
 
-The [bounded next Compiler Issue](https://github.com/barocss/barocss/issues/1419) checks a distinct
-package-consumption gap. #1367 staged emitted public packages by copying them and linking an existing
-dependency lease; #1413 checked bundle identity across process/package locations under that lease.
-Neither result installed a locally packed Compiler package in a consumer outside the workspace.
+[Native #1419 receipt](https://github.com/barocss/barocss/issues/1419#issuecomment-6103464646)
+binds local parent`de3b6536` to clean docs-only child`c2a9f36a`. Node22 emitted Compiler build and
+local pnpm pack passed. One outside-workspace consumer installed the Compiler and three locally packed
+public dependencies with `pnpm install --offline`, then imported `compileUi` from its own `.pnpm`
+store. The authored JSX API/digest/CSS check and one TypeScript declaration consumer passed. First
+Node18/workspace-link/wrong-directory pack failures, local compiled-dependency lease and exact hashes
+are preserved in the Issue and owned `INSTALLED-CONSUMER-EVIDENCE.md`. #1419 is CLOSED for native
+qualification; its docs-only child was offered to Integration, with adoption separate.
 
-Compiler will use the existing Node22 and local dependencies for one pack, one outside-workspace
-installed API/type consumer, and exact artifact/digest/CSS evidence. Any repair stays in the owned
-Compiler package/example paths; shared manifest or lock changes go to Integration. If an offline
-dependency is missing, the Issue records that limit without claiming installation failure or success.
-Existing browser proofs remain separate; this gate makes no model, download, npm-publication, current
-moving-head/global1254/674 or release claim. No result has been recorded for #1419 yet.
+The same source, moduleId, declared React/ReactDOM/esbuild versions and CSS yielded a 613020-byte
+`698e9e8b...` staged-lease bundle versus a 613556-byte `8e89a42a...` installed-layout bundle.
+Direct comparison found six ReactDOM/Scheduler esbuild labels containing pnpm store paths. This is
+outside #1413's one-layout proof. [#1422](https://github.com/barocss/barocss/issues/1422) freezes
+the next Compiler-owned correction and a two-layout byte comparison plus one short opaque-frame
+browser flow. No cross-layout fix, moving-head/global1254/674 validation, provider call, package
+publication or release is claimed by the completed #1419 check.
 
 ### Stream JSONL duplicate-member refusal — #1420 active
 
