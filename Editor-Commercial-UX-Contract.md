@@ -8,8 +8,8 @@ Both products target commercial authoring workflows. The initial executable chec
 
 | Product | Reusable module | Full shadcn application | Current milestone |
 |---|---|---|---|
-| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | [#1128](https://github.com/barocss/barocss/issues/1128): native derivatives/curvature inspection; #1121 export review is native complete and merged |
-| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | [#1130](https://github.com/barocss/barocss/issues/1130): contextual mixed-object inspector candidate; #1122 Position XYZ is native complete and merged |
+| CAD Editor | `packages/barocss-cad-editor` | `apps/cad-editor` | #1128 derivatives/curvature merged `262b83c7`; #1133 friendly names merged `dc6f5006`. #1135 original Curve length is a queued UI workflow; broader commercial scope remains open. |
+| Render Editor | `packages/barocss-render-editor` | `apps/render-editor` | #1130 contextual inspector merged `b92dae92`; #1136 scene title is native verified at `1db90e7b`, with serial adoption and later integrated validation separate. |
 
 The module owns reusable sessions/controllers, React bridges, panels, slots and callbacks. The application owns menus, routes, file transport, workspace layout and complete task composition. Engine algorithms remain with CAD/GPU/Viewer/Physics/Loader. Integration alone owns common root/lock/dev registration [#1051](https://github.com/barocss/barocss/issues/1051).
 
@@ -38,7 +38,7 @@ Prefer progressive disclosure: basic properties first; relevant advanced control
 | Commands | Every authored operation has a clear start, preview/draft, commit and cancel path appropriate to that operation. | First controls expose only admitted native operations. |
 | Properties | Show useful names and units; retain typed drafts and IME input. Invalid Apply preserves accepted state and gives a concise correction. | Technical limits remain documented per capability. |
 | History | Undo/Redo availability and dirty/draft status are understandable; view navigation and native authoring are distinguished. | Follow each module's frozen history/serialization contract. |
-| Files | New/Open/Save have consistent discoverable menus and meaningful file identity/status. Resolve actual dirty conflicts with Apply/Discard/Cancel. | Browser download initiation is not proof of disk persistence. |
+| Files | New/Open/Save have consistent menus and meaningful file identity/status. Resolve pending-field conflicts with Apply/Discard/Cancel. Before replacing accepted unsaved content, separately offer Download copy, explicit Continue without downloading and Cancel. | A valid accepted edit can be dirty with no pending fields. Cancellation keeps document/history/frame. Browser download initiation is not proof of disk persistence. |
 | Errors | Field error or compact stable notice; detailed causes are expandable. Keep viewport dimensions and focus stable. | Real defect [#1058](https://github.com/barocss/barocss/issues/1058) tracks refusal-induced Render viewport resizing. |
 | Accessibility | Named controls, visible focus, keyboard escape/confirmation, readable contrast, logical focus order. Preserve editable text and composition behavior. | Check the current workflow; wider accessibility acceptance is a later tracked stage. |
 | Empty/loading/recovery | Useful initial task, explicit current loading state and recoverable failure. Keep accepted authored data available when presentation fails. | Do not claim prior pixels survive context loss or failed recovery. |
@@ -125,6 +125,7 @@ Maintain this record in each feature's existing GitHub Issue and link it from th
 | Interaction states | Start, raw draft, preview if supported, commit, cancel; loading, empty, error and recovery behavior when applicable. |
 | Authority and history | Authored data versus display/simulation; what Apply, Undo/Redo and Save change or preserve. |
 | Input and focus | Keyboard path, Escape/Enter policy, IME/text editing, modal focus return and selection transitions. |
+| Supported workspace size | Declared minimum window and any supported compact layout; how users reach tools, Inspector, Apply/Cancel and File commands. Keep dirty/draft status visible at a named location when panels or navigation collapse. Do not infer mobile support from a CSS breakpoint. |
 | Failure | Field or compact notice, retained input/data/viewport, and the next valid action. Technical details are expandable. |
 | Dependencies and limits | Actual engine API and admitted profile; identify absent providers and a linked Issue. Never create inactive decorative tools. |
 | Contextual Help | Command/inspector entry point, topic/manual anchor, actual supported profile and next valid action; closing Help returns focus and preserves raw drafts. |
@@ -149,15 +150,19 @@ The official [Onshape Feature Basics](https://cad.onshape.com/help/Content/PartS
 
 Inspect ordinary menus-closed authoring and a relevant failure state during the feature's already-required focused actual flow. Record concrete layout, focus or copy defects in the existing Issue or a bounded linked bug. This does not add a separate broad visual/accessibility/device campaign or delay merged-code availability. Broader commercial acceptance stays tracked separately.
 
+### Supported workspace layout record — 2026-10-10
 
-## Current code availability and active application work — 2026-10-10
+The current Render styles contain compact-layout breakpoints, including a host rule that hides `.app-document-state` below760px. This is source observation, not an executed layout defect or a supported-device claim. Each editor declares its intended minimum workspace size and the compact-layout access path in the owning feature record. If a supported layout collapses an area, identify where Apply/File actions and unsaved/draft status remain reachable and visible. Observe one relevant supported size within the feature's existing focused flow when its layout changes; record a concrete failure in the matching Issue if found. Do not add a broad viewport/device campaign or an extra approval gate.
+
+
+## Earlier code availability checkpoint — 2026-10-10
 
 | Product | Actual availability | Current work / pending scope |
 |---|---|---|
 | CAD Editor | #1043 startup merged `338d586c08909459b02e3d42bcefe25d6d12d904`, with actual Integration receipt [6085003067](https://github.com/barocss/barocss/issues/1043#issuecomment-6085003067). Whole-source edit #1093 merged `0aa5ee031d2afd8aee0ae4461d179e9c38f218a0`. | #1097 length lifecycle merged `bf8114e4be163050e9d44f9eed1ae729fcb09478`; #1116 selected construction properties merged `7ff00c2b9d59ff089f06916474bfe8e258bd9446`. #1121 native IGES review source003/compiled002 completed and merged `d22f62de08c12cf49dd2a7cb0f856098c09761c1`; current #1128 derivatives/curvature inspection is selected. Later integrated validation and full commercial scope remain separate. Later merged screen/file/recovery checks remain tracked under #674; no commercial completion claim. |
 | Render Editor | #1047 startup merged `7ba424b6cf2657a5c69db09acc716c71d104812a`, with actual Integration receipt [6085003634](https://github.com/barocss/barocss/issues/1047#issuecomment-6085003634). Refined error UI #1066 merged `00a6e6e6ece9f5bcdd1542a50ffc05f9e8a6c72e`; original-source mixed foundation #1092 merged `475791e5fb2a42dd27cf446c1c86727f29497a7e`. | #1099 bounded actual mixed viewport/file native flow is available and merged `04613b328e01d0efe802cac56de2d791f424361c`. #1113 original native-file import is available and merged `6a04c2bfea969c438fa6453e98dd54881a414d0a`. #1122 Position XYZ first source/API/file/actualGL flow completed and merged `1b8707a887c29ca5bd007fe3e190f1f834aad78d`; current #1130 inspector is a prepared candidate. Later integrated validation and full commercial scope remain separate. Later integrated checks remain under #674. |
 
-The historical startup table above preserves what was known at those native handoffs. This current summary supersedes its old next-task and pending-Integration wording, without upgrading unrelated native or pending checks.
+This earlier checkpoint preserves what was known at those handoffs. Use the product table at the top and each owning roadmap for current work. No historical native or pending check is upgraded by a later merge.
 
 
 ## Commercial feature coverage and screen records — owner clarification, 2026-10-10
@@ -213,7 +218,7 @@ Observed examples guide the table without claiming full coverage:
 | Full original Source0 Surface scalar edit | Actual #1071 source-preserving provider and #1093 editor transaction; selected degree/grid/field profile must be stated | Exposed structured workflow; remaining broader Surface control families stay separate |
 | Original Curve coefficient edit | Old normal/Wide emits one-Curve source and selects degree1..3; new full-source degree1..5/64pole writer is planned | Native candidate #1134; do not expose it as implemented or discard sibling objects |
 | Original native analysis | Actual D2/curvature providers and #1128 editor query, source parameters/units/refusals | Native complete/merged262b83c7; later integrated acceptance separate |
-| Mixed object contextual properties | Actual oneSphere/oneSurface source/XYZ/color controls; local row selection is not rendered picking | #1130 is active; hidden raw field validity and file guards remain |
+| Mixed object contextual properties | Actual oneSphere/oneSurface source/XYZ/color controls; local row selection is not rendered picking | #1130 is merged at `b92dae92`; hidden raw field validity and file guards remain. Later integrated validation stays separate. |
 | Qualified material, light, topology and simulation | Check each actual provider and the selected editor presentation route; support elsewhere does not establish the current route | Reuse #1048/#1049 and owning native/consumer Issues; freeze any missing seam before controls |
 
 Owners compare confirmed gaps with existing Issues before creating bounded functional children. Update this table alongside current implementation and its already-required short real flow. It must not turn into a broad test, permission or paperwork gate. Full B-Rep/freeform/part/assembly and rendering product targets stay in the owning roadmaps; native implementation, exact merge availability, real editor adoption and commercial validation are separate.
