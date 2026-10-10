@@ -385,11 +385,12 @@ narrower whitespace-only failure remain in the Issue. Node22 emitted build passe
 outside-workspace installed bundles compared byte by byte and matched at SHA256`1b26d5a2...` /
 214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
 opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
-its new digest has been offered to serial Integration. Runtime composition of this digest,
-moving-head/global1254/674 validation, other dependency layouts, publication and release remain
-separate.
+Integration adopted its exact four-path delta at local develop`e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a`.
+The independent #1419 docs-only child is not included in that merge. Runtime composition of the
+new digest, moving-head/global1254/674 validation, other dependency layouts, publication and release
+remain separate.
 
-### Stream JSONL duplicate-member refusal — #1420 active
+### Stream JSONL duplicate-member refusal — #1420 adopted
 
 [Issue #1420](https://github.com/barocss/barocss/issues/1420) records a measured protocol gap at
 adopted Stream source `fb295ad3`: the emitted JSONL decoder accepted one raw root line with both
@@ -416,7 +417,7 @@ The original accepted-duplicate probe remains the before evidence. Integration a
 four-path native delta as local `ebae6a1409467638b3c2aeaac7049991c368180e`; current integrated
 screen/Save/Open/recovery verification and publication remain separate.
 
-### Stream outside-workspace installed consumer — #1424 active
+### Stream outside-workspace installed consumer — #1424 native complete
 
 [Issue #1424](https://github.com/barocss/barocss/issues/1424) freezes the next Stream-owned
 qualification from clean native parent `15210cce85f757e72485ac33df3f04144748f08d`. Prior
@@ -425,8 +426,22 @@ consumer outside the workspace. This check will use Node22, local public Render/
 and an offline install, then exercise installed protocol/server/Fetch imports and one TypeScript
 declaration consumer. Only `examples/render-stream-package/installed-consumer-flow.mjs` and
 `examples/render-stream-package/INSTALLED-CONSUMER-EVIDENCE.md` are in the frozen edit scope.
-Package-source repair requires a separate scope if the installed consumer finds a defect. No
-installed-consumer result, current integrated acceptance or publication is claimed yet.
+Package-source repair required a separate scope if the installed consumer found a defect.
+
+[Native #1424 receipt](https://github.com/barocss/barocss/issues/1424#issuecomment-6103516079)
+binds clean parent `15210cce85f757e72485ac33df3f04144748f08d` to clean docs/example child
+`593b3fbb4f3458e7f11509d734e56837b960ba4a`; #1424 is CLOSED for native qualification.
+Node22 built and packed Stream. One outside-workspace consumer installed Stream and local
+Render/Server/Kit tarballs with pnpm offline. All four packages resolved inside the consumer's own
+store. Installed root/protocol/server/Fetch API and TypeScript imports passed. Five authored input
+records yielded two snapshots and one final admission; a duplicate-key input yielded none. Local
+tarball and input/output digests, dependency lease, first failures and rerun command are in the
+committed evidence file. The first consumer used cached same-version dependencies and failed to
+import a required Render export; explicit local-tarball overrides fixed the lease. This does not
+establish compatibility with published registry versions. Integration adoption of the docs/example
+child, current integrated #1254/#674 acceptance and publication remain separate. The next Stream
+dependency is serial Integration adoption and its deferred checks; no additional Stream-owned
+product gap has been confirmed by this qualification.
 
 ## Shared definition native result — #1126
 
