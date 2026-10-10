@@ -45,7 +45,7 @@ native completion, local adoption, integrated checks and publication separately.
 | 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Closed; adopted `02e0267fad027b83ecb2312fd0354abd1b6a4978`, required scoped integrated flow passed | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Closed with observed native startup failure; packet consumed | One reserved/attempted process, zero completed/accepted/useful screens. Named model metadata missing in isolated home; diagnostic stopped the packet before an observed turn start. No retry or live quality/latency/token/billing evidence. |
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
-| 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Native complete `4b67c5f030edf0b85c34f07e01671a0ae80baef9`; serial adoption tracked separately | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
+| 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Closed; adopted `86123f3923050e3e7d5dd67a896056f8a6ea2fb8`, scoped integrated flow passed | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
 | 5 | [#1206 catalog-bound actual observation](https://github.com/barocss/barocss/issues/1206) | Exact new packet prepared; additional bounded actual run submitted to owner | Observe the fixed five useful displays once with corrected metadata, retained input/actions, original usage and matched latency. Old #495 packet is spent. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 7 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
@@ -164,6 +164,18 @@ Its fresh private command/run/scenario is reviewable. An additional once-only ma
 zero-retry actual invocation has been submitted to the owner because the previous exact allowance
 ended at its first failure. No new approval/auth/inference is inferred from preparation. Offline
 metadata compatibility is not actual account/model access, UI quality, latency or billed cost.
+
+#### #1202 scoped integrated completion
+
+The exact local merge `86123f3923050e3e7d5dd67a896056f8a6ea2fb8` contains the seven matching
+native blobs. Execute Render ran the affected build and one focused model-catalog browser/decoder
+flow in a clean fixed-merge checkout under **Node22.19.0**, not an inferred Root22.22 run. The first
+integrated run passed: five authored displays, private source/snapshot/digest gates, drift before
+resume, n0 evidence correction, legacy authored construction and OS-network-denied CLI decoding.
+Zero page/CSP/external errors and zero inference. The frozen single-model snapshot lacks a source
+cache header, so this flow truthfully reports sourceVersion=null; original0.160.1 cache provenance
+remains in the native preparation receipt. #1202 is closed; wider #674 debt stays separate.
+The next #1206 proposal remains fixed to its tested native candidate and private record.
 
 ## Intended product
 
