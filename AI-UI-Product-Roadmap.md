@@ -17,6 +17,169 @@ the earlier no-streaming-research boundary above. Real inference, public API/rel
 untrusted-code acceptance are separate. Existing Execute Render continues with disjoint helpers;
 Integration remains sole serial adopter.
 
+## Package-specific Execute lanes — owner activation, 2026-10-11
+
+The owner directly instructed: split Execute by package and proceed with the proposed architecture.
+This supersedes earlier no-new-Work/ownership-change restrictions only for these three package lanes.
+Local package implementation is authorized now; the earlier research-only package proposals are no
+longer an implementation stop. Existing renderer ownership and sole serial Integration remain.
+Actual provider dispatch/publication/scheduler/model changes retain their separate boundaries.
+
+| Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
+| --- | --- | --- | --- | --- |
+| Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; code adoptedd8a1bbcd; native build/types/Fetch browser passed; lock registered618d9dca; integrated validation pending |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; code adopted1e11372a; lock registered618d9dca; integrated validation pending; composed native Runtime passed |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; code adopted22604a9b; native fixture/Compiler composition passed; lock registered618d9dca; integrated validation pending |
+
+Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
+in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
+iframe lifecycle, correlated bridge and action callback boundary. This avoids duplicate source
+claims. The host owns authenticated HTTP resource serving, credentials and durable business actions.
+
+Initial shared CompilationArtifactV0 is frozen in #1367/#1368:
+`{version:1,moduleId,sourceDigest,bundleDigest,bundle:Uint8Array,css,versions:{react,reactDom,esbuild}}`.
+Initial state is separate. The finite v0 name/count bridge preserves research field names and limits;
+parent init carries instanceId/bundleDigest/initialState/canSave, child ready/state/save carries
+instanceId/bundleDigest and selected state where applicable. Any actual schema evolution is recorded
+in both Issues before dependent edits. Runtime can prepare independently with a frozen authored
+fixture; actual compiler-package composition requires the exact emitted compiler artifact.
+
+Each lane freezes actual isolated parent/API/paths, implements an independently usable emitted
+package with declarations, runs one affected build plus one short actual consumer flow, preserves
+first failures and posts an immutable native handoff. Native completion is not integrated or released
+completion. After finishing a bounded Issue, each lane selects the next ready owned Issue without a
+routine assignment wait; duplicate-check new Issues and continue independent work when a real
+package dependency is absent. Stable extraction preserves the authored-JS/complete-module limits;
+arbitrary-code/CPU/mobile-native or token-fragment acceptance is not inferred from research success.
+
+Execute Integration `01a119e4-00d7-7f93-92cd-40abb228e372` remains the only shared root/workspace/lock/
+static/policy writer and serial adopter under #674. New authors propose needed registration/dependency
+changes there. Exact start/scope notices were delivered to Integration and Planner; delivery-tool
+acceptance is not their acknowledgment. All three chats were observed active/inProgress after
+creation. No package build/native commit is established by this startup checkpoint.
+
+Immutable research57d4de71c1c800461157857abeef3c706544178d remains in local Git, but its original
+render-stream-research checkout is now absent. Read via git show or an isolated exact checkout;
+preserve native receipts and do not reset another author or merge the whole research ancestry.
+Current authors use actual local Integration base rather than the stale shared primary checkout.
+
+### First package result — UI Compiler #1367
+
+[Native receipt](https://github.com/barocss/barocss/issues/1367#issuecomment-6099860813) binds parent
+`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`8c551eaf31e192bc82a5095dded957fa68fe5eb6`. Seventeen new files, compiler package/example paths only.
+Emitted compileUi JS/declarations and the frozen artifact/bridge v0 are delivered locally. Actual
+compiled public Render/Server/Kit exports supply CSS; there is no example .build import in the package.
+Node22.19 affected build and one independent actual Chrome opaque-frame flow passed: counter2→3,
+price3600→5400, nameMin→Lee and selected state{count:3,name:'Lee'}, page errors0. Malformed JSX and
+foreign/dynamic imports refused output. Bundle614060bytes/CSS494bytes, React/ReactDOM19.2.3,
+esbuild0.25.12; exact source/bundle/runtime hashes are retained in the native receipt/EVIDENCE.md.
+First native browser flow passed. Actual provider calls0. Save was disabled in this compiler-only
+consumer; it is not business-action or composed Runtime acceptance.
+
+Compiler has delivered its exact native artifact reference to Runtime and Integration. A compact
+progress observation also shows Runtime's authored fixture flow passed and it is composing against
+this exact compiler native package; that composed result is not yet claimed. Stream reports its
+independent actual Fetch/browser flow passed, preserving its initial declaration failure/correction;
+its immutable native receipt is still awaited at this checkpoint. The initial activation table's
+startup observations remain historical; no completed check is rerun by this coordinator update.
+Integration adoption/root-lock registration, composed Runtime qualification and publication remain
+separate from compiler native completion. Each active lane continues its bounded owned work.
+
+### Second package result — Render Stream #1366
+
+[Native receipt](https://github.com/barocss/barocss/issues/1366#issuecomment-6099869894) and
+[#674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6099871003) bind exact parent
+`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`571072f308088afede28752fd7c52a5152213b30`. Twenty new files under stream package/example only.
+Emitted root/protocol/server/fetch ESM and declarations, public dependency staging, affected
+kit/server/render/stream builds and declaration consumer passed. One actual Chrome155 Fetch flow
+showed a styled preview at source5/10 before completion; final+normal EOF admitted once-only Save,
+duplicate409. Demand advanced only five records on first pull. Cancellation aborted the owned source
+and requested iterator return once. Cancel/invalid tail preserved accepted screen/CSS/input; invalid
+tail admitted no final. Page errors/external requests/provider calls0. Ambient declaration conflicts
+TS2717/TS2403 and the focused consumer types:[] correction are preserved in the native result.
+Package ESM SHA2563aa8d038e6432cf861a6151cd557d44420f54c63a4662523d453700b2948d6f6.
+Host authentication/actions/atomic durable admission remain host responsibilities; async callback
+side effects cannot be rolled back by the adapter. Integration availability and post-merge validation
+are pending, as is publication. Current Integration was92b6f7ef at this receipt check.
+
+Runtime's latest compact progress now reports that both its authored fixture flow and the composed
+flow using actual native compiler8c551eaf emitted artifacts passed. Its source/result commit is being
+prepared; an immutable Runtime native receipt is not yet recorded by this coordinator checkpoint.
+This is native package composition, not a current Integration/deployed/released acceptance claim.
+
+### Third package result — UI Runtime #1368 and native composition
+
+[Native receipt](https://github.com/barocss/barocss/issues/1368#issuecomment-6099876370) binds exact
+parent`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`aa8492ba65a34ebc032b8126a834df040dfde81a`. Twelve new files, runtime package/example paths only.
+Node22.19 TypeScript affected build emitted JS/declarations. One authored fixture Chrome155 flow
+passed six milestones/one Save callback/page errors0. The first assertion expected initial state
+for a same-module error preview; actual retained state was correct. Original failure and corrected
+pass remain preserved. A separate composed flow consumed exact compiler8c551eaf emitted package,
+compiled authored JSX and passed the same six milestones/one Save/page errors0. Base bundle digest
+27765ede184ade6ad761098057b1b50421998c213991e589ccc716d2d94c5421,614060bytes; changed digest
+4df208664bdb735a1c6ba3a8b89f8a81fe91f5191e9f99097fd109405aebaf4f. Artifact/bridge v0 stayed frozen.
+No provider calls/downloads; host authentication/resource/CSP/action/idempotency remain host-owned.
+Hostile-code/CPU/mobile-native/persistence/release claims remain unsupported.
+
+All three new packages now have native implementation/build/actual-consumer evidence. Compiler and
+Runtime are also qualified together using exact native emitted artifacts. At current local
+Integration92b6f7efb8357ac68f1e6ff758274e457abb9156, none of these three native commits is an ancestor;
+therefore serial package/root-lock adoption and scoped integrated follow-ups are still pending.
+Their #674 native handoffs remain available; current merged availability must be reported by the
+sole Integration author, not inferred from the composed native result. Authors continue the next
+ready owned Issue under the existing duplicate-check/frozen-scope rules; no routine approval wait
+or broad successful-flow replay is introduced.
+
+### Integration availability update — policy and UI Compiler
+
+Integration verified the original human package-split instruction and recorded the exact three
+lane ownerships in AGENTS.md at57ca567b99b04448161cdd8d29f6add9fa6cbc40 (35lines/one policy path).
+This acknowledges the new lane authority; it is not a package runtime result.
+
+UI Compiler code was then adopted locally at1e11372a03a1509d480acafaf3504439556ee009 from exact
+native8c551eaf31e192bc82a5095dded957fa68fe5eb6. The seventeen package/example paths match the native
+blobs; code is available. Existing workspace packages/* covers discovery, while shared lockfile
+registration and current integrated validation remain pending. Protected dirty Render manifest
+stays untouched. The earlier native Compiler/Runtime composition receipt remains distinct from
+this code adoption; current Root #1254/#674 and publication are not passed by the merge notice.
+Stream/Runtime code adoption is not yet established at this coordinator checkpoint. Native authors
+continue owned work without waiting for the unrelated global integrated acceptance queue.
+
+### All three package code scopes available in local Integration
+
+Stream #1366 was adopted atd8a1bbcd40a55755baf730c04d17c2ac2e237c04 from exact native571072f3,
+20owned paths. Runtime #1368 was adopted at22604a9b8f3cb57fbd4cacf6eac6f1abf5fec748 from exact
+aa8492ba,12owned paths. Coordinator checked both package/example scopes are byte-identical to their
+native deltas. With Compiler1e11372a, all three package code scopes are now available on local develop.
+
+These are code adoption receipts. Shared lock importer registration is being composed separately;
+packages/* already covers discovery. Original native builds, declaration checks, authored browser
+flows, separate exact Compiler/Runtime native composition and first failures remain immutable.
+No current integrated build/browser/storage/production CSP/hostile-code/live-provider or publication
+acceptance is inferred. Protected dirty Render/kiosk files remain visible and unchanged by these
+three owned code adoptions. #1254/#674 integrated acceptance and package author follow-ups remain
+separate. Active authors continue independent ready work using available code dependencies.
+
+### Shared workspace lock registration available
+
+Integration committed618d9dca3ce5b87df6f3ca57ff33a37f3bbee9fb, adding only the three new package
+importers to pnpm-lock.yaml (19→22). Coordinator read the exact diff: Stream links Render/Server
+and records React19.2.3; Compiler links Render/Server and reuses esbuild0.25.12/TypeScript5.9.3/
+React19.2.3/ReactDOM19.2.3(React19.2.3); Runtime importer is empty. Workspace packages/* already
+covers discovery. Root manifest and protected dirty Render/kiosk work remain unchanged.
+Lock SHA2568056c304729a749461d2209514d7ea841cfbc242087ff73938fe10238034d916. Historical lock
+pins stay attached to their old receipts rather than being rewritten.
+
+All three owned package code scopes and their shared lock registration are now available locally.
+No dependency install or currentRoot package build/flow ran for this registration receipt. The next
+required gate is the authors' scoped integrated build/consumer follow-up at an exact adopted
+checkpoint, tracked in existing1366/1367/1368 and #674/#1254. Native proofs remain valid for their
+own immutable ranges; they do not supply current integrated or publication acceptance.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
