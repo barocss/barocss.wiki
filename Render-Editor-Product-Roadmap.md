@@ -786,6 +786,18 @@ Merged availability reconciliation: Unsaved1163 is atdce9cc30; Point1143 and Dup
 
 Camera1169 native5bb3e2b5 was adopted once at exact9e0815ec3caa01af6e8f15dddb2beccdf8903460, ten matching native blobs; no conflict or old range replay. Status merged; integration validation pending. No new Root runtime/UI/file/recovery claim. [Merge ACK](https://github.com/barocss/barocss/issues/1169#issuecomment-6094579459). Next functional contract RE-G01 is [Sphere Properties](Render-Editor-Sphere-Properties), prepared from actual9e0815ec using public compiler AST and existing draft/Apply. All-state matching Sphere-editor title search found no bounded leaf;1130 only had Edit source. Full Blender-level scope remains above.
 
+## General-scene composition and selection dependencies
+
+Tracked under existing [#1029](https://github.com/barocss/barocss/issues/1029); [#1048](https://github.com/barocss/barocss/issues/1048) continues to own qualified native-asset scope. Preserve active #1180 Sphere properties and CAD #1173. No duplicate editor leaf or fixed author order is introduced by this refinement.
+
+The own general scene route is [#1181 geometry](https://github.com/barocss/barocss/issues/1181) -> [#1182 hierarchy/shared resources](https://github.com/barocss/barocss/issues/1182) -> [#1183 general renderer](https://github.com/barocss/barocss/issues/1183). Geometry code is adopted at `405997eb6ac55644139646af26ffd0e0c32ad8da`; Integration reports #1182 native aggregate `233b0e39 -> 44fc758b` adopted at `3a9627b8833e95e8d36654885b2adba46991076f`, with preserved first failures and native final build/file results. Status is **merged; integration validation pending**; current scene/renderer/editor execution is not proved by that report. #1183 is planned. The existing mixed route still requires exactly one Sphere and one selected native Surface; these engine contracts do not silently widen it.
+
+General selection additionally needs [#1187 original-scene triangle ray queries](https://github.com/barocss/barocss/issues/1187) and a real editor consumer contract. CPU ray hits alone do not supply screen unprojection, rendered picking or application selection. Freeze explicit screen/camera/frame mapping and native-versus-display identity before making that claim.
+
+A future executable editor child must retain original geometry, node/resource IDs and references, local transforms and declared scene/color profile; provide task-focused object tree and Add/Remove/Duplicate; distinguish tree selection from actual pointer selection; and connect drafts, complete Apply/history and Save/Open/re-edit to actual renderer admission. Mutable prepared buffers are not original authoring data. CAD source remains native authority and the reusable package stays separate from the shadcn app. Freeze exact APIs/paths/dependencies and one real authoring/file flow when those provider contracts are actually ready.
+
+Status: **planned dependency refinement**, not an implemented generic editor or a commercial acceptance result. This supports the full Blender-level workflow above; the current prototype does not redefine that target.
+
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. CurrentcameraUI/UseCancel/refusal/file/recovery pending; nextstructuredauthoring staysactualprovider-bound. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
