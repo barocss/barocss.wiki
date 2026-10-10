@@ -196,3 +196,24 @@ Official documentation was read; no external application UI run is claimed. [Ons
 ## Latest inspected prototype task screens — 2026-10-10
 
 Planner inspected saved native #1121 ordinary IGES decision screen and #1122 ordinary XYZ authoring screen, actual file/flow artifacts and exact native package/app blobs at the announced merges. #1121 presents named bodies, IGES/mm/selection and meaningful geometry/history/name-loss decisions with secondary naming/report details; actual captured file is1863bytes. #1122 uses Position XYZ in scene units and contextual Help; actual1780byte Save/fresh Open/re-edit preserves the full original source and asset revision. First Close CSS failure remains recorded, and the1122 buffer-null case is controlled injection in real GL, not a natural device failure. These observations add no new browser run or current merged-provider acceptance. The source-backed object-selection/inspector mismatch is tracked by1130. Commercial completeness, broad accessibility/device/IME/scale and release evidence remain open.
+
+
+## Engine capability to editor workflow — direct owner direction, 2026-10-10
+
+Direct owner message Sentinel_1c59904732b081919bc6b8d96b5db459 asks the two editors to focus on efficient authoring with actual CAD/GPU functions. They are distinct from the AI UI package @barocss/render and its #1126. Existing owners/current claims remain; no restart, new global priority or audit gate.
+
+Each owning roadmap maintains a current capability-to-UI table. Cover public user capabilities in task families, not every validation/helper export as a separate button. Columns: user workflow, actual public provider/profile/limits and fixed code SHA, reusable/host entry, exposure mode (structured UI, source only, API only), exposed/missing/awaiting actual prerequisite, matching Issue and evidence stage. A missing UI transaction or consumer bridge is distinct from an absent native algorithm.
+
+Group controls within select -> edit/properties -> preview/Apply -> Undo/Redo -> Save/fresh Open/re-edit. Show only the relevant contextual tools, defaults, units and keyboard actions. Native source/geometry/references and display/simulation state remain separate. Invalid drafts/refusals/recovery keep the declared authority. Technical explanations and internal evidence belong in contextual Help/manual/Wiki. Actual consequential restrictions remain at the decision.
+
+Observed examples guide the table without claiming full coverage:
+
+| Capability | Current boundary | Tracking |
+|---|---|---|
+| Full original Source0 Surface scalar edit | Actual #1071 source-preserving provider and #1093 editor transaction; selected degree/grid/field profile must be stated | Exposed structured workflow; remaining broader Surface control families stay separate |
+| Original Curve coefficient edit | Old normal/Wide emits one-Curve source and selects degree1..3; new full-source degree1..5/64pole writer is planned | Native candidate #1134; do not expose it as implemented or discard sibling objects |
+| Original native analysis | Actual D2/curvature providers and #1128 editor query, source parameters/units/refusals | Native complete/merged262b83c7; later integrated acceptance separate |
+| Mixed object contextual properties | Actual oneSphere/oneSurface source/XYZ/color controls; local row selection is not rendered picking | #1130 is active; hidden raw field validity and file guards remain |
+| Qualified material, light, topology and simulation | Check each actual provider and the selected editor presentation route; support elsewhere does not establish the current route | Reuse #1048/#1049 and owning native/consumer Issues; freeze any missing seam before controls |
+
+Owners compare confirmed gaps with existing Issues before creating bounded functional children. Update this table alongside current implementation and its already-required short real flow. It must not turn into a broad test, permission or paperwork gate. Full B-Rep/freeform/part/assembly and rendering product targets stay in the owning roadmaps; native implementation, exact merge availability, real editor adoption and commercial validation are separate.
