@@ -35,11 +35,16 @@ The owner requested continuous Wiki roadmap updates, duplicate-checked Issues an
 execution. Existing Execute Render continues its owned renderer/examples work. Integration owns
 serial product adoption. Update this queue after each native result and adoption receipt.
 
+The owner's continuation rule is explicit: after one Issue completes, select and start the next
+ready Issue without a routine confirmation. Check dependencies and duplicate/active claims first.
+Leave adoption/authority-dependent Issues open and progress an independent ready task. Record
+native completion, local adoption, integrated checks and publication separately.
+
 | Order | Work | Current state | Evidence required |
 |---|---|---|---|
 | 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Native complete `e994b89b5f007638e1bb02b7f2468942c4b08c71`; serial adoption/verification pending | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Exact live authority pending; old candidate/digests are historical | Prepare a new committed candidate/packet, freeze scenario/model/settings/budget, then observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. |
-| 3 | Host state and replacement/recovery | Select a concrete gap after current receipts | Stable IDs, typed actions, permission/idempotency boundaries, last valid screen and retained user input. Reuse #488–#491 and existing renderer rather than add another state engine. |
+| 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Native complete `6977e25a4e6914082815ea754f5cff55ab333c6b`; serial adoption/verification pending | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 5 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
@@ -62,6 +67,27 @@ usage rows, exact raw bytes, missing/malformed/duplicate status, failed-screen u
 input continuity and zero page/CSP/external errors were checked. The first driver assertion
 failure and corrected pass remain in the Issue. Actual model calls: **0**. No live token/cost
 or latency evidence and no publication. Keep #1171 open until its scoped adoption receipt.
+
+### #1175 native result and automatic continuation
+
+After #1171's native completion, Execute Render selected this independent concrete recovery gap
+without a routine confirmation. [Native receipt](https://github.com/barocss/barocss/issues/1175#issuecomment-6094539208)
+and [#674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6094539355) bind parent
+`9e76d317b3eaaf18014c4503c8603bbb3c40334a` to child
+`6977e25a4e6914082815ea754f5cff55ab333c6b`. Three example paths only. The actual browser
+reproduced unsent input loss on the unmodified parent; the affected build and corrected focused
+Chromium flow passed. Same-task edits/remount, ordinary polls, old-root response disposal,
+explicit review/edit/review/confirm, host baseline change, key-order equivalence, accepted
+Restart/new session and owned/foreign runtime lifecycle were checked. Seven authored generations
+in one browser flow; zero page/CSP/external errors and **zero actual model calls**.
+
+The fix keeps one page-local bounded draft, matched to authoritative host lineage and values.
+It does not persist across reload/navigation/crash or guarantee focus/selection. Keep #1175 open
+until its scoped adoption receipt. #1171 and #1175 have disjoint native paths and remain separate
+adoption requests. Next-ready selection continues from actual receipts: refresh #495's prepared
+packet after local adoption, preserve its direct exact live authority requirement, and select a
+ready independent owned gap when one is evidenced. A pending dependency does not close an Issue
+or justify repeating completed checks or creating speculative implementation work.
 
 ## Intended product
 

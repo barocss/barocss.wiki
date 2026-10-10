@@ -2,7 +2,7 @@
 
 Feature key: RE-F02. Issue: [#1163](https://github.com/barocss/barocss/issues/1163). [Native receipt](https://github.com/barocss/barocss/issues/1163#issuecomment-6094059256).
 
-Status: **native verified; not merged; integration validation pending**. Full commercial scope remains open.
+Status: **merged; integration validation pending**. Exact availability: `dce9cc30e50e2127f6043ce8dc3719d32121c1a1`. Native receipts and first failures remain unchanged. Full commercial scope remains open.
 
 ## User task and screen
 

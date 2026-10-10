@@ -1,0 +1,29 @@
+# Edit a mixed Sphere without writing source by hand
+
+Feature key RE-G01; prepared child of1029/1048. Before-code native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status prepared, not implemented. Direct owner targets a Blender-level 3D tool; this is the next functional authoring slice after merged camera1169.
+
+## User task and screen
+
+Select the Sphere row. The Sphere inspector shows its actual name, Radius in scene units, Position X/Y/Z in scene units and opaque hexadecimal Color. Current effective source properties populate fields; defaults and selector cascade come from public compileGpu, not guessed preview metadata. Label properties Draft when staged. Edit source remains available. Camera stays separate.
+
+Raw decimal text, including minus/empty/exponent/bad/range values, remains editable. Field errors identify the correction. Hidden Sphere fields keep text; a hidden invalid field still blocks complete Apply and File transitions. Diagnostics can select Sphere and focus its first invalid field. Contextual Sphere properties Help preserves text and returns focus. Minimum desktop1000×760; the inspector scrolls, while Source Apply/File/footer stay reachable. No feature paragraphs or technical audit copy in ordinary controls.
+
+Properties stage only. Existing complete Apply presents actual GPU before accepting one history entry. Rendering-profile refusals keep accepted scene/history/frame and all correction fields. Undo/Redo/Discard/fresh Open refresh fields from original source. Selection and Help change no source/history/frame. Explicit manual Scene source editing replaces local Sphere field drafts; this action is stated when incomplete fields exist. Invalid external source disables property editing with an Edit source correction path.
+
+## Frozen API and source authority
+
+Add pure public inspectRenderMixedSphereSource(source):RenderMixedSphereProperties and editRenderMixedSphereSource(source,objectId,patch):string. Properties are a copied frozen objectId/radius/translate/opaque hex color. Patch has only optional radius, translate and color; at least one own enumerable data field, finite actual provider dimensions/coordinates/hex validation and no accessors/foreign/unknown fields. Exactly one Source1 Sphere is admitted.
+
+Use actual public compileGpu success AST ranges/cascade and execution values. No parser or geometry kernel is copied. Edit only last matching ID-selector property literal tokens; preserve comments and all other bytes. If an ID property is absent, add one narrow explicit ID override. Equal effective values leave source byte-exact. Recompile output to validate target change/unrelated semantics. Original name/ID/background/rotations and native asset/source/ref/weights/units/camera/display remain unchanged. A Sphere position is authored scene-source placement, distinct from native Surface display translation.
+
+Session adds setDraftSphereSource(source:string|null) and snapshot sphereInputInvalid:boolean. A valid complete source stages it using existing document draft semantics. null marks incomplete local Sphere fields, keeps the last valid scene source, sets dirty and refuses prepareDraft. This narrow guard is needed when invalid raw values cannot form a valid source and when a source edit reaches its byte limit. Other property/camera/native/title staging preserves the guard. Complete valid correction clears it. Explicit manual Scene source edit, Discard or accepted Open/history transition clears it and refreshes fields. Generation/stale/presentation locks follow the current session. No raw fields or guard are serialized.
+
+Private inspector stores source baseline/output binding plus raw field text. Valid edits use the public writer; invalid inputs call the narrow session guard and retain raw text. External source/document changes rebase or reset local fields, never silently apply stale edits. A pending camera view disables fields; Use view still uses complete Apply and cannot bypass the guard. No new transaction framework, document schema, geometry writer, root/provider/lock/dependency or second renderer.
+
+## Owned paths and one actual flow
+
+Package: new mixed-sphere-source.ts and mixed-sphere-inspector.tsx; mixed-session.ts, mixed-react.tsx, index.ts, style.css, README.md. App: mixed-app.tsx, README.md and new sphere-properties-flow.mjs. TEN owned paths. CPU helper owns source/session; UI helper owns component/React/style/app Help; primary owns barrel/manual/README/source-and-file flow, affected final builds, actual CUA browser, commits and immutable handoff. Helpers do not commit/run final builds. They are not alone and preserve each other's changes and prior Title/Unsaved/Point/Duplicate/Camera code.
+
+One focused source/API/actual CUA-WebGL2/file flow with genuine complete original two-Surface+Curve saved document: effective defaults/cascade/CRLF/comments/signed zero/source bytes; radius/XYZ/color draft stays unrendered, Apply changes actual frame; hidden minus/empty/range preserves raw input and blocks Source Apply, File and camera Use; external source correction/rebase and field correction; actual oversized/clipping Sphere admission refusal keeps scene/history/frame; Undo/Redo/Discard; Help focus/minimum layout; actual Save → fresh native picker Open → re-edit → actual Save, cold whole-native-model/camera/display/asset/source invariance. Public typed/accessor/foreign/patch/no-op refusals and local guard generation/stale checks are CPU-only, distinct from actual browser. Preserve first failures. No broad reader/packed/recovery/device/IME/global accuracy/render picking/material/light/multishape/parity/publication campaign.
+
+General Add objects is separate: this mixed renderer admits exactly one Sphere and one Surface. Broader Source1 primitive support elsewhere is not a multiobject mixed profile. Reuse1029/1048/1049 and the owning GPU/Viewer claims before any such consumer freeze.
