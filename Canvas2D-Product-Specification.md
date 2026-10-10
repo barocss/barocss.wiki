@@ -1,3 +1,363 @@
+## Two independent Canvas2D continuation contracts BEFORE Issues/code (2026-10-11 KST)
+
+Fresh ready audit found no unimplemented Canvas2D-owned slice. Completed1392/1393/1394 remain immutable/pending;1386 actualadoption572ca35 is verifiedCLOSED. Currentlocaldevelop1614fdf9 has no Canvas2D/example delta since572ca35. Both new tasks use that fixed adoptedparent and available public APIs, with no siblingnative dependency or integratedUI wait. Source/roadmap/all-state duplicates and independent contract review precede this publication. Root will create direct Issues, freeze exactparent/ownership/claims BEFOREcode, then run two full transient workers concurrently plus independentreview in disjoint source/build/browser outputs. No native completion or acceptance is claimed by these contracts.
+
+Fresh available701MiB was smaller than two full379.5MiB checkouts. Root created NEW plain Git sparse checkouts of the COMPLETECanvas package/examples/rootfiles under ~/.barocss-ai/v3/wt; each925 Canvas/example blobs independently match572ca35 and bothclean. Pendingmanagednativecheckouts and sharedRender/kiosk dirt remain preserved. Existing worktreeConfig alreadytrue; per-worktree sparse metadata only, no dependencyinstall. First --no-checkout emptyindex/sparse-population/read-tree preparation records are retained; all corrected BEFOREproductcode, no author/runtime evidence was replayed.
+
+### C2D121 — Authored segment subdivision and inserted-anchor editing
+
+# Proposed pre-code authored path subdivision / inserted anchor editing contract
+
+Functional contract prepared for Wiki publication before Issue/code. No implementation or runtime acceptance yet.
+Audited adopted head572ca35de6581b634c11919de9a1881bf5a72d28. Parent/branch/worktree,
+Wiki-before-Issue publication and ownership claim must be frozen by root before code.
+Completed1370/1386 and pending-complete1392/1393/1394 are preserved, never replayed.
+
+## User result
+
+A library caller inserts an editable anchor in an existing authored L/Q/C segment without
+changing its mathematical curve. Two copied commands replace one original command. The
+existing editor then moves that new anchor, undoes/redoes a completed edit, saves the complete
+original commands, opens them on a fresh renderer and resumes anchor editing. This is source
+geometry refinement and editing, not renderer tessellation, approximate polyline sampling,
+curve degree conversion, smoothing or a new Scene primitive.
+
+## Exact public API
+
+Add src/path-split.ts and root export:
+
+splitPathSegment(commands: readonly PathCommand[], index: number, t: number): PathCommand[]
+
+All three arguments are required; there is no default index/t or existing builder mutation.
+PathCommand is the existing schema type. The function owns no Scene/handle IDs, paint,
+transform or hierarchy. It returns a fresh ordinary array of independent command objects.
+Unselected commands stay in source order with the same kinds/fields/numeric values; only the
+selected command is replaced by its left/right same-degree pair. Source and returned arrays
+cannot share command objects; later caller/returned mutation cannot alter each other or a
+later result. IDs and other authored fields remain the host's original copied data.
+
+### Full validation and error precedence
+
+0. Before calling the full validator, inspect only ordinary array identity/prototype and its
+   own built-in length DATA descriptor, without reading caller properties or enumerating
+   indexed keys. Non-array/foreign array/bad length metadata -> INVALID_SCENE; source length
+   outside2..256 -> SCENE_LIMIT. This bounds the command traversal before the existing
+   validator's Reflect.ownKeys scan. Oversized arrays refuse BEFORE visiting command records
+   (even if a later record is malformed); this explicit helper budget precedence is intentional.
+   This is not a universal resource bound for arbitrary hostile Proxy/native reflection traps.
+1. Validate and copy the FULL bounded supplied command sequence through existing validateScene:
+   a private synthetic currentScene29/logical-px/context+onePath, identity transform,
+   visible=true/alpha1/hitModeauto and fully declared current stroke
+   {color:[0,0,0,1],width:1,cap:'butt',join:'bevel',dash:{lengths:[],offset:0},miterLimit:4}. This reuses native
+   command grammar, coordinate and sequence checks without changing schema.ts or exposing
+   a new schema/version profile. No caller Scene or paint is silently assumed. Require
+   ordinary Array.prototype/dense own enumerable indexed data entries and built-in length;
+   command records use the actual schema plain-object rule (Object.prototype OR null)
+   and exact enumerable own data fields for their kind,
+   no unknown keys/symbols/accessors, finite coordinate ±1e6 and no input negative zero.
+   Existing aliases/cycles/sequence refusals remain. Null-prototype command records are admitted,
+   while foreign prototypes and reused command-object aliases refuse. Frozen valid inputs are admitted.
+   Within the length bound, existing command/sequence/source byte rules retain their actual
+   INVALID_SCENE or SCENE_LIMIT codes. Synthetic scene traversal is exactly one node/depth1. Validation invokes no getters. A malformed/source-overlimit input
+   takes precedence over bad index/t. No separate weakened command parser is added. The admitted256-command payload may make
+   the1MiB source-string ceiling unreachable; do not manufacture or claim a public byte-overflow
+   refusal to exercise that inherited branch.
+2. index must be a primitive finite integer, not negative zero, within the copied array.
+   Invalid/missing/wrong-type/out-of-range index -> INVALID_SCENE.
+3. t must be a primitive finite Number, not negative zero, strictly0<t<1. Missing,wrong-type,
+   NaN/infinity,0/1/outside endpoints -> INVALID_SCENE. Invalid t precedes target/budget.
+4. Target must be L,Q or C. M and Z -> UNSUPPORTED_FEATURE (closing Z edges are excluded).
+   An all-identical-coefficient constant selected segment also -> UNSUPPORTED_FEATURE;
+   there is no useful new anchor in it. Full source can otherwise contain valid M/Z and
+   multiple subpaths. Obtain the selected start by walking the validated sequence, honoring
+   each M/subpath start and Z cursor reset. Do not assume the predecessor has endpoint fields.
+5. Splitting adds exactly one command. If copied length+1>256 -> SCENE_LIMIT BEFORE derived
+   pair/output construction. Do not clamp t or truncate/discard commands to make it fit.
+6. Compute the selected pair, inspect every derived coordinate, and validate the complete
+   output again through the same schema grammar. Nonfinite/out-of-range derived values or
+   a half that has become entirely constant after binary64 rounding -> SCENE_LIMIT, with
+   no successful partial array. A loop whose split endpoint equals another endpoint but
+   whose controls remain drawable is not automatically refused. Derived -0 is normalized
+   to ordinary0; original unselected coordinates already passed the no-negative-zero rule.
+   Any other derived-output schema failure is SCENE_LIMIT, while original source errors
+   retain their original code. The caller's input is unchanged on every refusal.
+
+Budget: input≤256/output≤256; at most six interpolation points for C, three for Q, one for L.
+At most256 copied source commands and256 returned commands; no unbounded curve recursion,
+path tessellation, JSON result envelope, pixel/typed scratch, DOM/GPU/fetch, assets or global
+retained state. Existing source-validation allocation is part of its existing bounded contract;
+no claim that refusal creates zero ordinary CPU objects. Import/helper CPU operation is inert.
+
+### Binary64 formula and output mapping
+
+For every scalar use mix(a,b,t)=(1-t)*a+t*b, with binary64 operations in that order. Use the
+same t at all levels. With0<t<1 and accepted |a|,|b|≤1e6, each product is finite with
+magnitude≤1e6 and the raw sum has magnitude≤2e6, far below binary64 overflow. The ideal
+convex combination lies in±1e6; binary64 edge rounding is still checked against the actual
+Scene range at EVERY derived point/level. A coordinate outside that range refuses SCENE_LIMIT
+rather than clamping. Each later level consumes already bounded derived points. This proves
+finite arithmetic work, not exact mathematical equality or a global error certificate. This is
+not exact rational/CAD/native source-coordinate certification.
+Original end coordinates are copied directly to the right segment, not recomputed.
+
+L with P0=start,P1=end: S=mix(P0,P1,t); emit L(S), L(originalP1).
+Q with P0,start P1=control,P2=end: A=mix(P0,P1,t), B=mix(P1,P2,t), S=mix(A,B,t);
+emit Q(controlA,endS), Q(controlB,originalP2).
+C with P0,start P1=firstControl,P2=secondControl,P3=end:
+A=mix(P0,P1,t), B=mix(P1,P2,t), C=mix(P2,P3,t),
+D=mix(A,B,t), E=mix(B,C,t), S=mix(D,E,t);
+emit C(firstA,secondD,endS), C(firstE,secondC,originalP3).
+
+Unsplit source parameter v maps to left u=v/t when v≤t, right u=(v-t)/(1-t) otherwise.
+A separate Bernstein polynomial oracle compares source and reparameterized pair at fixed and
+seeded dyadic/non-dyadic interior samples; supplement with endpoint/tangent relations and
+literal commands. Do not use the production subdivision implementation as its own oracle.
+No universal bit-identical renderer/device raster claim follows from mathematical subdivision.
+
+## Existing editor profile and providers
+
+Reuse examples/canvas2d-scene/path-control-editing/index.html?split=1.
+Without this query, original1370 controls/default selection/error/history/file behavior stays.
+Add only a hidden-by-default Insert midpoint button and an end-anchor overlay. Existing
+q/c1/c2 functions/Target remain their old public example contracts; append separate endpoint
+lookup/copied-anchor candidate functions in controls.mjs. The original candidate(...slot:'end')
+type refusal stays meaningful. The split profile chooses the Cubic at index1 and parameter.5.
+The new end anchor is visible only while index1 and index2 are the subdivided C pair.
+Existing delegated stage pointer handlers own it, so no separate endpoint callback is needed.
+Default pages do not register the new Insert listener. Overlay handles are excluded from files.
+
+Reuse fixture.mjs/style.css unchanged: logical480x320/DPR2/back960x640, viewpan12,8/zoom1.1.
+Curves group transform translate40,32/scaleX1.2/scaleY1/rotatePI/12. Cubic child translate150,16;
+Quadratic and green Marker remain unchanged. Source Cubic commands:
+M(0,60), C((25,0),(75,100),(110,60)), L(110,120), L(0,120), Z.
+
+ONE insertion at index1/t.5 gives EXACT dyadic command literals:
+M(0,60),
+C((12.5,30),(31.25,40),(51.25,52.5)),
+C((71.25,65),(92.5,80),(110,60)),
+L(110,120), L(0,120), Z.
+It adds one CPU history entry only after fresh candidate GPU admission. Original endpoints,
+closing contour, fills/strokes, transforms, source IDs/order, Quadratic and Marker stay exact.
+New shared anchor is the first C endpoint; second C starts at that implicit cursor. Moving it
+changes that endpoint only and naturally changes both half-curves. Controls are retained;
+no smooth/C1 continuity constraint or automatic adjacent-control adjustment is promised.
+
+## Candidate/history/lifetime boundary
+
+Use existing public PathHandle.setPath on a copied candidate tree, retaining copied fill/stroke
+and all other data. Admit a fresh renderer before accepted tree/frame/history swap. Existing
+SceneHistory50 CPU no-op renderer facade runs AFTER GPU admission; no core history changes.
+Insertion is one transaction. Each completed anchor drag is one transaction, irrespective of
+pointermove count. No-op/cancelled gestures do not add history entries. Undo/Redo stage copied
+GPU candidates before moving the existing CPU history cursor, preserving the accepted state
+if candidate admission fails. Selection resets if an undo removes the inserted anchor.
+
+Keep ONE lazy preview renderer per gesture on first valid move; reuse it for later moves with
+fresh CPU candidates. BASE renderer/tree stays alive and unchanged. A preview failure restores
+BASE/disposes preview/cancels; updateScene+render is not claimed to be one atomic native call.
+Escape/pointercancel/lostcapture/blur/actual CSS/backing/view/ancestor change/stalegeneration
+cancel and retain BASE, no partial history entry. An insertion during an active gesture first
+cancels it. Disposed operations and late reads/pointers cannot adopt new state or allocate.
+Existing actual public view-basis and CSS/backing/DPR/ancestor signatures are reused.
+
+## ONE actual flow, frozen evidence and resource populations
+
+1. Sole compiled split-mode navigation: originalC/Q/Marker, helperCalls0, native frame retained.
+2. ONE physical Insert midpoint. Compare every literal split command, full source IDs/paints/
+   transforms/other commands, one new history entry. Independently evaluate original and pair
+   Bernstein curves at frozen parameters. For this fixed dyadic/context fixture, compare the
+   complete2457600 native frame before/after insertion exactly; this is bounded native evidence,
+   not universal subdivision raster parity. Record independent curve paint/hits, not only a
+   changed-frame hash. No accidental line/cap/contour break is allowed.
+3. Drag only the new anchor using actual native received CSS PointerEvent coordinates through
+   public viewportToWorld/toLocal. Intended target(62,42) is a driver request; independently
+   inverse the ACTUAL received CSS coordinate and compare copied endpoint within1e-8. Report
+   requested-to-received quantization separately, never assert requested target parity1e-8.
+   Four moves reuse one preview; pointerup commits one history entry. Compare both half commands,
+   unchanged controls/originalend/L/Z/Q/Marker, changed native paint/hits.
+4. Undo/Redo only the completed anchor drag (insertion stays). One actual Escape gesture after
+   two preview moves restores BASE completeframe and history. Other controlled cancel/lost/
+   blur/resize/stale-token refusal witnesses run BEFORE first move, so they create no extraGL.
+   One invalid-coordinate corrected draft retains accepted commands/frame; no new API helper
+   or old1370 accepted flow is replayed for these witnesses.
+5. Save originalScene29/assets[] ONCE; phase fully RETURNED completedtrue/runningfalse before
+   separate physical chooser/upload1. Verify genuine native completed file, allbytes/canonical,
+   SHA/freshmtime/Downloading1/Downloaded1; root artifact review precedes chooser. No pending
+   in-script chooser listener/setFiles/upload loop.
+6. Fresh canvas/tree/renderer Open: allcommands/IDs/order/paints/transforms/Q/Marker and ALL
+   saved2457600 frame bytes exact; no split helper/recomputation on Open. Existing history resets.
+7. One restored new-anchor drag (request70,50, actual received inverse authoritative) and new
+   CPU history entry. Evaluate copied halves and independent interior paint/hits; Q/Marker
+   original data unchanged. Screenshot fully RETURNED, root actual image inspection before
+   terminal Dispose. No PNG route is added: PNG0.
+8. Dispose/repeat/real late pointer; disabled controls/hidden overlays/ResizeObserver disconnect,
+   pointer captures released, every owned callback removed BEFORE pageclose. Close ownbrowser/
+   server only after all native receipts are persisted. Include any failure-created context,
+   never silently omit a first failed startup or replay accepted gestures/code afterward.
+
+Independent pixels: evaluate each C half at u=.5 from actual copied command coefficients, then
+local midpoint+(0,+12) filled pink[255,64,128,255]/hitCubic and midpoint+(0,-12) background
+[26,31,41,255]/null. Manually apply fixed parent affine, childtranslate and view (not public
+transform helpers as the oracle), snap to device centres, frozen tolerance2. Also original
+Quadratic interiorblue[0,128,255,255]/hitQuadratic and Markercentre[64,255,64,255]/hitMarker.
+Avoid raster boundaries; no wholeframe analytic oracle/general device or GPU precision promise.
+
+Expected8 GL contexts: initial, insertion, completedanchorpreview, Undo, Redo, Escapepreview,
+freshOpen, restoredanchorpreview. Each shader4/program2/buffer3/VAO2/texture0/FBO0 created=
+deleted/nativeis*live0/error0/noLoss beforeclosure. Expected15 exact callback/target/capture
+registrations: existing14 plus one Insert control in splitmode; endpoint uses stage delegation.
+Capture/release3 pairs (two completed drags plus Escape), active0. ResizeObserver observes
+stage+actualdisplayedcanvases and disconnects beforeclosure. Count every actual population even
+if it differs from this successful plan. Two actual canvas selection clicks (Cubic+Marker)
+may be used with declared hit/selection observation; record one real late inert click separately.
+Asset/PNG/private2D/ImageBitmap0, file BlobURLs revoked beforeclosure.
+
+## Exact16 owned paths and execution roles
+
+Package prefix packages/barocss-canvas2d/:
+- src/path-split.ts
+- src/index.ts (ROOT owns additive export)
+- README.md (ROOT owns additive suffix)
+
+Example prefix examples/canvas2d-scene/path-control-editing/:
+- main.mjs
+- controls.mjs
+- index.html
+- README.md (append split profile)
+- public-types.ts
+- tsconfig.json
+- evidence/path-split/probe.mjs
+- evidence/path-split/focused.json
+- evidence/path-split/browser-flow.js
+- evidence/path-split/browser-observations.json
+- evidence/path-split/saved-document.json
+- evidence/path-split/screenshot.png
+- evidence/path-split/observation.md
+
+Worker owns remaining14 paths plus isolated ignored build/port/browser in its future isolated plain sparseWT;
+root owns two package export/docs paths, Wiki/Issue/claim/source+probe+driver reviews/solecommit/
+handoff. No edits to fixture.mjs/style.css/schema/renderer/path.ts/path-builder.ts/display-tree/
+SceneHistory/document/manifest/root/lock. Original1370 native branch/all15 nativeproof blobs and
+its existing evidence directory remain immutable and attributed to that originalhead; this new
+child's additive host code is not a rewrite of that receipt. No shared dirty Integration edits.
+
+ONE Node22 affected package build. Strict actual owned example source and explicit emitted
+public types, old default type contracts retained, new split+anchor contracts explicit. ONE
+paired source-bundle/emitted-root bounded independent probe: L/Q/C literals, multipleM/Z cursor,
+parameterreparameterization via independent Bernstein/dyadicBigInt witnesses, both source/result
+copy isolation/frozen inputs/null-prototype command admission/reused-object alias refusal,
+all malformed descriptors/getters0/source/full limit/index/t/error
+precedence/M/Z/constanttarget/derivedcollapse/256output. Compare old helper/default adapter
+behavior statically and with bounded unchanged providers; do not redo old native browser flows.
+Source/host/probe and approveddriver hashes fixed after rootreview BEFORE sole navigation.
+Every first preparation/build/type/probe/browser error retained; no accepted replay/source-driver
+edit/duplicate Save/upload/excludedcontext. Native/soleadoption/currentRoot1254/674/publication
+remain separate; no release/pack/install/performance/GC/general CAD or Unicode campaign.
+
+## Duplicate and readiness evidence
+
+Actual adopted572ca35 includes public pointconversion/path handles/builder/history/document and
+1370 consumer providers. No dependency on pending1392/1393/1394. path-builder.ts4–18/90–104
+only append primitives; display-tree.ts811–820 copiesdata/replaceswholecommands; path.ts190–215
+private adaptive midpoint flattening emits draw samples, not authored commands; controls.mjs3–14
+supports q/c1/c2 only. Wiki Path-Control-Editing23 excluded arbitrary insertion; this is a new
+profile beyond completed scope, not correction of1370. All-state GH subdivision/split/deCasteljau
+plus title segment/insert/endpoint searches found only completed669/678 adaptive draw capability
+and unrelated text/image/CAD cards, no matching owned source-subdivision/anchor insertion leaf.
+Caller manual deCasteljau + PathBuilder/setPath is currently possible, but every caller owns its
+strict full grammar/cursor/budget/copy/refusal calculation. Exposing private flattened points
+would change authored curves into approximate geometry and does not satisfy this requirement.
+
+
+### C2D122 — Two independent Unicode labels in the existing draggable diagram
+
+# Private candidate — two editable browser labels in the existing draggable diagram
+
+Status: functional contract published before Issue/code. No implementation or runtime acceptance yet. Exact audited adopted parent `572ca35de6581b634c11919de9a1881bf5a72d28`. Preserve shared Integration Render/kiosk dirt, completed native1394/1392/1393, old diagram evidence and Manual app sources. Root publishes the contract before a direct Issue and author freeze/claim before code.
+
+## Actual gap and duplicate boundary
+
+The package diagram exposes two draggable grouped nodes, a connector and transformed clipping Frame, but `consumer/diagram-host.mjs:6,42–50` admits only H/I. Its asset guard at21–29 accepts exactly one16×12/768-byte DiagramAtlas. Reconstruction at87–101 rebuilds those fixed labels and compares the complete scene. `consumer/diagram.mjs:232–235` only toggles A H/I; file Open at275–277 requires one fixed atlas. The HTML6–7 explicitly describes the fixed atlas.
+
+Manual already supplies an editable single ASCII ellipsis label with a separate outline, real JSON Save/fresh Open and current-profile edits. `apps/library-docs/scripts/snippets/diagram-label-host.mjs:182–205` prepares it;41–71 constrains its one fixed group and printable ASCII text; its retained `apps/library-docs/evidence/diagram-label-checkpoint.md` records completed actual native file/edit flow. Do NOT create a duplicate generic editable-label/ellipsis/outline/SaveOpen Issue. Manual paths stay outside this scope.
+
+The distinct result is user-entered text on each of TWO independently draggable diagram nodes, with unchanged node positions, clipping, connector and nonedited label bytes. This is a new consumer capability. It is not a new text provider, a rerun of996 or1150, or deferred broad1254 acceptance.
+
+Available now: public `rasterizeBrowserText` with `textPolicy:'unicode-single-line'` (`src/browser-text.ts:123–173`; public index56–57), `GlyphRun.setLayout` (`src/display-tree.ts:863–865`), copied asset registration, Scene29 reconstruction/document Save/Open/PNG, existing diagram capture/parent-local conversion and center connector (`diagram-host.mjs:53–56`). No dependency on unadopted1394 paragraph or1392/1393, no core/index/schema/renderer/document modification.
+
+All-state GitHub title audits found only CLOSED996 for diagram, no diagram browser/text/Unicode title. The broader diagram-label search returned996 and distinct completed providers1150/1170/1186/1355, plus Manual1247 and broad1254. Current Manual1247 already covers its single-label workflow. No existing unimplemented owned two-node browser-label contract was found. This is a bounded audit result, not a claim that every repository body was exhaustively classified.
+
+Roadmap support: `Canvas2D-Product-Roadmap.md:2185` diagram result includes nested objects/glyph/pointer/SaveOpen; StageD2197–2209 requires an explicit consumer text path, font readiness, input/measurement policy, resource updates, disposal and stored-font/raster relationship. These are capability goals; this proposal does not relabel them implementation evidence.
+
+## Consumer contract
+
+Reuse existing `diagram.html`, `diagram.mjs`, `diagram-host.mjs` through explicit `?labels=1`. Preserve the original fixed H/I default, UI semantics and old evidence. New mode uses context `BrowserGlyphDiagramConsumer`, logical360×240/DPR2/backing720×480. Keep the same nine IDs/order: Back, DiagramFrame, Connector, NodeA, BoxA, LabelA, NodeB, BoxB, LabelB. Frame50,30/rotation.08/260×170/clip; A25,40 and B150,85; boxes90×50; connector endpoints remain frame-local node centers45,25. No node-size/auto-layout expansion.
+
+Add node A/B selection, a text input with a separate corrective draft per node, and Apply. Initial native labels are `설계 A1` and `圖面 B2` (five UTF16 units each). Required current profile is16px system-ui/DPR2/unicode-single-line. Host admits primitive key A/B and text1..32 well-formed UTF16 units, nonblank, no C0/DEL/C1/U2028/U2029 or unpaired surrogate; preserve spaces and source exactly. Validate before font readiness. Do not trim, normalize or manufacture unsupported glyph coverage.
+
+Host reuses the existing bounded five-second readiness policy from text-raster-host.mjs: await actual document.fonts.ready and load, then check; always clear the timer. Timeout reports named HOST_FONT_TIMEOUT. A controlled focused timeout witness is separate from an actual platform timeout claim. Recheck generation, same accepted session, drag and disposal at each await boundary. Show meaningful preparing/accepted/refused status without exposing verifier or implementation details in the user flow. A request generation plus accepted-session identity guards superseded or disposed readiness before helper/candidate. A node pointerdown increments requestedGeneration and cancels a pending font-wait Apply BEFORE its first pointermove. Checks before the helper, candidate creation and adoption require the same accepted session, matching token, !disposed and !drag. A controlled focused witness pauses font readiness, starts a drag without any move, then resolves readiness and asserts zero helper/candidate/adoption; the active drag and accepted state remain authoritative. The public helper is synchronous. Its inherited limits/errors/copies apply. Narrow host admission requires the complete padded logical quad<=66×26 (the90×50 box interior at12,12). Oversize labels produce named HOST_LABEL_BOUNDS after native raster preparation and before any tree/renderer candidate. Syntax/key errors produce named HOST_LABEL; native helper errors retain their real public codes. Do not fabricate a provider ASSET_LIMIT for the narrower host bound.
+
+Use distinct `DiagramLabelAAtlas` and `DiagramLabelBAtlas`. Position each GlyphRun so its complete quad starts at node-local12,12: transform x=12-quad.x, y=12-quad.y, baseline0. Whole semantic range0..text.length; full crop0,0,asset.width,asset.height; nearest/opacity1. Each source extent<=132×52 and27,456 bytes is a derived host bound; two assets<=54,912 bytes. This ratio is the host geometry mapping, not proof of a reopened font/DPR preparation profile.
+
+Prepare an edit on a copied current Scene/tree and copied two-asset map. Change only the selected public GlyphRun layout and its atlas; preserve the other label's layout/bytes, both group positions, Frame and Connector. Successful copied swaps preserve IDs, data, positions and order; reconstructed handle objects are fresh, not the same objects. Register BOTH assets on a new candidate renderer before updateScene/render. Attach fresh listeners and swap only after successful current-generation admission; then unbind/dispose the old session. Refusal retains accepted canvas/tree/renderer/scene/bytes/hits/frame/canonical data while preserving the corrective draft/error. A candidate built after supersession/disposal is disposed once. Source-reviewed cleanup and controlled focused facilities cover these races; no broad late-flow campaign.
+
+Existing captured node drag uses copied-tree scene transactions on the current renderer, preserving prepared labels/asset maps and updating the connector through public coordinate conversion. Do not allocate a new renderer for every pointermove. Transfer library/native capture and remove old closures as the existing host does. New text edits are disabled during an active drag, with a clear host state; ordinary node selection can use the existing clicked-node result.
+
+## Cold document and restored edits
+
+Save snapshots accepted Scene and BOTH copied asset bytes before asynchronous serialization. Only the accepted state is serialized, never corrective drafts, selection, capture or font/profile metadata. New-mode filenames are diagram-browser-labels-document.json and diagram-browser-labels.png; original default filenames remain fixed. One genuine native download must fully RETURN before the separate physical chooser/upload.
+
+Open uses current public parse/stage validation and copied Scene reconstruction. Validate expected context, all nine kinds/order/parents, fixed frame/boxes/connector-center relation and both complete referenced assets before visible adoption. Admit any saved label text/bytes satisfying the bounded host policy; do NOT call font readiness/helper or compare against current-font-generated bytes. Require exactly ONE glyph per label; full crop x0/y0/width=asset.width/height=asset.height; range0..text.length; baseline0; opacity1; nearest sampling; label alpha1, unit scale, rotation0 and zero/absent pivot. Require quad.width=asset.width/2 and quad.height=asset.height/2, finite quad positions and label transform x=12-quad.x/y=12-quad.y so the quad begins at node-local12,12. These physical-to-logical mapping constraints do not infer font or preparation profile. Require all stored positions to satisfy the existing finite host position policy. Fresh canvas/tree/renderer/listener identities; reset view/selection/drag/capture. Preparation metadata is unknown/null. Old H/I files remain supported by the unchanged default route, not silently converted by this new route.
+
+A restored explicit Apply prepares the selected label through the current profile and public setLayout on a copied restored tree. The other asset and all geometric identities/positions remain unchanged. No text mutation through private fields, no saved-font inference, undo/editor framework/per-character shaping/caret/general accessibility expansion.
+
+## ONE meaningful actual flow
+
+Fresh declared Mac Chrome/font setup and native independent reference for the two small labels; readable Hangul/CJK required before accepted workflow. No tofu/font download/named-face/general coverage claim. Controlled probe is not native glyph proof.
+
+New-mode bootstrap → actual click selects NodeA → Apply `설계 A2`, verify original range/all native-reference RGBA, B unchanged, copied registration and connector/positions/order unchanged → captured real drag A by a bounded observed local displacement, verify public center-derived connector and label route/transparent fall-through → actual malformed/control/surrogate and too-wide label refusals preserve corrective drafts and complete accepted state → ONE Save fully RETURN and genuine native UTF8/SHA/mtime receipt → separate physical chooser/ONE upload → fresh Scene29/all nine IDs/parents/all bytes/layout/frame/canonical/profileNULL/no helper/font onOpen → explicit restored B edit `圖面 C3`, then public A edit `수정 A4`, verify each independent asset replacement preserves the other and geometry → ONE PNG export/public decode dimensions and predefined independent interior pixels → readable initial/restored screenshots → Dispose/real late pointer/disabled controls/idempotence.
+
+Whole720×480=1,382,400-byte display is retained for exact Save/Open equality; independent numeric oracle uses the native label atlases and predefined interior/clip/box/connector points, not guessed antialiased rotated raster boundaries. No broad full-device pixel parity claim.
+
+Account for every created GL context, category resource object and exact pointerdown/move/up/cancel/lostcapture callback identity; record create/delete/native-live-zero/error-zero BEFORE page closure, ALL native 2D scratch0×0/decoder bitmap close/URL revoke, accepted callbacks removed and late pointer inert. No excluded bootstrap/rejected/PNG context. Freeze source and approved driver hashes before the accepted page, keep all first failures and native files, never replay accepted Apply/Save/Open/PNG to improve proof. Root reviews source/probe/driver before browser and readable screenshots before terminal cleanup. Native completion and later exact adoption/root1254 checks remain distinct.
+
+## Exact16 proposed owned paths
+
+All prefixed `packages/barocss-canvas2d/`:
+
+1. README.md (additive consumer suffix only)
+2. consumer/README.md (additive consumer suffix only)
+3. consumer/diagram.html
+4. consumer/diagram.mjs
+5. consumer/diagram-host.mjs
+6. consumer/diagram-label-types.ts
+7. consumer/tsconfig.diagram-label.json
+8. consumer/evidence/diagram-browser-labels/probe.mjs
+9. consumer/evidence/diagram-browser-labels/focused.json
+10. consumer/evidence/diagram-browser-labels/browser-flow.js
+11. consumer/evidence/diagram-browser-labels/browser-observations.json
+12. consumer/evidence/diagram-browser-labels/saved-document.json
+13. consumer/evidence/diagram-browser-labels/exported.png
+14. consumer/evidence/diagram-browser-labels/screenshot.png
+15. consumer/evidence/diagram-browser-labels/restored-screenshot.png
+16. consumer/evidence/diagram-browser-labels/observation.md
+
+One affected package build; common strict consumer check and scoped actual old/new host plus explicit source/emitted public types. One bounded actual-host focused extraction/import probe for label layout/asset policy/cold topology/center equations/copies/refusal/generation/cleanup, using controlled facilities where required. Do not rerun public provider's completed numerical suite. Runtime link is to the existing primary dependency checkout, no install. Isolated sparse WT/own server/browser/ignored dist; root owns publication/author freeze/commit/handoff.
+
+## Minimum alternatives
+
+- Generic Manual label editing or provider-adoption-only source substitution: reject, already done by Manual1247/1150 and existing browser-text host.
+- Change the fixed H/I default in place: reject, loses original teaching contract and old file policy.
+- Unicode paragraph/ellipsis/new font engine or dynamic box resizing: reject for this slice; pending1394 and geometry/layout expansion are independent.
+- Selected-node text editing with per-node assets in opt-in existing diagram: choose only if the owner wants this concrete two-node app capability. It adds real consumer behavior without a core API leaf.
+
+Read-only operational records: first guessed examples/diagram glob, top-level HANDOFF.md and browser-font.mjs were absent; actual package consumer and tools/ai-v3/HANDOFF.md were read. Broad initial GH body/Wiki display was truncated; later bounded title/source/checkpoint reads supplied the actual evidence. No product or runtime mutation occurred.
+
+
+### Delivery boundary
+
+Each task requires one affected Node22 build, final common/scoped actual ownedsource+explicit compiledtypes, one bounded independentfocused probe, root source/probe/approveddriver hash GO BEFORE meaningful actualflow. Save must fullyRETURN before separatephysicalchooser/ONEupload; root nativefile proof precedes upload and actual screenshot inspection precedes terminalDispose. Everycreated GL context/nativeobject/callback/private2D/bitmap/URL cleanup is proved BEFOREpageclosure. Preserve firstfailures; no acceptedreplay/source-driveredit/duplicateSaveOpenPNG/excludedcontext. Root alone commits/handoffs; Integration alone adopts exactimmutable deltas once with fullcurrentparent/additiveindex/README suffixes. Current1254/674 staysUNRUN. Planner receives ONLY new Issue numbers/titles. No productpush/PR/npmrelease/install/fullproducer/performanceGC/contextloss/newpermanentchat/model/cadence.
+
 2026-10-11 LATEST #1386 EXACT ADOPTED CLOSED / #1392+#1393+#1394 NATIVE COMPLETE PENDING:
 ## #1386 scoped owner adoption verified without runtime replay
 
