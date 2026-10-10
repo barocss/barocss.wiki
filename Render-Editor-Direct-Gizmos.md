@@ -19,3 +19,7 @@ Actual899/1008/1008-byte files rev2/11/14 independentlyqualified atcleandd: orig
 [Native receipt6097705629](https://github.com/barocss/barocss/issues/1306#issuecomment-6097705629). Manifest /Users/user/.barocss-ai/v3/render-editor-1306/handoff-dd830855.json SHA256cb934051495d458bf946f11691eb5256e71d108ced80cab6856145deaf67053f,79artifacts. Sentonce tosoleIntegration; nativecomplete, integrationvalidationpending. Preview52087; owner52085tabstate preserved.
 
 Canvasidentitypicking1095 andgenericmesh/material1183 graphicsqualifications remainseparate. No fullBlender/ThreeEditorparity orpublicationclaim.
+
+## Exact adoption
+
+Native #1306 was adopted once at da419b8f54cfe6aee329f538d320944ca7c80f0b. Status: merged; integration validation pending. Exact local adoption was checked. Current Root UI and graphics acceptance were not replayed. The next independent native feature is [selected object duplication](Render-Editor-Object-Duplicate).
