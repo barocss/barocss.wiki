@@ -476,3 +476,7 @@ First read-only common checkJs found17 existing consumer annotations ending at S
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual995/996/1052/1115/1150/1167/1170 adopted. Current Scene28/initialScene/game/publictext/printable coexist; old contracts and includes retained. Current types/fonts/GL/file/PNG pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1186 multiline browser text is additive to old single-line/printable andScene28/currentApplication. Current types/fonts/GL/file/PNG pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).

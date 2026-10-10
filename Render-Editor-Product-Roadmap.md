@@ -802,3 +802,7 @@ Status: **planned dependency refinement**, not an implemented generic editor or 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. CurrentcameraUI/UseCancel/refusal/file/recovery pending; nextstructuredauthoring staysactualprovider-bound. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1180 Sphere source writer/Inspector adopted with existing camera and pending/accepted-document guards; current UI/file/history/refusal checks pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
