@@ -785,3 +785,7 @@ Merged availability reconciliation: Unsaved1163 is atdce9cc30; Point1143 and Dup
 ## Camera merged; structured Sphere properties selected
 
 Camera1169 native5bb3e2b5 was adopted once at exact9e0815ec3caa01af6e8f15dddb2beccdf8903460, ten matching native blobs; no conflict or old range replay. Status merged; integration validation pending. No new Root runtime/UI/file/recovery claim. [Merge ACK](https://github.com/barocss/barocss/issues/1169#issuecomment-6094579459). Next functional contract RE-G01 is [Sphere Properties](Render-Editor-Sphere-Properties), prepared from actual9e0815ec using public compiler AST and existing draft/Apply. All-state matching Sphere-editor title search found no bounded leaf;1130 only had Edit source. Full Blender-level scope remains above.
+
+## Exact fast-adoption checkpoint — 2026-10-10
+
+Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. CurrentcameraUI/UseCancel/refusal/file/recovery pending; nextstructuredauthoring staysactualprovider-bound. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
