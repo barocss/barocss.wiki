@@ -29,7 +29,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/types/Fetch browser PASS; global checks separate |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect follow-up |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f; adoption pending |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; global checks separate |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
@@ -253,6 +253,27 @@ after duplicate-checking; owned scope remains compiler package/example paths onl
 uses separate checkout/base74333e3d79781183224389676836941c7ef96c3f, with current c5 stage preserved. Stable bundle identity matters to same-module retention/cache and must not be inferred
 from the passed v0 execution gate. Bridge/artifact schema remains unchanged. No hostile-code/CPU/
 production-CSP/storage/mobile-native/live-provider/performance/publication acceptance is claimed.
+
+### Compiler reproducibility fix #1413 — native complete
+
+[Exact native receipt](https://github.com/barocss/barocss/issues/1413#issuecomment-6103349491) binds
+parent74333e3d79781183224389676836941c7ef96c3f to clean child
+b5996b8f168562f9569f86301383a0bb76d898dd. Four compiler/package-example files only. The correction
+anchors esbuild absWorkingDir to the resolved React dependency root. Frozen artifact/bridge/component/
+source bounds/runtime versions/CSS semantics stay unchanged. Original cross-cwd27765ede/354f18d0
+mismatch remains in exact prior receipts; it was reproducibility failure, not observed UI failure.
+
+Node22 emitted build/stage and the authored Chrome opaque-frame consumer passed. A dedicated
+same-input comparison from checkout cwd,/tmp cwd and a relocated emitted package copy with the same
+installed dependency lease produced byte-identical bundles and CSS. New SHA256
+698e9e8b8b80c3ad164ba14f5f45a9b2c786c06f6683f60bf268e0c8dfc43b53,613020bytes; CSS494 unchanged.
+Emitted Compiler JS9a4bcb22...; declarations0dc9ac3b... unchanged. Browser count/input/calculation
+and malformed/foreign/dynamic refusals passed, page errors0/provider0. No shared source/lock edit.
+
+This proves one dependency layout across three process/package locations, not every package manager,
+installation topology or platform. Exact serial adoption and any narrowly required Runtime new-digest
+consumer admission follow-up remain pending. Runtime was notified to preserve c5 proof/artifacts and
+avoid replaying unchanged lifecycle campaigns. Global1254/674 and publication stay separate.
 
 ## Shared definition native result — #1126
 
