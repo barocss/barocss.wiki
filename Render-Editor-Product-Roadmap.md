@@ -1,3 +1,13 @@
+## Forward indexed-geometry parameter profile — existing #1236
+
+Read-only currentRoot e7ab6475 audit: ParametricSceneSourceV2 supports six kinds (Box, Plane, Sphere, Torus, Cylinder, Cone). Capsule remains the existing future subclaim; add indexed RoundedBox #1414 to the same #1236 parent rather than creating another language/Scene card. GPU1414 is active with affected build success; its actual functional flow and local adoption are still required before consumer implementation. Existing Source1/SDF RoundedBox #593 is a separate function.
+
+The owner freezes a distinct new parameter-profile discriminator and actual public factories when dependencies are available. Preserve old V0/V1/V2 authored files. Retain original size/radius/segments and shared EngineScene references as authority; regenerate display buffers through the real public geometry factory and Scene admission. No private alternative caps/second Scene model. One future parameter edit→Apply/history→Save→fresh Open→re-edit with genuine refusal retention is the useful scoped result.
+
+This future CPU/file consumer does not implement generic indexed-mesh Canvas presentation. Current #1049 existing-accepted native Surface/Curve Canvas/material workflow stays active and separate; original #1183/#1184/#1375 first-mount graphics boundaries remain unchanged. Module owns order; no new runtime pass or release claimed by this roadmap amendment.
+
+---
+
 ## Authored mesh consumer boundary — #1236 reconciled
 
 [#1236](https://github.com/barocss/barocss/issues/1236) now preserves the desired original triangle-scene editor outcome as PLANNED consumer contract preparation. Its initial provider request duplicated existingGPU#1183/#1184: isolated61d68692 already implements mountEngineScene/EngineSceneRenderer and its textured facade through one sharedruntime. Native builds/pre-canvas admission and preparedbrowserfixtures are not actualGL/pixel/resource/loss/lifetime acceptance; originalIABpolicydenial remains. Sharedexport absence alone is not an implementation gap. No secondrenderer or alternate proof target is authorized.
