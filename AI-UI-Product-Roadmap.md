@@ -413,3 +413,8 @@ No new dependencies, model calls, product integration or release changes occurre
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual1171usageobservation-onlypacketreport code adopted; acceptance/stop/publicstatus unchanged,no calculatedcost/aggregatetokens. Nativeinjectedmodelcalls0,currentreportflowpending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+
+## Immediate local adoption — #1175, 2026-10-10
+
+Exact native `9e76d317b3eaaf18014c4503c8603bbb3c40334a` → `6977e25a4e6914082815ea754f5cff55ab333c6b` adopted once at **2b6fbd8a760381ea75ed8c9860273607bcf9bc82**, 1 commits / 3 owned paths. Same-page remount input draft restoration; current usage/provider retained. All3 native blobs and current bases match. Restoration requires matching session/revision/request/form/baseline. Existing #1171 usage/transport/run-packet remain; no reload/crash storage. [Adoption receipt](https://github.com/barocss/barocss/issues/1175#issuecomment-6095154387), [pending checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095154845). Assigned author and Planner received the exact notice immediately after adoption; delivery-tool acceptance is separate from read acknowledgment. **Merged; integration validation pending.** No current Root scoped runtime/UI/file execution is claimed. Native proof and first failures are unchanged. Protected render/kiosk WIP and empty staged state remain. No product push/PR/npm/deploy/release.
