@@ -292,3 +292,7 @@ Both #1011 and #1024 are actual adopted code. Existing #1150's remaining code wa
 ## Prepared C2D-83 screen layer effect
 
 [#1167](https://github.com/barocss/barocss/issues/1167), [frozen intended scope](Canvas2D-Sprite-Screen-Blend), extends Stage E with one versioned Sprite screen blend, atomic handle edit and real document/pixel/lifetime flow. Existing normal/add/source RGB matrix are distinct. Prepared before Issue creation; no code or GPU acceptance claimed. Existing native consumer/Application/atlas claims and earlier receipts remain intact; the owner selects ready work without Planner approval.
+
+### 2026-10-10 C2D83 required consumer compatibility amendment
+
+First read-only common checkJs found17 existing consumer annotations ending at SceneV27 incompatible with latest snapshot28. Extend only their upper type unions to SceneV28: alpha,container-hit-area,hit-mode,hit-stack,hover,local-bounds,nine-slice,pivot,point-conversion,pointer-capture,polygon-mask,signed-scale,sprite-blend,sprite-hit-area,sprite-sampling,transform-setters,visibility.mjs. Current polygon-mask/nested-mask/rgb-matrix Open guards also need28 appended to their existing admitted versions to reopen their own latest files. This is required current snapshot compatibility, not new behavior of historical evidence. Historical evidence/version assertions remain immutable and are not replayed. Core image shader/document need no edits.
