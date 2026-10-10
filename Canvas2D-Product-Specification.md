@@ -1,3 +1,9 @@
+## Author freeze #1245 C2D93
+
+Functional Wiki9d5b131abbe3e62febc9020a652a44c5cbdd1e47 preceded directIssue1245 and Planner ONLY1245. Exact clean adopted parent65acf4cb3218ae5889f1efa48a08e10e5c0dce49. Branchcodex/canvas2d-1245; managed /Users/user/.codex/worktrees/canvas2d-resize/barocss. Own16 paths: src/image-resize.ts,index.ts,README2,existingcapture-image.html,mjs,resize-types.ts,tsconfig.resize.json,evidence/image-resize8. One worker probe/types/config; root allsource-host-docs-browser-dist. Required public resizeImageAsset(asset,width,height,sampling) with ImageResizeSampling nearest|linear, exact integer center weights, alpha-correct encoded-byte linear, per-array1MiB/owned2MiB completepreflight. No schema/tree/renderer/Scene29/document/shader/manifest/root/lock or earlier evidence changes. Actual port31245. Frozen GPU tolerance2; one accepted capture-nearest-linear/Save/physicalOpen/restore/PNG/Dispose flow. #1240 adopted exactpatch/nativeancestryfalse retained; composedchecks remainpending. No release/pack-install.
+
+Issue: https://github.com/barocss/barocss/issues/1245
+
 ## Author verified #1240 local adoption
 
 Native f0870fdf22e724c9b85556b74a852deb7995ad55 -> 1fc2d2c9574724381c98de192905a40d6c0ad52a is adopted at65acf4cb3218ae5889f1efa48a08e10e5c0dce49, first/ONLY parent4f464d1aaf7b43348a369c850df3ad3568bd30f0. This is single-parent exact patch adoption. Native ancestry is false; adopted ancestry is true on current develop. Independent checks confirm one native commit, all16 owned paths, all current base/final native blobs, original managed HEAD/namedbranch/clean status and committed evidence8. Source providers are available. Integration notice6096509782 retained.
