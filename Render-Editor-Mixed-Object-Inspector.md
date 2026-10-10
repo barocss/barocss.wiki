@@ -1,6 +1,6 @@
 # Mixed Object Contextual Inspector
 
-Status: prepared bounded Render Editor child of #1048/#1029. Not implemented. Actual #1122 native740c998e is merged1b8707a8 with later integrated validation pending.
+Status: native verified ate30b0bc8; serial merge and later integrated validation remain separate. Bounded child of #1048/#1029. Actual #1122 native740c998e is merged1b8707a8 with later integrated validation pending.
 
 ## Real user gap and current code
 
@@ -28,3 +28,15 @@ Record immutable clean parent/child, first failures, actual public/source/compil
 
 
 Tracking: [#1130](https://github.com/barocss/barocss/issues/1130); Render Editor owns before-code freeze and its own work order.
+
+## Native completion — local object context
+
+[Native1130 receipt](https://github.com/barocss/barocss/issues/1130#issuecomment-6092485205): clean accepted parent `5783b0236c0e1d5f18d48d3db80749e3b7d12d36` → child `e30b0bc8d65f5883e8a401476e8677fa2a46f8d4`,2commits/6owned package/app paths in the attached object-inspector worktree. No publicAPI/session/schema/provider/root/dependency edit. Earlier52047/49/51/53author previews/native/failure/merge receipts are preserved.
+
+Per-mounted local target defaultsSphere and persists as kind through same-page operations while actual names/refs refresh. Source tab is separate. Click/Enter row sets matching Inspector/source tab and keeps rowfocus; tab alone keepsInspector. ExplicitSphere Edit source focuses Scene textarea. Sphere shows actualname/type plusSourceDraft/Applied without inferredradius/pose. Surface shows originalselector/XYZ/color/settings; pendingref explicitlydistinguishesDraft andApplied while row describes displayedgeometry. Cameracommon. Localtarget is neither file/historyauthority nor renderedpicking/highlight.
+
+HiddenSurfacecontrols remainmounted and are nativehidden/nonfocusable. Rawminus/empty/sourcecomment remain; invalidhiddenNaN stays in real completecandidate/fileguards. Diagnostics correction action revealsSurface/focusesfirstinvalidfield. HelpObjectinspector preserveshiddenraw andreturnsHelptriggerfocus. Taskcontrolscontain usefulnames/status/actions; native/display/profile/explanation staysHelp/manual.
+
+Package/appbuild0 at6577122c, all finalbuild-sourceblobs identical. Final actualsource/API/nativefile/ChromeGLflow0 atcleane30b0bc8:205source/0dist/publiccompletepreparation. Real1780-byte1122fileOpen10; defaultcontext/commonCamera, click/Enterfocus/independenttab/explicitEditSource. Selection-only fullpixels/revision/history/source/project/fileidentity unchanged; actual twoSavebytes equal. Hiddenminus/empty notfocusable andstillblocksApply/Save; Help/raw/sourcecomment retained; realFileApplyrefusal producesnodownload/acceptedchange,Cancelkeepsinput. Correctionfocus→X-.5/front stagedDraftfront/Appliedrear→fullApply11; genuine1833-byteSave→freshpickerOpen11defaultsSphere→X-.2draft/Apply12→Save/coldfullnative model/weights/IDs/signedzero equal, source/camera/Sphere/assetrevision1 retained. Bothpageerrors[]. NormalSphere/Surface, hiddeninvalid/refusal/stagedref views were actually inspected; owned52055host/browserclosed.
+
+First actualflow stopped because retainedFileCancel app-error overlay intercepted row pointer. Actualfailureimage/HTML/receipt retained. Driver used existingDismiss error and confirmedrawunchanged, with no forcedclick/product/provider repair. Its initialselection-only savedbytes were also checked equal. Immutable manifest `/Users/user/.barocss-ai/v3/render-editor-1130/handoff-e30b0bc8.json` records6childblobs/log/file/imagehashes; finalreceipt/screens/files in `render-editor-1130/evidence/dismiss-error-flow/`. This is nativeactualsource/app/file evidence plus emittedbuild, not compiledreader/recovery/IME/device/globalgeometry/picking/fullcommercialscope/publication.
