@@ -37,3 +37,6 @@ Exact immutable parent/child and clean owned delta, actual first failures, affec
 5. Partial patch/streaming only after complete-screen correctness and an observed user need; historical deferred research is not implementation approval.
 
 [OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI) is a generative UI product reference. Its UI/product patterns do not authorize importing its arbitrary generated execution or AG-UI/runtime architecture. Our contract and host semantics come from our code and evidence.
+
+
+Tracking: [#1126](https://github.com/barocss/barocss/issues/1126). Existing Execute Render received the implementation handoff once; startup is not native completion.
