@@ -1,3 +1,11 @@
+## 2026-10-10 C2D-74 actual merge: public browser text provider available
+
+Issue #1024 is **merged; integration validation pending**, OPEN. Integration announced exact local merge `f9556238a0a6a40c0fa78edf33ca7d5a03a9aaf7`, first parent `ec20329ce0184530b1e955dc9d0296c890e0fc5e`, second/native `8ca9aaf105d9829a6f1872b8340dce4c5313e5d6` (native parent `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`). Local ancestry and clean retained native checkout/committed evidence were verified. The first-parent delta has 21 owned package paths: 18 native blobs match exactly; README2/root index preserve current Scene27/RGB content and add browser-text docs/exports. No renderer/tree/schema/Scene/envelope/manifest/root/lock delta.
+
+[Author merge receipt6093841143](https://github.com/barocss/barocss/issues/1024#issuecomment-6093841143), [exact merge follow-up6093841357](https://github.com/barocss/barocss/issues/674#issuecomment-6093841357). Original native receipt6093331837 remains native proof. Author ancestry/source audit executed no new merged build/types/browser/file/PNG/context run. Integration reported build/types in progress. Native actual cold Open used Scene26; current Scene27 acceptance is unrun. Follow-up tracks exact f9556238 affected build/source-consumer/compiled-root types/public text flow/Save/physical chooser cold Open/current Scene27/restored helper+setLayout/PNG/Dispose.
+
+Prepared #1150 now has its adopted public provider, but #1011 native `c4ee321a729b7b0143c92c3612dd02250ce61954` remains not an ancestor of this merge. Its existing consumer is not yet adopted. #1150 stays contract prepared, no implementation or execution evidence. This does not restore #1024's removed #1011 runtime-provider dependency. Preserve original branches/checkouts, all prior receipts/first failures and deferred #1032. No new Issue/Planner number/product push/PR/publication/release. This current record supersedes older #1024 Integration-pending or no-code status; historical execution scope remains unchanged.
+
 ## 2026-10-10 C2D-82 contract prepared: existing font consumer uses the public helper
 
 Prepared Issue [#1150](https://github.com/barocss/barocss/issues/1150) was created after contract Wiki `a656e41`. Planner received only #1150. No implementation or new execution evidence.

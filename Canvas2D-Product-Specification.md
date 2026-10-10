@@ -1,3 +1,11 @@
+## 2026-10-10 C2D-74 actual merge: public browser text provider available
+
+Issue #1024 is **merged; integration validation pending**, OPEN. Integration announced exact local merge `f9556238a0a6a40c0fa78edf33ca7d5a03a9aaf7`, first parent `ec20329ce0184530b1e955dc9d0296c890e0fc5e`, second/native `8ca9aaf105d9829a6f1872b8340dce4c5313e5d6` (native parent `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`). Local ancestry and clean retained native checkout/committed evidence were verified. The first-parent delta has 21 owned package paths: 18 native blobs match exactly; README2/root index preserve current Scene27/RGB content and add browser-text docs/exports. No renderer/tree/schema/Scene/envelope/manifest/root/lock delta.
+
+[Author merge receipt6093841143](https://github.com/barocss/barocss/issues/1024#issuecomment-6093841143), [exact merge follow-up6093841357](https://github.com/barocss/barocss/issues/674#issuecomment-6093841357). Original native receipt6093331837 remains native proof. Author ancestry/source audit executed no new merged build/types/browser/file/PNG/context run. Integration reported build/types in progress. Native actual cold Open used Scene26; current Scene27 acceptance is unrun. Follow-up tracks exact f9556238 affected build/source-consumer/compiled-root types/public text flow/Save/physical chooser cold Open/current Scene27/restored helper+setLayout/PNG/Dispose.
+
+Prepared #1150 now has its adopted public provider, but #1011 native `c4ee321a729b7b0143c92c3612dd02250ce61954` remains not an ancestor of this merge. Its existing consumer is not yet adopted. #1150 stays contract prepared, no implementation or execution evidence. This does not restore #1024's removed #1011 runtime-provider dependency. Preserve original branches/checkouts, all prior receipts/first failures and deferred #1032. No new Issue/Planner number/product push/PR/publication/release. This current record supersedes older #1024 Integration-pending or no-code status; historical execution scope remains unchanged.
+
 ## C2D-82 public browser-text helper adoption in the existing font consumer
 
 Prepared Issue [#1150](https://github.com/barocss/barocss/issues/1150) was created after contract Wiki `a656e41`. Planner received only #1150. No implementation or new execution evidence.
@@ -873,7 +881,7 @@ Measure text advance and actualBoundingBoxLeft/Right/Ascent/Descent. Derive logi
 
 ### C2D-74: public bounded browser text raster preparation
 
-**Issue:** [#1024](https://github.com/barocss/barocss/issues/1024), OPEN; native8ca9aaf1 complete, Integration pending. Contract56f644e precedes Issue; explicit baseline correction0cb2e63 replaces chosen1011-merge wait. Adopted716e8442 public providers suffice; private1011 host is retained reference only. Receipt6093331837 and latest completion above carry executed scope and limits. No installed/archive or release claim.
+**Issue:** [#1024](https://github.com/barocss/barocss/issues/1024), OPEN; native8ca9aaf1 adopted in f9556238, merged; integration validation pending. Contract56f644e precedes Issue; explicit baseline correction0cb2e63 replaces chosen1011-merge wait. Adopted716e8442 public providers suffice; private1011 host is retained reference only. Receipt6093331837 and latest completion above carry executed scope and limits. No installed/archive or release claim.
 
 **Product result and evidence for the gap.** Roadmap stage D needs a library entry that consumers can reuse. #1011 proved actual browser measurement, alpha-aware text hits and durable copied bytes, but `consumer/text-raster-host.mjs` is private host policy. A second app must currently repeat measurement, bounds, font assignment and pixel copying. The new helper prepares data for the existing public image registry and GlyphRun handle. It does not own the display tree, renderer, fonts, async host generations or document session. Searches of all Canvas2D text/raster and adapter Issues found #1011 and closed #704; neither supplies this public function.
 
@@ -1135,7 +1143,7 @@ The status column describes capability coverage at this snapshot, not Issue clos
 | C2D-72 public glyph diagram consumer | Captured drag, host glyphs and actual document/PNG reopen | Consumer only; separately verified #983 merge | [#996](https://github.com/barocss/barocss/issues/996) OPEN; native15fcd7a5 on exact c731a0fd verified; Integration pending |
 | C2D-73 bounded browser-font raster text | Prepare a browser-font label, swap atomically, reopen saved bytes and edit | Consumer only; verified #976 f217cd70, no #983 dependency | [#1011](https://github.com/barocss/barocss/issues/1011) OPEN; native c4ee321a verified, Integration pending |
 
-| C2D-74 public browser text raster | Bounded measured label as owned RGBA and whole-label glyph layout | Canvas2D root helper; verified #1011 merge | [#1024](https://github.com/barocss/barocss/issues/1024) OPEN; dependency waiting, no code |
+| C2D-74 public browser text raster | Bounded measured label as owned RGBA and whole-label glyph layout | Public provider adopted at exact f9556238; original1011 is reference only | [#1024](https://github.com/barocss/barocss/issues/1024) OPEN; merged; integration validation pending |
 | C2D-75 copied polygon group mask | One copied concave group crop shared by paint/hit | Canvas2D Scene25; accepted common ab81aac | [#1025](https://github.com/barocss/barocss/issues/1025) OPEN; nativee4e188c7 → merge343941b6; integration validation pending |
 | C2D-76 installed tarball checkpoint | External installed ESM/types/browser receipt | Package-quality owner schedule | [#1032](https://github.com/barocss/barocss/issues/1032) DEFERRED; source draft only, no executed pack/install |
 | C2D-77 owned Application | Normal updates then one render, explicit owned disposal | Canvas2D root factory; accepted common ab81aac | [#1037](https://github.com/barocss/barocss/issues/1037) OPEN; native5f24d057 → mergebace70f1; integration validation pending |
