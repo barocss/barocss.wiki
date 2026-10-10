@@ -47,8 +47,8 @@ native completion, local adoption, integrated checks and publication separately.
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Closed; adopted `86123f3923050e3e7d5dd67a896056f8a6ea2fb8`, scoped integrated flow passed | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
 | 5 | [#1206 catalog-bound actual observation](https://github.com/barocss/barocss/issues/1206) | Exact new packet prepared; additional bounded actual run submitted to owner | Observe the fixed five useful displays once with corrected metadata, retained input/actions, original usage and matched latency. Old #495 packet is spent. |
-| 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Parallel native implementation in progress | Untouched form must display accepted host input and avoid overwriting it on Review. Retain matching local draft and host-baseline invalidation. |
-| 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Parallel native implementation in progress | Observe complete usage events already retained after a terminal stop without accepting the failed screen or restarting the packet. |
+| 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Native complete `f8a9cdb0`; actual flow passed; serial adoption pending | Accepted host input appears without a revision increment; matching local drafts survive equivalent polls; changed baseline invalidates; Review submits visible values. Six authored generations; actual models0. |
+| 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Native complete `a6931127`; actual failure flow passed; serial adoption pending | Retained complete usage events remain reported after stop. Failed browser screen stays unaccepted; original bytes/budget/stop preserved. Ten narrow telemetry controls; actual models0. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 7 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
@@ -73,6 +73,21 @@ owns their disjoint README/CODEX-PACKET docs and final Issue/Wiki/native handoff
 one scoped affected build and authored actual-browser flow; no live invocation is part of either.
 Helpers preserve other work and never merge Integration. Exact adoption remains serial under #674.
 The fixed #1206 proposal and its additional once-only authority request remain separate and unchanged.
+
+Both implementations now have clean native commits from that exact parent. [#1338 native receipt](https://github.com/barocss/barocss/issues/1338#issuecomment-6098658133)
+binds `f8a9cdb0d25e5b841716b212f55aa58dfb0fe99e`; [#1339 native receipt](https://github.com/barocss/barocss/issues/1339#issuecomment-6098674418)
+binds `a693112705885c2edd5aaa02ffb639c8d5487c37`. Both affected builds and focused actual Chromium
+flows passed on the first corrected driver run; before defect observations remain preserved. Page/CSP/
+external errors0 and actual model calls0. The six owned paths are disjoint. Exact [input handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6098658341)
+and [telemetry handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6098674616) are ready for sole
+serial Integration. Neither native completion is a current integrated acceptance or publication claim.
+No idle wait on broader #674/#1254 verification is introduced. The next dependent work is each exact
+adoption's single scoped author follow-up; select another independent evidenced gap when available.
+
+The old #1206 source directory was found absent during a read-only readiness check. Its exact branch
+and private bytes remained. [Preparation receipt](https://github.com/barocss/barocss/issues/1206#issuecomment-6098679747)
+records recreation at the SAME path/candidate, ignored existing dependency setup and affected build.
+Experiment/catalog hashes are unchanged; no approval/auth/run lock or new inference was created.
 
 ### #1171 native receipt
 
