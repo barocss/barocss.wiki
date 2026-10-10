@@ -14,4 +14,14 @@ Commands change local viewportCamera only through existing navigation. Original 
 
 Acceptance is bounded: affected Node22 builds; one ordinary-source/provider/camera qualifier with independent projected-corner checks and empty/long-ID/camera-limit/refusal controls; one unchanged-default desktop flow on translated rotated originals and a separate copy. Frame all/selected must show through the actual renderer while authored data and genuine Save bytes remain unchanged. Fresh Open repeats one frame. Preserve first failures. No responsive or alternate-policy target tests, broad campaign, new backend or publication.
 
-Status: READY; native consumer implementation is in progress. Exact provider adoption is confirmed. Consumer code/build/actual flow completion is not yet claimed. Integration/current Root acceptance stays under #1254/#674.
+Status: native COMPLETE; serial adoption and integrated validation remain separate. Exact provider adoption is confirmed. Integration/current Root acceptance stays under #1254/#674.
+
+## Native completion
+
+Exact clean ed8c545b76480aff2c7b37a594856cea576f64a9..7e963ddd81636b327fdf02a5a0057068b93f56f3 is one commit and eight owned paths. Actual Node22 library/app builds passed. Six focused CPU groups and22 refusals passed, using254 ordinary source inputs and zero own dist inputs. Real public bounds/projection checks establish the declared1.2 visual margin, actual backing aspect, legal camera/clips and radial distance below min(100,far). Long existing IDs use exact all-result filtering. The injected presenter remains a protocol model.
+
+One unchanged-default desktop flow passed header/menu Frame all/selected and viewport-only F/ShiftF through the real Source renderer. Applied camera fields, source, revision, history and original animation remained unchanged. Invalid raw fields survived Frame all, normal F typing was not intercepted, and Help returned focus. Fresh native picker Open reset Scene view and repeated selected/all. Author and fresh console errors were empty.
+
+Three genuine1971-byte V1 files at revision16 are byte-identical before navigation, after Frame and after fresh Open/frame. The clean-head cold checker passed with original source/camera/clip/identity and four object geometries intact. First harness assumed status text Framed scene; the actual successful command reports Framed all applied objects. This assumption was corrected without a product change.
+
+[Receipt6098279220](https://github.com/barocss/barocss/issues/1323#issuecomment-6098279220). Manifest /Users/user/.barocss-ai/v3/render-editor-1323/handoff-7e963ddd.json SHA25684b1784564d36f92f2facd7ce0485162e611a816c3f08d2358088b162f2a14b3,28 artifacts. Sent once to Integration. Native complete; integration validation pending. Preview52091. No responsive tests, protected-target retry, provider/Mixed edits, Source2 or rigorous pixel/culling claim, or publication.
