@@ -42,8 +42,8 @@ native completion, local adoption, integrated checks and publication separately.
 
 | Order | Work | Current state | Evidence required |
 |---|---|---|---|
-| 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Native complete `e994b89b5f007638e1bb02b7f2468942c4b08c71`; serial adoption/verification pending | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
-| 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Exact live authority pending; old candidate/digests are historical | Prepare a new committed candidate/packet, freeze scenario/model/settings/budget, then observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. |
+| 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Closed; adopted `02e0267fad027b83ecb2312fd0354abd1b6a4978`, required scoped integrated flow passed | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
+| 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Fresh packet prepared from verified `02e0267f`; direct exact live authority pending | Current scenario/model/settings/budget frozen. After approval, observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. Old candidate/digests remain historical. |
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Native complete `6977e25a4e6914082815ea754f5cff55ab333c6b`; serial adoption/verification pending | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 5 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
@@ -67,6 +67,28 @@ usage rows, exact raw bytes, missing/malformed/duplicate status, failed-screen u
 input continuity and zero page/CSP/external errors were checked. The first driver assertion
 failure and corrected pass remain in the Issue. Actual model calls: **0**. No live token/cost
 or latency evidence and no publication. Keep #1171 open until its scoped adoption receipt.
+
+#### #1171 scoped integrated completion
+
+[Final integrated receipt and closed Issue](https://github.com/barocss/barocss/issues/1171#issuecomment-6094758392)
+confirm merge `02e0267fad027b83ecb2312fd0354abd1b6a4978`, parents
+`deff1d1baaa17b8fdbd4f8ce2b6b64aef73b6df1` and native
+`e994b89b5f007638e1bb02b7f2468942c4b08c71`. Six merged blobs match the native delta.
+An affected dependency build and one focused usage/browser flow passed on the first integrated
+run in a clean isolated checkout of that exact merge. HEAD unchanged; zero model calls. This
+closes only the required scoped #1171 checks, not other #674 recovery or publication work.
+Original native directories are now absent; original clean-checkout receipts remain historical
+and immutable Git branches/commits remain available.
+
+Execute Render then continued directly into existing #495. [Fresh preparation receipt](https://github.com/barocss/barocss/issues/495#issuecomment-6094766783)
+binds candidate `02e0267fad027b83ecb2312fd0354abd1b6a4978`, packet
+`d23cbf18d2a3d1423a1099b862345e337047b63387844fe58ff5111472567ef1` and experiment
+`6c0773737faec75def6940d78d5d3e09229a306b7123c1ed51713248fc2efd62`.
+The exact declaration digest/run UUID/command remain bound in private mode0600 request/experiment
+files. Preparation created three files only, checked installed CLI help/version and invoked zero
+models. Status remains **prepared-not-approved**; the owner has been asked to approve this exact
+one-session/five-reservation/180s-per-turn/900s-total/no-retry experiment and isolated existing
+ChatGPT auth preparation. No approval/authentication file or live evidence is created by preparation.
 
 ### #1175 native result and automatic continuation
 
