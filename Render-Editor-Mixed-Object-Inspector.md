@@ -25,3 +25,6 @@ Use existing shadcn composition and restrained controls. Normal task UI has name
 Proposed new `apps/render-editor/contextual-inspector-flow.mjs`, affected package/app build and ONE actual source/API/file/browser flow. Orb↔Surface via click/keyboard: pressed row and visible inspector agree, camera remains, selection-only pixels/history/source unchanged. Leave raw '-' or empty Position text, switch away/back, preserve exact raw data/validity and the declared focus path. Invalid hidden fields still block Apply/Save transitions. Correct and Apply Surface once; native sources/IDs/Sphere/camera/history/file follow current rules. Ordinary/failure views and Help close observed in this same flow. Save/fresh Open and re-edit use the existing native codec; selected UI state is not silently made document authority.
 
 Record immutable clean parent/child, first failures, actual public/source/compiled evidence and limits. Integration merges once and later current-provider UI/recovery checks are separate. No full-device/IME/whole-gallery/campaign/picking/release/publication claim.
+
+
+Tracking: [#1130](https://github.com/barocss/barocss/issues/1130); Render Editor owns before-code freeze and its own work order.
