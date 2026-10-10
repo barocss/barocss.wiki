@@ -1,3 +1,7 @@
+## C2D123 / #1410 pre-code acceptance clarification
+
+The first prepared contract said to install two separate corrective drafts without Apply. Actual host stores a per-node draft when Apply is invoked. The focused correction flow therefore uses TWO physical Apply attempts with distinct invalid control strings (A U+0001, B U+007F); both must report HOST_LABEL before font readiness/helper/candidate and retain accepted scene/bytes/frame. They are expected refusals, not accepted Apply replay. Then selectB and use ONE physical chooser/upload of the original1407 genuine file. Accepted Applies, drag, Save and PNG remain0 in this correction. Required reset, copied pixels/profileNULL, accurate paragraphs and ALL2GL/10callbacks/scratch cleanup remain unchanged. This clarification is published BEFORE correction parent claim/code/browser. The first draft wording remains historical below.
+
 ## C2D123 prepared correction: browser diagram Open resets edit controls
 
 A static root review after #1407 accepted Apply/drag/Save, before physical Open, found an unmet frozen coldOpen requirement. `startBrowserLabels.openText` adopts fresh scene/renderer and clears drag, but retains `keyInput.value`, per-node `drafts`, and `textInput.value`. A prior B selection or corrective invalid draft can therefore remain after opening stored A/B text. The new-mode screenshot also retains inherited prose claiming fixed H/I raster labels. The original source/driver and completed actions are immutable; this is a separate linked correction, not a rewritten first-pass receipt.
