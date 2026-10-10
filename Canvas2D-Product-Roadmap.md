@@ -1,3 +1,23 @@
+## 2026-10-10 C2D86 준비 — 여러 줄 라벨의 수평 정렬
+
+**사용자 결과:** 한 selectable 라벨 안에서 제목과 짧은 금액 줄을 left/center/right로 정렬한다. 원문을 저장하고 새 canvas에서 같은 pixels/layout을 연 뒤 현재 host 설정으로 정렬을 다시 편집한다. Stage D의 명시적 multiline 측정·배치 기능이다.
+
+**실제 누락:** adopted #1186 merge `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`, 현재 local develop `8edacc932572a1ec97b2d5e463396b7b7efdb2d9`의 Canvas delta0에서 src/browser-text.ts는 모든 line을 `fillText(text,-left,baseline-top)`으로 그린다. strict multiline options는 lineAdvance/dpr만 받으며 정렬 필드를 거부한다. 한 whole-label quad의 변환으로는 두 번째 줄만 정렬할 수 없다. Host는 새 RGBA 준비 코드를 반복해야 한다. all-state lineAlign/text alignment/center+multiline 검색에는 해당 library 구현 이슈가 없다. #1011은 singleline/고정 left/no multiline이다. #1186 완료를 다시 구현하지 않는다.
+
+**기능 계약, 아직 구현/실행 없음:** 기존 rasterizeBrowserMultilineText에 optional `lineAlign: 'left' | 'center' | 'right'`와 public literal type을 additive로 제공한다. 생략 또는 explicit left는 #1186의 기존 RGBA/layout/bounds/lines/advance와 오류를 유지한다. 기존 singleline API와 printable policy는 그대로다. explicit undefined/null/unknown/case variant/accessor/nonenumerable/extra field는 INVALID_SCENE이며 scratch 전에 거부한다. Getter를 실행하지 않는다. 실제 public type 이름과 최종 touched paths는 코드 전 author freeze에서 확정한다.
+
+정렬 기준은 line의 measured **advance box**다. 전체 W=max(line.advance), 각 w에 대해 logical x는 left0 / center(W-w)/2 / right(W-w)다. 글자의 visible ink edge를 같은 곳에 맞추는 계약은 아니다. 선행/후행 spaces도 기존 측정 advance에 포함된다. 브라우저 textAlign은 left/LTR/alphabetic으로 고정하고 이 x를 draw origin에 더한다. 각 ink horizontal interval `[x-actualBoundingBoxLeft,x+actualBoundingBoxRight]`를 union한 뒤 기존 outward floor/ceil+2padding/DPRceil을 적용한다. baselines/lineAdvance/원문 LF/ranges/advance 의미는 유지한다. Displaced ink와 모든 중간 좌표는 기존 finite abs<=1e6 제한; 잘못된 metrics는 INVALID_ASSET, 전체1024x256/1MiB 초과는 resize/draw/read 전에 ASSET_LIMIT다. 한 atlas/한 whole-label quad/원문/현재 result shape를 유지한다. 새 alignment나 x 값을 Scene/document 필드에 넣지 않는다. result의 기존 maxadvance와 lineadvances로 각 x를 계산할 수 있다.
+
+기존1..4 printableASCII lines/128UTF16 includingLF/eachnonspace/font<=256/DPR1..4/required positiveadvance/finitebaseline/hostfontready 계약을 재사용한다. 한 multiline scratch, 최대4measure+4draw/한 copied readback<=1MiB/finally0x0. 자동 width/wrap/justify/shrinking/gap adjustment/font loading/Unicode shaping/richtext/caret는 별도 범위다. Scene28/schema/tree/renderer/documentv1/envelope/shader/manifest/root/lock 변경 없이 preparation만 확장한다.
+
+**소유 범위:** package src/browser-text.ts와 필요한 additive index export, README2, 기존 consumer/browser-text.html-mjs-types, 해당 scoped config/evidence만. 기존 font-ready/generation/fresh candidate/cold Open/publicglyph.setLayout/lifetime을 재사용한다. 두 번째 example이나 공용 checkout 변경은 없다. exact adopted #1186 ancestry와 retained nativeproof를 이미 확인했다. 구현 시 실제 clean parent를 고정한다. 현재 미실행 integrated checks/OPEN만을 새 dependency gate로 만들지 않는다.
+
+**수용 기준:** 한 Node22 영향 build와 scoped source-host/compiled-root types, bounded focused descriptor/default/offset/shiftedink/fractionalDPR/cap/cleanup checks. 하나의 실제 기존 browser-text host 흐름에서 `Balance LF -$20`의 left→center→right를 조작하고 줄별 pixel/hit/realpointer를 확인한다. generic monospace width로 alignment offset을 독립 계산하고 fractional offset을 포함한다. left 결과는 기존 #1186 public path와 RGBA/layout 전체가 같다. 무DOM/synthetic metrics는 browser pixels가 아니다.
+
+같은 흐름에서 실제 Save/별도 physicalchooserONEupload/freshcanvas-tree-renderer를 거쳐 원문/전체RGBA/layout/IDs/context/pixelhit가 같다. Cold Open은 font/helper/scratch0이다. 복원 glyph.setLayout+public helper로 원문을 유지한 채 현재 host alignment를 변경한다. 저장 pixels에서 원래 alignment policy를 추정하지 않는다. Invalid alignment/options와 oversize가 accepted frame/tree/text/bytes/layout/candidate 및 현재 serialized document를 유지하는지 확인한다. history API가 없으면 history 불변을 주장하지 않는다. 실제 PNG browser decode/bitmapclose/screenshot, scratch/display/binding/nativeGL object cleanup과 latepointer를 같은 checkpoint에서 확인한다. 첫 실패와 경계를 보존한다. 전체 producer/pack/install/performance/릴리스 캠페인은 재실행하지 않는다.
+
+상태 **contract prepared**다. 코드/실행/native handoff는 아직 없다. Wiki를 이슈 전에 게시한다. 완료 native1186/1170/1167/1150, 기존 mergedpending/985native/deferred1032/cleanuprefs는 보존한다. Execute가 ready 순서를 선택한다.
+
 ## 2026-10-10 #1186 actual merge — 통합 검증 대기
 
 Integration 공지 후 로컬 Git을 확인했다. exact parent **405997eb6ac55644139646af26ffd0e0c32ad8da → single native d54063cde6a1955d19c1f110e278a1ad59666b00**는 merge **3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267**에 채택됐다. first parent **d2ad0f050c302e1d8082aedc48474064b625353b**, second parent는 native다. 한 native commit, 현재 develop의 native/merge ancestry, 전체 소유17경로와17 exact child blobs, 모든 base 일치를 확인했다. evidence9개를 보존했다.
