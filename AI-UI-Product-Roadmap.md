@@ -37,7 +37,7 @@ serial product adoption. Update this queue after each native result and adoption
 
 | Order | Work | Current state | Evidence required |
 |---|---|---|---|
-| 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Claimed; examples-only, parent `6c2a356bb1b6278a1308de9f9e250a7fa30ed9b0` | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention. No sum of unverified resumed counters; cost remains null. |
+| 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Native complete `e994b89b5f007638e1bb02b7f2468942c4b08c71`; serial adoption/verification pending | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention passed. No sum of unverified resumed counters; cost remains null. |
 | 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Exact live authority pending; old candidate/digests are historical | Prepare a new committed candidate/packet, freeze scenario/model/settings/budget, then observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. |
 | 3 | Host state and replacement/recovery | Select a concrete gap after current receipts | Stable IDs, typed actions, permission/idempotency boundaries, last valid screen and retained user input. Reuse #488–#491 and existing renderer rather than add another state engine. |
 | 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
@@ -49,6 +49,18 @@ ChatGPT billed cost. #1171 records what was reported and leaves unsupported tota
 Historical #460 two-response observations remain a separate sample; authored/fake receipts do
 not increase live sample counts. External OpenUI reverse analysis can suggest questions, but is
 not an official ChatGPT implementation contract or BaroCSS acceptance evidence.
+
+### #1171 native receipt
+
+[Native completion](https://github.com/barocss/barocss/issues/1171#issuecomment-6094265634)
+and [#674 adoption handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6094265793)
+bind parent `6c2a356bb1b6278a1308de9f9e250a7fa30ed9b0` to child
+`e994b89b5f007638e1bb02b7f2468942c4b08c71`. Six example paths only. Affected compiled
+renderer dependency build and one injected-process Chromium five-display flow passed on
+Node22.19.0, React19.2.3, Playwright1.60.0 and Chromium148.0.7778.96. Correlated private
+usage rows, exact raw bytes, missing/malformed/duplicate status, failed-screen usage retention,+input continuity and zero page/CSP/external errors were checked. The first driver assertion
+failure and corrected pass remain in the Issue. Actual model calls: **0**. No live token/cost
+or latency evidence and no publication. Keep #1171 open until its scoped adoption receipt.
 
 ## Intended product
 
