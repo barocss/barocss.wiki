@@ -47,6 +47,8 @@ native completion, local adoption, integrated checks and publication separately.
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Closed; adopted `86123f3923050e3e7d5dd67a896056f8a6ea2fb8`, scoped integrated flow passed | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
 | 5 | [#1206 catalog-bound actual observation](https://github.com/barocss/barocss/issues/1206) | Exact new packet prepared; additional bounded actual run submitted to owner | Observe the fixed five useful displays once with corrected metadata, retained input/actions, original usage and matched latency. Old #495 packet is spent. |
+| 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Parallel native implementation in progress | Untouched form must display accepted host input and avoid overwriting it on Review. Retain matching local draft and host-baseline invalidation. |
+| 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Parallel native implementation in progress | Observe complete usage events already retained after a terminal stop without accepting the failed screen or restarting the packet. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 7 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
 
@@ -56,6 +58,21 @@ ChatGPT billed cost. #1171 records what was reported and leaves unsupported tota
 Historical #460 two-response observations remain a separate sample; authored/fake receipts do
 not increase live sample counts. External OpenUI reverse analysis can suggest questions, but is
 not an official ChatGPT implementation contract or BaroCSS acceptance evidence.
+
+### Parallel implementation — direct owner request, 2026-10-10
+
+The owner requested multiple agents for independent implementation. Execute Render assigned two
+transient helpers at clean parent `c07e56a2c8aba59f167aecc062eb6eefd4b3e2f9`. Both found a concrete
+new failure before edits. #1338 actual browser showed stale displayed input overwriting an accepted
+same-revision host update on Review. #1339 retained stdout contained a completion with synthetic
+usage, while the result incorrectly reported no-completion after an earlier tool stop.
+
+The input helper owns browser.jsx and new host-input-flow.mjs in render-parallel-input. The evidence
+helper owns codex-transport.mjs and new terminal-usage-flow.mjs in render-parallel-evidence. Root
+owns their disjoint README/CODEX-PACKET docs and final Issue/Wiki/native handoffs. Each repair has
+one scoped affected build and authored actual-browser flow; no live invocation is part of either.
+Helpers preserve other work and never merge Integration. Exact adoption remains serial under #674.
+The fixed #1206 proposal and its additional once-only authority request remain separate and unchanged.
 
 ### #1171 native receipt
 
