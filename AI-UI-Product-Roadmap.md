@@ -180,6 +180,20 @@ required gate is the authors' scoped integrated build/consumer follow-up at an e
 checkpoint, tracked in existing1366/1367/1368 and #674/#1254. Native proofs remain valid for their
 own immutable ranges; they do not supply current integrated or publication acceptance.
 
+### Historical research records adopted once
+
+Integration preserved the exact research/example deltas independently of new package implementation:
+#1350 at719f335ed1b1e6eed4d81a69041ba8763a63c9ae (native0a416403→8e957a7f),
+#1352 at28d85baff908e0f8f0e6ee4864208715d3ab76bd (native8e957a7f→fc45aaeb),
+#1354 at183f23cc058f0d9ed5eccbba25cff66520e30482 (nativefc45aaeb→57d4de71).
+Coordinator checked owned research paths match their exact native bytes. The absent original research
+worktree was not restored/reset; the whole native ancestry was not adopted. Original authored-source,
+first-failure/correction, staging/iframe/state/disposal evidence remains immutable and bounded.
+These records do not repeat package1366/1367/1368 implementation or supply a new independent public
+API/currentRoot runtime proof. Integration is recording bounded research lifecycle closure separately;
+no closure or integrated PASS is inferred solely from this code-availability checkpoint. Current
+#1254/#674/storage/live-model/production-CSP/hostile-code/publication gaps remain separate.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
@@ -222,9 +236,9 @@ native completion, local adoption, integrated checks and publication separately.
 | 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Native complete `f8a9cdb0`; actual flow passed; serial adoption pending | Accepted host input appears without a revision increment; matching local drafts survive equivalent polls; changed baseline invalidates; Review submits visible values. Six authored generations; actual models0. |
 | 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Native complete `a6931127`; actual failure flow passed; serial adoption pending | Retained complete usage events remain reported after stop. Failed browser screen stays unaccepted; original bytes/budget/stop preserved. Ten narrow telemetry controls; actual models0. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
-| 7 | [#1350 server-compiled component-data stream](https://github.com/barocss/barocss/issues/1350) | Native complete `8e957a7f`; serial adoption/follow-up pending | Actual styled preview after lazy source5/10; final+EOF Save; state/cancel/error/stale/duplicate-final checks. Six authored runs, eight control groups; actual models0. |
-| 7a | [#1352 Fetch transport host](https://github.com/barocss/barocss/issues/1352) | Native complete `fc45aaeb`; serial adoption/follow-up pending | Same compiler/protocol on WHATWG Response; demand-driven reads, abort and final admission. First scoped browser passed:6 authored runs,11 groups,7 milestones. |
-| 7b | [#1354 compiled JSX/native UI/local state](https://github.com/barocss/barocss/issues/1354) | Native complete `57d4de71`; serial adoption/follow-up pending | Actual server JS bundle plus separate initial state; hooks/events execute in opaque frame. Five authored runs, six compile groups, eight browser milestones passed. Counter/input/calculation before terminal; final Save, same-frame state, reset, cancel/error and pending-mount disposal checked. Actual models0. |
+| 7 | [#1350 server-compiled component-data stream](https://github.com/barocss/barocss/issues/1350) | Native complete `8e957a7f`; research records adopted719f335e; current integrated checks separate | Actual styled preview after lazy source5/10; final+EOF Save; state/cancel/error/stale/duplicate-final checks. Six authored runs, eight control groups; actual models0. |
+| 7a | [#1352 Fetch transport host](https://github.com/barocss/barocss/issues/1352) | Native complete `fc45aaeb`; research records adopted28d85baf; current integrated checks separate | Same compiler/protocol on WHATWG Response; demand-driven reads, abort and final admission. First scoped browser passed:6 authored runs,11 groups,7 milestones. |
+| 7b | [#1354 compiled JSX/native UI/local state](https://github.com/barocss/barocss/issues/1354) | Native complete `57d4de71`; research records adopted183f23cc; current integrated checks separate | Actual server JS bundle plus separate initial state; hooks/events execute in opaque frame. Five authored runs, six compile groups, eight browser milestones passed. Counter/input/calculation before terminal; final Save, same-frame state, reset, cancel/error and pending-mount disposal checked. Actual models0. |
 
 The [official exec documentation](https://learn.chatgpt.com/docs/non-interactive-mode) shows
 `turn.completed.usage` counters. It does not establish their scope across resumed processes or
