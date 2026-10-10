@@ -1,3 +1,9 @@
+## C2D-82 prepared ownership: public helper in existing text-raster consumer
+
+Contract published before Issue. Source audit: #1011 nativec4ee321a private text-raster-host.mjs raster pipeline and text-raster.mjs manual layout overlap #1024 native8ca9aaf1 public rasterizeBrowserText. All-state searches found no adoption Issue. [Contract](Canvas2D-Product-Specification#c2d-82-public-browser-text-helper-adoption-in-the-existing-font-consumer).
+
+Own existing text-raster consumer/host/HTML if needed, strict type config/docs/scoped adoption evidence only. Reuse public result asset/layout, host fonts+timeout/generation/stage lock/candidate swap/file/PNG/pointer disposal. Current-generation check before helper allocation, narrower accepted512KiB check after helper's bounded1MiB scratch, cold Open helper/font calls0 and restored helper/setLayout edit. No core/schema/tree/renderer/manifest/envelope/root/lock changes. Start only from exact clean announced adoption of #1011 and #1024 with ancestry/original proof. Pending integrated UI alone does not block. Native and merged receipts separate; no implementation yet. Preserve originals/deferred1032 and prior evidence.
+
 ## Latest C2D-74 native completion / C2D-80 merge availability (2026-10-10)
 
 Existing #1024 is native complete; Integration pending. Start Wiki0cb2e63/claim6093251894 explicitly replaced the chosen #1011-merge wait after source audit: its private eleven-file consumer delta has no core/manifest provider. Exact adopted parent716e84428bd0f5145b6c6aac9c0a63254b14a5fa -> single native8ca9aaf105d9829a6f1872b8340dce4c5313e5d6, branchcodex/canvas2d-1024, clean managed checkout /Users/user/.codex/worktrees/canvas2d-browser-text-1024/barocss. Twenty-one owned package paths; core browser-text.ts/root exports only. Scene26/schema/tree/renderer/envelope/manifest/root/lock unchanged. [Native receipt6093331837](https://github.com/barocss/barocss/issues/1024#issuecomment-6093331837).
