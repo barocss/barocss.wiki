@@ -58,7 +58,8 @@ bind parent `6c2a356bb1b6278a1308de9f9e250a7fa30ed9b0` to child
 `e994b89b5f007638e1bb02b7f2468942c4b08c71`. Six example paths only. Affected compiled
 renderer dependency build and one injected-process Chromium five-display flow passed on
 Node22.19.0, React19.2.3, Playwright1.60.0 and Chromium148.0.7778.96. Correlated private
-usage rows, exact raw bytes, missing/malformed/duplicate status, failed-screen usage retention,+input continuity and zero page/CSP/external errors were checked. The first driver assertion
+usage rows, exact raw bytes, missing/malformed/duplicate status, failed-screen usage retention,
+input continuity and zero page/CSP/external errors were checked. The first driver assertion
 failure and corrected pass remain in the Issue. Actual model calls: **0**. No live token/cost
 or latency evidence and no publication. Keep #1171 open until its scoped adoption receipt.
 
