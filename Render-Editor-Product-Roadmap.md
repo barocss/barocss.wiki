@@ -807,3 +807,13 @@ Actual1169 appliedcamera code adopted atopPoint/Dup/Unsaved/Title. Currentcamera
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1180 Sphere source writer/Inspector adopted with existing camera and pending/accepted-document guards; current UI/file/history/refusal checks pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+
+## Immediate local adoption update — 2026-10-10
+
+- [#1196](https://github.com/barocss/barocss/issues/1196#issuecomment-6095638054): `bcf20f8e3856f901a9b2e268aba9335d3e14c1fd`, exact `2b6fbd8a760381ea75ed8c9860273607bcf9bc82` → `e67e7f66ea0da14ce30a17cb18935d1ab8d9670e`, 3 commits/9 owned paths. Professional viewport workbench; mounted hidden raw guards retained. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+- [#1205](https://github.com/barocss/barocss/issues/1205#issuecomment-6095681849): `f0be3eaf38873e66e45bd1fcb822e36ef60d46d4`, exact `e67e7f66ea0da14ce30a17cb18935d1ab8d9670e` → `f31188560daae33846b4d245eec257a1a2941264`, 1 commits/5 owned paths. Compact CSS/private layout; current desktop evidence only. All scoped bases/final native blobs match;1193 README alone preserves current text plus exact native suffix. **Merged; integration validation pending.** Immediate author/Planner notice accepted; current Root execution unrun.
+
+Native first logs/qualifications and scope limits remain unchanged. Current Root checks stay in [#674](https://github.com/barocss/barocss/issues/674#issuecomment-6095747198); authors continue without waiting. Protected WIP and staged-empty state remain.
+
+1196 qualification6095643530 separates the no-op build from the actual build:library pass.1205 evidence is current1280x720 desktop only; no further responsive/minimum campaign was run.
