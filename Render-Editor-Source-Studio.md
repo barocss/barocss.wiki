@@ -17,3 +17,7 @@ Actual first toolbar139px and stale generatedName/72px notices are retained; Sou
 Receipt [6097459476](https://github.com/barocss/barocss/issues/1290#issuecomment-6097459476). Manifest /Users/user/.barocss-ai/v3/render-editor-1290/handoff-fab888f5.json SHA25617ada7072d7e3987b1736a17b6855923bcf208d9673c8a17884dcc0f5ba82005. Sent once to Integration; native complete, integration validation pending. Canvas-click identity picking1095 and generic mesh/material graphics1183 remain unqualified. No Blender parity claim.
 
 Owner52215 server access report: original frozen GPU picking server was off; restarted SAME127.0.0.1:52215 target and confirmed listener/HTTP200. Browser policy restoration and actual GPU flow were not claimed. Source Studio preview is52085.
+
+## Exact adoption and interaction follow-up
+
+#1290 exact serial adoptionc2fc537c51325a926ed1bed215b6c445a31fb25d is available after1276, withnoaxis replay; integration validation pending. Ownerfeedback onaxis selector/drag isaddressed bycompleted native #1306 [Direct Gizmos](Render-Editor-Direct-Gizmos), keptasaseparateexactdelta.

@@ -11,3 +11,7 @@ Mouse selection must reuse existing GPU1095 SceneRenderer1.pickObject({xCss,yCss
 ## Native axis repair #1276
 
 Clean native b04986bbffcc9b2ada0deb9c403e0c23aee073d8 from c996ec86, one commit/eight owned paths. Explicit rotation XYZ selectors, selected ring/grip priority and stable root capture. Box/Rounded Box size uses independent local XYZ basis; other primitives remain uniform only. Actual default desktop rotation/independent size/UndoRedo/Uniform and genuine899/990/990byte Save/Open passed. Node22 library/app builds and seven CPU groups passed. Receipt [6097430714](https://github.com/barocss/barocss/issues/1276#issuecomment-6097430714), manifest /Users/user/.barocss-ai/v3/render-editor-scene-axes/handoff-b04986bb.json SHA25639780d69582b3bba6963fe83d8e25fae2d95c218601e8a04c7164932e0fce930. Sent once to Integration. Native complete; integration validation pending. No responsive checks or full affine renderer claim.
+
+## Adopted and direct-gizmo follow-up
+
+#1276 exact serial adoption875b9e8574066be0bcea029db2e6769c1ccace06 is available; integration validation pending. Owner rejects explicitaxis toolbar; completed native #1306 removesit andfixesring-following response. See [Direct Gizmos](Render-Editor-Direct-Gizmos). Historical1276receipts remainunchanged.
