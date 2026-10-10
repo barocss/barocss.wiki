@@ -28,9 +28,9 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; code adoptedd8a1bbcd; native build/types/Fetch browser passed; lock registered618d9dca; integrated validation pending |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; code adopted1e11372a; lock registered618d9dca; integrated validation pending; composed native Runtime passed |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Native completeaa8492ba; code adopted22604a9b; native fixture/Compiler composition passed; lock registered618d9dca; integrated validation pending |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/types/Fetch browser PASS; global checks separate |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect follow-up |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; global checks separate |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -220,6 +220,38 @@ read-only df showed250Mi available and Wiki fetch succeeded; authors were notifi
 isolated setup retry may be possible. Fluctuating available space does not establish a completed
 resource fix, package build or browser run. Preserve original ENOSPC receipts and separate operational
 limits from functional failures. Native successes remain historical until scoped current results arrive.
+
+### Three scoped adopted-checkpoint gates passed; concrete next defect
+
+At fixed local adopted checkpoint`c5e009d6a4df543e0f9b6b23e28d234e728102cc`, the three package
+follow-ups requested by the owner continuation now passed. This is scoped adopted-checkpoint
+acceptance; current moving Integration and global1254/674 are not qualified by these receipts.
+
+| Package | Executed scope | Exact receipt |
+| --- | --- | --- |
+| Render Stream1366 | Node22 four fresh affected builds; emitted public imports/declaration consumer; one actual Chrome155 lazy preview5/10, normalEOF/final/once-only Save, owned cancel and invalid-tail recovery flow. Page/external/provider0. | [1254 scoped result](https://github.com/barocss/barocss/issues/1254#issuecomment-6103324258) |
+| UI Compiler1367 | Node22 emitted Compiler JS/declarations; public dependency stage; one authored Chrome opaque-frame counter/input/calculation flow, malformed/foreign/dynamic refusal. Page/provider0. | [1254 scoped result](https://github.com/barocss/barocss/issues/1254#issuecomment-6103316966) |
+| UI Runtime1368 | Node22/TS5.9.3 emitted Runtime JS/declarations; SAME-candidate emitted Compiler consumer; one actual composed Chrome155 six-milestone/Save1/page0 lifecycle flow. | [1254 scoped result](https://github.com/barocss/barocss/issues/1254#issuecomment-6103330168) |
+
+Stream fresh fixed-source dependency entries are byte-identical to those staged in the Compiler
+flow: Kit7e94f510..., Server99c05368..., Rendera62ec1b3.... This supplies dependency provenance for
+that existing Compiler run; no extra browser repeat is required. Compiler public JS01c5378c.../
+DTS0dc9ac3b...; Runtime JS0d2e7a9d.../DTS98e6e60b.... Full hashes/commands/reports are in exact
+receipts. Runtime archive-extracted only its owned fixed-candidate paths after worktree ENOSPC;
+Compiler used an exact clean sparse checkout, Stream an exact clean sparse verification branch.
+Shared Integration/WIP stayed untouched by the runs. Original ENOSPC and Stream systemNode18 gate
+failure remain; final runs used Node22. Stream removed only regenerable pip download cache, and
+space later reported3.3GiB. Root's eleven old managed research directories are already absent;
+root archived/deleted none and preserved active staged Compiler artifacts for Runtime.
+
+A concrete next Compiler defect is confirmed: same source/options/versions and CSS produce bundle
+27765ede.../614060bytes from the Compiler checkout cwd, but354f18d0.../614220bytes from Runtime's
+/tmp cwd. The owner compared outputs: twenty differing dependency path labels emitted by esbuild,
+not different behavior/source/CSS. Both digests correctly identify their own bytes; these artifacts
+are NOT byte-identical. Compiler is duplicate-checking/freezing the minimal owned reproducibility
+follow-up. Stable bundle identity matters to same-module retention/cache and must not be inferred
+from the passed v0 execution gate. Bridge/artifact schema remains unchanged. No hostile-code/CPU/
+production-CSP/storage/mobile-native/live-provider/performance/publication acceptance is claimed.
 
 ## Shared definition native result — #1126
 
