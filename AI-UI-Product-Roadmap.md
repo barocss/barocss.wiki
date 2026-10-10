@@ -17,6 +17,53 @@ the earlier no-streaming-research boundary above. Real inference, public API/rel
 untrusted-code acceptance are separate. Existing Execute Render continues with disjoint helpers;
 Integration remains sole serial adopter.
 
+## Package-specific Execute lanes — owner activation, 2026-10-11
+
+The owner directly instructed: split Execute by package and proceed with the proposed architecture.
+This supersedes earlier no-new-Work/ownership-change restrictions only for these three package lanes.
+Local package implementation is authorized now; the earlier research-only package proposals are no
+longer an implementation stop. Existing renderer ownership and sole serial Integration remain.
+Actual provider dispatch/publication/scheduler/model changes retain their separate boundaries.
+
+| Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
+| --- | --- | --- | --- | --- |
+| Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Active; reports isolated worktree at be10f2ec |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Active; reports isolated worktree at be10f2ec and freezes API before build |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Active; reports base be10f2ec and confirms bridge/lifecycle scope |
+
+Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
+in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
+iframe lifecycle, correlated bridge and action callback boundary. This avoids duplicate source
+claims. The host owns authenticated HTTP resource serving, credentials and durable business actions.
+
+Initial shared CompilationArtifactV0 is frozen in #1367/#1368:
+`{version:1,moduleId,sourceDigest,bundleDigest,bundle:Uint8Array,css,versions:{react,reactDom,esbuild}}`.
+Initial state is separate. The finite v0 name/count bridge preserves research field names and limits;
+parent init carries instanceId/bundleDigest/initialState/canSave, child ready/state/save carries
+instanceId/bundleDigest and selected state where applicable. Any actual schema evolution is recorded
+in both Issues before dependent edits. Runtime can prepare independently with a frozen authored
+fixture; actual compiler-package composition requires the exact emitted compiler artifact.
+
+Each lane freezes actual isolated parent/API/paths, implements an independently usable emitted
+package with declarations, runs one affected build plus one short actual consumer flow, preserves
+first failures and posts an immutable native handoff. Native completion is not integrated or released
+completion. After finishing a bounded Issue, each lane selects the next ready owned Issue without a
+routine assignment wait; duplicate-check new Issues and continue independent work when a real
+package dependency is absent. Stable extraction preserves the authored-JS/complete-module limits;
+arbitrary-code/CPU/mobile-native or token-fragment acceptance is not inferred from research success.
+
+Execute Integration `01a119e4-00d7-7f93-92cd-40abb228e372` remains the only shared root/workspace/lock/
+static/policy writer and serial adopter under #674. New authors propose needed registration/dependency
+changes there. Exact start/scope notices were delivered to Integration and Planner; delivery-tool
+acceptance is not their acknowledgment. All three chats were observed active/inProgress after
+creation. No package build/native commit is established by this startup checkpoint.
+
+Immutable research57d4de71c1c800461157857abeef3c706544178d remains in local Git, but its original
+render-stream-research checkout is now absent. Read via git show or an isolated exact checkout;
+preserve native receipts and do not reset another author or merge the whole research ancestry.
+Current authors use actual local Integration base rather than the stale shared primary checkout.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
