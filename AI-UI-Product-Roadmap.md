@@ -30,7 +30,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped c5e009d6 package PASS; delayed host-run ownership1387 scoped fb295ad3 PASS; global checks separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f/adopted4355910f; narrow new-digest Runtime consumer PASS |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped integrated recovery separate |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped fb295ad3 recovery PASS |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -346,6 +346,23 @@ Playwright path was absent; installed1.62.0 supplied the passing flow with no do
 failure is retained. This is bounded in-memory host current-run admission, not durable transaction,
 current movingHead/global1254/674/provider/CSP/release acceptance. Runtime1416's independent scoped
 recovery gate at the same frozen checkpoint is still executing at this coordinator update.
+
+### Runtime #1416 adopted recovery gate passed — fb295ad3
+
+[Original Issue result](https://github.com/barocss/barocss/issues/1416#issuecomment-6103424262),
+[1254 scoped receipt](https://github.com/barocss/barocss/issues/1254#issuecomment-6103425460) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6103426064) qualify exact adopted
+fb295ad30d5ee09cac79c45c98391a32fbde91f2. Affected emitted Runtime build and one short actual Chrome155
+flow passed: after a committed edited Sujin/count3 frame, iterator-construction error resolved start
+false, reported exactly once and restored the same frame/visible state/input. A later normal module
+committed and saved. Two Save callbacks cover before/after commits; error reports1/page errors0.
+
+This is the authored bridge fixture's pre-artifact recovery gate. It remains distinct from4355910f
+actual Compiler new-digest consumer proof; neither receipt supplies whole movingHead/global1254/674,
+durable storage/production-CSP/hostile-code/mobile-native/provider/release acceptance. Exact source/
+emitted hashes/commands/report are retained in the linked receipts and ignored output is preserved.
+No new package code or shared Integration edit was required for the scoped follow-up. The two ready
+remaining scoped gates selected in this continuation (Stream1387 and Runtime1416) are now complete.
 
 ## Shared definition native result — #1126
 
