@@ -321,3 +321,6 @@ Both #1011 and #1024 are actual adopted code. Existing #1150's remaining code wa
 ## Prepared next library effect — C2D-83 Sprite screen blending
 
 [Screen blending](Canvas2D-Sprite-Screen-Blend) is a concrete missing Stage E highlight/glow workflow over colored artwork, independently ready from adopted Scene27/RGB/image APIs. It adds one strict Scene28 mode/public Sprite setter/file round-trip with actual alpha-aware pixels and blend-state restoration proof. Existing #1150 native consumer and pending Application/atlas/SVG/chart/diagram deltas are preserved; no text-helper or deferred validation dependency is invented. Prepared functional contract and duplicate audit precede an Issue. Native/merged/actual consumer/commercial status remain separate; author order is autonomous.
+
+
+C2D-83 is now [#1167](https://github.com/barocss/barocss/issues/1167), Wiki-first/duplicate-checked/assigned easylogic. This missing reusable effect is independent of native text-helper1150 adoption; its proposed math is not a pixel result. Module order stays autonomous.
