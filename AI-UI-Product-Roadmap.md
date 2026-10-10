@@ -29,8 +29,8 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/types/Fetch browser PASS; global checks separate |
-| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f; adoption pending |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014; adoption pending |
+| Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f/adopted4355910f; narrow new-digest Runtime consumer PASS |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped integrated recovery separate |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -296,6 +296,26 @@ Compiler/Runtime native and c5 composed proofs stay distinct. It is independent 
 Compiler digest. Exact serial adoption and any narrowly needed integrated follow-up remain pending;
 no shared root/lock/other owner edit, provider/download/currentRoot/hostile-code/production/release
 acceptance is claimed. Integration has the native #674 handoff and remains sole adopter.
+
+### Follow-up fixes adopted; new Compiler digest consumed by Runtime
+
+Compiler #1413 adopted4355910fd38c2119576713ab24ed2b64ee81d4ab matches the four exact native
+b5996b8f paths. Runtime #1416 adopted0f49268ae9be87debb3a8c290c34ab6189b8f762 matches the four exact
+native141cf014 paths. Coordinator checked byte identity in both scopes. Native failure/correction
+and prior c5 receipts remain unchanged; code adoption is distinct from subsequent execution proof.
+
+[Runtime new-digest consumer receipt](https://github.com/barocss/barocss/issues/1254#issuecomment-6103382711)
+qualifies exact adopted checkpoint4355910f, before the separate Runtime source-open fix. Node22/TS5.9.3
+Runtime build emitted JS0d2e7a9d.../DTS98e6e60b.... Actual emitted Compiler9a4bcb22... produced new
+bundle698e9e8b.../613020bytes. One narrow actual Chrome155 flow passed preview Add/name/calculation,
+Save disabled before final, matching commit+normalEOF+mount Save once with Sujin/count3 and exact
+new digest, then owned iframe disposal. Page/provider/download0. Exact driver67b8874d.../report6f4d17ab...
+are in the receipt. Existing c5 negative/cancel/blocked-mount campaigns were not repeated.
+
+This proves new Compiler artifact admission/interaction/final action in prior Runtime at4355910f.
+It does not qualify later0f49268a source-open recovery or global currentRoot1254/674/storage/CSP/
+hostile-code/mobile-native/provider/publication. That independent native recovery proof remains in
+#1416; any remaining scoped integrated follow-up must keep its exact later checkpoint distinct.
 
 ## Shared definition native result — #1126
 
