@@ -1,6 +1,6 @@
 # Edit a mixed Sphere without writing source by hand
 
-Feature key RE-G01; [#1180](https://github.com/barocss/barocss/issues/1180), child of1029/1048. Actual native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status **native verified; not merged; integration validation pending**. [Completion receipt](https://github.com/barocss/barocss/issues/1180#issuecomment-6094886998). Direct owner targets a Blender-level 3D tool; this is the functional authoring slice after merged camera1169.
+Feature key RE-G01; [#1180](https://github.com/barocss/barocss/issues/1180), child of1029/1048. Actual native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status **merged; integration validation pending**. Exact availability `b2107fd852a4cc8766785544e59233b2ca2791c5`. [Completion receipt](https://github.com/barocss/barocss/issues/1180#issuecomment-6094886998), [merge ACK](https://github.com/barocss/barocss/issues/1180#issuecomment-6094937538). Direct owner targets a Blender-level 3D tool; this is the functional authoring slice after merged camera1169.
 
 ## User task and screen
 
@@ -49,5 +49,7 @@ Evidence `/Users/user/.barocss-ai/v3/render-editor-1180/evidence/final-browser/c
 ## Delivery and next functional scope
 
 Exact parent→child delta and completion receipt were sent once to sole Integration. Tool acceptance is separate from merge. Camera1169, Point1143/Duplicate1153, Unsaved1163 and Title1136 are actual dependencies in the parent; no earlier native ranges were replayed. Later integrated screen/file/recovery and publication remain separate.
+
+Integration adopted the exact native aggregate once atb2107fd8 fromae42ad78:2commits/11native final blobs, all actual bases match, no conflict or dirty overlap. Read-only current6625eafcc59885536fcde43166a35ec8d577067e contains the native child. Merge record `/Users/user/.barocss-ai/v3/merge-first-20261010/1180/merge.json` keeps actual current build/flow false. Native handoff/first receipts are unchanged; no Root runtime/UI/file/recovery or release acceptance is promoted by code availability.
 
 Next functional priority stays object creation/selection/transforms and appearance. The source-only editor already has broader public Source1 primitives; a structured Add workflow there is distinct from adding objects to this mixed renderer. General mixed Add needs real multiobject/profile admission and original-reference semantics. Rendered picking/gizmos/materials/lights/camera objects/timeline/render output remain in the full [Blender-level roadmap](Render-Editor-Product-Roadmap), not completed by this Inspector.

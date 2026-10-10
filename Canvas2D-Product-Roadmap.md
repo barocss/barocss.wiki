@@ -1,3 +1,13 @@
+## 2026-10-10 #1186 actual merge — 통합 검증 대기
+
+Integration 공지 후 로컬 Git을 확인했다. exact parent **405997eb6ac55644139646af26ffd0e0c32ad8da → single native d54063cde6a1955d19c1f110e278a1ad59666b00**는 merge **3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267**에 채택됐다. first parent **d2ad0f050c302e1d8082aedc48474064b625353b**, second parent는 native다. 한 native commit, 현재 develop의 native/merge ancestry, 전체 소유17경로와17 exact child blobs, 모든 base 일치를 확인했다. evidence9개를 보존했다.
+
+원본 managed `/Users/user/.codex/worktrees/canvas2d-multiline-1186/barocss`는 exact d54063cd/parent405997eb, branch `codex/canvas2d-1186`, clean/전체 tracked delta0이다. 기존 [native 실행6094871053](https://github.com/barocss/barocss/issues/1186#issuecomment-6094871053)과 첫 실패, 코드 전 계약을 보존한다. 이번 확인은 Git/source 감사다. 새 실행 검증은 아니다. [작성자 병합 기록6094969486](https://github.com/barocss/barocss/issues/1186#issuecomment-6094969486), [후속 검증6094969658](https://github.com/barocss/barocss/issues/674#issuecomment-6094969658).
+
+공개 rasterizeBrowserMultilineText/types는 additive로 채택됐다. 기존 singleline/default/printable policy와 Scene28/Application 계약을 유지한다. schema/tree/renderer/Scene/document/envelope/shader/manifest/root/lock 변경은 없다. Integration record `/Users/user/.barocss-ai/v3/merge-first-20261010/1186/merge.json`.
+
+상태는 **merged; integration validation pending**, OPEN이다. 작성자와 Integration 모두 현재 병합 head의 build/types/font/browser/GL/Save/Open/restored edit/PNG/lifetime은 미실행이다. Native Scene28 증거는 composed merged head의 수용 증거가 아니다. exact3cf97bb7 영향 빌드, scoped source-host/compiled-root 타입, 원문 LF/전체 RGBA/layout/IDs/context의 별도 physical chooser fresh Open, 복원 둘째 줄 helper/setLayout, pixel/pointer/PNG, scratch/display/GPU 종료는 #674에서 추적한다. 이전 native 완료/미통합 상태는 이 병합 기록이 대체한다. 이전 원본/첫 실패/cleanuprefs/deferred1032는 유지한다.
+
 ## 2026-10-10 C2D85 / #1186 native 완료 — 명시적 여러 줄 라벨
 
 기존 READY #1186을 선택했다. Wiki 기능 계약af2ea6d→3d495bc와 작성자 API freezefbd6580/댓글6094792794를 코드 전에 게시했다. exact adopted parent `405997eb6ac55644139646af26ffd0e0c32ad8da` 위 single native **`d54063cde6a1955d19c1f110e278a1ad59666b00`**다. branch `codex/canvas2d-1186`, cleanmanaged `/Users/user/.codex/worktrees/canvas2d-multiline-1186/barocss`. 17개 소유 package 경로, 그중 evidence9개다. [실행 기록6094871053](https://github.com/barocss/barocss/issues/1186#issuecomment-6094871053). 상태는 **native complete; Integration pending**, OPEN이다. 이전 prepared/noimplementation 문구는 이 실행 결과가 대체한다.
@@ -466,3 +476,7 @@ First read-only common checkJs found17 existing consumer annotations ending at S
 ## Exact fast-adoption checkpoint — 2026-10-10
 
 Actual995/996/1052/1115/1150/1167/1170 adopted. Current Scene28/initialScene/game/publictext/printable coexist; old contracts and includes retained. Current types/fonts/GL/file/PNG pending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+
+## Exact immediate-adoption checkpoint — 2026-10-10
+
+1186 multiline browser text is additive to old single-line/printable andScene28/currentApplication. Current types/fonts/GL/file/PNG pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
