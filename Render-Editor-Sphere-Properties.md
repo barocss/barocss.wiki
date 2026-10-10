@@ -1,6 +1,6 @@
 # Edit a mixed Sphere without writing source by hand
 
-Feature key RE-G01; [#1180](https://github.com/barocss/barocss/issues/1180), child of1029/1048. Before-code native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status implementation in progress; not verified. Direct owner targets a Blender-level 3D tool; this is the next functional authoring slice after merged camera1169.
+Feature key RE-G01; [#1180](https://github.com/barocss/barocss/issues/1180), child of1029/1048. Actual native parent `9e0815ec3caa01af6e8f15dddb2beccdf8903460`. Status **native verified; not merged; integration validation pending**. [Completion receipt](https://github.com/barocss/barocss/issues/1180#issuecomment-6094886998). Direct owner targets a Blender-level 3D tool; this is the functional authoring slice after merged camera1169.
 
 ## User task and screen
 
@@ -29,3 +29,25 @@ Before first build/flow, [scope refinement](https://github.com/barocss/barocss/i
 One focused source/API/actual CUA-WebGL2/file flow with genuine complete original two-Surface+Curve saved document: effective defaults/cascade/CRLF/comments/signed zero/source bytes; radius/XYZ/color draft stays unrendered, Apply changes actual frame; hidden minus/empty/range preserves raw input and blocks Source Apply, File and camera Use; external source correction/rebase and field correction; actual oversized/clipping Sphere admission refusal keeps scene/history/frame; Undo/Redo/Discard; Help focus/minimum layout; actual Save → fresh native picker Open → re-edit → actual Save, cold whole-native-model/camera/display/asset/source invariance. Public typed/accessor/foreign/patch/no-op refusals and local guard generation/stale checks are CPU-only, distinct from actual browser. Preserve first failures. No broad reader/packed/recovery/device/IME/global accuracy/render picking/material/light/multishape/parity/publication campaign.
 
 General Add objects is separate: this mixed renderer admits exactly one Sphere and one Surface. Broader Source1 primitive support elsewhere is not a multiobject mixed profile. Reuse1029/1048/1049 and the owning GPU/Viewer claims before any such consumer freeze.
+
+## Actual native result
+
+Clean child `9abfefa66c8cf342600986b1c32ab978723dfc46`, two easylogic commits, ELEVEN owned paths. Branch `codex/render-editor-sphere-properties-1180`; worktree `/Users/user/.codex/worktrees/render-editor-sphere-properties/barocss`. Manifest `/Users/user/.barocss-ai/v3/render-editor-1180/handoff-9abfefa6.json`, SHA256 `73bc88b6f42a15158adc6730913c272017859e7f463dbff1ca9c74723dfc2f59`;48 retained evidence files.
+
+Both final package/app builds passed. Source/API first passed at1a3163c4 with219 source inputs/own dist0,19refusals/getter0, real cascade/defaults, token/comment/CRLF/no-op/byte-limit checks and session/camera/stale/reentrant guard. All root API product blobs are unchanged at final. CPU presenter units are mocks, separate from the actual browser.
+
+Actual final CUA in-app Chromium/WebGL2 at1000×760: original real1928-byte Open20, Radius/XYZ/Color draft, complete Apply21/Undo22/Redo23, hidden X-minus/File Apply refusal/first-invalid focus/camera Use refusal, Discard, actual radius20 CAMERA preparation refusal before GL, specific size/position/camera correction, Help rawminus/focus, corrected Apply24. First native phase also observed empty/incomplete exponent/negative/range/color inputs and explicit Source replacement/correction. A pending camera view disables authoring; failed Use keeps the invalid Sphere field and accepted frame.
+
+Actual1961-byte Save24 → fresh native-picker Open24 → radius re-edit25 → actual1961-byte Save25 passed. Both cold files retain exact non-Sphere fields, narrow original Scene source edit and full original native model/weights/knots/IDs/assetrevision1/signed zero. No raw/guard fields are serialized. Sphere controls, File/Apply/footer fit the declared minimum with inspector scrolling. Fresh file-phase console errors0; temporary viewport reset, old ownedtesttabs12/13closed, deliverable14 saved25 remains on52067.
+
+Interior JPEG region[380,205,720,430] observations: draft0/Undo0/currentacceptedRedo23 versus refused23 pixels0; Apply40398 changed pixels, fresh radius re-edit41841. Redo versus earlier Apply31pixels/maxchannel1. No exact redraw or wholeRGBA/device claim. Complete original source/native data is independent of approximate sampled/raymarched pixels.
+
+Preserved firsts: README blankEOF diff-check repaired before first commit; initial original front Surface occluded the Sphere, so authoredZ3 exposed it (expected shared depth). Actual first refusal copy was generic; final two UI files clarify direct CAMERA cause without changing core API/error identity. The old tab retained its runtime despite Vite reload notices; a fresh final tab and owned host restart established current UI. The download matcher misplaced browser suffix; observed `.render-mixed (2)/(3).json` files then matched exact time/revision/source. A first exact-zero JPEG assertion failed31/max1 across Apply/Redo and used an older Apply baseline for refusal. The failed receipt remains; currentacceptedRedo/refusal comparison is0, cause of redraw difference is unproven. Builds/API/cold phases passed.
+
+Evidence `/Users/user/.barocss-ai/v3/render-editor-1180/evidence/final-browser/complete-browser-record.json`, `cold-file24.json`, `cold-file.json`, `minimum-layout.json`, `viewport-jpeg-diff.json`, `first-viewport-jpeg-diff-failure.json` and JPEGs. The script checks source/API and cold files; CUA drove the GUI. An actual CAMERA profile preparation refusal is not a natural GL allocation fault or context-recovery proof.
+
+## Delivery and next functional scope
+
+Exact parent→child delta and completion receipt were sent once to sole Integration. Tool acceptance is separate from merge. Camera1169, Point1143/Duplicate1153, Unsaved1163 and Title1136 are actual dependencies in the parent; no earlier native ranges were replayed. Later integrated screen/file/recovery and publication remain separate.
+
+Next functional priority stays object creation/selection/transforms and appearance. The source-only editor already has broader public Source1 primitives; a structured Add workflow there is distinct from adding objects to this mixed renderer. General mixed Add needs real multiobject/profile admission and original-reference semantics. Rendered picking/gizmos/materials/lights/camera objects/timeline/render output remain in the full [Blender-level roadmap](Render-Editor-Product-Roadmap), not completed by this Inspector.
