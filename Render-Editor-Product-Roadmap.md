@@ -831,3 +831,7 @@ Native first logs/qualifications and scope limits remain unchanged. Current Root
 - [#1210](https://github.com/barocss/barocss/issues/1210#issuecomment-6096069744): `d70038282aafa05c55599302a3155bd4103e97e7`, exact `f0be3eaf38873e66e45bd1fcb822e36ef60d46d4` → `dcdf665fc38878e43c27b868872a2f7fb8421fd0`, 2 commits/14 owned paths. Compiler-backed structured6kind Source tools and hidden invalid guard. **Merged; integration validation pending.** Exact author/Planner notice accepted immediately; current Root scoped execution unrun.
 
 [Pending scoped checks](https://github.com/barocss/barocss/issues/674#issuecomment-6096114613). Native first logs/qualifications/runtime/limits remain distinct; protected WIP/staged-empty state retained. Authors continue without integrated-validation waits.
+
+## Integration #1228 adoption — 2026-10-10
+
+Camera preview/Cancel/full Use adopted once at `3fd3eb90baef7545577543094d0f6ec36e2b4900`, exact `5964c276` → `6516d7f1`, one commit/thirteen owned paths. [Receipt](https://github.com/barocss/barocss/issues/1228#issuecomment-6096447526). Native manifest and eighteen artifact hashes verified; two builds0, CPU protocol and actual desktop-only WebGL2 fifteen-stage Save/Open/cold-file evidence retain scope. Existing sessions/providers and hidden source guard remain. **Merged; integration validation pending.** Exact author/Planner notices accepted immediately; continue gizmo work without waiting. Generic triangle renderer #1236 remains a separate uncompleted provider candidate.
