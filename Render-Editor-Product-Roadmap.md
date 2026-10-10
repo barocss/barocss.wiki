@@ -1,3 +1,9 @@
+## Authored mesh consumer boundary — #1236 reconciled
+
+[#1236](https://github.com/barocss/barocss/issues/1236) now preserves the desired original triangle-scene editor outcome as PLANNED consumer contract preparation. Its initial provider request duplicated existingGPU#1183/#1184: isolated61d68692 already implements mountEngineScene/EngineSceneRenderer and its textured facade through one sharedruntime. Native builds/pre-canvas admission and preparedbrowserfixtures are not actualGL/pixel/resource/loss/lifetime acceptance; originalIABpolicydenial remains. Sharedexport absence alone is not an implementation gap. No secondrenderer or alternate proof target is authorized.
+
+GPU retains backend qualification and resource/shader ownership. Render Editor prepares persisted originalTriangleGeometryV0/EngineSceneV0 source, supported geometry/material editing, selection/history/files and explicit caller-time clip presentation through qualifiedexistingproviders. A distinct document/version/source compatibility boundary and one actualconsumerflow mustfreeze before implementation. Source1SDF document0, mixeddocument1 and readycamera#1228 continue independently in author-selected order. No fakeCAD metadata or unsupported mesh/PBR/timeline controls; new renderedmesh/animation/currentRoot/commercialparity/publication stages remain unproved.
+
 # Render Editor Product Roadmap
 
 ## Latest owner requirement — commercial product UX
