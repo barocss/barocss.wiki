@@ -1,3 +1,33 @@
+## #1296 corrected one-head acceptance complete; owner accepted
+
+The reopened gate from Planner6097589463 is now satisfied at frozen adopted source `12a9b264ff7ba3c1779caa5286ab021c368039db`. The #1296 selector and #1304 terminal guards were already serially adopted. No product source correction was needed. Root accepts this bounded result and closes the scoped #1296 implementation. #1304 remains CLOSED. This does not close broader #1254 acceptance.
+
+New evidence-only commit: `ff6ce96e7abc978ddf5f13a678b078343fd58728`, sole parent `12a9b264ff7ba3c1779caa5286ab021c368039db`. Clean managed worktree `/Users/user/.codex/worktrees/canvas2d-atlas-combined/barocss`, branch `codex/canvas2d-1296-combined`. Exactly seven new files under `packages/barocss-canvas2d/consumer/evidence/atlas-combined/`; all 177 source/host blobs and 13 original proof blobs are unchanged. Root verified one commit, single parent, all seven base-absent/native/working blobs and clean branch. Native proof: `/tmp/c2d1296-combined-native-proof.json`. Integration alone may adopt this immutable evidence commit; evidence adoption is still pending. Code adoption is already complete.
+
+### Executed acceptance
+
+- Node22.22 affected library build (264.2KiB), common strict consumer types, and scoped atlas source plus explicit compiled types: all passed on the first run.
+- One actual Chromium148/ANGLE SwiftShader page, 16 stages: Pack once -> Gold -> Save once -> one physical chooser and one CLI upload -> fresh paused Gold -> unknown-crop refusal -> Tick0 Gold / Tick80 Red -> two real pointers -> Dispose during one programmatic pending Open.
+- Phase1 fully returned before the separate chooser click. Native Save download, inputchange and File.text each measured one. Actual saved file: 1054 bytes, SHA256 `c00e318d8ee4d56d6082d5bc037197d3032184d4cc774939f2d0d5928316bb09`. Actual downloaded bytes, not a manufactured in-memory file, are retained.
+- Fresh canvas/tree/renderer, canonical v1 Scene29, Back/Sprite IDs, SpriteAtlasConsumer context, Gold crop and all 100 literal RGBA bytes matched. Open did not pack again. Gold and Red each matched an independent full 128000-byte GL oracle at frozen tolerance2, maximum difference0.
+- Real native SHA was pending when public Dispose ran. The candidate could allocate the fourth GL context, then closed and rejected `consumer disposed`. Generation stayed2; no generation3 or third pointer binding. Accepted Red identities, crop, asset bytes and canonical serialization remained exact. Post-disposal entry allocated no canvas/hash/GL/binding. Late real pointer, disabled Start and repeated Dispose were safe.
+- All four actual GL contexts were included. Every shader/program/buffer/VAO/texture/FBO created count equalled its deleted count, native live count0/error0, before page closure. Exact canvas callback identity ledger: two additions, two removals, active0. Cleanup was proved through APIs before closure.
+- App errors/rejections0; runtime assertions failed0. Four CLI ReadPixels stall warnings are retained. Root inspected the generation2 Red screenshot. Browser and server are closed.
+
+Independent final review passed. A separate final receipt check passed 169 assertions. No extra browser flow, selector probe, PNG export, source edit or broad producer/pack campaign ran.
+
+### Preserved failures and proof boundary
+
+The original #1296 aggregate remains FAILED: uploads2, generation3, binds3/unbinds2, page closure ended its extra binding. Its ten generation2 stages and separate #1304 focused success remain unchanged and separately attributed. This new explicitly requested flow supplies the missing corrected gate; it does not rewrite either original artifact.
+
+A draft recorder return defect was repaired before browser GO. During the actual physical chooser, an extra read-only evaluation was rejected by the CLI modal guard and executed no JavaScript. After runtime PASS, an offline collector initially failed on pretty multiline JSON; parsing was repaired without browser action or source/driver change. Both operational failures remain recorded. The accepted flow was not replayed.
+
+Broader exact current-root integrated acceptance remains UNRUN under #1254/#674. This is only the frozen12a9 atlas flow. No product push, PR, npm release, install campaign, performance/GC or context-loss claim. Pending1283/1284/1285 and SVG985, deferred1032 and cleanup refs remain preserved. Mirror/composition Wiki contracts56d5f99 are prepared only: no new Issues/code, unused worktrees archived. No duplicate waiting Issue.
+
+Owner receipt: #1296 comment6097789871; #674 handoff6097790323; #1254 boundary6097790552. Actual #1296 CLOSED after owner acceptance; #1304 remains CLOSED. Evidence-only commit adoption pending, already adopted product code unchanged.
+
+---
+
 ## #1296 reopened: frozen one-head Gold + terminal Open acceptance
 
 Planner6097589463/audit atlas-1296-1304-closure-audit-20261010.json reopened1296 because original aggregate uploads2 and listenerbind3/unbind2 failed its frozen gate. All original ten generation2 stages and #1304 separate seven-stage success remain attributed; neither original artifact is edited or relabeled PASS. #1304 staysCLOSED. This is the smallest remaining original-target composed flow, not broad1254 acceptance.
