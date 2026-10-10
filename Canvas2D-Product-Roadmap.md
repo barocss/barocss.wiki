@@ -334,3 +334,7 @@ Both #1011 and #1024 are actual adopted code. Existing #1150's remaining code wa
 
 
 C2D-83 is now [#1167](https://github.com/barocss/barocss/issues/1167), Wiki-first/duplicate-checked/assigned easylogic. This missing reusable effect is independent of native text-helper1150 adoption; its proposed math is not a pixel result. Module order stays autonomous.
+
+### 2026-10-10 C2D83 required consumer compatibility amendment
+
+First read-only common checkJs found17 existing consumer annotations ending at SceneV27 incompatible with latest snapshot28. Extend only their upper type unions to SceneV28: alpha,container-hit-area,hit-mode,hit-stack,hover,local-bounds,nine-slice,pivot,point-conversion,pointer-capture,polygon-mask,signed-scale,sprite-blend,sprite-hit-area,sprite-sampling,transform-setters,visibility.mjs. Current polygon-mask/nested-mask/rgb-matrix Open guards also need28 appended to their existing admitted versions to reopen their own latest files. This is required current snapshot compatibility, not new behavior of historical evidence. Historical evidence/version assertions remain immutable and are not replayed. Core image shader/document need no edits.
