@@ -28,7 +28,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Active; reports isolated worktree at be10f2ec |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native complete571072f3; emitted package/build/types/independent Fetch browser flow passed; Integration pending |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native complete8c551eaf; emitted package/build/independent browser flow passed; Integration/composed runtime pending |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Active; reports base be10f2ec and confirms bridge/lifecycle scope |
 
@@ -86,6 +86,29 @@ its immutable native receipt is still awaited at this checkpoint. The initial ac
 startup observations remain historical; no completed check is rerun by this coordinator update.
 Integration adoption/root-lock registration, composed Runtime qualification and publication remain
 separate from compiler native completion. Each active lane continues its bounded owned work.
+
+### Second package result — Render Stream #1366
+
+[Native receipt](https://github.com/barocss/barocss/issues/1366#issuecomment-6099869894) and
+[#674 handoff](https://github.com/barocss/barocss/issues/674#issuecomment-6099871003) bind exact parent
+`be10f2ecca04800b0d344dc93a855e74d04fc305` to clean native
+`571072f308088afede28752fd7c52a5152213b30`. Twenty new files under stream package/example only.
+Emitted root/protocol/server/fetch ESM and declarations, public dependency staging, affected
+kit/server/render/stream builds and declaration consumer passed. One actual Chrome155 Fetch flow
+showed a styled preview at source5/10 before completion; final+normal EOF admitted once-only Save,
+duplicate409. Demand advanced only five records on first pull. Cancellation aborted the owned source
+and requested iterator return once. Cancel/invalid tail preserved accepted screen/CSS/input; invalid
+tail admitted no final. Page errors/external requests/provider calls0. Ambient declaration conflicts
+TS2717/TS2403 and the focused consumer types:[] correction are preserved in the native result.
+Package ESM SHA2563aa8d038e6432cf861a6151cd557d44420f54c63a4662523d453700b2948d6f6.
+Host authentication/actions/atomic durable admission remain host responsibilities; async callback
+side effects cannot be rolled back by the adapter. Integration availability and post-merge validation
+are pending, as is publication. Current Integration was92b6f7ef at this receipt check.
+
+Runtime's latest compact progress now reports that both its authored fixture flow and the composed
+flow using actual native compiler8c551eaf emitted artifacts passed. Its source/result commit is being
+prepared; an immutable Runtime native receipt is not yet recorded by this coordinator checkpoint.
+This is native package composition, not a current Integration/deployed/released acceptance claim.
 
 ## Shared definition native result — #1126
 
