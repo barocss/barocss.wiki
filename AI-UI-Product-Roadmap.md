@@ -29,6 +29,27 @@ broad Root/Save/Open recovery or release/publication result is claimed. #674 ret
 Next work needs a concrete gap in current session boundaries or named full-screen continuity;
 no adapter, streaming work or repeated model run follows automatically from this result.
 
+## Continuous research queue — 2026-10-10
+
+The owner requested continuous Wiki roadmap updates, duplicate-checked Issues and autonomous
+execution. Existing Execute Render continues its owned renderer/examples work. Integration owns
+serial product adoption. Update this queue after each native result and adoption receipt.
+
+| Order | Work | Current state | Evidence required |
+|---|---|---|---|
+| 1 | [#1171 packet usage observations](https://github.com/barocss/barocss/issues/1171) | Claimed; examples-only, parent `6c2a356bb1b6278a1308de9f9e250a7fa30ed9b0` | Five authored displays plus private correlated usage rows, missing/invalid/duplicate statuses and failed-turn retention. No sum of unverified resumed counters; cost remains null. |
+| 2 | [#495 actual repeated generation](https://github.com/barocss/barocss/issues/495) | Exact live authority pending; old candidate/digests are historical | Prepare a new committed candidate/packet, freeze scenario/model/settings/budget, then observe generation → input → next useful screen. Report original usage, latency and state/error/cancel/stale boundaries. |
+| 3 | Host state and replacement/recovery | Select a concrete gap after current receipts | Stable IDs, typed actions, permission/idempotency boundaries, last valid screen and retained user input. Reuse #488–#491 and existing renderer rather than add another state engine. |
+| 4 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
+| 5 | Earlier useful presentation | Research; dependent on measured latency | Preserve visible UI/actions while showing useful validated content sooner. Full streaming, DIL and arbitrary generated JS require their own demonstrated need. |
+
+The [official exec documentation](https://learn.chatgpt.com/docs/non-interactive-mode) shows
+`turn.completed.usage` counters. It does not establish their scope across resumed processes or
+ChatGPT billed cost. #1171 records what was reported and leaves unsupported totals/cost null.
+Historical #460 two-response observations remain a separate sample; authored/fake receipts do
+not increase live sample counts. External OpenUI reverse analysis can suggest questions, but is
+not an official ChatGPT implementation contract or BaroCSS acceptance evidence.
+
 ## Intended product
 
 A user requests a screen. AI returns structured UI. The application validates and displays it
