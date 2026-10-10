@@ -552,3 +552,8 @@ Actual995/996/1052/1115/1150/1167/1170 adopted. Current Scene28/initialScene/gam
 ## Exact immediate-adoption checkpoint — 2026-10-10
 
 1186 multiline browser text is additive to old single-line/printable andScene28/currentApplication. Current types/fonts/GL/file/PNG pending. Root `3cf97bb7a0b01940471aea6b6ed2c30fb2bdb267`. [Exact commits and pending scope](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap).
+
+
+## Immediate local adoption — #1192, 2026-10-10
+
+Exact `8edacc932572a1ec97b2d5e463396b7b7efdb2d9` → `bfd13fee8d9d5edf1161966bc564b197e9f02212` adopted once at **1220a073d3c5e358f8de754a5eecc82c5896216a**, one commit / 17 owned paths. Explicit multiline measured advance-box left/center/right alignment. All current scoped bases and final native blobs match without conflict or dirty overlap. Absent/explicit left, single-line/result shape/Scene28/document/renderer remain. Open restores saved bytes/layout without inferring policy. Native Chromium148/software ANGLE alignment/file/restored edit/PNG/cleanup proof is limited to its actual fixture. [Adoption receipt](https://github.com/barocss/barocss/issues/1192#issuecomment-6095245345), [pending integrated checks](https://github.com/barocss/barocss/issues/674#issuecomment-6095265187). Immediate assigned-author/Planner notices were accepted by delivery tools; read acknowledgment is separate. **Merged; integration validation pending.** Current Root build/runtime/UI/file checks were not run. Native proof and first failures remain at their exact heads. Protected render/kiosk WIP and staged-empty state remain. No product push/PR/npm/deploy/release.
