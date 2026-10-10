@@ -1,3 +1,14 @@
+2026-10-11 LATEST #1386 EXACT ADOPTED CLOSED / #1392+#1393+#1394 NATIVE COMPLETE PENDING:
+## #1386 scoped owner adoption verified without runtime replay
+
+Native `8869c4fb3911896ef009f97b2cab9288a28b6ae2`, ONLYparent `7a41ab5e9cb58a1fcbc3dfe25049ac4b6abe61c9`, was adopted once at `572ca35de6581b634c11919de9a1881bf5a72d28`, ONLYparent `4ae895123bd37238599f1ad4f6b7db2a2b8e76ba`. Root independently verified actual single-parent patch topology/all16owned base-native-currentparent-adopted blobs:13 exact base/final and3 FULL currentparent index/README plus exact native additive suffixes. Current adopted ancestry/original managed named branch codex/canvas2d-1386/exactHEAD-clean-allownedworkingblobs/retained nativeproof confirmed; native ancestry is not assumed. Proof `/tmp/c2d1386-adopted-proof.json`; prior nativeproof SHA256 `96348655ccb6b1c7974935e181a8ff7ba424b8fd8b996c234f6c3b5768f11b0d`.
+
+Actual GH1386 CLOSED. [Owner receipt6101227235](https://github.com/barocss/barocss/issues/1386#issuecomment-6101227235). Original sole handoff6100663114 was updated in place; no duplicate handoff. Scoped implementation delivery is complete. Original305.2KiB build/types/16322 paired probe/ONE10-stage browser/SVG975+JSON1887/two physical uploads/ALL2GL/exact2callbacks/preDispose screenshot and all first preparation failures remain attributed to the immutable native range. Native SVG selected-interior maximum1 at frozen tolerance2 is not whole-frame parity, editable gradient SVG import or broader current Root acceptance.
+
+NO new product build/types/probe/browser/SaveOpenPNG ran in this adoption audit. Current1254/674 acceptance remains UNRUN. Existing1392/1393/1394 natives remain complete/OPEN pending sole exact adoption; old1283-1285/ff6ce96 pending, deferred1032, original1296 aggregate FAILED/corrected1296/separate1304 PASS and all closed histories remain unchanged. Shared Render/kiosk dirt/root/lock untouched. No productpush/PR/npmrelease/install/fullproducer/performanceGC/contextloss/new permanent chat/model/cadence.
+
+Fresh open-owned audit contains only completed1392/1393/1394, old completed1283/1284/1285, deferred1032 and Physics-owned776; no unimplemented ready owned Issue. Root continues bounded read-only source/roadmap/duplicate investigation for meaningful independent work. No new contract/Issue/code/runtime claim follows from an audit alone. Existing ready work takes priority when available; never redo completed natives or create unchanged waiting duplicates. Original automation ACTIVE10-minute cadence/target/fullhistory preserved; notify only material completion/failure/user action.
+
 2026-10-11 LATEST THREE CONCURRENT NATIVES COMPLETE / #1392+#1393+#1394 OPEN UNADOPTED / #1386 PRESERVED:
 ## Sole handoff: three independent Canvas2D natives completed concurrently
 
