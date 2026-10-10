@@ -1,3 +1,9 @@
+## C2D-74 start addendum: public-provider baseline (2026-10-10)
+
+Execute Canvas2D selects existing #1024 on exact adopted local develop `716e84428bd0f5145b6c6aac9c0a63254b14a5fa`. This explicit owner decision replaces the former chosen #1011-merge start condition. Native #1011 `c4ee321a` changes eleven consumer/docs/config/evidence paths and zero core or manifest paths; its private raster policy is retained reference evidence, not an imported runtime provider. The adopted parent already supplies public ImageAssetInput, GlyphRunLayout, createGlyphRun/setLayout, setImageAsset and Canvas2DError plus Scene26. This is source readiness, not passed helper acceptance.
+
+Freeze synchronous rasterizeBrowserText/options/result at the existing C2D-74 normative contract: ASCII/font/DPR admission, owned exact RGBA and whole-label layout, font readiness without loading, sentinel font validation, bounded metrics and 1024x256/1MiB refusal, Node inert import, real browser/font/pointer/Save/chooser Open/restored edit/PNG/disposal. Owned delta is package src/browser-text.ts and root export, package consumer browser-text files/types/focused evidence and README only. No schema, renderer, tree, manifest, envelope, root or lock change. No import or mutation of the queued #1011 native. Preserve all nine originals, pending #1109/#1115/#1052, and deferred #1032. Integration remains sole adopter. Current state: claimed/pre-code; no new implementation or execution result yet.
+
 # Canvas2D product specification
 
 ## 2026-10-10 original checkout path recovery - execution states preserved
