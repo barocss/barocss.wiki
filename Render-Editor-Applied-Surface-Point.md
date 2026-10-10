@@ -2,7 +2,7 @@
 
 Issue: [#1143](https://github.com/barocss/barocss/issues/1143). [Native receipt](https://github.com/barocss/barocss/issues/1143#issuecomment-6093370643).
 
-Status: **native verified; not merged; integration validation pending**.
+Status: **merged; integration validation pending**. Exact availability: `b097ba52ab6c27e6698816c8949c86dd0a9f4540`. Native receipts and first failures remain unchanged.
 
 ## User workflow
 
