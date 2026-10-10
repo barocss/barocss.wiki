@@ -30,7 +30,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
 | Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/types/Fetch browser PASS; global checks separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f; adoption pending |
-| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; global checks separate |
+| Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014; adoption pending |
 
 Stream is independent of compiler/runtime. Compiler owns the bounded native library and trusted
 in-frame React bootstrap bundled into its output. Runtime owns the parent browser controller,
@@ -274,6 +274,28 @@ This proves one dependency layout across three process/package locations, not ev
 installation topology or platform. Exact serial adoption and any narrowly required Runtime new-digest
 consumer admission follow-up remain pending. Runtime was notified to preserve c5 proof/artifacts and
 avoid replaying unchanged lifecycle campaigns. Global1254/674 and publication stay separate.
+
+### Runtime source-open recovery #1416 — native complete
+
+[Exact native receipt](https://github.com/barocss/barocss/issues/1416#issuecomment-6103360647) binds
+parent74333e3d79781183224389676836941c7ef96c3f to clean child
+141cf01489e6e2aac8905de9139f81fbe54ea7e5. Four Runtime/package-example paths only. A first actual
+Chrome repro caught start() rejecting when the source iterator factory threw, leaving phase receiving,
+active null and the prior committed Sujin/count3 frame hidden. Original failure is preserved.
+
+The correction catches iterator creation/invalid iterator before the run ticket, reports the error
+once, restores the exact prior frame in the same DOM parent and resolves start() false. V0 artifact/
+records/bridge remain unchanged. Node22/TS5.9.3 emitted build and one corrected authored-fixture Chrome155
+flow passed seven milestones/Save1/page0: exact visible same-instance Sujin/3 restoration and a later
+valid changed module, with existing cancel/error/reset/pending-mount milestones in the same flow.
+Source SHA15094fad.../emitted JS305ca34c...; declarations98e6e60b... unchanged. Full hashes/commands
+and reportadcb8d5e... are retained in the Issue/EVIDENCE.md.
+
+This is a pre-artifact source-open fix qualified with the authored bridge fixture. Earlier actual
+Compiler/Runtime native and c5 composed proofs stay distinct. It is independent of #1413's new
+Compiler digest. Exact serial adoption and any narrowly needed integrated follow-up remain pending;
+no shared root/lock/other owner edit, provider/download/currentRoot/hostile-code/production/release
+acceptance is claimed. Integration has the native #674 handoff and remains sole adopter.
 
 ## Shared definition native result — #1126
 
