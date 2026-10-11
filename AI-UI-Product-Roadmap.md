@@ -394,6 +394,20 @@ and iframe disposal; source/page errors0. This checks the adopted Compiler/Runti
 checkpoint. Moving-head/global1254/674 validation, other dependency layouts, publication and release
 remain separate.
 
+### Same bundle, different module ID — Runtime #1459 native complete
+
+The adopted #1422 Compiler emits byte-identical JavaScript and CSS for the same authored JSX with
+module IDs `counter` and `other`; both bundle hashes are`1b26d5a2...`. [Runtime's first Chrome
+reproduction and native fix](https://github.com/barocss/barocss/issues/1459#issuecomment-6105312161)
+showed that the old reuse check kept the `counter` iframe and `Sujin/count3` state when `other` arrived.
+The Runtime-owned correction reuses a frame only when both module ID and bundle digest match. Its
+corrected Chrome flow kept same-module state, mounted a new frame for `other`, restored the old frame
+on cancellation, and saved the new `other/Mina2` state with the new stream/revision after commit.
+Node22 Runtime build passed, source/page errors0. Exact parent`c93ede74` and clean child`5e7a9e9a`
+touch only Runtime package/example paths. #1459 remains OPEN pending serial Integration adoption and
+any required adopted-checkpoint check. Compiler v0 schema and emitted bytes are unchanged. CSS-only
+artifact identity is a separate unverified question; global1254/674 and publication remain separate.
+
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
 [Issue #1420](https://github.com/barocss/barocss/issues/1420) records a measured protocol gap at
