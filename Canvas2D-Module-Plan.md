@@ -4459,3 +4459,14 @@ Native `c226769b7874a61f131410caa5bfc8aff16c5311`, sole integrated parent `f36e7
 ### Preserved boundaries and sole handoff
 
 Once674 receipt6108863282 links all three. Source/driver/bundles froze before input. Root first Python terminal-review writer syntax error occurred before reads/writes and its metadata-only correction is retained; no source/browser replay. Helpers NO_FURTHER_WRITER. Integration receives ONLY8/9/8 disjoint incremental commits, no old cumulative reapply. Native completion, merged availability, bounded actual pixels, current1254/674 and release are separate. Original1425INCOMPLETE/separate1435repair/1451partialgap/1452completed-archive/security denials/STOP-Yorkie/paused629/render-kiosk/Release0.12.2 remain.
+
+
+## Exact serial adoption of the three parallel natives
+
+All three issues are CLOSED after sole Integration adoption. Owner checked only exact incremental path sets, native/base and adopted/shared-parent blobs plus file modes, and current adopted ancestry once. Clean author delivery and current clean checkouts remain distinct. No native acceptance, passed file flow or current global validation was replayed.
+
+- #1547: native c715f51885604d7416eccb774b2f44bd56172ea5 -> adopted 1786d8b4ab4c40439cec447d2b299b7998b896b7, exactly 8 pointer-example paths.
+- #1548: native 95d173b7d468fadfab6b7d8217b346fe78ac2ac2 -> adopted 12aef838f6420a38ba04a4315b8ad97085d6a3be, exactly 9 SVG consumer paths. First tool-result interruption and same-page read-only recovery remain qualified. Original #1451 partial/duplicate-delivery gaps remain immutable.
+- #1549: native c226769b7874a61f131410caa5bfc8aff16c5311 -> adopted 9c1b80b6977f9a259d0f31f21b67677e9e9b1764, exactly 8 image consumer paths. Existing DOM 17 adds/3 removed/14 remaining until page closure remains qualified, not all-DOM cleanup.
+
+Owner receipts: /tmp/c2d1547-adopted-proof.json, /tmp/c2d1548-adopted-proof.json, /tmp/c2d1549-adopted-proof.json. Merged code availability releases real dependencies. Current integrated #1254/#674 acceptance remains pending; release is UNRUN. Root reuses three transient helpers for disjoint useful next-scope discovery, without creating another permanent owner or schedule.
