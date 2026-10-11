@@ -1,3 +1,5 @@
+[Native body click selection and Outliner](Render-Editor-Native-Body-Selection-Plan) (#1465) is native-complete at c4e7846c after4dc211ad: actual Viewer Surface clicks, local body selection after camera navigation without Use view, preserved raw/history and genuine Save/Open/re-edit confirmed. Nine app-only paths; Source1 #1332/GPU1095 and authored Light1445 remain separate. Sole Integration adoption is pending.
+
 ## Material language consumer queue
 
 [Material language consumer stages](Render-Editor-Material-Language-Consumer-Plan) separates current scalar/color/mix/smoothstep/local support from planned vectors, typed/unit parameters, value selection/conditions, reusable functions/layers, noise/texture sampling and bounded repeat. GPU owns actual language/public contracts; Render consumes supported profiles with original source/raw/history/files and actual renderer proof. Keep1443 visible composition first and1445 authored light entities distinct from global lighting. Recorded1049 comment6104408222; no new language or pixel implementation claim.
