@@ -447,6 +447,12 @@ Chrome local-network policy before Runtime admission; its failure was retained. 
 adoption and a combined adopted-checkpoint flow remain pending. Global #1254/#674 acceptance remains
 separate.
 
+**Paused 2026-10-11 by direct owner request:** Render, Render Stream, UI Runtime and UI Compiler
+pause while 3D packages receive focus. [The #1460 pause checkpoint](https://github.com/barocss/barocss/issues/1460#issuecomment-6105504232)
+records clean native children, Compiler adoption at `4dc211ad`, local Integration HEAD `a7c0278c`
+without Runtime adoption, and the remaining combined flow. Resume only on a later explicit owner
+instruction; do not treat the native Runtime flow as adopted proof or close #1460 during the pause.
+
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
 [Issue #1420](https://github.com/barocss/barocss/issues/1420) records a measured protocol gap at
