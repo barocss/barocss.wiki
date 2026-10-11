@@ -304,3 +304,8 @@ Under existing #1247, an independently useful proposed guide can use adopted #14
 Initial forward natural XY rectangle/+Z and real provider/capacity refusals remain explicit. The result is six native Faces/twelve full boundary pairs and a closed abstract Shell, with Solid/embedding/volumeCertified false. Diagnostic volume is not certified occupied material. One new public usage consumer plus affected docs build and a short actual guide/page flow suffice; do not replay successful native producer campaigns or fabricate a rendered full Solid. Rational-Surface native5f5b87 remains complete and awaits sole adoption; radial SVG guide still needs actual1428adoption. Owner chooses ready order, all work stays in1247.
 
 ---
+
+
+### Rational Surface: verified local adoption
+
+Integration adopted exact7021→5f5b87 at `3d73185e2d2adddc22bbed60afaf2a1d278af6a5`. [Manual comparison receipt](https://github.com/barocss/barocss/issues/1247#issuecomment-6104288499). All13 final Git blobs match native5f5b87 independently. **Merged; integration validation pending.** Existing native95-page/CPU/dev/production/source/JPEG receipts and first failures remain; no successful campaign replay. Root#1254/#674/globalquality/publication separate; parent#1247 OPEN. Next ready original Line→width Face→direct extrusion guide is frozen in6104283501 with separatefd0def8e public-source profile and11 app paths; completed rational sample/preview preserved.
