@@ -45,3 +45,8 @@ Actual normaldesktop CUA3/tab62 production52119/material.html: OrbitUserview cle
 FIRST5281B SHA0f1a9adaf028ec4a08a3f3b79c4b09b664d46ba8f435213863864a708b55b783; SECOND5281B SHA4af24b6590ef56b96848176a03af363dab159bf65bd86a761dbf340ba67e7720; THIRD5329B SHA773855b51b820081c455965c70d2629328c05c2be7f0bc8eb069b6ac8f9e3e58. Actualfilechooser/basename qualifiedbydocUUID; CPUcallbacks/publicpreflight and realUI/GL/files separate.
 
 Immutable `/Users/user/.barocss-ai/v3/render-editor-native-local-view/handoff-5cd11dcb.json`, SHA263d7e4a4c56aeba249b4fd3ce5a8283dcf098117669825e9311d7455a3fa516,59artifacts/11compiledapp. Nativeverified; soleIntegrationadoption/currentRootglobalvalidation pending. NoSource1picking/denied52215/nativeUV/genericgraphics/independentLight/topology/animation/fullresources/publication claim. Nextreadycandidate: genuine Native body Duplicate, withnewasset/body and actualrevalidatedTEN/materialrevision authority; freezebeforecode.
+
+
+## Actual local adoption
+
+Sole Integration adopted native5cd11dcb at5fa4a4b53cadb3850db7893f440cde4c7ec5530b. All12appblobs and ancestorofcurrentRoot independently checked in `/Users/user/.barocss-ai/v3/render-editor-native-local-view/actual-adoption-5fa4a4b5.json`; [Issue receipt6106058600](https://github.com/barocss/barocss/issues/1477#issuecomment-6106058600). Stage **merged; integration validation pending**. Fixedlocal source/ancestry is codeavailability, not new integratedscreen/file/recovery/global proof. Original immutablehandoff untouched/no gate replay. Continue separate NativebodyDuplicate1481 fromexactnativeparent5cd11dcb.
