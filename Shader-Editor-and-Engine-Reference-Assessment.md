@@ -1,3 +1,11 @@
+## 현재 우선순위와 이 문서의 읽는 기준 · 2026-10-11
+
+아래의 고정 WebGL2 소스와 reference 비교는 당시 기준선으로 보존합니다. 현재 WebGPU-later 순서는 [#1512의 최우선 구현](https://github.com/barocss/barocss/issues/1512)과 [현재 WebGPU 계획](GPU-WebGPU-First-Implementation-Plan)으로 대체됐습니다. 단일 Surface의 사람 조작 초기 WebGPU·명시적 WebGL2 화면과 실제 선택은 확인됐지만, 후속 업데이트·정량 비교·거부 유지·파일·lifecycle 결과는 남아 있습니다.
+
+[#1507](https://github.com/barocss/barocss/issues/1507)의 두 담당자 assessment는 완료됐습니다. Internal workspace first는 추천이며 별도 제품 승인이나 구현 완료가 아닙니다. 다음 유한한 결정은 빠진 material preview/cancel 계약을 정하는 것입니다. Resource join의 보류와 현재 소스 채택 경계는 [Material 요구사항](GPU-Material-Authoring-Requirements)을 따릅니다. 원래 reference/license·compiler 재사용·소유권 계약과 실패 기록은 변경하지 않습니다.
+
+---
+
 # Shader editor boundaries and reusable engine patterns
 
 ## Owner request and scope
