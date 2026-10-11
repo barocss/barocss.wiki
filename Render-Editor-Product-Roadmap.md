@@ -1,10 +1,10 @@
 ## Actual persistent NativeCanvas author delivery — #1049
 
-Native911c094c93e9b2563acf9df3d6542e4193f1e37a→0ffa298bc05b2e616a10fd7fec38780f0fe05b53 is one clean commit/eight app-only paths; local Integration adoption pending. [Native receipt6103571389](https://github.com/barocss/barocss/issues/1049#issuecomment-6103571389). Existing reference backend is established before whole-native appearance replacement; no fresh material mount or backend switch is claimed.
+Native911c094c93e9b2563acf9df3d6542e4193f1e37a→0ffa298bc05b2e616a10fd7fec38780f0fe05b53 is one clean commit/eight app-only paths; exact local Integration adoption is `84ecc16ab7700ec7dc66925e61ddc430396db9e9`. [Native receipt6103571389](https://github.com/barocss/barocss/issues/1049#issuecomment-6103571389). Existing reference backend is established before whole-native appearance replacement; no fresh material mount or backend switch is claimed.
 
 Actual affected builds/source328-dist0/emittedsource0-dist219/independent emitted CPU flow and genuine production app52101 material workflow completed: sameCanvas/two original assets/material-light Apply/UndoRedo/invalid/context refusal/camera drag-Use-Restore, physical selected FIRST Open and re-edit/SECOND Save. Actual files5269B rev4→5268B rev5 match independent emitted cold result; original sources/IDs/pins/poses/camera/-0 retained. First app TS errors, fixed-ID verifier mistake and download-event timeout remain preserved. Filesystem artifacts prove actual files, not a successful download event. Comparative screenshot changes are not strict framebuffer/color-space RGB proof.
 
-Full1048/1049 remain OPEN. App-specific loss/fatal/resource populations, object picking/gizmos/mesh/animation, fresh material firstmount, strict RGB and current1254/674 remain separate. Current ready native delta can integrate once without waiting on the broader acceptance. No new prototype or browser run occurred in this roadmap audit.
+Full1048/1049 remain OPEN. App-specific loss/fatal/resource populations, object picking/gizmos/mesh/animation, fresh material firstmount, strict RGB and current1254/674 remain separate. Current native delta is locally adopted once; wider integrated-head acceptance remains separate and does not block the next independent implementation. No new prototype or browser run occurred in this roadmap audit.
 
 ---
 
