@@ -3416,3 +3416,10 @@ Owned alpha shadow adopted once at `65acf4cb3218ae5889f1efa48a08e10e5c0dce49`, e
 ## Integration #1245 adoption — 2026-10-10
 
 Owned nearest/encoded-premul linear resize adopted once at `85b8b4e3fafb01896e0dbbf0782c18f4e7c3fdcf`, exact `65acf4cb` → `3c5594c0`, one commit/sixteen paths. [Receipt](https://github.com/barocss/barocss/issues/1245#issuecomment-6096666717). Existing providers/Scene29 contracts unchanged; pixel-center/clamped sampling and1MiB input/output each/2MiB payload. Native first build/types/190 BigInt comparisons/72 refusals, first old-crop refusal/host-only repair and all eight contexts retained. One accepted twelve-stage Save/Open/PNG/lifetime is native proof. **Merged; integration validation pending.** Current composed Root checks unrun; exact notices accepted immediately. Continue next owned decoder work independently.
+## Next new artwork workflow — #1447
+
+[Pointer Q/C path creation](Canvas2D-Pointer-Path-Creation-Plan) uses existing public createPathBuilder/tree/PathHandle/coordinate conversions to create genuinely new paths, edit controls, cancel, Undo/Redo and native Save/fresh Open/re-edit. Ready providers exist; exact author example/profile/ownership/flow freeze is required before implementation. #1370 fixed-curve editing and #1406 subdivision remain separate completed/pending scopes.
+
+Existing hitTestAll semantic stack is already public under closed #895/adopt687bec50; #995 exercises overlap selection. A new overlap consumer must provide a distinct user outcome. Do not create another stack API Issue. Preserve the native1425→1435/1428/1429 queue, original failures and module-selected order; no old successful producer campaign is rerun by this roadmap check.
+
+---
