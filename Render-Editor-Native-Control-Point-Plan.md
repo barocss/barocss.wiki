@@ -57,3 +57,8 @@ Actual normal-desktop IAB 3/tab 70: physical original revision 35 Open; invalid 
 Immutable report: `/Users/user/.barocss-ai/v3/render-editor-native-poles/completion.md`. Manifest `handoff-e5a56f2e.json` SHA256 `251b8b916a62e4979e7dab292a7cce0c779b945f4eac397fb51f36810fc9b73d` (14 blobs, 57 artifacts, 866 compiled files). Actual screen `browser/final.jpg`. Server `http://127.0.0.1:52135/material.html` retained.
 
 Native scope complete; exact Integration adoption/current Root validation remain separate under #674. Viewport pole handles, general mesh topology, multi-Light, animation, Blender parity, broad #1254/#674 and release are unclaimed. Next useful scoped step: viewport original control-point selection and drag; check existing Issues and freeze the contract before code.
+
+
+## Exact local adoption — 2026-10-11
+
+Exact local adoption independently verified: `7be88a234002d4b75b334c8eafe0eeadc3dda00d` contains all 14 exact native `e5a56f2e6b05664f6b5287a648758f90b7525222` blobs and exactly the native aggregate path delta. Receipt `/Users/user/.barocss-ai/v3/render-editor-native-poles/actual-adoption-7be88a23.json`. Local code availability confirmed. This read-only fixed-commit audit does not run current Root builds/UI/file/recovery; integration validation remains pending under #674. Original native manifest and failure receipts unchanged. Next child #1546 is frozen at native e5a56f2e and implementing original-point Canvas handles.
