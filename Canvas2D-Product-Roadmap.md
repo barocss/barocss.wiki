@@ -1,4 +1,12 @@
-# #1435 exact author freeze BEFORE claim/code (2026-10-11)
+## Current native delivery checkpoint — 2026-10-11
+
+[#1428 native radial SVG receipt](https://github.com/barocss/barocss/issues/1428#issuecomment-6103901562): `ddf60f777803a66240b3c8166671b76fb54a1ecb`, affected build/probe and one real native SVG export/display/re-edit flow passed. [#1429 native stale Blob receipt](https://github.com/barocss/barocss/issues/1429#issuecomment-6103945351): `8b1bc2a03bf7f7250d03342715fb2df32fa09ca7`, suppression before GPU/state writes and actual cleanup passed. Both await exact Integration adoption.
+
+Original #1425 `946c03fe` retains INCOMPLETE refusal coverage. [Separate #1435 correction](https://github.com/barocss/barocss/issues/1435#issuecomment-6104095091) is native-complete at `f3cfe41a7eea06cb8962b38ec51dd2b420a4dc4d`, with four actual distinct causes and accepted full-state/frame/resource retention. Its extracted-function physical diagnostic flow is not a replay of original Duplicate/Open. Adopt original then correction once; never relabel the original receipt PASS. Current #1254/#674 acceptance remains unrun. Owners choose their next useful design-tool increment from existing Issues.
+
+---
+
+# Retained #1435 exact author freeze BEFORE claim/code (2026-10-11)
 
 Functional Wiki d92f41ecf0f61679d000c88cb10c47785d439f17 preceded [Issue1435](https://github.com/barocss/barocss/issues/1435). Original #1425 sole native946c03fe4bd7f49c325a6ecf7f75b8d32daa524a, author6103937042, immutable contract-INCOMPLETE/runtime retained asset-order fixture failure, is preserved as exact ONLY parent. No original accepted flow is replayed.
 

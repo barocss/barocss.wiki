@@ -1,3 +1,11 @@
+## Continuous authoring flow and provider readiness — 2026-10-11
+
+Existing #1029/#1049 track selection→gizmo→light authoring→Save/fresh Open as one compatible app workflow. Actual Source1/SDF gizmos #1242/#1306 remain accepted; NativeCanvas native material/light/camera/files remain a separate accepted route. No current combined completion is inferred from these separate receipts. Preserve existing gestures and freeze the native display-pose bridge, authored light identities/profile/versioning and complete file authority before widening the app. Existing singleton ambient/directional values are not a multi-light object catalog.
+
+GPU #1432 material grammar `ee28a1a7` and #1434 original-Surface normalized UV01 geometry `771ba2e1` are adopted; #1439 CPU binding is active. Real compatible frame/attribute/program rendering with material pixels and lifetime must qualify before this Editor consumes it. Do not cast the new IR into a legacy binding. #1236 V3 eight-primitive CPU/files are adopted `4b4112ff`; rendered V3 remains separately required. Root roadmap audit ran no new browser or build and leaves original first-mount denial intact.
+
+---
+
 ## Actual persistent NativeCanvas author delivery — #1049
 
 Native911c094c93e9b2563acf9df3d6542e4193f1e37a→0ffa298bc05b2e616a10fd7fec38780f0fe05b53 is one clean commit/eight app-only paths; exact local Integration adoption is `84ecc16ab7700ec7dc66925e61ddc430396db9e9`. [Native receipt6103571389](https://github.com/barocss/barocss/issues/1049#issuecomment-6103571389). Existing reference backend is established before whole-native appearance replacement; no fresh material mount or backend switch is claimed.
