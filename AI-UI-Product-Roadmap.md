@@ -394,7 +394,7 @@ and iframe disposal; source/page errors0. This checks the adopted Compiler/Runti
 checkpoint. Moving-head/global1254/674 validation, other dependency layouts, publication and release
 remain separate.
 
-### Same bundle, different module ID — Runtime #1459 native complete
+### Same bundle, different module ID — Runtime #1459 adopted and scoped check passed
 
 The adopted #1422 Compiler emits byte-identical JavaScript and CSS for the same authored JSX with
 module IDs `counter` and `other`; both bundle hashes are`1b26d5a2...`. [Runtime's first Chrome
@@ -404,9 +404,13 @@ The Runtime-owned correction reuses a frame only when both module ID and bundle 
 corrected Chrome flow kept same-module state, mounted a new frame for `other`, restored the old frame
 on cancellation, and saved the new `other/Mina2` state with the new stream/revision after commit.
 Node22 Runtime build passed, source/page errors0. Exact parent`c93ede74` and clean child`5e7a9e9a`
-touch only Runtime package/example paths. #1459 remains OPEN pending serial Integration adoption and
-any required adopted-checkpoint check. Compiler v0 schema and emitted bytes are unchanged. CSS-only
-artifact identity is a separate unverified question; global1254/674 and publication remain separate.
+touch only Runtime package/example paths. Integration adopted the fix at local`f06bdeca7e408d21ec73c2eb5d8df483cac6ac74`.
+[The exact-checkpoint consumer](https://github.com/barocss/barocss/issues/1459#issuecomment-6105370327)
+rebuilt Compiler/Runtime and passed one Chrome155 flow with the two actual emitted Compiler artifacts:
+same-module state retention, new `other/Mina2` frame, cancellation restoring old `Sujin/count3`,
+and matching commit/Save. Resource requests3, Saves2, source/page errors0. #1459 is CLOSED for this
+scoped result. Compiler v0 schema and emitted bytes are unchanged. CSS-only artifact identity is a
+separate unverified question; global1254/674 and publication remain separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
