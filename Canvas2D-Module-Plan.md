@@ -1,3 +1,53 @@
+---
+work_id: canvas2d-subtree-refusal-correction
+artifact_type: contract
+status: ready_for_author_freeze
+owner_role: ExecuteCanvas2D
+source_request: canvas2d-heartbeat-1425-actual-defect
+last_updated: 2026-10-11
+---
+
+# Separate correction: distinct subtree refusal diagnostics after duplication
+
+This contract precedes a new Issue, ownership claim and code. Original #1425 remains immutable contract-INCOMPLETE. Its helper and accepted Duplicate/Edit/Save/physicalOpen flow are not rewritten or replayed. The actual physical Check Refusals used already-present Copy IDs, so its missing-asset and accessor-map inputs stopped at node collision. Same-page supplemental public-helper calls with fresh IDs separately proved both intended errors/getter0/state and full1664000 frame retention; they do not repair the original button. The original freshOpen assertion also failed only because asset registry order changed; a single authorized remaining-only continuation compared complete asset records by ID and retained the original fixture failure.
+
+## Source change
+
+Modify only existing consumer/subtree-duplicate.mjs logic and new narrowly owned evidence. Preserve public helper, schema, renderer, file/admission and accepted editing logic. Keep maps() default Copy IDs for Duplicate unchanged. Add a bounded optional prefix or an equivalent private fresh refusal-map builder. Missing-asset and accessor-map cases must use IDs absent from the actual source and accepted-copy node/asset namespaces, with correct selected inventory except the one deliberate defect. The collision case remains deliberately invalid; the valid256-node ->257 case remains SCENE_LIMIT. Because the accepted original host admits only its fixed10/17-node scenes, a fixed distinct Refusal prefix is sufficient if all existing source and Copy IDs are explicitly checked in focused evidence. Do not add a new public option or widen Open.
+
+Each diagnostic row records name, code, exact message, and accepted-state retention. Preserve code/error identity and zero accessor invocation. No extra helper calls beyond the four planned refusal cases, no font/raster/candidate allocation, no accepted Scene/asset mutation. Observational GL reads from observation() remain honest; no zero-read claim.
+
+## Exact proposed ownership
+
+All under packages/barocss-canvas2d/:
+- consumer/subtree-duplicate.mjs
+- consumer/evidence/subtree-refusal-cases/probe.mjs
+- consumer/evidence/subtree-refusal-cases/focused.json
+- consumer/evidence/subtree-refusal-cases/build-observations.json
+- consumer/evidence/subtree-refusal-cases/browser-flow.js
+- consumer/evidence/subtree-refusal-cases/browser-observations.json
+- consumer/evidence/subtree-refusal-cases/screenshot.png
+- consumer/evidence/subtree-refusal-cases/observation.md
+
+Eight paths. Original16 source/evidence remain unchanged except this new increment's one existing host file. No README/index/core/provider/types/config/root/lock/package manifest change. Reuse original strict common/scoped host+source/emitted type gate. Parent MUST be the sole clean #1425 native commit after its retained incomplete receipt is committed; freeze exact parent/eight paths/named isolated checkout and claim before code. Worker owns all eight; root owns publication/source-driver/screenshot review/sole commit/handoff. Worker is not alone and must not revert other owners' work.
+
+## Focused proof
+
+One affected Node22 build; final common and original scoped strict actual host/source+emitted public types. One successful paired source/emitted probe AST-extracts actual maps/checkRefusals with their narrow dependencies, invokes real public helper and compares literal branch messages. Use genuine saved #1425 Scene17 from original10226-byte downloaded document, plus the bootstrap source10 obtained from the saved authored Scene by removing the known Copy subtree. Keep malformed document assumptions out of the product. Four distinct cases per fixture; fresh namespaces, exact selected7-node/2-reference inventory, collision/missing/accessor/budget messages, getter0, accepted allfields/assets/canonical unchanged. Include original frozen function comparison to explicitly reproduce its two masked collision messages on Scene17. This controlled CPU harness is not original UI replay. No successful repeated probe.
+
+## One bounded actual browser proof
+
+Use a private controlled extracted-host harness, clearly named on screen. Parse the genuine original saved document and install its complete17-node Scene/all4 exact asset buffers with public createDisplayTreeFromScene/createCanvas2D/setImageAsset/updateScene/render. This is controlled fixture setup, not physical Open, original host bootstrap, duplicate, edit, save or glyph generation. Use the actual TypeScript-AST extracted corrected maps/checkRefusals and required narrow observation/current/find/copy dependencies; bind one visible Check Refusals button to the actual function. No copied hand-maintained implementation. Record source extraction SHA and exact source/emitted identities.
+
+Before navigation root reviews source/probe/driver hashes. Before one physical button click, establish Scene17/all4assets/canonical/full1664000 framebuffer and identities. ONE click executes four distinct public helper refusals. Expected missing message 'assetIds has unknown or missing fields', accessor 'assetIds.SourceImage must be a data field', getter0, collision and node-budget exact messages captured from real helper. All17 fields/all4 buffers/canonical/full1664000 frame byte-exact; no new renderer/context/resource/candidate or draw. Diagnostic reads excluded from no-write claim. No claim of independent glyph shaping or broad rendering acceptance: the frame is a same-runtime retention oracle for this correction.
+
+Root inspects a readable actual screenshot showing four distinct names/codes/messages and retention BEFORE Dispose. Exact expected ONE GL with shader4/program2/buffer3/VAO2/textures4/FBO0, two native renderer context callbacks plus one harness button callback; all actual contexts included and resources created=deleted/native0/error0/noLoss before close. Terminal disables button, removes exact callback identities, repeat Dispose inert. No native image decode, bitmap, scratch, Blob URL, fetch font, pointer/capture/observer/ticker expected. Read genuine document via same-origin private fixture fetch only; record requests and no external requests. No Save/Open/PNG/download/accepted Duplicate/Edit, no replay of original workflows. Preserve every first failure and controlled-harness attribution. This bounded actual extraction test proves the changed refusal function; it is not a new whole-page integration claim.
+
+## Delivery
+
+Original #1425 native FIRST, correction SECOND, each once. Integration preserves original accepted artifact and original incomplete/fixture failures. Corrected branch diagnostics are attributed only to separate correction native. Original receipt is never relabeled PASS. Combined scoped delivery may close only after both exact adoptions; broader #1254/#674 acceptance remains UNRUN. No product push, PR/npm release, install/packed/fullproducer/performance/GC/contextloss/new permanent chat/model/cadence change.
+
+
 # Three Canvas2D author freezes BEFORE claims/code (2026-10-11)
 
 Functional contracts541580a4aea12fb44244820455ed82f14d1da49c preceded directnew1428/1429; existingready1425 hadPlannercontract9071491/publishedd97d480 beforeitsIssue and is selectedFIRST. Allthree are independent on exact adoptedparentebae6a1409467638b3c2aeaac7049991c368180e, not dependents on unadopted natives. No productcode/build/browser has started. RootplusTHREE fulltransient workers, disjointisolatedsource/build/dist/browserports.
