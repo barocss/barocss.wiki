@@ -1,4 +1,4 @@
-[Native body click selection and Outliner](Render-Editor-Native-Body-Selection-Plan) (#1465) is native-complete at c4e7846c after4dc211ad: actual Viewer Surface clicks, local body selection after camera navigation without Use view, preserved raw/history and genuine Save/Open/re-edit confirmed. Nine app-only paths; Source1 #1332/GPU1095 and authored Light1445 remain separate. Sole Integration adoption is pending.
+[Native body click selection and Outliner](Render-Editor-Native-Body-Selection-Plan) (#1465) is native-complete at c4e7846c after4dc211ad: actual Viewer Surface clicks, local body selection after camera navigation without Use view, preserved raw/history and genuine Save/Open/re-edit confirmed. Nine app-only paths; Source1 #1332/GPU1095 and authored Light1445 remain separate. Exact sole Integration adoption is `0a7b174a7ae2e0bb59aedfc550c2bf557c49e829`; all nine app modes/blobs match native `c4e7846c`. Stage: **merged; integration validation pending**. Source1 picking denials and current Root graphics/file/recovery acceptance remain separate.
 
 ## Material language consumer queue
 
