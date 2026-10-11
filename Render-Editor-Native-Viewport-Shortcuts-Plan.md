@@ -51,3 +51,4 @@ No original Source1 picking, generic authored mesh/UV/animation/multilight, fram
 Next owner-request design assessment is existing1507: compare internal Shader workspace with a separate app and record source-backed shared/asset/transaction/provider boundaries. This creates no new product or backend.
 
 Immutable handoff-1feed250.json SHA25684450dd2efccb8721ab066003347e065d741698baa0b36fd1ddcc6fbdd99a249;6owned/22artifacts/81SDK+app compiled.
+\n\nActual adoption d1a52b89b615c8e0e1acb4038ae12de838477510: six native1feed250 blobs and exact six-path delta independently checked; native ancestry false because adoption is a new local commit. Receipt actual-adoption-d1a52b89.json outside immutable handoff. Changed SDK was freshly built;710 unchanged provider files retain pinned bytes. Stage: merged; integration validation pending.\n
