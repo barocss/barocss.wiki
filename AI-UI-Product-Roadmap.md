@@ -469,6 +469,29 @@ This qualifies only new Compiler artifact→Runtime authored bridge/final action
 reproducibility, Runtime1416 recovery, whole movingRoot1254/674/storage/CSP/hostile-code/mobile/native/
 provider/publication remain their own evidence boundaries. No broader successful-flow replay occurred.
 
+### Resumed existing Render work — #1338/#1339 exact adoption candidates
+
+After the owner-authorized usage recovery continuation, Root Render reused completed1422/1416/1387
+receipts and inspected existing open owned Issues. #1338 same-revision host input and #1339 stopped
+attempt usage are native-complete but still unadopted. At actual local Integration
+c93ede744525753b32a608e63ed20b25aedef394, all six disjoint owned paths are byte-identical to their
+frozen parentc07e56a2c8aba59f167aecc062eb6eefd4b3e2f9. Render package src also has no diff. Root
+notified sole Integration with exact nativef8a9cdb0/a6931127 ranges and preserved original PASS/first
+failure evidence. No repeat implementation/new scope was selected.
+
+[1338 resumed receipt](https://github.com/barocss/barocss/issues/1338#issuecomment-6105266942) and
+[1339 resumed receipt](https://github.com/barocss/barocss/issues/1339#issuecomment-6105267052) record
+actual work. A new managed clean verification checkout was prepared at the exact current base:
+`/Users/user/.codex/worktrees/render-pending-adoption/barocss`. Existing installed dependencies are
+leased through ignored setup. An affected Render build passed; source-equivalent compiled Browser
+CDN is staged as ignored output. These are preparation/dependency availability, not1338/1339 adopted
+browser PASS. Original native checkouts remain absent. Actual serial availability must arrive before
+the required scoped adopted follow-ups; current protected Render/kiosk/shared source stays untouched.
+
+The three package-specific lanes are independently active at their preserved scopes. No filler
+broad campaign, provider run, new Work/settings/schedule/reset/publication was started. Existing1206
+once-only authority boundary is unchanged. Wiki historical/parallel owner entries are preserved.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
