@@ -538,6 +538,26 @@ existing Render study1206 remains bound to its prepared once-only owner authorit
 provider invocation/authentication is inferred from usage-recovery continuation. Package-specific
 owners independently select real ready work within their frozen claims.
 
+### Runtime iterator cleanup #1457 — scoped adopted-checkpoint PASS
+
+[1457 receipt](https://github.com/barocss/barocss/issues/1457#issuecomment-6105332125),
+[1254 record](https://github.com/barocss/barocss/issues/1254#issuecomment-6105332863) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6105333075) qualify exact adopted
+49dea5fe096473df269e6065710f332070f521a5. Coordinator checked owned Runtime/example bytes match
+native28d464405bda80b4496627d15daf078e57005b61. Node22 emitted Runtime build passed: sourceb7b2c08b.../
+JS9e7566b0.../DTS98e6e60b...; exact full hashes/commands are in the receipt.
+
+One actual Chrome155 authored-bridge flow passed throwing/rejected/scalar iterator cleanup on
+cancelled pending sources, same edited Sujin/count3 frame/state/input restoration, replacementfalse,
+a later valid changed module commit/Save despite throwing cleanup, and pending-source disposalfalse/
+owned-frame removal. Cleanup once per ticket; Save2/page errors0/provider/download0. Original native
+first failure/correction stay immutable. Tracked driver2e9de35c.../ignored report56b1f5de... remain
+preserved in the clean isolated cleanup gate checkout.
+
+This closes only the scoped iterator-cleanup lifecycle gate. Runtime1459 equal-bundle/different-module
+identity adoption/gate is independent. Whole movingRoot1254/674, hostile-code/CPU/provider/publication
+stay unqualified; no aggregate test campaign or replay of old successful gates is inferred.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
