@@ -4429,3 +4429,10 @@ ONE new real flow: actual buttons B→removeA→normal switchA refusal; compare 
 ## Delivery boundaries
 
 Root commits each disjoint lane once after final ownership/hash gates; Integration serially adopts exact incremental commits. A/C share integrated parent but their paths are disjoint, B retains its native base. Merged code availability releases dependencies independently of unrun1254/674/current consumer/release checks. Keep1539 native proof and exact adopted f36e7b8a separate, original1425INCOMPLETE/separate1435repair/1451partialgap/1452completed-archived proofs/securitydenials/STOP-Yorkie/paused629/render-kiosk/Release0.12.2. No new permanent Work/schedule/model/account/reset/purchase/install/productpush/PR/npm/deploy/release/private session database/verify-local.py. Issue/Wiki English, user prose simple Korean ASD-STE100. Notify Planner new/completed IDs and material native/adopted handoffs once; no routine approval gate.
+
+
+## Pre-browser qualifications for the parallel lanes
+
+A: duplicate has no user argument. Do not manufacture limit fixtures or additional admissions. After actual screenshot review, clearSelection establishes a real no-selection state; direct duplicate returnsfalse and preserves complete Before/After Observe/raw/native/frame/identity/asset rows. Limits/pending remain source-reviewed/runtimeUNRUN.
+
+C: exact existing host source adds17 native DOM listeners and removes3 (pointer1/core2) on Dispose. The13 disabled anonymous control callbacks and1 existing context-loss diagnostic remain until pageclosure. Preserve this original behavior and record17added/3removed/14remaining with product-disabledcontrols and diagnostic separated; generic productcallbacks-removed wording above is superseded for laneC. Do not broaden the rollback fix into unrelated listener cleanup or claim allDOM0. GL resources still must retire exactly. This qualification is source-derived BEFOREbrowserGO/input; no runtime failure/replay or old proof relabel occurred.
