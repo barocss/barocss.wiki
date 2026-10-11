@@ -1,3 +1,33 @@
+# #1435 exact author freeze BEFORE claim/code (2026-10-11)
+
+Functional Wiki d92f41ecf0f61679d000c88cb10c47785d439f17 preceded [Issue1435](https://github.com/barocss/barocss/issues/1435). Original #1425 sole native946c03fe4bd7f49c325a6ecf7f75b8d32daa524a, author6103937042, immutable contract-INCOMPLETE/runtime retained asset-order fixture failure, is preserved as exact ONLY parent. No original accepted flow is replayed.
+
+## Exact checkout and ownership
+
+Parent `946c03fe4bd7f49c325a6ecf7f75b8d32daa524a`. NEW clean plain isolated checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-subtree-refusal-cases-native`, branchcodex/canvas2d-1435. Complete Canvas+examples/rootfiles sparse checkout; othermodules skipped through per-worktree Git metadata only. All938 baselineworkingblobs/325source hashes verified BEFOREcode, commonGitconfig3a063086a1bb05dec4a79002664d015604a80d6ce7e4628ac7873fb6cf500246 unchanged. Direct existingprimaryignorednode_modules/Node22, noinstall.
+
+/root/parallel_ready_audit owns EXACTeight paths below and isolatedsource/build/dist/probe/privateHTTP31435/browserc2d1435. Rootowns Wiki/GH/source-driverreview/rootactualscreenshotBEFOREDispose/solecommit/handoff. Worker is not alone and must not revert other owners. Existing1428/1429native/source/evidence remain unchanged. All938 baselineHEAD+working unowned paths protected; original1425sourcehost is the soleexistingownedpath. No code yet at this freeze.
+
+- packages/barocss-canvas2d/consumer/subtree-duplicate.mjs
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/probe.mjs
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/focused.json
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/build-observations.json
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/browser-flow.js
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/browser-observations.json
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/screenshot.png
+- packages/barocss-canvas2d/consumer/evidence/subtree-refusal-cases/observation.md
+
+## Pre-code execution clarification
+
+The existing host.mjs has no emitted-host artifact. The paired evidence means the SAME actual TypeScript-AST extracted corrected host maps/checkRefusals functions and dependencies, called against independently source-bundled vs emitted PUBLIC HELPER. It does not claim two separate host builds. Include active/disposed, Canvas2DError, counts/refusals, observation/current/find/copy/assets/sample/world as required. Record extraction SHA from actualsource and baseline.
+
+The sole actual browser harness must navigate a separate clearly named private HTML served from/tmp on same-origin ownHTTP31435. Do NOT navigate originalsubtree-duplicate.html: its bootstrap would allocate extraGL/font/decode. Map only ownWT compiledmodules/actualextractedsource/genuineoriginal1425saved-document. PubliccontrolledScene17+4asset renderer/tree setup is explicitly a fixture, not physicalOpen/oldproducerreplay. ONE physicalharnessCheckRefusals must call actualcorrectedsourcefunction. All4 causes distinctexactcode-message/getter0/acceptedstatefull1664000/frame/resources/draw unchanged. Diagnosticobservationreads honest. Rootviewsreadablescreenshot beforeterminal; expectONEGL shader4program2buffer3VAO2textures4FBO0 andexact2nativecontext+1button identities, ALLactualincluded/createddeletedmatch/native0error0/noLoss. Terminalbuttondisabled/removal/repeat; zero newfont/native2D/bitmap/URLs/pointer/capture/ticker expected. Request inventory sameoriginonly. Buildexistingcommon+scopedactualsource/emittedtypes, ONEsuccessfulpairedprobe; oldbaselinemaskingcontrolledCPU witness included. Preserve everyfirstfailure; no successfulrerun/acceptedreplay/source-drivereditsafteraccept.
+
+Default Duplicate Copy maps unchanged. Missing/accessor use separate Refusal namespace whose absence is proved for existing source10 and genuineaccepted17. Record exact messages. EightpathsONLY, noREADME/index/core/schema/renderer/provider/document/Openadmission/config/manifest/root/lock changes. Functionalcontract fulltext d92f41ec applies with this explicit attributionclarification.
+
+Original1425 FIRST/correction1435 SECOND onceeach; originalreceiptneverrelabeledPASS. Combinedclosure only afterexactbothadoptions. Broader1254/674UNRUN. No productpush/PR/npm/install/packed/fullproducer/performanceGC/contextloss/newpermanentchat/model/cadencechange. Freezepublication and claim MUST precede anyproductwrite.
+
+
 ---
 work_id: canvas2d-subtree-refusal-correction
 artifact_type: contract
