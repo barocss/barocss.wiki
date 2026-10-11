@@ -1,7 +1,7 @@
 ---
 work_id: render-editor-native-duplicate
 artifact_type: before-code-contract
-status: ready_for_build
+status: native_verified_integration_pending
 owner_role: Execute Render Editor
 source_request: Continue native object tools in a compact conventional top toolbar
 last_updated: 2026-10-11
@@ -22,3 +22,14 @@ Compact top Object menu +persistent Duplicate body button, no inert Add/Light pl
 EIGHT ownedpaths: packages/barocss-render-editor/src/native-body-duplicate.ts NEW, src/index.ts,README.md; apps/render-editor/src/native-scene-host.ts,material-app.tsx,style.css,src/native-body-duplicate-flow.ts NEW,README.md. No root/lock/provider/dependency/schema/oldflow change. workerapp_shell SDKnewhelperONLY; studio_layout hostONLY; cpu_session newflowONLY; root SDKbarrel/READMEs/App/style/builds/GUI/docs/commit. SharednewWT disjoint, nohelperscommits/builds/GUI/deps/remote/writers; notalone/nopeerrevert.
 
 Bounded acceptance: actual five deps/app build; one source/emitted/cold protocol with original wholeassetsource/TEN/material targetrevision/q/pose/globalcamera, independently selected copy-onlymove/material, sourcebudget/caps/descriptor/overflow/unknownbody/Curve/refusedpresentation/stalecandidate/history/localcamera and generatedcollision. Actual normaldesktop native Create2assets→Bclick→topDuplicate(oneApply/copyactive3inventory)→copy-onlyMove/numeric/material (oldA/B intact)→UndoRedoinventory/edit asapplicable→FIRST Save→physicalOpen→freshcopy-only reedit→SECOND Save; exactrealJSON/coldsource reconstruction and originalsource/nativegeometry IDs. Defaultdesktop only/noresponsive/noSource1GPUdeniedroute/nativeUV/authoredLight/topology/animation/fullresources/publication. Firstfailurespreserved, oneimmutablehandoff, soleIntegration lateractualadoption/currentglobalacceptance separate.
+
+
+## Native completion — #1481
+
+Exact native5cd11dcb07fed6a530d42651ab10d66918701bac→7445dbdeaa8db1157608492740d2968c235944bd, onecleancommit/sevenownedSDK+apppaths (styleunchanged); [Issue receipt6106136133](https://github.com/barocss/barocss/issues/1481#issuecomment-6106136133). Publicderive/twoTypes +privatewholetransaction +topObject/Duplicate. Actual source/CADnewasset0/nativeDoc+1/TEN/material0/q/camera preserved; ownedreservedIDs/caps and successfulonlycopiedselection/history guarded.
+
+Node22fivedeps/SDK/appbuild0. Source345/dist0/emitted0/dist225/globalreads0. Firstprivatefixture expected65,536commentchar refusal, actual262,144cap admitted; firstfailures retained, onlytestabove262,144 repair then source/emitted/cold/files passed. ActualCUA3/tab63 production52121/material.html: Bclick/Orbit/Duplicate2 threeactualbodies/activecopy, Undo3two/Redo4three/viewkept. RealcurrentviewMoveX5 copyonly; numericX1800/Scale1.2/material.2 ONEApply6, originalA−900/B900/scales1/material.25/.75 unchanged. Frame/Userview SaveFIRST6 storesoriginalcamera; firstview partlyoverlapsB (truthfulfirst.jpg). PhysicalOpen resetsactualcamera/history; freshcopyX2950/Scale1.3/material.4 ONEApply7 pluslocalFrame shows3visiblyseparatedSurfaces; SECOND7 unchangedoriginalcamera. ActualblueB andcopyinteriorclicks independentlyselectactualbody withhistory/camera unchanged. Consolewarn/errors0/noresponsive.
+
+GenuineFIRST7177B/rev6 SHAbce12b45140123cd8a8b30c1d4f58994ea2f4fdd8f7bae29fb8f300c1876fb0b; SECOND7177B/rev7 SHA9b246f5efd567c7bb49655211906237f548243d1a934623a775877a677be9f74. Actualfilechooser/UUID-qualifiedrenameddownload; source/TEN/oldA/B/material/q/light/camera/copyindependence revalidated through realfiles/coldemittedprocess.
+
+Immutable `/Users/user/.barocss-ai/v3/render-editor-native-duplicate/handoff-7445dbde.json`, SHA50544795dfa88464738b987533439f4b332a9352b0bbb52c1d926254be374444,54artifacts/79compiledSDKapp. SingleIntegrationhandofftoolaccepted, no recipientack/adoptionassumption; currentRootglobalvalidationpending. Actual1477cameraadoption5fa4a4b5 remains exactparentdependency. No Source1GPUdeniedpicking/nativeUV/topology/animation/independentLights/fullresources/publication claim. Nextobjectinventory remove/import needsseparatebeforecodefreeze andactualpublicTEN/source/filebudget.
