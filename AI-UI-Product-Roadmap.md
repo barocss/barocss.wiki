@@ -28,7 +28,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Initial code/lock adopted; #1387 scoped host flow PASS; #1420 duplicate-member fix adopted ebae6a14; #1424 offline installed consumer native PASS and adopted b7906f11; global #1254/#674 separate |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | PAUSED by owner on 2026-10-11 for 3D focus. Initial code/lock, #1420 fix and #1424 offline installed consumer adopted; #1387 scoped host flow PASS; global #1254/#674 separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped c5e build/browser PASS; cwd fix1413 adopted4355910f; outside-workspace installed consumer1419 PASS; cross-layout identity1422 adopted e3a2c82f; exact-checkpoint Runtime new-digest consumer PASS. Global1254 separate. |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped fb295ad3 recovery PASS |
 
@@ -506,6 +506,16 @@ child exactly as local `b7906f116c6f7e87b1ad69baeb2615ab869a91eb`:
 the two owned example files match native bytes. Current integrated #1254/#674 acceptance and
 publication remain separate. No additional Stream-owned product gap has been confirmed by this
 qualification.
+
+### Stream owner pause — 2026-10-11
+
+The human owner explicitly paused Render Stream, Render, UI Runtime and UI Compiler to focus on 3D
+packages. [Stream pause checkpoint](https://github.com/barocss/barocss/issues/1424#issuecomment-6105505034)
+preserves #1420/#1424 native and adopted commits, original failures and scoped evidence. No new Stream
+Issue or tracked code edit was started. A clean detached managed worktree remains at local Integration
+`4dc211ada8bdba54cbb8f708362445b5148b31c5`; an uncommitted temporary option-path probe passed
+but is not an Issue or integrated gate. Stop new Stream implementation, validation and adoption handoff
+until the human explicitly resumes this role. Current #1254/#674 and release limits are unchanged.
 
 ### Runtime consumer of adopted Compiler #1422 — scoped PASS
 
