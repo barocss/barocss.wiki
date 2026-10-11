@@ -41,3 +41,8 @@ Actual IAB3/tab71/normal desktop: physical original39 Open, actual U2/V2 glyph c
 Immutable report `/Users/user/.barocss-ai/v3/render-editor-native-pole-handles/completion.md`; manifest `handoff-6b83f3dd.json` SHA256 `b6f9cc8784f91243e25b40e41c7615a1037b713bb4926759b6200d2ec33867f4`, 15 blobs/49 artifacts/867 compiled files. Actual final DOM measurement added separately as `browser/final-dom.json`. Source/UI seam audits found no major input or R/S/frame/unit/projection discrepancy. Existing Float32/raster approximation is not exact pixel certification.
 
 Native scope complete; exact Integration adoption/current Root qualification remain separate under #674. No continuous deformed Surface preview, general mesh topology, occlusion/pole-on-surface certification, animation, authored multi-Light, backend change, Blender parity, broad1254/674 or release claim. Next bounded source-pole dependency: atomic live Surface preview/cancel using current qualified Native presentation ownership; separate material-preview lifecycle remains #1507. Check duplicate Issues and ownership before further code.
+
+
+## Exact local adoption — 2026-10-11
+
+Fixed local adoption independently verified at `816eee7de4ed2e91a55e237446d7f5dc9d9dd287`: all15 native `6b83f3ddc54657b18b074237f2c1d597c7fd15e5` blobs and exact aggregate path delta match. Receipt `/Users/user/.barocss-ai/v3/render-editor-native-pole-handles/actual-adoption-816eee7d.json`. Local code availability confirmed; current Root build/UI/file qualification remains separate under #674. Native immutable manifest/failures unchanged.
