@@ -386,9 +386,9 @@ outside-workspace installed bundles compared byte by byte and matched at SHA256`
 214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
 opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
 Integration adopted its exact four-path delta at local develop`e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a`.
-The independent #1419 docs-only child is not included in that merge. Runtime composition of the
-new digest, moving-head/global1254/674 validation, other dependency layouts, publication and release
-remain separate.
+The independent #1419 docs-only child is not included in that merge. Runtime new-digest composition
+now passed at exact adopted e3a2c82f (receipt below). Moving-head/global1254/674 validation, other
+dependency layouts, publication and release remain separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
@@ -442,6 +442,27 @@ establish compatibility with published registry versions. Integration adoption o
 child, current integrated #1254/#674 acceptance and publication remain separate. The next Stream
 dependency is serial Integration adoption and its deferred checks; no additional Stream-owned
 product gap has been confirmed by this qualification.
+
+### Runtime consumer of adopted Compiler #1422 — scoped PASS
+
+[Exact #1422 consumer receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103533416),
+[1254 record](https://github.com/barocss/barocss/issues/1254#issuecomment-6103534546) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6103535039) qualify fixed adopted
+e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a. Coordinator checked Compiler/Runtime owned paths match
+native2eb762a839942307e368d6819c071e0dfbbd8c75. Isolated tracked tree clean. Node22 affected Compiler
+and Runtime builds passed; exact emitted Compiler JS2bc106c5.../Runtime JS305ca34c... and public
+staging hashes are retained. The adopted compiler regenerated expected bundle
+1b26d5a263ae439a61074f48aa2d60754ab3a964aa4500dcb5599e001e17e874,214234bytes.
+
+One short actual Chrome155 composed flow passed: preview Save disabled; Add/name input produced
+Sujin/count3/Total5400; matching commit admitted exact new digest; Save once with that digest; owned
+iframe disposed. Source errors0/page errors0/provider/download0; no first failure in this consumer
+run. Driver19c7fe92.../reportfc98a39b.../artifact54659db0... are retained ignored outputs; preserve
+stage/output during cleanup. The earlier candidate pairing is separate from this adopted result.
+
+This qualifies only new Compiler artifact→Runtime authored bridge/final action. Compiler two-layout
+reproducibility, Runtime1416 recovery, whole movingRoot1254/674/storage/CSP/hostile-code/mobile/native/
+provider/publication remain their own evidence boundaries. No broader successful-flow replay occurred.
 
 ## Shared definition native result — #1126
 
