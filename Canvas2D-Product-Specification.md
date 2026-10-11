@@ -1,3 +1,76 @@
+# Three Canvas2D author freezes BEFORE claims/code (2026-10-11)
+
+Functional contracts541580a4aea12fb44244820455ed82f14d1da49c preceded directnew1428/1429; existingready1425 hadPlannercontract9071491/publishedd97d480 beforeitsIssue and is selectedFIRST. Allthree are independent on exact adoptedparentebae6a1409467638b3c2aeaac7049991c368180e, not dependents on unadopted natives. No productcode/build/browser has started. RootplusTHREE fulltransient workers, disjointisolatedsource/build/dist/browserports.
+
+NEW plain isolated sparse worktrees contain COMPLETECanvas2D package/examples/rootfiles. Othermodule skips are per-worktree metadata only. Existingextensions.worktreeConfigtrue; commonGitconfigSHA3a063086a1bb05dec4a79002664d015604a80d6ce7e4628ac7873fb6cf500246 unchanged. Eachall925baselineworkingblobs/320source-host-configSHA/exactHEAD-namedbranch-clean verifiedBEFOREcode. ExistingprimaryNode22 runtime will linkdirectly onlyAFTERclaims; noinstall. Alloldnative/archivedproof/pinnedinputs/protectedRender+kiosk unchanged.
+
+## #1425 Authored subtree duplication
+
+ONLYparent `ebae6a1409467638b3c2aeaac7049991c368180e`; branch`codex/canvas2d-1425`; checkout`/Users/user/.barocss-ai/v3/wt/canvas2d-subtree-duplicate-native`; FULLworker/root/parallel_ready_audit/port31425/browserc2d1425. Exact16ownedpaths:
+
+- `packages/barocss-canvas2d/src/scene-subtree-duplicate.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/subtree-duplicate.html`
+- `packages/barocss-canvas2d/consumer/subtree-duplicate.mjs`
+- `packages/barocss-canvas2d/consumer/subtree-duplicate-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.subtree-duplicate.json`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/build-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/saved-document.json`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/subtree-duplicate/observation.md`
+
+Root owns index+README2 for1425/1428 andREADME2 for1429, Wiki/GH/claim/source-driver-review/screenshot-beforeDispose/fileproof/solecommit/handoff. Worker owns remaining13/13/12plusitsisolatedignoredbuild/runtime. RootGO/hash BEFORE ANYnavigation; sources/approveddriversfixed afterfirstacceptedoperation. Entirepublishedfunctionalcontract applies, including resource populations and everyfirstfailure retention. No hiddenrerun/replay/duplicateSaveOpenPNG/excludedcontexts. Integration alone adopts exactnatives once preservingFULLcurrentREADME/index+exactadditivesuffixes. CurrentRoot1254/674UNRUN; noproductpush/PR/npm/install/pack/performanceGC/contextloss/permanentchat/model/cadence.
+
+## #1428 Native gradient SVG
+
+ONLYparent `ebae6a1409467638b3c2aeaac7049991c368180e`; branch`codex/canvas2d-1428`; checkout`/Users/user/.barocss-ai/v3/wt/canvas2d-svg-gradient-native`; FULLworker/root/image_rotate_execute/port31428/browserc2d1428. Exact16ownedpaths:
+
+- `packages/barocss-canvas2d/src/svg-export.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/current-v29-svg.html`
+- `packages/barocss-canvas2d/consumer/current-v29-svg.mjs`
+- `packages/barocss-canvas2d/consumer/svg-gradient-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.svg-gradient.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/build-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/saved.svg`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/svg-gradient/observation.md`
+
+Root owns index+README2 for1425/1428 andREADME2 for1429, Wiki/GH/claim/source-driver-review/screenshot-beforeDispose/fileproof/solecommit/handoff. Worker owns remaining13/13/12plusitsisolatedignoredbuild/runtime. RootGO/hash BEFORE ANYnavigation; sources/approveddriversfixed afterfirstacceptedoperation. Entirepublishedfunctionalcontract applies, including resource populations and everyfirstfailure retention. No hiddenrerun/replay/duplicateSaveOpenPNG/excludedcontexts. Integration alone adopts exactnatives once preservingFULLcurrentREADME/index+exactadditivesuffixes. CurrentRoot1254/674UNRUN; noproductpush/PR/npm/install/pack/performanceGC/contextloss/permanentchat/model/cadence.
+
+## #1429 Stale Blob/Open generation
+
+ONLYparent `ebae6a1409467638b3c2aeaac7049991c368180e`; branch`codex/canvas2d-1429`; checkout`/Users/user/.barocss-ai/v3/wt/canvas2d-blob-open-generation-native`; FULLworker/root/image_crop_execute/port31429/browserc2d1429. Exact14ownedpaths:
+
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/image-decode.html`
+- `packages/barocss-canvas2d/consumer/image-decode.mjs`
+- `packages/barocss-canvas2d/consumer/blob-open-generation-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.blob-open-generation.json`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/build-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/observation.md`
+- `packages/barocss-canvas2d/consumer/evidence/blob-open-generation/source-review.json`
+
+Root owns index+README2 for1425/1428 andREADME2 for1429, Wiki/GH/claim/source-driver-review/screenshot-beforeDispose/fileproof/solecommit/handoff. Worker owns remaining13/13/12plusitsisolatedignoredbuild/runtime. RootGO/hash BEFORE ANYnavigation; sources/approveddriversfixed afterfirstacceptedoperation. Entirepublishedfunctionalcontract applies, including resource populations and everyfirstfailure retention. No hiddenrerun/replay/duplicateSaveOpenPNG/excludedcontexts. Integration alone adopts exactnatives once preservingFULLcurrentREADME/index+exactadditivesuffixes. CurrentRoot1254/674UNRUN; noproductpush/PR/npm/install/pack/performanceGC/contextloss/permanentchat/model/cadence.
+
 # Three independent Canvas2D author contracts BEFORE new Issues/code (2026-10-11)
 
 Existing ready #1425 is selected FIRST. Two independently justified gaps are prepared alongside it: portable native radial-gradient SVG and stale Blob/Open host request ownership. These scopes use disjoint isolated source/build/browser lanes. No product code/build/runtime follows from this contract alone. Root publishes before the two new Issues, freezes exact parent/paths/claims before code, and commits native author results; Integration alone adopts. Completed natives and prior failures remain immutable.
