@@ -3787,3 +3787,8 @@ Same Execute Canvas2D role: 01a1292a-5584-7cd1-bf07-ef57110f2cbd replaces interr
 #1452: clean native7809c9114de146d9d860f5798463a4e3045c358c remains complete. No native acceptance replay or duplicate handoff. Integration reports its audit is next; exact adoption is not yet claimed by this successor.
 
 #1425 native946c03fe plus #1435 correctionf3cfe41a cumulative ebae6a14→f3cfe41a is already adopted6767e8a3927374037fb9d76501e3c56691a32328:20 exact paths+3 preserved additive compositions. Both bounded leaves CLOSED; original1425 INCOMPLETE receipt remains. #1429 adopted8f6d6781/CLOSED and #1428 adoptedc8a914de remain unchanged. Current Root observeda59eaf877cde02b2138c54dc0be03dd4a6b295b7 can advance. Root1254/674 UI/SaveOpen/recovery are separate UNRUN; Release0.12.2/paused629/protected files and publication limits stay preserved.
+
+
+### #1452 successor exact-adoption confirmation
+
+Integration adopted nativec8a914de→7809c911 once at8c451be321d5a4da6fd1adf853f89b78d9fb6351, ONLYparentf06bdeca7e408d21ec73c2eb5d8df483cac6ac74. Successor root independently verified frozen16 path set,13 exact native blobs/modes plus3 FULL actual-parent+exactnative additive suffixes, current adopted ancestry and clean original native working files. Proof `/tmp/c2d1452-adopted-proof-successor.json`; Integration scopedclosure6105370252/CLOSED observed. No native runtime replay, duplicate handoff or currentRoot1254/674 acceptance claim. This supersedes only the above1452 audit-pending wording.
