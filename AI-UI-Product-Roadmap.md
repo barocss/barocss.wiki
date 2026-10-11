@@ -28,7 +28,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Initial code/lock adopted; #1387 scoped host flow PASS; #1420 duplicate-member fix adopted ebae6a14; #1424 offline installed consumer native PASS, serial adoption pending; global #1254/#674 separate |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Initial code/lock adopted; #1387 scoped host flow PASS; #1420 duplicate-member fix adopted ebae6a14; #1424 offline installed consumer native PASS and adopted b7906f11; global #1254/#674 separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f/adopted4355910f; narrow new-digest Runtime consumer PASS |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped fb295ad3 recovery PASS |
 
@@ -421,7 +421,7 @@ The original accepted-duplicate probe remains the before evidence. Integration a
 four-path native delta as local `ebae6a1409467638b3c2aeaac7049991c368180e`; current integrated
 screen/Save/Open/recovery verification and publication remain separate.
 
-### Stream outside-workspace installed consumer — #1424 native complete
+### Stream outside-workspace installed consumer — #1424 adopted
 
 [Issue #1424](https://github.com/barocss/barocss/issues/1424) freezes the next Stream-owned
 qualification from clean native parent `15210cce85f757e72485ac33df3f04144748f08d`. Prior
@@ -442,10 +442,11 @@ records yielded two snapshots and one final admission; a duplicate-key input yie
 tarball and input/output digests, dependency lease, first failures and rerun command are in the
 committed evidence file. The first consumer used cached same-version dependencies and failed to
 import a required Render export; explicit local-tarball overrides fixed the lease. This does not
-establish compatibility with published registry versions. Integration adoption of the docs/example
-child, current integrated #1254/#674 acceptance and publication remain separate. The next Stream
-dependency is serial Integration adoption and its deferred checks; no additional Stream-owned
-product gap has been confirmed by this qualification.
+establish compatibility with published registry versions. Integration adopted the docs/example
+child exactly as local `b7906f116c6f7e87b1ad69baeb2615ab869a91eb`:
+the two owned example files match native bytes. Current integrated #1254/#674 acceptance and
+publication remain separate. No additional Stream-owned product gap has been confirmed by this
+qualification.
 
 ### Runtime consumer of adopted Compiler #1422 — scoped PASS
 
