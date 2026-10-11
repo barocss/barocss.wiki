@@ -51,3 +51,6 @@ Artifacts: browser/receipt.json, baseline.json, after-rotate.json, toggle-state.
 No generic authored-mesh/UV/PBR, animation, independent multi-light, framebuffer RGB, loss/resource, broad1254/674 or commercial-parity completion is claimed. Original graphics denials and old live tabs/servers/proofs remain preserved. Next ready owned increment: focused Native viewport W/E/R mode selection and F framing through existing guards. Freeze it separately before code.
 
 Immutable manifest: handoff-1b0012b0.json SHA256 e8381711f3947dcdcccfd43714603ddfc4da3fd9ebbdbc6d676352d8f7d08cf8. Native complete; sole adoption/current global validation pending.
+
+
+Actual sole adoption01abac9763bd81b65405a3c3e872168408998cd6: five exact native1b0012b0 blobs and five-path delta verified. Native ancestry is false because adoption is a new local commit; first ancestry-assumption error and corrected blob/path receipt are retained outside manifest at actual-adoption-01abac97.json. Stage: merged; integration validation pending.
