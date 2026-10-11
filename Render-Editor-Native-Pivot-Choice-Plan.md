@@ -42,3 +42,33 @@ Agents are not alone; preserve peers. Helpers no builds/GUI/commits/remotes/deps
 Use real1531SECOND32 as original file. CPU source and actual five emitted maps prove public CAD center/control-hull report, old omitted/default origin parity, different projected pivots with unchanged input, analytical source plane c=[0,-550,0], independent normalized matrix/geometry witnesses, asymmetric/nonuniform/q and local/world Rotate/XYZ/All scales keeping derived world center within bounded binary64 tolerance, Move delta, .001 scale, noop -0/rawq preservation, invalidmode/ref/source/pose/domain/F32 refusal with original input unchanged. CPU is not pixels.
 
 Normal desktop new production NativeCreate→physical Open32. Default Bounds center visibly places pivot at this planar Surface center. Toggle Origin shows the actual offset origin; toggle back leaves whole accepted32/raw/history/camera equal. Tight Fselected now centers geometry and its tool. One real local Rotate release→one real Scale Y release preserves original CAD Source/otherbody/material/light/camera and captured center with legitimate translation compensation; All behavior is separately CPU-qualified. Genuine FIRST actual revisions→physical fresh Open/historyreset→one further supported pivot Scale/parameter reedit→SECOND. Qualify whole native files, all TEN and exact allowed pose/material deltas, original q/source/-0 preservation where unchanged. Invalid input/cancel/pending guards retain corrective state. Record actual screen center and binary64 state separately; no exact framebuffer/geometry error certificate. Preserve first failures and old denials/current1254/674/full1048_1049/mesh/animation/light/resource/parity/release gaps.
+
+
+---
+
+# Native Bounds-center / Origin pivot — #1535
+
+Native verified: parent6ab32d152940d6b220c677b93bb752013fd57548→5f74d78a. One clean nine-path commit on codex/render-editor-native-pivot. Actual sole Integration/current acceptance remains separate.
+
+Public RenderNativeSceneGizmoPivot optional finalargument defaults origin, preserving existing API and Source1 math. Bounds-center uses real CAD reference/query/validated boxCenterMM and public GPU normalized UNIT-scale group rotation matrix; original q is not normalized for storage. Rotate/Scale compensate t0+R0S0c−R1S1c to retain chosen world point. Move unchanged. Noop/equal offsets retain original bits/-0. Full Native appearance admission preserves original range/F32 refusals. No source recentering/new rotation kernel/provider/schema/dependency change.
+
+Native app defaults Bounds center, with guarded Pivot button to Object origin. Choice is local and excluded from files/history. Capture freezes enum and uses actual preview pose; active/retained/localHelp guards prevent switching. Origin position fields are explicit because compensation legitimately changes t. Control-hull box center is not a mass center, tight extrema or certified Surface centroid; it can lie off curved Surfaces.
+
+## Executed evidence
+
+Same exact five parent package trees/all853 qualified1531 compiled bytes checked and retained, not new dependency qualification. Changed SDK FIRST0/App FIRST0. Final focused-flow strict types0 because the new flow was saved9seconds after App FIRST completed. No product repair/gate replay. Source FIRST376/dist0 and emitted FIRST0/dist239 passed;7named refusals/browserglobals0. Real CAD c=[0,-550,0]/hull report, known90deg/independent normalized-quaternion/public-unit-matrix and primitive point/normal witnesses; old default/explicit Origin parity, distinct projections, local/world RotateXYZ, ScaleXYZ/All, Move100mm, native.001/nooprawq/-0/realF32 source retention and bounded declared host preview/history/raw/Cancel-retry protocol. Matrix center tolerance1e-8mm and independent quaternion tolerance2e-4mm are bounded CPU witnesses, not global geometry/display certificates.
+
+Actual IAB3/tab69/52133 normaldesktop NativeCreate→physical original32 Open: centred tool lies on this planar Surface. Toggle Origin shows offset and toggleback gives full observed state equality. Fselected centres the geometry/tool. Actual Rotate Z582,393→604,402 accepts33 with q+compensated t; actual Scale Y531,306→537,288 accepts34 with Sy2.1149747388184443+compensated t. Projected center remains[511.49998932561726,280.75002385512744] within observed rounding. This plane has constant localY, so normal-axis scaling changes authored pose/compensation while its plane footprint stays fixed; subsequent ScaleX proves displayed extent change.
+
+Genuine FIRST7383B34→physical fresh Open34 clears history/restores authored camera and keeps local Bounds mode. Invalid Source remains exact through Origin/Bounds toggles; explicit Discard restores; Pivot button disabled in transform Help. Actual Scale X579,413→597,424 accepts35/Sx1.009080550181772 while q/t and pivot remain. Genuine SECOND7382B35. Browser errors/warnings0, no viewport/responsive override. Existing user67 and1531tab68/hosts preserved.
+
+FIRST SHA2562cfb85d45d58f35ed9f648e3d0e190bebd96c3593ebb1a4e63d927295cc96fab; actual /Users/user/Downloads/original.native-scene.json.
+SECOND SHA256730a91810747b5b35be9510a9b85952a81732c1a45baeab6140b21675ec01276; actual /Users/user/Downloads/first.native-scene (12).json.
+
+Actual public emitted Native codec/appearance FIRST file qualifier passed with dynamic observed real34/35 poses. Whole-object comparison preserves original source/assets/TEN/otherbody/material/global light/authored camera; only selected observed pose and outer revisions differ. Source-bound center invariant verified independently after reconstruction. No guessed revision or GPU-buffer file substitution.
+
+Artifacts: before-code, retained-dependency-dist, FIRST SDK/App/final-flow-types logs, source-first/emitted-first/files-first receipts/metafiles/actual bundles, browser/original/first/second genuine files, toggle.json, rotate.json, first-state.json, open-state.json, observed.json, second-state.json, final-dom.txt, console.json, receipt.json and actual final.jpg. No first product/runtime failure occurred; expected refusals retained in CPU receipts.
+
+Original graphics denials/general mesh/topology/animation/light/UV/resource/current1254/674/full1048_1049/parity/publication remain separate. This is real Native pivot authoring on the qualified Surface route, not full Blender parity. Parent1531 actual c3b83f6c has eight exact blobs/path delta independently verified outside its immutable manifest. Current child still awaits sole adoption.
+
+Immutable handoff-5f74d78a.json SHA256da7ee5f7e14517bcc3070419d15b86c6e7cdc510c564c4a0b66968f08d4ae24d.
