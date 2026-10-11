@@ -35,3 +35,8 @@ FIRST5272B/rev10 SHA1f4bd5b1b28448c4f78f356b62a2f8c959940ad85b3035fc5f655576d027
 Immutable `/Users/user/.barocss-ai/v3/render-editor-native-remove/handoff-47fcbc1f.json`, SHAb9bbbbe6106bb219280e98dc2c17c4cbd25b3a5498b6cd5ecac1de82bff695e4,47artifacts/80compiledSDKapp. SingleIntegrationhandofftoolaccepted; currentadoption/globalacceptance separate. CompletedV3CPU-onlyWT safelyarchivedafterignored751distfiles/7,483,631B preserved+allhashreadback at `/Users/user/.barocss-ai/v3/worktree-cleanup-native-primitives-v3-20261011/receipt-after-archive.json`; actualremovedpath+archivedattachment/originalbranchconfirmed. Active/pending/live/pausedprotectedWTsretained, noprodchange/gatereplay.
 
 Nextready AddSurface canreusepublic prepareRenderNativeSourceImport ≤65536 UTF8/codeunits ownedmodel/source/Surfacechoices, thenrealNativeCAD/TEN/material/fullApply composition. No MixedController borrowedasNative. No topology/animation/Lightframe/genericSource1GPU/UV/fullresources/publication claim.
+
+
+## Actual local adoption
+
+Sole Integration `ff14878909f9de1bf298b299ddeaabb237fda4c4` independentlycheckedallsevenSDK/appnativeblobs andancestorofcurrentRoot. Actualsource/ancestryreceipts remainbesideimmutablehandoffs; Issuecomment6106474437. Stage **merged; integration validation pending**, currentRootUI/file/recovery/globalacceptance separate. No nativegatesreplayed. ActiveNative1495Add Surface canconsumeactualavailablecamera/Duplicate/Remove code.

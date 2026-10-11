@@ -33,3 +33,8 @@ Node22fivedeps/SDK/appbuild0. Source345/dist0/emitted0/dist225/globalreads0. Fir
 GenuineFIRST7177B/rev6 SHAbce12b45140123cd8a8b30c1d4f58994ea2f4fdd8f7bae29fb8f300c1876fb0b; SECOND7177B/rev7 SHA9b246f5efd567c7bb49655211906237f548243d1a934623a775877a677be9f74. Actualfilechooser/UUID-qualifiedrenameddownload; source/TEN/oldA/B/material/q/light/camera/copyindependence revalidated through realfiles/coldemittedprocess.
 
 Immutable `/Users/user/.barocss-ai/v3/render-editor-native-duplicate/handoff-7445dbde.json`, SHA50544795dfa88464738b987533439f4b332a9352b0bbb52c1d926254be374444,54artifacts/79compiledSDKapp. SingleIntegrationhandofftoolaccepted, no recipientack/adoptionassumption; currentRootglobalvalidationpending. Actual1477cameraadoption5fa4a4b5 remains exactparentdependency. No Source1GPUdeniedpicking/nativeUV/topology/animation/independentLights/fullresources/publication claim. Nextobjectinventory remove/import needsseparatebeforecodefreeze andactualpublicTEN/source/filebudget.
+
+
+## Actual local adoption
+
+Sole Integration `8c2f2985b32ccbbf80e82e684810489a930ec796` independentlycheckedallsevenSDK/appnativeblobs andancestorofcurrentRoot. Actualsource/ancestryreceipts remainbesideimmutablehandoffs; Issuecomment6106474289. Stage **merged; integration validation pending**, currentRootUI/file/recovery/globalacceptance separate. No nativegatesreplayed. ActiveNative1495Add Surface canconsumeactualavailablecamera/Duplicate/Remove code.
