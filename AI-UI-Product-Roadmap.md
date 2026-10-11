@@ -436,7 +436,15 @@ Compiler example passed. The same source yielded JS digest `1b26d5a2...`/214234 
 legacy revalidation and CSS-aware remount, then serial adoption of the Runtime change and one combined red-to-blue
 browser flow with state, cancel and Save. Integration adopted these five exact Compiler paths into local
 `develop` at `4dc211ada8bdba54cbb8f708362445b5148b31c5`; their bytes match the native child.
-Runtime delivery and combined adopted validation remain pending. Global #1254/#674 acceptance remains
+[Runtime native child `7d7c7c84eb917c8220e743db63ba9ed7ccd8e763`](https://github.com/barocss/barocss/issues/1460#issuecomment-6105489271)
+is also ready from the same fixed parent. Its owned package/example paths accept exact v1 and v2
+records, revalidate v1 CSS before reuse, verify v2 CSS bytes, preserve accepted bridge state on a
+CSS-only remount, and restore the old frame after cancellation/error. One Node22 Runtime build,
+strict cross-package type consumer, actual Chrome155 red-to-blue flow using emitted Compiler JS,
+and a v1 regression flow passed. The red/blue CSS variants were authored by the fixture host;
+Compiler production CSS variation is not claimed. A first route-intercept harness was blocked by
+Chrome local-network policy before Runtime admission; its failure was retained. Serial Runtime
+adoption and a combined adopted-checkpoint flow remain pending. Global #1254/#674 acceptance remains
 separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
