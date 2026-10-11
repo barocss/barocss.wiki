@@ -3951,3 +3951,12 @@ Author claim6105932552 follows functional04cfb25. Root discovered unchanged auth
 This is a mechanical repair within the frozen RGB feature and existingmain ownership, found during source preparation before any browser input. Original authoring/controls/history/providers remain byte-exact; first finding and constraints are preserved in new evidence. Diagnostic show may run bounded CPU profile validation copies; malformed color creates no operation candidate or renderer, not a global zero-CPU-allocation claim. Ordinary show retains the corrective RGB draft. Original coordinate controls and history error retention stay unchanged.
 
 Count correction: prior original26 plus deletion8 sharethree paths, so prior cumulative distinct paths are31 (not prior plan prose34). Only the upcoming eightpath1e13→RGB child will be adopted. #1469 exact7c1aae02 verified; #1451 partial cleanup gap unchanged. Root final host/types/source-driver hash GO remains required before navigation, nativefile read before new chooser, actual screenshot view before terminal. Current1254/674/publicationRelease UNRUN.
+
+
+## Native #1478 selected solid fill RGB complete — 2026-10-11
+
+Exact immutable `1e13bcddc65fe90310cd0d90b70630050ae4446e` -> `0cd2cade499986c5a3cb5711443c1b3160f9eb43`, one commit/eight example paths. Root verified all eight native file modes/blobs/byte counts/hashes against `/tmp/c2d1478-native-handoff.json` (SHA256 `00cdb79700e9fcb321cc7d09f5ce14a3cc8707718fd8472e97fbd8000e1c6c10`) and accepted once-only Integration/Root notice records. [Native author receipt](https://github.com/barocss/barocss/issues/1478#issuecomment-6106128838).
+
+Author affected host build222411B and scoped types passed once. ONE actual opaque Q/C flow covered recolor, corrective invalid RGB refusal, whole Undo/Redo/fresh Open frames, genuine2991B Save and native7GL/32 product callback cleanup. Saved file persists Q only; restored C recolor is UI/history/screenshot evidence without a second Save. Existing setPath/candidate/history remain; the main validation copy permits only RGB3 and preserves actual64KiB/byte bounds plus all other styles/geometry. No library/provider/schema/root delta.
+
+Stage: **native complete; serial adoption and current integrated acceptance pending**. Existing #1254/#674 tracks later integrated checks; no global resource/GC/publication/Release claim. All original963 baseline/four native files and old producers are preserved. #1469 exact adoption remains closed; #1451 partial/old3GL cleanup gap and historical INCOMPLETE proof remain unchanged.
