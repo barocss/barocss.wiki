@@ -410,7 +410,19 @@ rebuilt Compiler/Runtime and passed one Chrome155 flow with the two actual emitt
 same-module state retention, new `other/Mina2` frame, cancellation restoring old `Sujin/count3`,
 and matching commit/Save. Resource requests3, Saves2, source/page errors0. #1459 is CLOSED for this
 scoped result. Compiler v0 schema and emitted bytes are unchanged. CSS-only artifact identity is a
-separate unverified question; global1254/674 and publication remain separate.
+separate contract question; global1254/674 and publication remain separate.
+
+### CSS-only artifact identity — cross-owner #1460 contract decision open
+
+[Issue #1460](https://github.com/barocss/barocss/issues/1460) records one actual Chrome probe using
+the adopted Runtime source at`f06bdeca` and the #1422 emitted Compiler bundle. The host prepared red
+CSS for a first stream and blue CSS for a second valid stream with the same module ID and JS bundle
+digest. Runtime reused the same iframe, made one resource call total, and the second visible frame
+remained red; source/page errors0. The local probe/result hashes and exact limits are in the Issue.
+This demonstrates that the current v0 record cannot signal CSS-only presentation changes during
+same-frame reuse. It does not show current Compiler CSS drift or a production exploit. Compiler and
+Runtime owners must agree on a versioned artifact/CSS identity and compatibility rule before either
+lane edits the frozen v0 schema. No product fix, serial adoption or global acceptance is claimed.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
