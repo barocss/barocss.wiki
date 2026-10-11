@@ -1,7 +1,7 @@
 ---
 work_id: render-editor-native-local-view
 artifact_type: before-code-contract
-status: ready_for_build
+status: native_verified_integration_pending
 owner_role: Execute Render Editor
 source_request: Keep progressing the professional 3D editor; remove Use view before ordinary editing
 last_updated: 2026-10-11
@@ -34,3 +34,14 @@ FOURTEEN allowed app paths only: src/native-scene-host.ts,material-preview.tsx,n
 ## One bounded real flow
 
 Node22 affected deps/app build; one source/emitted actual camera math/preflight/private-host protocol with declared model presenters, original native/q/material/light/source/TEN/camera authority, raw navigation retention, captured stale camera/owner/reentry/refused override/failed reset and initial/Open camera policy. CPU callback evidence stays separate from graphics. Actual defaultdesktop Native: Create2assets -> Orbit/Userview with dirty/history/file authorship unchanged -> Bclick and current-view gizmo -> numeric/material/light ONEApply keeping actual view -> valid/invalid drafts plus local navigation/reset retain raw -> Save genuine FIRST with original Scene camera -> physicalOpen/history reset and imported camera -> Orbit/freshBedit -> SECOND with original camera -> explicitclean Set scene camera ONEApply and optional third Save showing that new camera only. No broad old campaign replay/responsive/originaldenied52215/Source1332 workaround/lightentities/nativeUV/genericgraphics/topology/animation/fullresources-loss/parity/publication. First failures preserved; one immutable native aggregate, integration stages separate.
+
+
+## Native completion — 2026-10-11
+
+Exact native90a1f7b7cea657ec51360a30b5258b1b8ae1cce6→5cd11dcb07fed6a530d42651ab10d66918701bac, one clean commit/12 actual app paths. [Issue receipt6106011539](https://github.com/barocss/barocss/issues/1477#issuecomment-6106011539). Node22 five deps/app/newflow TypeScript passed. Actual source344/dist0 and emitted0/dist225 +five browser-global reads0; first callback-fixture refusal .5+.6 above real sum≤1 retained; private fixture .5/.5 repair then both freshflows/cold/files passed. No product repair or repeat of successful GUI.
+
+Actual normaldesktop CUA3/tab62 production52119/material.html: OrbitUserview clean, B actualCanvasclick and displayed-view MoveX accepted2; combinednumeric/material/light ONEApply3 preservesview, Undo4Redo5 keepview. Invalidraw '-' allowsrealOrbit/Scene camera reset withoutloss; validX1200+Frame retainsdraft, Discard retainsfittedview. GenuineFIRST5 underUserview savesoriginalauthoredcamera; physicalOpen resetscamera/history on sameCanvas; Orbit/freshBedit SECOND6 keepsoriginalcamera. Explicitclean Set scene camera ONEApply7 andTHIRD changesonlycamera/revision. Consolewarn/errors0, noresponsive/viewportoverride.
+
+FIRST5281B SHA0f1a9adaf028ec4a08a3f3b79c4b09b664d46ba8f435213863864a708b55b783; SECOND5281B SHA4af24b6590ef56b96848176a03af363dab159bf65bd86a761dbf340ba67e7720; THIRD5329B SHA773855b51b820081c455965c70d2629328c05c2be7f0bc8eb069b6ac8f9e3e58. Actualfilechooser/basename qualifiedbydocUUID; CPUcallbacks/publicpreflight and realUI/GL/files separate.
+
+Immutable `/Users/user/.barocss-ai/v3/render-editor-native-local-view/handoff-5cd11dcb.json`, SHA263d7e4a4c56aeba249b4fd3ce5a8283dcf098117669825e9311d7455a3fa516,59artifacts/11compiledapp. Nativeverified; soleIntegrationadoption/currentRootglobalvalidation pending. NoSource1picking/denied52215/nativeUV/genericgraphics/independentLight/topology/animation/fullresources/publication claim. Nextreadycandidate: genuine Native body Duplicate, withnewasset/body and actualrevalidatedTEN/materialrevision authority; freezebeforecode.
