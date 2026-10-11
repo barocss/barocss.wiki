@@ -28,7 +28,7 @@ Actual provider dispatch/publication/scheduler/model changes retain their separa
 | Execute | Package and exclusive paths | Initial Issue | Chat ID | Startup observed |
 | --- | --- | --- | --- | --- |
 | Execute Render (existing) | @barocss/render; existing renderer and shared component definitions | Existing renderer Issues; #1350/#1352/#1354 native research receipts retained | 01a10fde-6879-7c31-ab5c-8055d9fe3158 | Coordinates split; retains existing package claim |
-| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Native571072f3/code adoptedd8a1bbcd/lock618d9dca; scoped c5e009d6 package PASS; delayed host-run ownership1387 scoped fb295ad3 PASS; global checks separate |
+| Execute Render Stream | @barocss/render-stream; packages/barocss-render-stream/** and examples/render-stream-package/** | [#1366](https://github.com/barocss/barocss/issues/1366) | 01a126b1-6ab5-7612-862d-403aef58396d | Initial code/lock adopted; #1387 scoped host flow PASS; #1420 duplicate-member fix adopted ebae6a14; #1424 offline installed consumer native PASS and adopted b7906f11; global #1254/#674 separate |
 | Execute UI Compiler | @barocss/ui-compiler; packages/barocss-ui-compiler/** and examples/ui-compiler-package/** | [#1367](https://github.com/barocss/barocss/issues/1367) | 01a126b1-6dfb-7a50-a522-560fff8cdd99 | Native8c551eaf/code adopted1e11372a/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/opaque browser PASS; bundle relocation defect native-fixedb5996b8f/adopted4355910f; narrow new-digest Runtime consumer PASS |
 | Execute UI Runtime | @barocss/ui-runtime; packages/barocss-ui-runtime/** and examples/ui-runtime-package/** | [#1368](https://github.com/barocss/barocss/issues/1368) | 01a126b1-7256-74e3-8edc-4cb86da1e5e5 | Nativeaa8492ba/code adopted22604a9b/lock618d9dca; scoped adopted-checkpoint c5e009d6 build/composed Compiler browser PASS; source-open recovery1416 native-fixed141cf014/adopted0f49268a; scoped fb295ad3 recovery PASS |
 
@@ -364,21 +364,37 @@ emitted hashes/commands/report are retained in the linked receipts and ignored o
 No new package code or shared Integration edit was required for the scoped follow-up. The two ready
 remaining scoped gates selected in this continuation (Stream1387 and Runtime1416) are now complete.
 
-### Compiler outside-workspace package consumer — #1419 active
+### Compiler installed consumer #1419 and cross-layout identity #1422 — native complete
 
-The [bounded next Compiler Issue](https://github.com/barocss/barocss/issues/1419) checks a distinct
-package-consumption gap. #1367 staged emitted public packages by copying them and linking an existing
-dependency lease; #1413 checked bundle identity across process/package locations under that lease.
-Neither result installed a locally packed Compiler package in a consumer outside the workspace.
+[Native #1419 receipt](https://github.com/barocss/barocss/issues/1419#issuecomment-6103464646)
+binds local parent`de3b6536` to clean docs-only child`c2a9f36a`. Node22 emitted Compiler build and
+local pnpm pack passed. One outside-workspace consumer installed the Compiler and three locally packed
+public dependencies with `pnpm install --offline`, then imported `compileUi` from its own `.pnpm`
+store. The authored JSX API/digest/CSS check and one TypeScript declaration consumer passed. First
+Node18/workspace-link/wrong-directory pack failures, local compiled-dependency lease and exact hashes
+are preserved in the Issue and owned `INSTALLED-CONSUMER-EVIDENCE.md`. #1419 is CLOSED for native
+qualification; its docs-only child was offered to Integration, with adoption separate.
 
-Compiler will use the existing Node22 and local dependencies for one pack, one outside-workspace
-installed API/type consumer, and exact artifact/digest/CSS evidence. Any repair stays in the owned
-Compiler package/example paths; shared manifest or lock changes go to Integration. If an offline
-dependency is missing, the Issue records that limit without claiming installation failure or success.
-Existing browser proofs remain separate; this gate makes no model, download, npm-publication, current
-moving-head/global1254/674 or release claim. No result has been recorded for #1419 yet.
+The same source, moduleId, declared React/ReactDOM/esbuild versions and CSS yielded a 613020-byte
+`698e9e8b...` staged-lease bundle versus a 613556-byte `8e89a42a...` installed-layout bundle.
+Direct comparison found six ReactDOM/Scheduler esbuild labels containing pnpm store paths. This is
+outside #1413's one-layout proof. [Native #1422 receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103503777)
+binds the same local parent`de3b6536` to clean child`2eb762a8`, four Compiler package/example paths
+only. Esbuild now minifies browser output and preserves authored names. The original mismatch and a
+narrower whitespace-only failure remain in the Issue. Node22 emitted build passed; staged and
+outside-workspace installed bundles compared byte by byte and matched at SHA256`1b26d5a2...` /
+214234bytes, with identical CSS`308cea3b...`. The earlier CWD/relocation test and one actual Chrome
+opaque-frame counter/input/calculation flow passed, page/provider0. #1422 is CLOSED for native scope;
+Integration adopted its exact four-path delta at local develop`e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a`.
+The independent #1419 docs-only child is not included in that merge.
+[Runtime's exact-checkpoint consumer receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103533416)
+rebuilt both adopted packages and reproduced bundle`1b26d5a2...` / 214234bytes. One actual Chrome155
+composed flow passed preview Add/input/calculation, matching commit, Save once with the new digest,
+and iframe disposal; source/page errors0. This checks the adopted Compiler/Runtime pair at that fixed
+checkpoint. Moving-head/global1254/674 validation, other dependency layouts, publication and release
+remain separate.
 
-### Stream JSONL duplicate-member refusal — #1420 active
+### Stream JSONL duplicate-member refusal — #1420 adopted
 
 [Issue #1420](https://github.com/barocss/barocss/issues/1420) records a measured protocol gap at
 adopted Stream source `fb295ad3`: the emitted JSONL decoder accepted one raw root line with both
@@ -392,7 +408,66 @@ duplicate decoded member names at any object depth in input and output lines bef
 including literal/JSON-escaped equivalents and split byte delivery. Equal names in separate sibling
 objects remain valid. Existing limits, valid records and public API stay intact. A focused emitted
 package/Fetch flow will record refusal before final admission and normal valid EOF. No code result,
-serial adoption, current integrated qualification or publication is claimed yet.
+serial adoption, current integrated qualification or publication was claimed at selection.
+
+[Native #1420 receipt](https://github.com/barocss/barocss/issues/1420#issuecomment-6103466002)
+now binds clean local parent `de3b6536748a9eda9e5e33a847021d7d81c940b5` to clean native
+`15210cce85f757e72485ac33df3f04144748f08d`. Exactly four Stream package/example paths changed.
+Node22 emitted Stream build, public package staging and declaration consumer passed. The focused
+Fetch/decoder flow refused five top-level, escaped and nested duplicate controls before delivery,
+retained valid sibling names and split UTF-8, and completed three valid snapshots with one final
+admission; invalid Fetch had zero final admissions. Model calls0. No browser campaign was repeated.
+The original accepted-duplicate probe remains the before evidence. Integration adopted this exact
+four-path native delta as local `ebae6a1409467638b3c2aeaac7049991c368180e`; current integrated
+screen/Save/Open/recovery verification and publication remain separate.
+
+### Stream outside-workspace installed consumer — #1424 adopted
+
+[Issue #1424](https://github.com/barocss/barocss/issues/1424) freezes the next Stream-owned
+qualification from clean native parent `15210cce85f757e72485ac33df3f04144748f08d`. Prior
+Stream examples used staged emitted packages; they did not install a packed Stream tarball in a
+consumer outside the workspace. This check will use Node22, local public Render/Server/Kit tarballs
+and an offline install, then exercise installed protocol/server/Fetch imports and one TypeScript
+declaration consumer. Only `examples/render-stream-package/installed-consumer-flow.mjs` and
+`examples/render-stream-package/INSTALLED-CONSUMER-EVIDENCE.md` are in the frozen edit scope.
+Package-source repair required a separate scope if the installed consumer found a defect.
+
+[Native #1424 receipt](https://github.com/barocss/barocss/issues/1424#issuecomment-6103516079)
+binds clean parent `15210cce85f757e72485ac33df3f04144748f08d` to clean docs/example child
+`593b3fbb4f3458e7f11509d734e56837b960ba4a`; #1424 is CLOSED for native qualification.
+Node22 built and packed Stream. One outside-workspace consumer installed Stream and local
+Render/Server/Kit tarballs with pnpm offline. All four packages resolved inside the consumer's own
+store. Installed root/protocol/server/Fetch API and TypeScript imports passed. Five authored input
+records yielded two snapshots and one final admission; a duplicate-key input yielded none. Local
+tarball and input/output digests, dependency lease, first failures and rerun command are in the
+committed evidence file. The first consumer used cached same-version dependencies and failed to
+import a required Render export; explicit local-tarball overrides fixed the lease. This does not
+establish compatibility with published registry versions. Integration adopted the docs/example
+child exactly as local `b7906f116c6f7e87b1ad69baeb2615ab869a91eb`:
+the two owned example files match native bytes. Current integrated #1254/#674 acceptance and
+publication remain separate. No additional Stream-owned product gap has been confirmed by this
+qualification.
+
+### Runtime consumer of adopted Compiler #1422 — scoped PASS
+
+[Exact #1422 consumer receipt](https://github.com/barocss/barocss/issues/1422#issuecomment-6103533416),
+[1254 record](https://github.com/barocss/barocss/issues/1254#issuecomment-6103534546) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6103535039) qualify fixed adopted
+e3a2c82ff311bad8231e9f7a0fd6be59cfcf588a. Coordinator checked Compiler/Runtime owned paths match
+native2eb762a839942307e368d6819c071e0dfbbd8c75. Isolated tracked tree clean. Node22 affected Compiler
+and Runtime builds passed; exact emitted Compiler JS2bc106c5.../Runtime JS305ca34c... and public
+staging hashes are retained. The adopted compiler regenerated expected bundle
+1b26d5a263ae439a61074f48aa2d60754ab3a964aa4500dcb5599e001e17e874,214234bytes.
+
+One short actual Chrome155 composed flow passed: preview Save disabled; Add/name input produced
+Sujin/count3/Total5400; matching commit admitted exact new digest; Save once with that digest; owned
+iframe disposed. Source errors0/page errors0/provider/download0; no first failure in this consumer
+run. Driver19c7fe92.../reportfc98a39b.../artifact54659db0... are retained ignored outputs; preserve
+stage/output during cleanup. The earlier candidate pairing is separate from this adopted result.
+
+This qualifies only new Compiler artifact→Runtime authored bridge/final action. Compiler two-layout
+reproducibility, Runtime1416 recovery, whole movingRoot1254/674/storage/CSP/hostile-code/mobile/native/
+provider/publication remain their own evidence boundaries. No broader successful-flow replay occurred.
 
 ## Shared definition native result — #1126
 

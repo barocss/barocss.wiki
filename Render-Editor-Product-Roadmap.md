@@ -1,3 +1,23 @@
+## Native Surface spatial material programs — required future #1049 provider seam
+
+Current native material programs use `MeshMaterialExpression = MaterialExpression<never>` and have no coordinate inputs. Native uniform/material/light authoring is the current active #1049 result. Existing EngineScene UV/repeating expressions1256/1262/1267/1269 and their Engine material-ID bindings cannot be used as a native MeshMaterialBinding. Shell1018 is a separate appearance scope. A shader compiler exists; this is missing native coordinate binding and lowering, not absence of all shader work.
+
+Required future result: coordinate-varying opaque gradients/patterns on qualified original native Surfaces. GPU owns the actual native attribute/binding/expression/lowering contract; Viewer/Render consume it and persist authored material intent after exact provider adoption. Preserve original native U/V domains and source IDs. Define any normalized coordinates explicitly. Interpolated tessellation/display parameter coordinates are approximate display data and do not replace exact native queries. Keep geometric authority, material IDs, positions, original parameters and pixel output separate.
+
+Freeze concrete API/schema/coordinate variables, precision/work/resource/refusal and ownership before an implementation child. Actual Engine UV support alone is not start readiness. One permitted genuine Surface-rendering flow must observe spatially distinct material pixels, nonunit-domain behavior and staged update/refusal/lifetime retention. Original first-mount denial1375 and current1254/674 acceptance remain separately preserved. No new trial, provider code or graphics pass occurred in this planning audit. Current uniform-native Canvas stage is not interrupted or widened.
+
+---
+
+## Forward indexed-geometry parameter profile — existing #1236
+
+Read-only currentRoot e7ab6475 audit: ParametricSceneSourceV2 supports six kinds (Box, Plane, Sphere, Torus, Cylinder, Cone). Capsule remains the existing future subclaim; add indexed RoundedBox #1414 to the same #1236 parent rather than creating another language/Scene card. GPU1414 now has actual native74333e3d→8becc7e3 and local adoptiond48d97282092c38b02724c2f6fd563651747e3f0. Author FIRST build/flow0 with14admissions46refusals/two coldchildren-four rows is retained. Provider code is available; this Render consumer implementation/flow remains separate. Existing Source1/SDF RoundedBox #593 is a separate function.
+
+The owner freezes a distinct new parameter-profile discriminator and actual public factories when dependencies are available. Preserve old V0/V1/V2 authored files. Retain original size/radius/segments and shared EngineScene references as authority; regenerate display buffers through the real public geometry factory and Scene admission. No private alternative caps/second Scene model. One future parameter edit→Apply/history→Save→fresh Open→re-edit with genuine refusal retention is the useful scoped result.
+
+This future CPU/file consumer does not implement generic indexed-mesh Canvas presentation. Current #1049 existing-accepted native Surface/Curve Canvas/material workflow stays active and separate; original #1183/#1184/#1375 first-mount graphics boundaries remain unchanged. Module owns order; no new runtime pass or release claimed by this roadmap amendment.
+
+---
+
 ## Authored mesh consumer boundary — #1236 reconciled
 
 [#1236](https://github.com/barocss/barocss/issues/1236) now preserves the desired original triangle-scene editor outcome as PLANNED consumer contract preparation. Its initial provider request duplicated existingGPU#1183/#1184: isolated61d68692 already implements mountEngineScene/EngineSceneRenderer and its textured facade through one sharedruntime. Native builds/pre-canvas admission and preparedbrowserfixtures are not actualGL/pixel/resource/loss/lifetime acceptance; originalIABpolicydenial remains. Sharedexport absence alone is not an implementation gap. No secondrenderer or alternate proof target is authorized.
