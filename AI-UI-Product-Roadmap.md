@@ -4,6 +4,30 @@ Research checkpoint: **2026-10-01, Asia/Seoul**. Planner inspected committed loc
 `ae9e3fb9c8ae4df48667b4f5b480670871f254b3`. This page records product direction and executable
 work. Publication and deployment results remain in [Release Status](Release-Status).
 
+## PAUSED — verified latest human direction, 2026-10-11
+
+The human's newer original messages in Planner explicitly pause Render, Render Stream, UI Runtime
+and UI Compiler temporarily to focus on 3D packages. Root verified the userMessage text directly:
+`01a12940-ca9f-73f3-8366-56233405eac3` and `01a12940-caf3-79f0-b660-ed934c346fb7` in Planner
+`01a0cbc7-a239-7fb1-8e0f-ed013c350e5f`. This supersedes the earlier keep-progressing instruction for
+these four roles until explicit human resume. The sections below retain historical evidence.
+
+Stop new implementation/adoption/build/browser/provider/validation work. Preserve dirty edits,
+immutable native commits, original failures, ignored output/stage and completed receipts. No reset,
+stash, archive or restart. No active bounded Root helpers remain. Root verification worktree
+`/Users/user/.codex/worktrees/render-pending-adoption/barocss` is tracked-clean at
+d039b0a479eaa3acbe5569926cff6efd9049b43b; prior owned browser/server runs are closed. Completed1338/
+1339 and1422/1416/1387/1457/1459 receipts remain intact. Existing3D owners/serial Integration continue.
+
+Current unresolved1460: Compiler native517d985212abd2759bc3ea870372f3d992e3389d already adopted
+4dc211ada8bdba54cbb8f708362445b5148b31c5. Runtime native7d7c7c84eb917c8220e743db63ba9ed7ccd8e763
+is clean/native-ready with build/type/browser/first-harness-failure evidence, but is not adopted.
+Stop its pending product adoption/combined red→blue v1/v2 CSS-state-cancel-Save gate. Issue1460 stays
+OPEN. On explicit resume, retain exact native parent/child and proceed through sole serial adoption
+then one scoped combined gate. Host-authored colors remain distinct from Compiler CSS emission;
+currentRoot1254/674/provider/release/global claims remain unqualified. Protected Render/kiosk work
+and old1206 once-only authority records are unchanged. Sole Integration has the verified stop notice.
+
 ## Current owner implementation direction — 2026-10-10
 
 Reuse existing Execute Render for the AI-generated UI package, preserving completed #488–#491. The first new gap is shared renderer definition versus duplicated scenario AI declarations. [Current bounded contract](AI-Render-Shared-Definition-and-Host-Workflow) records paths, observable source/API/browser flow and separate evidence stages. Complete-screen validation remains first; no new model run, AG-UI adapter, partial streaming, 3D editor scope or publication is authorized.
