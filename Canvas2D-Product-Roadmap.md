@@ -4125,3 +4125,10 @@ PublicAPI document-snapshot2991B/SHA2560a89b027f097d526d3570b89ffeb9fb588f1ff9d7
 Parent1500 exactadopt135694c0/CLOSED; Integrationonlynewchild, no old51cumulativepathreapply. Nativeauthorcompletion/mergedavailability/actualboundedpixels/currentintegrated1254/674/publication/release remain separate: childadoptionpending andmixedaftercamera/integratedacceptance/releaseUNRUN, not implementationgate. Existing1451partialold3GLgap/OPEN/originalincomplete/stop/defer/paused/nativeauthorities retained. `/tmp/c2d1509-native-handoff.json` finalhandoff; firstsource/browser/API/screenshot/lifetime proof under evidence/canvas-selection/.
 
 Native receipt6106999590; once674handoff6106999762.
+
+
+### #1509 exact adoption and bounded delivery closure
+
+[#1509](https://github.com/barocss/barocss/issues/1509) is CLOSED at 2026-10-11T08:15:50Z. Native `3003eaf8b4d130875cdc077844faba47ac60258b` -> `fa4f8e9c69986c2d7892c0cbe834f49c15410105` is adopted at `158a74b6fdd1861234cb57b41fe1f832539dbf74`, sole adopted parent `1ce68ccd528df49d8fddd62ad2b499e3f520379c`. Owner independently verified all eight incremental paths, Git blobs/modes and actual current Integration ancestry once; native checkout remains CLEAN. `/tmp/c2d1509-adopted-proof.json` preserves the check. No build/browser replay or old cumulative reapplication. First native selection/clear proofs and pre-input error-family correction remain unchanged.
+
+Merged code availability is established. Mixed selection/geometry/history/Open-after-camera and current integrated #1254/#674 acceptance/publication/release remain UNRUN; they remain linked later without an implementation gate. #1451 partial original-session terminal gap stays OPEN. Existing paused, stopped and deferred authorities remain.
