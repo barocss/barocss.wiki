@@ -1,3 +1,80 @@
+# 2026-10-11 exact author freeze: existing1447 FIRST / new1451 SVG arcs / new1452 RGB key
+
+Functional contracts bb27881d501a839626da998b2702055078e2ad31 preceded direct1451/1452. Planner received ONLY new numbers/titles. All THREE independent source/build/browser lanes use ONLY adopted parent c8a914debde531fcb78c225e4f1e637bf5d78894. NEW plain sparse checkouts contain complete Canvas2D/examples/root files; other modules skip only in per-worktree metadata. Each clean before code/all935 baseline working blobs/all322 source-host-config hashes verified; shared common Git config3a063086 unchanged. No product code yet. Each exact owned set follows. Root alone index+README suffixes for1451/1452, workers their remaining13;1447 worker18new example paths. ROOTsource/probe/driver/hash GO before any navigation; actual Save FULLRETURN/rootfile before separate physical upload; every screenshot FULLRETURN/root view BEFORE native Dispose/cleanup. No completed flow replay.
+
+## #1447
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1447`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-pointer-path-creation-native`, port31447, isolated browserc2d1447. Exact18 paths:
+
+- `examples/canvas2d-scene/pointer-path-creation/index.html`
+- `examples/canvas2d-scene/pointer-path-creation/style.css`
+- `examples/canvas2d-scene/pointer-path-creation/fixture.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/authoring.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/main.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/flow.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/public-types.ts`
+- `examples/canvas2d-scene/pointer-path-creation/tsconfig.json`
+- `examples/canvas2d-scene/pointer-path-creation/README.md`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/probe.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/focused.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/build-observations.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/browser-flow.js`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/browser-observations.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/saved-document.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/edited-document.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/screenshot.png`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/observation.md`
+
+Baseline proof `/tmp/c2d1447-before.json` SHA256 `99d1e50e940421971ec36a01dc44d230f9043800117737ea5e3c44ce6e75faf8`. Claim follows this publication BEFORE code.
+
+## #1451
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1451`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-svg-arcs-native`, port31451, isolated browserc2d1451. Exact16 paths:
+
+- `packages/barocss-canvas2d/src/svg.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/svg-arcs.mjs`
+- `packages/barocss-canvas2d/consumer/svg-arc-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.svg-arc.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/source.svg`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/saved-scene.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/observation.md`
+- `examples/canvas2d-scene/svg-v5.html`
+
+Baseline proof `/tmp/c2d1451-before.json` SHA256 `a9800f7a4f781baf179a5a5f35f26b845416657ab8bc29d45d34740d0e632f8a`. Claim follows this publication BEFORE code.
+
+## #1452
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1452`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-image-color-key-native`, port31452, isolated browserc2d1452. Exact16 paths:
+
+- `packages/barocss-canvas2d/src/image-color-key.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/sprite-blend.html`
+- `packages/barocss-canvas2d/consumer/sprite-blend.mjs`
+- `packages/barocss-canvas2d/consumer/image-color-key-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.image-color-key.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/saved-document.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/exported.png`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/observation.md`
+
+Baseline proof `/tmp/c2d1452-before.json` SHA256 `b26aa4d0c595d395392f227ccdbb99acd78a817390dd86dd54a4df68b782cb3d`. Claim follows this publication BEFORE code.
+
+Original1425 INCOMPLETE/separate1435 bounded correction/original1407 INCOMPLETE/separate1410 correction, all prior natives and first failures/pending adoptions/deferred1032/archives/shared dirt preserved.1428 exact adopted CLOSED receipt6104341540; other completed natives never redone. Broader1254/674 acceptance UNRUN.
+
 # 2026-10-11 owner adoption and next concurrent author contracts
 
 ## #1428 exact adopted and scoped CLOSED
