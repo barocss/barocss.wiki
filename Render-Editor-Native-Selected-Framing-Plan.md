@@ -64,3 +64,6 @@ Artifacts: before-code, toolchain-repair-1, build logs, source-first/emitted-fir
 First Wiki push non-FF and premature Issue creation are recorded in6107942661; no Wiki-first claim. Exact contract was actually published d987d73 BEFORE product code. Normal rebase/push preserved concurrent writers. Old Source picking/graphics denial, general mesh/topology/animation/light entities/UV/resource/current1254/674/full1048_1049/parity/publication remain separate. No current integrated/global gate replay. Next ready pivot follow-up can use actual public CAD bounds center with explicit rotation/scale translation compensation; static feasibility is not its implementation.
 
 Immutable handoff-6ab32d15.json SHA256be41c4c8bdd8e8177924af67507bde62e368cb2fbb101b36c03b1507afa64e60.
+
+
+Actual soleadoptionc3b83f6c7a64a70781f8e273f1fb33f2656e5f89: exacteight native6ab32d15 blobs/pathdelta independentlyverified inactual-adoption-c3b83f6c.json. Stage merged; integration validation pending. No proof replay; newPivot1535 separate.
