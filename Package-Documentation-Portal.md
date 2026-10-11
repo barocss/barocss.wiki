@@ -370,7 +370,22 @@ Oneaffectedbuild27.10s/check passes101pages/12manifesthashes/5385links/48images/
 
 SoleIntegration andowner-authorized Planner scopes delivered bytools. Nativecomplete; adoption/Integrationvalidation/currentRoot1254/674/global/device/parity/publication separate, parent1247OPEN. Authoredfunctions expandexistingIR, not runtimeclosures/newGLSLfunctions/generalEngineRenderer/sceneparameters/nativeSurface/generation; CPUlinearRGB versusactualappWebGL image distinct. No blocked1095relocation/completedprovider orManual campaign replay/newWork/model/account/reset/purchase/schedule/root/package/lock/deps/productpush/PR/deploy/release. Nextindependentreadyguide mayuseactualadoptedCAD1442 Line-width/extrusiongraph oracceptedlanguagefeatures, neverplannedavailability.
 
-
 ### Reusable material functions: verified local adoption
 
 Sole Integration adopted native `4d265b4df9bea3dcde933665451fe1cc611bc97c` → `befb332693e3a17b945e106fafc3fb3fbdfc835c` at `953319f1596f55e6795acf25a692961bb03aa119`. Planner independently verified all18 app-only native modes/blobs match the adopted commit. Integration delivered exact availability to Manual and Planner once. The source-backed float/color function guide, 39-example catalog and 101-page build retain their actual focused CPU, dev, production, default-image and refusal/retention receipts. Older38 examples remain preserved. Stage: **merged; integration validation pending**. Parent1247 remains OPEN; current-root/global validation and deployment/publication are separate. No producer flow was replayed or new runtime API inferred.
+
+Manual also independently matched all 18 final blobs at the adopted commit once. No completed gates were replayed.
+
+## Authored Line-width extrusion graph: native complete
+
+Native range `befb332693e3a17b945e106fafc3fb3fbdfc835c` → `82c20f5a9d4d8b277d5ac3c3e6e39aef932f2e78`: one commit, exactly 14 frozen app paths, clean author worktree. [Scope and full receipt](https://github.com/barocss/barocss/issues/1247#issuecomment-6105765621). The new `/packages/cad/line-width-extrusion-graph` guide uses public CAD #1442 source `705ea16d17d23492900b92b3ff1e19e07125ef01`, with 201 frozen source/manifest blobs and zero dist. It preserves the complete three-object Source0, CRLF, Unicode and numeric spellings.
+
+One focused CPU flow passed: initial Width 5 / Height 10, Height 12, Width 8, suppression, resume, public authored serialization to a physical file, fresh public parse with fixed caller options, then Height 14. Selective work counts are documented separately from prior cold validation. Stale revision and zero width refuse without replacing accepted state. Full qualified native receipts remain intact. Closed abstract Shell is not certified Solid or volume.
+
+The guide includes complete source, typed document, fixed options, lifecycle, codec and refusal examples. Its four-panel 1000 x 524 SVG projects actual returned Face corners at a common scale. It is explicitly a static CPU native-data illustration. The first plotting guard failed on shorthand wall roles; one repair validated actual wall-0..3, without CPU replay. No plotting dependency was installed.
+
+One build passed in 26.90 seconds. Docs check: 102 pages, 12 matching manifests, 5394 links, 49 images and 3 downloads. Catalog remains 39: API 8, language 30, integration 1. All eight existing generated modules, old bundles and direct Line-width guide/profile/download remain preserved. Production page, four TS blocks, decoded figure and mobile 390 px layout passed with no browser warnings/errors. The observed link helper saved the authored revision-4 JSON: 1687 bytes, SHA256 `6e707d5022a7ff454b25284392a170214d50e19e5f525f5d54bac26a4f7dd371`, exactly matching source and built bytes. No native click-event success is claimed.
+
+Sole Integration and the owner-requested Planner topic notice accepted the native handoff. Status: native complete; adoption and integrated verification pending. Parent #1247 stays OPEN. Preview port 52948 and the author worktree remain protected. Paused UI roles stay paused. No live graph editor, GPU render, arbitrary testing MJS tutorial, package API, broad campaign, publication or release claim follows.
+
+Next: inspect ready public language features and current sample coverage through three bounded read-only agents. Choose an actual source-backed gap before freezing another app-only sample scope.
