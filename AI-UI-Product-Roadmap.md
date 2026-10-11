@@ -433,8 +433,11 @@ adds the opt-in version2 output and declaration in owned package/example paths f
 One Node22 emitted build, staged public consumer, strict TypeScript consumer and actual Chrome155
 Compiler example passed. The same source yielded JS digest `1b26d5a2...`/214234 bytes and CSS digest
 `308cea3b...`/494 bytes; page errors0. This is Compiler-only native evidence. Next: Runtime-owned
-legacy revalidation and CSS-aware remount, then serial Integration adoption and one combined red-to-blue
-browser flow with state, cancel and Save. Those results and global #1254/#674 acceptance are pending.
+legacy revalidation and CSS-aware remount, then serial adoption of the Runtime change and one combined red-to-blue
+browser flow with state, cancel and Save. Integration adopted these five exact Compiler paths into local
+`develop` at `4dc211ada8bdba54cbb8f708362445b5148b31c5`; their bytes match the native child.
+Runtime delivery and combined adopted validation remain pending. Global #1254/#674 acceptance remains
+separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
