@@ -404,8 +404,8 @@ The Runtime-owned correction reuses a frame only when both module ID and bundle 
 corrected Chrome flow kept same-module state, mounted a new frame for `other`, restored the old frame
 on cancellation, and saved the new `other/Mina2` state with the new stream/revision after commit.
 Node22 Runtime build passed, source/page errors0. Exact parent`c93ede74` and clean child`5e7a9e9a`
-touch only Runtime package/example paths. #1459 remains OPEN pending serial Integration adoption and
-any required adopted-checkpoint check. Compiler v0 schema and emitted bytes are unchanged. CSS-only
+touch only Runtime package/example paths. #1459 is CLOSED; exact serial adoption and scoped
+adopted-checkpoint check passed at f06bdeca (receipt below). Compiler v0 schema and bytes are unchanged. CSS-only
 artifact identity is a separate unverified question; global1254/674 and publication remain separate.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
@@ -557,6 +557,29 @@ preserved in the clean isolated cleanup gate checkout.
 This closes only the scoped iterator-cleanup lifecycle gate. Runtime1459 equal-bundle/different-module
 identity adoption/gate is independent. Whole movingRoot1254/674, hostile-code/CPU/provider/publication
 stay unqualified; no aggregate test campaign or replay of old successful gates is inferred.
+
+### Runtime #1459 module identity — scoped combined-checkpoint PASS
+
+[1459 result](https://github.com/barocss/barocss/issues/1459#issuecomment-6105370327),
+[1254 record](https://github.com/barocss/barocss/issues/1254#issuecomment-6105371005) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6105371211) qualify exact adopted
+f06bdeca7e408d21ec73c2eb5d8df483cac6ac74. This combines retained1457 cleanup with1459's moduleId+
+bundleDigest reuse condition. The three owned identity examples match native5e7a9e9a; combined
+Runtime source is deca8e93..., not falsely described as byte-identical to the sibling native package.
+Node22 Compiler/Runtime builds passed: Compiler emit2bc106c5.../Runtime emit7ec5126b.../DTS98e6e60b....
+
+The adopted emitted Compiler generated counter/other artifacts from identical JSX with byte-identical
+bundle1b26d5a2.../214234bytes and CSS. One actual Chrome155 flow passed: same module/bundle keeps
+edited Sujin/count3 in the existing iframe; different module/same bundle mounts a distinct fresh
+Mina/count2 frame with Save disabled; cancellation restores exact old edited frame; later matching
+commit saves other/Mina2 with its stream/revision. Resource requests3/Save2/source errors0/page errors0/
+provider/download0. Artifactf30ea5fa.../driverd8478a99.../report4e3acdb0... and stage/ignored outputs
+remain preserved. Native first reproduction/intermediate oracle failures are unchanged.
+
+This closes only the adopted module-identity gate. Cleanup1457's separate scoped actual run remains
+at49dea5fe; its retained code is present here without a repeated cleanup campaign. CSS-only identity,
+whole movingRoot1254/674/storage/CSP/hostile-code/CPU/provider/publication remain separate. #1459 is
+confirmed CLOSED for its bounded delivery; no broader qualification is inferred from that status.
 
 ## Shared definition native result — #1126
 
