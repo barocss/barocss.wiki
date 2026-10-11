@@ -506,6 +506,58 @@ The three package-specific lanes are independently active at their preserved sco
 broad campaign, provider run, new Work/settings/schedule/reset/publication was started. Existing1206
 once-only authority boundary is unchanged. Wiki historical/parallel owner entries are preserved.
 
+### Resumed Render delivery complete — #1338/#1339 CLOSED
+
+[1338 scoped receipt](https://github.com/barocss/barocss/issues/1338#issuecomment-6105320952)
+qualifies exact adopted5647aeb639805c9715771f649cd51862c2cdc044; all three owned files match native
+f8a9cdb0. Original committed host-input driver passed FIRST adopted run: six authored generations,
+same-revision accepted host input visible, equivalent baseline retains local edit, changed baseline
+invalidates it, displayed values submitted, remount retained and Restart clears. Page/CSP/external0.
+
+[1339 scoped receipt](https://github.com/barocss/barocss/issues/1339#issuecomment-6105321093)
+qualifies exact adoptedd039b0a479eaa3acbe5569926cff6efd9049b43b; all three owned files match native
+a6931127. Original committed driver passed FIRST adopted run: one actual-browser injected terminal
+flow and ten bounded telemetry controls. Attempt1/completed0/accepted0/useful0, receivedcompletion1
+with synthetic100/80/20. Raw bytes/stop/replay stay intact; no stopped screen is accepted. Totals and
+billed cost remain null. Page/CSP/external0 and actual provider/model calls0. d039 includes1338 code,
+but its independent actual input flow remains qualified at5647 rather than being silently retagged.
+
+Node22.19 fresh affected Render build at preparedc93 was reused because Render/Kit/Browser source
+is unchanged at both adopted checkpoints. Actual consumed ESM0238f184.../DTSb810c04a...; Browser CDN
+968d1bd6... staged from existing source-equivalent emitted output, not a fresh Browser build claim.
+React19.2.3/Playwright1.60.0/cachedChromium148.0.7778.96 were found and reused; original packet/browser
+version guards and drivers were not changed. Clean managed verification tree nowd039. Full source/
+log hashes, commands and private fake-fixture disposal are in exact receipts. Native first failures
+remain historical. Root changed no product/shared source or protected Render/kiosk files.
+
+Both Issues were closed after native implementation, exact local adoption and required scoped
+follow-up. [Combined1254 index](https://github.com/barocss/barocss/issues/1254#issuecomment-6105321219)
+retains the result; global1254/674/movingHead/release acceptance remain separate. Sole Integration
+received exact completion notices. Completed1422/1416/1387 package proofs were not replayed. Next
+existing Render study1206 remains bound to its prepared once-only owner authority request; no new
+provider invocation/authentication is inferred from usage-recovery continuation. Package-specific
+owners independently select real ready work within their frozen claims.
+
+### Runtime iterator cleanup #1457 — scoped adopted-checkpoint PASS
+
+[1457 receipt](https://github.com/barocss/barocss/issues/1457#issuecomment-6105332125),
+[1254 record](https://github.com/barocss/barocss/issues/1254#issuecomment-6105332863) and
+[674 record](https://github.com/barocss/barocss/issues/674#issuecomment-6105333075) qualify exact adopted
+49dea5fe096473df269e6065710f332070f521a5. Coordinator checked owned Runtime/example bytes match
+native28d464405bda80b4496627d15daf078e57005b61. Node22 emitted Runtime build passed: sourceb7b2c08b.../
+JS9e7566b0.../DTS98e6e60b...; exact full hashes/commands are in the receipt.
+
+One actual Chrome155 authored-bridge flow passed throwing/rejected/scalar iterator cleanup on
+cancelled pending sources, same edited Sujin/count3 frame/state/input restoration, replacementfalse,
+a later valid changed module commit/Save despite throwing cleanup, and pending-source disposalfalse/
+owned-frame removal. Cleanup once per ticket; Save2/page errors0/provider/download0. Original native
+first failure/correction stay immutable. Tracked driver2e9de35c.../ignored report56b1f5de... remain
+preserved in the clean isolated cleanup gate checkout.
+
+This closes only the scoped iterator-cleanup lifecycle gate. Runtime1459 equal-bundle/different-module
+identity adoption/gate is independent. Whole movingRoot1254/674, hostile-code/CPU/provider/publication
+stay unqualified; no aggregate test campaign or replay of old successful gates is inferred.
+
 ## Shared definition native result — #1126
 
 [Native receipt](https://github.com/barocss/barocss/issues/1126#issuecomment-6092342302):
@@ -545,8 +597,8 @@ native completion, local adoption, integrated checks and publication separately.
 | 3 | [#1175 unsent draft remount recovery](https://github.com/barocss/barocss/issues/1175) | Closed; adopted `2b6fbd8a760381ea75ed8c9860273607bcf9bc82`, required scoped integrated flow passed | Actual browser reproduced input loss before the fix. Same-page/same-lineage unsent edits now survive remount; host value changes and Restart invalidate them. Owned lifecycle and foreign runtime checks passed. |
 | 4 | [#1202 isolated model catalog](https://github.com/barocss/barocss/issues/1202) | Closed; adopted `86123f3923050e3e7d5dd67a896056f8a6ea2fb8`, scoped integrated flow passed | Existing selected metadata decoded with installed CLI under OS network deny; new v2 packet/argv bind private catalog hash. Five authored displays, drift-before-resume and zero-sample evidence correction passed. Zero new inference or retry of #495. |
 | 5 | [#1206 catalog-bound actual observation](https://github.com/barocss/barocss/issues/1206) | Exact new packet prepared; additional bounded actual run submitted to owner | Observe the fixed five useful displays once with corrected metadata, retained input/actions, original usage and matched latency. Old #495 packet is spent. |
-| 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Native complete `f8a9cdb0`; actual flow passed; serial adoption pending | Accepted host input appears without a revision increment; matching local drafts survive equivalent polls; changed baseline invalidates; Review submits visible values. Six authored generations; actual models0. |
-| 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Native complete `a6931127`; actual failure flow passed; serial adoption pending | Retained complete usage events remain reported after stop. Failed browser screen stays unaccepted; original bytes/budget/stop preserved. Ten narrow telemetry controls; actual models0. |
+| 5a | [#1338 same-revision host input](https://github.com/barocss/barocss/issues/1338) | Closed; adopted `5647aeb6`; scoped adopted browser flow passed | Accepted host input appears without a revision increment; matching local drafts survive equivalent polls; changed baseline invalidates; Review submits visible values. Six authored generations; actual models0. |
+| 5b | [#1339 stopped-attempt usage](https://github.com/barocss/barocss/issues/1339) | Closed; adopted `d039b0a4`; scoped adopted terminal browser/telemetry flow passed | Retained complete usage events remain reported after stop. Failed browser screen stays unaccepted; original bytes/budget/stop preserved. Ten narrow telemetry controls; actual models0. |
 | 6 | Local interactive controls | Research; no implementation contract yet | Identify a user case for slider/selection/collapse; measure local response and model-call reduction against the same task. |
 | 7 | [#1350 server-compiled component-data stream](https://github.com/barocss/barocss/issues/1350) | Native complete `8e957a7f`; research records adopted719f335e; current integrated checks separate | Actual styled preview after lazy source5/10; final+EOF Save; state/cancel/error/stale/duplicate-final checks. Six authored runs, eight control groups; actual models0. |
 | 7a | [#1352 Fetch transport host](https://github.com/barocss/barocss/issues/1352) | Native complete `fc45aaeb`; research records adopted28d85baf; current integrated checks separate | Same compiler/protocol on WHATWG Response; demand-driven reads, abort and final admission. First scoped browser passed:6 authored runs,11 groups,7 milestones. |
