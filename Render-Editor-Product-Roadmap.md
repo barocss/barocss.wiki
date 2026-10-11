@@ -1,3 +1,16 @@
+## 2026-10-11 검토 체크포인트: Core Editing v1을 먼저 완성
+
+사용자가 보고한 현재 장면의 화살표/gizmo 불편은 [P1 #1573](https://github.com/barocss/barocss/issues/1573)에서 실제 재현과 결과를 추적한다. 아직 재현 완료나 해결로 선언하지 않는다. 과거의 범위 제한 PASS는 현재 사용자 장면의 문제를 해결했다는 증거가 아니다. [상세 검토 #1029](https://github.com/barocss/barocss/issues/1029#issuecomment-6110024230), 기존 #1048/#1049가 전체 편집기 진행의 기준이다.
+
+1. 유한한 Core Editing v1: Open/Create → 실제 객체 선택 → Frame/카메라 탐색 → Move/Rotate/Scale → 정확한 수치 입력 → Undo/Redo → Save/fresh Open → 다시 편집을 하나의 현재 앱 흐름으로 확인한다. #1573의 축 방향·hit target·drag gain·가림·pivot·카메라/zoom·Escape/cancel·pointer loss 매트릭스를 포함한다.
+2. 이미 확보한 제한된 native/채택 기반: #1443 transform, #1465 selection, #1471 numeric inspector, #1477 camera, #1481 duplicate/#1484 delete/#1495 add. 이 기반과 현재 통합 UI qualification을 구분한다. #1535의 Bounds-center는 bounding box/control-hull 중심이며 질량중심이 아니다. 원본 point 관련 #1541/#1546 및 live #1555 d62cde2f도 현재 통합 UI 결과는 별도 대기 상태다.
+3. 기본 편집 흐름 다음은 #1049/#1565의 실제 material Preview → Cancel/Apply다. #1565는 OPEN 계약이며 실행 결과가 아니다. CPU prepareDraft나 기존 Apply만으로 pre-Apply 실제 렌더 preview/cancel을 완료 처리하지 않는다.
+4. authored lights #1445와 generic mesh #1236은 필요한 GPU provider의 실제 qualification에 맞춰 연결한다. native Surface, Source1, generic mesh의 지원 범위와 파일 authority를 합쳐서 주장하지 않는다.
+
+전역 최우선 #1512 WebGPU 실제 qualification과 각 모듈 자율성을 유지한다. native 완료·Integration 채택·현재 통합 qualification은 세 단계로 기록한다. 이번 검토는 기존 owner를 중지/재시작하거나 코드·테스트·릴리스를 실행한 것이 아니며, 아래 과거 증거와 요구사항은 그대로 보존한다.
+
+---
+
 [Native Bounds-center pivot](Render-Editor-Native-Pivot-Choice-Plan)1535 nativeverified5f74d78a: actual CAD control-hullcenter/publicGPUmatrix, Rotate/Scale compensation, guardedlocalOrigin/Boundschoice. RealcenteredRotate/ScaleY/FIRST34/Open/reeditScaleX/SECOND35 preserves source/TEN/otherdata. PublicAPI omittedOrigin remainscompatible; Nativeapp defaultsBoundscenter. Nativecomplete; soleadoption/currentglobalvalidation pending.1531 exact8pathadoption is c3b83f6c, merged with integration validation pending. No broader topology/animation/light/UV/resource/parity/release claim.
 
 [Native selected framing and pivot clarity](Render-Editor-Native-Selected-Framing-Plan)1531 is native verified at6ab32d15: F selected/ShiftF all on actual Native bounds, retained raw and same authored files, All label and explicit Object origin. User31 preserved byte-exact; second32 changes one material. Native completed; sole adoption/current integrated acceptance pending. Optional Bounds-center pivot is a separate planned follow-up using public CAD bounds and actual normalized pose matrix, with rotation/scale translation compensation and no original geometry mutation.
