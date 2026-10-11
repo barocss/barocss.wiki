@@ -1,3 +1,458 @@
+# 2026-10-11 exact author freeze: existing1447 FIRST / new1451 SVG arcs / new1452 RGB key
+
+Functional contracts bb27881d501a839626da998b2702055078e2ad31 preceded direct1451/1452. Planner received ONLY new numbers/titles. All THREE independent source/build/browser lanes use ONLY adopted parent c8a914debde531fcb78c225e4f1e637bf5d78894. NEW plain sparse checkouts contain complete Canvas2D/examples/root files; other modules skip only in per-worktree metadata. Each clean before code/all935 baseline working blobs/all322 source-host-config hashes verified; shared common Git config3a063086 unchanged. No product code yet. Each exact owned set follows. Root alone index+README suffixes for1451/1452, workers their remaining13;1447 worker18new example paths. ROOTsource/probe/driver/hash GO before any navigation; actual Save FULLRETURN/rootfile before separate physical upload; every screenshot FULLRETURN/root view BEFORE native Dispose/cleanup. No completed flow replay.
+
+## #1447
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1447`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-pointer-path-creation-native`, port31447, isolated browserc2d1447. Exact18 paths:
+
+- `examples/canvas2d-scene/pointer-path-creation/index.html`
+- `examples/canvas2d-scene/pointer-path-creation/style.css`
+- `examples/canvas2d-scene/pointer-path-creation/fixture.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/authoring.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/main.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/flow.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/public-types.ts`
+- `examples/canvas2d-scene/pointer-path-creation/tsconfig.json`
+- `examples/canvas2d-scene/pointer-path-creation/README.md`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/probe.mjs`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/focused.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/build-observations.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/browser-flow.js`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/browser-observations.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/saved-document.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/edited-document.json`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/screenshot.png`
+- `examples/canvas2d-scene/pointer-path-creation/evidence/observation.md`
+
+Baseline proof `/tmp/c2d1447-before.json` SHA256 `99d1e50e940421971ec36a01dc44d230f9043800117737ea5e3c44ce6e75faf8`. Claim follows this publication BEFORE code.
+
+## #1451
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1451`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-svg-arcs-native`, port31451, isolated browserc2d1451. Exact16 paths:
+
+- `packages/barocss-canvas2d/src/svg.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/svg-arcs.mjs`
+- `packages/barocss-canvas2d/consumer/svg-arc-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.svg-arc.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/source.svg`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/saved-scene.json`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/svg-arcs/observation.md`
+- `examples/canvas2d-scene/svg-v5.html`
+
+Baseline proof `/tmp/c2d1451-before.json` SHA256 `a9800f7a4f781baf179a5a5f35f26b845416657ab8bc29d45d34740d0e632f8a`. Claim follows this publication BEFORE code.
+
+## #1452
+
+ONLY parent `c8a914debde531fcb78c225e4f1e637bf5d78894`, branch `codex/canvas2d-1452`, checkout `/Users/user/.barocss-ai/v3/wt/canvas2d-image-color-key-native`, port31452, isolated browserc2d1452. Exact16 paths:
+
+- `packages/barocss-canvas2d/src/image-color-key.ts`
+- `packages/barocss-canvas2d/src/index.ts`
+- `packages/barocss-canvas2d/README.md`
+- `packages/barocss-canvas2d/consumer/README.md`
+- `packages/barocss-canvas2d/consumer/sprite-blend.html`
+- `packages/barocss-canvas2d/consumer/sprite-blend.mjs`
+- `packages/barocss-canvas2d/consumer/image-color-key-types.ts`
+- `packages/barocss-canvas2d/consumer/tsconfig.image-color-key.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/probe.mjs`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/focused.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/browser-flow.js`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/browser-observations.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/saved-document.json`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/exported.png`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/screenshot.png`
+- `packages/barocss-canvas2d/consumer/evidence/image-color-key/observation.md`
+
+Baseline proof `/tmp/c2d1452-before.json` SHA256 `b26aa4d0c595d395392f227ccdbb99acd78a817390dd86dd54a4df68b782cb3d`. Claim follows this publication BEFORE code.
+
+Original1425 INCOMPLETE/separate1435 bounded correction/original1407 INCOMPLETE/separate1410 correction, all prior natives and first failures/pending adoptions/deferred1032/archives/shared dirt preserved.1428 exact adopted CLOSED receipt6104341540; other completed natives never redone. Broader1254/674 acceptance UNRUN.
+
+# 2026-10-11 owner adoption and next concurrent author contracts
+
+## #1428 exact adopted and scoped CLOSED
+
+Native ddf60f777803a66240b3c8166671b76fb54a1ecb (ONLY parent ebae6a1409467638b3c2aeaac7049991c368180e) was adopted at c8a914debde531fcb78c225e4f1e637bf5d78894 (ONLY parent 3d73185e2d2adddc22bbed60afaf2a1d278af6a5). Root independently verified the single-parent patch topology, all16 owned base/native/current-parent/adopted blobs (13 exact and3 full current-parent+exact native additive suffixes), current adopted ancestry, original named clean checkout/working blobs and retained native proof. Actual Issue1428 is CLOSED; owner receipt6104341540. Original sole674 handoff6104115509 was updated in place. No build/type/probe/browser/file flow was rerun. Original native first failures and selected-native-interior limits remain fixed. Broader current1254/674 runtime acceptance stays UNRUN.
+
+## Three separate concurrent author scopes
+
+Existing READY1447 is selected FIRST. New SVG endpoint-arc import and encoded RGB key preparation follow independently on the same intended adopted parent c8a914debde531fcb78c225e4f1e637bf5d78894. These are functional pre-code contracts; publication precedes new direct Issues. Exact clean author checkouts, source/owned inventories and claims still must precede any code. Root plus THREE transient full workers use disjoint source/build/browser lanes. Root alone commits/handoffs; Integration alone adopts. No completed native replay/current integrated-UI start gate/new permanent chat/model/cadence/product push/PR/npm/install/packed/full-producer/performance/GC/context-loss campaign.
+
+Original1425 remains contract-INCOMPLETE; separate1435 bounded correction and completed1429 remain OPEN exact-adoption pending. Original1425FIRST1435SECOND and sole handoff6104115509 stay authoritative. All prior completed natives/first failures/pending/deferred1032/archives/shared dirty sources remain preserved.
+
+---
+work_id: canvas2d-pointer-path-creation-1447
+artifact_type: contract
+status: proposal
+owner_role: ExecuteCanvas2D
+source_request: repeated-concurrent-implementation+existing-ready-1447
+last_updated: 2026-10-11
+---
+
+# #1447 pointer-created Q/C artwork — owner pre-code contract
+
+Existing READY [#1447](https://github.com/barocss/barocss/issues/1447), Planner Wiki54740324 beforeIssue, takes priority over new candidates. This is a private proposal, not code, a build or an executed flow. Root must publish the final functional contract/clean parent/18-path freeze/claim BEFORE product code.
+
+Proposed ONLY parent: adopted c8a914debde531fcb78c225e4f1e637bf5d78894. It replaces the earlier3d73185 proposal before freeze and includes adopted1428 SVG; pointer providers are unchanged. Reuse adopted1370 public-control adapter and unchanged scene-history; unadopted1406 split, completed1425/1435/1428/1429 or895 campaigns are excluded.
+
+## Exact eighteen NEW owned paths
+
+All under `examples/canvas2d-scene/pointer-path-creation/`:
+
+1. index.html
+2. style.css
+3. fixture.mjs
+4. authoring.mjs
+5. main.mjs
+6. flow.mjs
+7. public-types.ts
+8. tsconfig.json
+9. README.md
+10. evidence/probe.mjs
+11. evidence/focused.json
+12. evidence/build-observations.json
+13. evidence/browser-flow.js
+14. evidence/browser-observations.json
+15. evidence/saved-document.json
+16. evidence/edited-document.json
+17. evidence/screenshot.png
+18. evidence/observation.md
+
+No core/schema/renderer/document/package/index/root/lock/manifest/old-example or original-proof edits. `../scene-history.mjs` and `../path-control-editing/controls.mjs` remain immutable imported providers. One worker owns all18 plus its isolated ignored build/Node/private browser/server outputs; root owns Wiki/GH/review/sole nativecommit/handoff, Integration alone adopts. Worker is not alone and preserves other lanes.
+
+## Public source and compatibility profile
+
+Public source-default `@barocss/canvas2d` → this exact checkout's `packages/barocss-canvas2d/src/index.ts`; document entry → `src/document.ts`. No private schema/compiler/renderer getter/import. Public createPathBuilder methods are moveTo, quadraticCurveTo, bezierCurveTo, lineTo, closePath, build; createDisplayTree/createPath/addChild, PathHandle.setPath, viewportToWorld/worldToViewport and handle.toLocal/toWorld are available. Existing hitTestAll is copied bounded top-first API from CLOSED895; no new stack API.
+
+Scene schema29/current tree, logical-px/Xright/Ydown, v1 complete document. Source-default package exposes TS; real browser therefore runs the prepared public SOURCE BUNDLE, not raw TS and not a claim of native emitted UI. One source/emitted controlled adapter/public-API probe and explicit emitted declaration imports qualify emitted consumption separately. The actual browser SOURCE flow runs ONCE. General pen modes, multi-segment paths, stylus/pressure, clipboard and arbitrary importer/editor remain outside this profile.
+
+## Base artwork, IDs and bounded authoring
+
+Logical480×320, DPR2/backing960×640/full2457600RGBA bytes. Initial VIEW fixed panX12/panY8/zoom1.1, reset to these documented defaults on Open because view is not serialized. Root Back opaque[26,31,41,255]/255 width480/height320 at0/layer-10. Parent group at(40,32), scaleX1.2/scaleY1.1/rotationPI/12/layer0/visibletrue/alpha1/hitModeauto. Parent children in authored order Marker and StableSprite: Marker at(260,60),16×16, green[64,255,64,255]/255/layer10; StableSprite at(260,95),24×24, layer10/opacity1/nearest/normal/anchor0/tint1, imageIdStableCyan. The one owned caller-defined1×1RGBA asset is [0,255,255,255]. No decode/font/2D/bitmap producer.
+
+Initial scene has exactly4nodes/one4-byte asset and **ZERO paths or Q/C commands**. Every accepted path derives its start/end/control values from recorded actual native events, never an initial static curve. Unrelated Back/Marker/StableSprite fields/assets/paint/hit witnesses remain exact. Parent metadata excluding children remains exact; authored created paths append without rearranging originals.
+
+Example caps:8 authored single-curve paths/12totalnodes/40storedcommands, one StableCyan asset4bytes, Scene UTF8≤64KiB/document≤96KiB (inside unchanged public1MiB/48MiB/16assets/32MiB/device limits),50 history entries. Creation point primitives finite within±512, normalizing derived -0 to+0; derived closing Y must also fit this bound. A control edit keeps endpoints and unowned commands/styles exact. Complete public builder/tree/renderer admission still enforces real geometry/device/refusal limits. Consumer/profile errors are explicitly distinct from actual provider errors.
+
+IDs `CreatedQ1`, `CreatedC2`, then one globally monotonic suffix. Reserve at first start placement, increment through cancellations without reusing a consumed ID; max256reservations before SCENE_LIMIT. Check full existing node/context IDs; reserve set is example state, not a library ID-generator API. On Open derive the next free suffix from admitted authored IDs, preserving saved identities. Asset namespace is separate. Mode selection, selection/drafts and reserved counters are not document fields.
+
+## Actual pointer placement and independent coordinate contract
+
+Creation is a multi-phase consumer transaction. Choose Q/C mode; click start and end; C additionally clicks first control. These placements are CPU draft data only, with no new Scene node/history/GL. Final control pointerdown captures the pointer on persistent stage; a real move of at least0.5 local pixels supplies the final control and makes the first complete preview. Later moves reuse that ONE preview renderer. Pointerup without valid movement cancels the whole draft; start/end clicks themselves intentionally require no drag.
+
+Actual frozen intended requests:
+
+- Q: start(20,90), end(110,90), control press(65,35) → real drag(65,25).
+- C: start(140,95), end(230,95), first-control click(160,25), second-control press(210,135) → real drag(210,125).
+- First accepted edit: Q control →(65,45).
+- Post-Open accepted edit: Q control →(65,35).
+- Additional canceled Q uses distinct start/end around(270,145)/(330,145), final-control press(300,100) → move(300,90), then real Escape. It is never committed.
+
+Each accepted Q builds M(S),Q(C,E),L(E.x,E.y+20),L(S.x,S.y+20),Z; C builds M(S),C(C1,C2,E),the same derived two Ls,Z. Each has5commands, identity path transform and declared solid nonzero fill +same-color2px stroke: Qblue[0,128,255,255]/255/Cpink[255,64,128,255]/255. Creation styles are consumer choices; no implicit general smoothing.
+
+CSS event→actual canvas DOMRect/backing/DPR → logical viewport → public renderer.viewportToWorld → public Parent.toLocal exactly once. Identity path transform makes that authored path-local position. Existing adopted control adapter maps later edits through public Path.toLocal. Overlays use public Path.toWorld/worldToViewport and actual DOMRect; they are outside Scene and do not intercept unrelated paint.
+
+Record every actual received client coordinate/rect/pointerId/isTrusted. Independent manual inverse first removes VIEW, subtracts Parent translation, rotates by−PI/12, divides by1.2/1.1. Compare authored values to that **actual received** input oracle tolerance1e-8. Record requested-CDP versus received-coordinate quantization separately; do not require1e-8 parity with intended requests. No rounding to backing pixels and no CAD exact-coordinate claim. Public view-basis probes plus actual CSS/backing and copied accepted transforms are the currentness signature; no private renderer getter.
+
+## Preview, admitted swap and history boundaries
+
+Keep BASE accepted scene/tree/renderer/assets/canvas untouched and alive for the whole transaction. First valid complete move creates fresh copied full CPU tree/new node through public builder/createPath/addChild, snapshots source data/assets and allocates ONE fresh preview renderer. Admit all assets/scene/view and render it before showing it. Later moves create another full copied CPU candidate but use the SAME preview renderer updateScene+render. No incomplete M-only geometry is submitted to renderer.
+
+On any preview/candidate error immediately discard/close preview and restore/display BASE; accepted source/asset/frame/history stay exact. An update followed by render is not a combined atomic rollback guarantee; a preview may be disturbed before it is discarded. Native errors remain visible, not silently substituted. On successful pointerup, last successfully rendered full candidate is admitted; prepare copied CPU ledger/history before publishing the accepted session, then swap and only afterwards release old BASE. One completed creation=one history entry, one completed control drag=one entry; no entry per move/placement. Failure/cancel/no-motion adds none.
+
+Reuse existing50-entry SceneHistory with a public parse/stringify validation +no-op render facade AFTER GPU admission. It is CPU snapshot history, not a new core engine or a claim that its render facade admitted GPU. Stage history/ledger separately before accepted swap so rejection cannot corrupt the prior position/redo branch. Consumer history shows source identity and exact copied data; mode/selection are transient. Selection fallback resets when Undo removes a selected created node.
+
+Actual sequence uses **Undo twice, Redo twice** after creation+control edit: first Undo removes the edit, second Undo removes created C, first Redo restores exactly the same C ID/commands, second Redo restores the Q edit. A lone Undo after an edit would not prove removal of created artwork. Open replaces/reset history to length1/position0; restored edit then adds exactly one entry.
+
+Cancel on real Escape, owned pointercancel/lostcapture, blur, incompatible CSS/backing/view/accepted transform signature, stale generation, document replacement, competing operation or disposal. Reject competing pointer IDs without overwriting current primary draft/capture; only own pointer is released. Save/history controls disable while a draft/gesture is active. File-text/Open and pending serialization use entry+postawait disposed/currentness guards; no late resurrected canvas/tree/listeners. Open performs public parse/reconstruct/profile admission and complete candidate rendering before accepted swap; unsupported topology/IDs/assets dispose candidate and retain BASE. Callback/observer registration is owned; bind failures close candidate before swap.
+
+## ONE native source browser/file flow
+
+Before navigation install external all-GL/native-is handles/EventTarget target+callback+capture identities/native set/release pointer/observer/URLs/asyncHash/errors/request tracking. No unsupported Node dynamic imports in CLI VM: any AST/preparation data are assembled by a separate Node22 runner before approved navigation.
+
+1. Bootstrap initial4nodes/asset4, no paths. Actual Q start/end/control placement+drag →commit newQ. Actual C start/end/c1/c2 placement+drag →commit newC. Prove actual commands from received events and true new IDs.
+2. Actual Q control drag →commit. Undo2/Redo2 prove edit undo and removal/restoration of created C identity/data. Frame/unrelated asset/color/hit witnesses independent; actual paths were not fixture substitutions.
+3. Start a third creation, first valid move allocates one complete preview, real Escape restores prior full2457600 frame/source/history and closes preview. Additional explicitly attributed BEFORE-FIRST-MOVE controls cover no-motion and five cancellation/currentness cases (pointercancel/lostcapture/blur/CSSresize/stale-generation), plus competing pointer. They allocate no renderer. For controlled events report synthetic versus actual native signals; a controlled token test is not proof of external camera/transform rollback. Real CSSresize may change display size transiently; restore CSS and compare unchanged native backing/frame/source. Native actual capture state is queried for every unique recorded pointer ID before close.
+4. Controlled NaN coordinate draft refuses with accepted Scene/frame/history unchanged and candidate0; distinguish consumer guard from provider. Separately one bounded actual public builder NaN refusal may provide the required provider error witness before GPU, clearly labeled controlled and not committed artwork. No broad producer suite.
+5. Download1 through real public complete v1 serializer. Phase FULLYRETURN, all async hashes settled, URL revoked, native completed downloading/downloaded1, actual filepath/freshmtime/bytes/SHA/canonical current Scene/all asset4 copied to evidence/saved-document.json. Root verifies it BEFORE the separate physical chooser.
+6. ONE physical input chooser/CLI upload of that genuine file; no run-code chooser handlers/pending old phase/setFiles loops. Fresh complete renderer/tree/all fields/IDs/asset4/full2457600frame match saved state, view resets to declared defaults, history length1/position0, selection/draft resets to admitted Q. No pointer creation/asset/font helper rerun on Open.
+7. Real restored Q control drag to requested(65,35), preserving all unowned commands/new C/unrelated fields/assets; received inverse/data/paint-hit proof. Download2 with DISTINCT filename `pointer-path-edited-document.json`, native downloading/downloaded second event and independentfreshmtime/bytes/SHA/canonical scene copied to evidence/edited-document.json. Phase FULLYRETURN and root nativefile2 review. First filename `pointer-path-document.json` is not overwritten. **No second Open and PNG0.**
+8. Screenshot fully RETURN then root views actual artwork/control UI BEFORE terminal. Dispose only afterwards, query all native resources/listeners/captures/observer/URLs, late pointer/repeat inert, disable controls. Close own browser/server only after persisted API proof.
+
+Expected11GL (ALL actual, including unexpected ones): bootstrap1/Qcreation-preview2/Ccreation-preview3/Qedit-preview4/Undo5&6/Redo7&8/canceledthird-preview9/freshOpen10/restorededit-preview11. Every context has one texture for StableCyan; expect eachshader4/program2/buffer3/VAO2/texture1/FBO0. All created/deleted/native-live0/error0/noLoss before closure; do not hide an unexpected or failed candidate.11 is below typical16 active-context ceiling; no hardware/performance claim.
+
+Expected native capture12/release12: actual final-control/edit drags5 (Q,C,firstedit,realEscape,restorededit), no-motion1 +five pre-move cancellation/currentness1each +competing-pointer1. Creation placements do not capture; only final-control/edit pointerdown does. Lost capture may release externally; ledger attributes that release and owner must not double-release. All actual set/release target+pointer IDs and final stage.hasPointerCapture(uniqueID)==false required, not just internal captureActive counters.
+
+Exactly16 owned host EventTarget callbacks: stage pointerdown/move/up/cancel/lostpointercapture5; window blur/keydown2; mode/path/control select change3; Apply/Undo/Redo/Download/Dispose button click5; file inputchange1. Overlay slots use delegated stage handlers, not per-overlay listeners. Renderer native lost/restored2×11=22; **ALL38 identities** added/removed/active0 with targets/type/callback/capture before close. External audit listeners are separately attributed, not an all-DOM guarantee. One ResizeObserver disconnect, observed-target setempty; no ticker. Native Save URLs2revoked. Source asset no decoder/font/private2D/bitmap; expected0. Callback populations, capture counts and contexts are observations, not grounds to silently omit unexpected ones.
+
+## Independent shape and file oracles
+
+At intended Q values the Bernstein midpoint is(65,57.5) beforeedit and(65,67.5) aftercy45: local strip(65,62.5) changes Qinsideblue to Back while source endpoints remain. Use recorded actual coefficients to calculate an independent midpoint; fixed interior witnesses have margin against received-coordinate quantization. Cubic midpoint at intendedS/C1/C2/E is(185,80); ±12 localY provide declared insidepink/outsideBack away from stroke. Manual Parent*VIEW forward maps these points, Marker and cyanSprite centers to native sample/hit queries; frozen selected-interiorRGBA tolerance2. Native wholeframe file match is same-runtime exact2457600bytes, not a global raster/Bézier boundary certificate. Current background/view leaves expected transparent viewport strips; do not mistake CSS background for framebuffer.
+
+Read full Scene/ID/command/transform/paint/parent-child/asset bytes independently. File1 vsfile2 includes only expected restored control differences and real native artifact hashes. Reopening is not inferred from screenshot. History removal/restoration equality includes source IDs, controls and unrelated data. Every failed/canceled state comparison names excluded intentional diagnostics/reservation/generation counters; accepted artwork/assets/frame/history remain exact.
+
+## Exact preparation/build/type/probe commands
+
+Node22.22 path `/Users/user/.nvm/versions/node/v22.22.0/bin`, existing direct primary ignored dependency runtime in isolated checkout; no install/shared output writes.
+
+- Once: `pnpm --filter @barocss/canvas2d build:library` for own emitted public JS/declarations needed by explicit compiled consumption; no package source changed.
+- ONE affected SOURCE example build/preparation: `node examples/canvas2d-scene/pointer-path-creation/flow.mjs --source /tmp/c2d1447-source`. Implement this actual command with esbuild aliasing only this checkout's public index/document source entries and bundling the new example +unchanged imported history/control adapters; copy own HTML/CSS into OUT, not root. No browser starts in preparation.
+- `flow.mjs --emitted OUT` may expose the declared equivalent emitted alias profile for reproducibility, but a second native/UI preparation/run is not required or claimed in this bounded flow. Paired probe imports/bundles emitted PUBLIC API directly in memory; it does not need a second successful example/UI campaign.
+- `node_modules/.bin/tsc -p examples/canvas2d-scene/pointer-path-creation/tsconfig.json --noEmit`: strict checkJs true over actual owned fixture/authoring/controller/preparation code +public types, public source paths and EXPLICIT ../../../packages/barocss-canvas2d/dist/index.js/document.js declaration imports. Fix actual errors and retain first runs. Do not claim strict host checking from checkJs:false.
+- ONE successful `node examples/canvas2d-scene/pointer-path-creation/evidence/probe.mjs`: actual adapter/controller source against independently source-bundled/emitted public APIs, received CSS inverse, builder commands/copy semantics, history/control candidates/ID freshness/Undo-created-node removal/currentness/disposal/refusal cases. Model native stage with explicitly controlled resource doubles only where needed; GPU/frame/native capture proof belongs actual browser, not static unused counters. No inert-import/zero-allocation claim without actual observation.
+- Native own server/CLI session/port selected in authorfreeze; source-bundled prepared output only. Approved evidence/browser-flow.js and every dynamically loaded source/prep/private harness hash frozen before navigation. Root source/probe/types/driver GO precedes actual flow. Preserve original first setup/type/probe/fixture/runtime errors; no successful numerical rerun or accepted Q/C/Edit/Save/Open replay/source-driver retuning after acceptance.
+
+## Current source anchors and status boundaries
+
+path-builder.ts1..24 exactpublicmethods; scalar27..33 ±1e6/finite/-0 admission, sequence256cap. index.ts23..24 exports builder. display-tree publicPointConversion/createPath/fromScene current29; adopted controls.mjs generic q/c1/c2 copy adapter/localPoint/viewBasis. scene-history.mjs1..75 actualcopied50-entry implementation, rendererfacade semantics are consumer-owned. Reuse these without changing their original source or15path1370 proof. Existing1406 split is unadopted and not used. ExistinghitTestAll renderer725..748/#895 is not new work.
+
+Original ready contract54740324 beforeIssue. No current implementation/run/qualification at this proposal. Root publishes beforecode; author native, Integration adoption and composed1254/674/file/release acceptance remain distinct. No product push/PR/npm/deploy/newpermanentchat/model/cadence or broad suite/packed/performance campaign.
+
+
+---
+work_id: canvas2d-svg-arc-import
+artifact_type: contract
+status: ready_for_build
+owner_role: ExecuteCanvas2D
+source_request: heartbeat
+last_updated: 2026-10-11
+---
+
+# Bounded SVG endpoint arcs into editable existing paths
+
+## Status and parent
+
+Proposal only. No product source, build, probe, browser or remote mutation follows from this private document. Root must publish the functional contract before creating its Issue, then publish exact author freeze and claim before code. The only compatible parent is `c8a914debde531fcb78c225e4f1e637bf5d78894`. Adopted #1428 is complete and is not replayed. Root owns Wiki/GH, reviews, final source/driver hash freeze, sole native commit and handoff. Integration alone adopts. Workers are not alone and must preserve all other checkouts, pending natives, source and evidence.
+
+## User result and existing source gap
+
+Import a solid SVG badge whose single path mixes straight edges with a partial, rotated elliptical edge. Canvas2D draws copied native C commands. A host edits those controls through public PathHandle.setPath, saves a current v1 document, opens it into fresh handles, and edits again.
+
+At adopted source, svg.ts pathPattern and commands accept explicit absolute M/L/Q/C/Z. The original #707 contract and retained unsupported-arc.svg deliberately refuse A. Existing PathBuilder.arc is a completed signed-sweep circular builder (#925), starts a new M subpath and uses one radius. PathBuilder.ellipse (#882) is a complete four-C oval. Public path scale/rotation can display an isolated partial ellipse, but transforms the whole mixed path and stroke and does not process SVG endpoint flags or radius correction. Hand-writing the SVG endpoint conversion in a host repeats nontrivial geometry and parser admission. No duplicate circular or full-ellipse helper is added. All-state searches for Canvas2D elliptical/endpoint/SVG arc normalization found no matching executable child.
+
+## New public profile and old compatibility
+
+Add synchronous `importSVGArcElement(root: Element): { scene: SceneV5; diagnostics: SVGImportDiagnostics }`. Return the SAME diagnostics shape and an authored SceneV5, as the existing importer does. No new public Scene, PathCommand, document version, arc node, arc metadata, renderer primitive, shape exporter, glyph/image/gradient support or dependencies.
+
+Use the smallest shared private import core/profile. Existing `importSVGElement` retains exact old accepted output, ID generation, errors and A refusal. Keep all old fixtures and evidence immutable. Only the new profile accepts explicit uppercase absolute A in addition to the existing explicit M/L/Q/C/Z grammar. Do not accept relative commands, omitted command repetition, H/V/S/T, arbitrary paints, CSS, images, text, filters, external references, skew/matrix or unsupported inheritance. Existing viewport, viewBox, transform order and representable solid paint semantics remain.
+
+## New-profile bounded DOM admission
+
+Before the existing unbounded collect or token materialization, walk native childNodes iteratively. Do not use Array.from on an unbounded attributes/children list.
+
+- At most 255 Elements, INCLUDING the SVG root. Source non-root Elements become Scene nodes, with two generated wrappers: E-1+2 = E+1 <=256.
+- At most 1024 DOM nodes visited, including text/comments. Read each native childNodes.length and refuse >1024 BEFORE copying/pushing children. Stop before pushing a node beyond the total visit allowance.
+- DOM node depth <=16 (root depth1). Independent normalized Scene depth <=16 and nodes <=256 apply before admission. Element source depth d becomes Scene depth d+1; source element depth16 can therefore refuse derived Scene depth17. Do not promise that every DOM-depth16 input is accepted.
+- At most16 attributes per Element; check native attributes.length BEFORE array materialization. Bound each name/value JS string length <=1048576 BEFORE UTF8 encoding. Sum UTF8 attribute names and values <=1048576. This is an attribute budget, not a claim that all comments or native parser allocations fit that byte count.
+- At most32 source paths; at most256 explicit source commands and256 normalized output commands per path. Check token/command budgets incrementally BEFORE accumulating an excess array. All core Scene geometry/flattening limits remain independent gates.
+- In the new host, also reject a source file >1MiB before file.text/DOMParser. DOMParser remains a host facility. Source API accepts an Element; no ordinary-object getter-zero or inert DOM-import claim is made.
+
+Budget excess is SCENE_LIMIT. Other unsupported XML/grammar remains UNSUPPORTED_FEATURE. Malformed supported numeric/flag geometry is INVALID_SCENE. Existing old-profile behavior is not changed by these new guards.
+
+## A grammar and math
+
+Each explicit A requires exactly `rx ry rotation largeArc sweep x y`. Flags must be raw lexical tokens `0` or `1`, not 1.0, signed values or adjacent compressed flag syntax. Coordinates are finite within +/-1e6. Input numeric negative zero refuses under existing numeric policy. Rotation magnitude <=360 degrees. Radii are nonnegative, either0 or in [.001,1e6]; negative radii and smaller positive radii refuse as an explicitly narrower profile.
+
+Use the previous current point, including correct M and Z tracking. Equal endpoints omit A without inserting a new subpath. If either radius is0, emit L to the final endpoint. An otherwise empty/unrepresentable derived path must refuse before adoption; do not fabricate drawable geometry. The new profile may report INVALID_SCENE for derived empty geometry while preserving old-profile error behavior.
+
+For a nondegenerate arc:
+
+1. Rotate the half endpoint difference into ellipse coordinates.
+2. Compute normalized ratios and stable hypot. If their norm exceeds1, enlarge both radii by that norm, preserving the radius ratio. Refuse corrected radii, centers, angles or generated coordinates that are nonfinite or outside authored bounds. Avoid the rx^2*ry^2 center formula and unstable cancellation: use h=hypot(u,v), u=xPrime/rx and v=yPrime/ry. If h>1, after radius correction set the primed center to0 (the corrected endpoints are diametrically opposed). Otherwise require0<h<=1 and use sqrt((1-h)*(1+h)) with normalized u/h,v/h to form the primed center. This avoids squared-radius products, negative-radicand epsilon policies and cancellation of1-h*h. Any nonfinite or unrepresentable intermediate refuses; no arbitrary clamp or geometry substitution.
+3. Choose center sign from the two flags. Use atan2 of cross/dot for start and signed sweep, with the SVG sweep adjustment. Refuse unrepresentable derived geometry.
+4. Split the signed sweep into at most8 intervals of magnitude <=pi/4. For each interval use tangent controls with `k = 4/3 * tan(delta/4)` on the unit circle, then apply the rotated ellipse affine. Emit C only, with no new M or Z. Pin the final endpoint to the literal authored endpoint. Normalize DERIVED -0 to +0.
+5. Preserve subsequent L/Q/C/Z and current-point semantics. Build only a complete private candidate. A failure returns no partial result and changes no caller Element or accepted host state.
+
+This is approximate cubic geometry. There is NO universal accuracy, exact ellipse/circle, exact native SVG boundary, source parameter recovery or whole-frame native SVG parity claim. The algorithm and work bounds are frozen; independent bounded probes and interior native witnesses establish only their recorded scope.
+
+Primary rules: [W3C SVG2 endpoint arc syntax](https://www.w3.org/TR/SVG2/paths.html#PathDataEllipticalArcCommands), [endpoint-to-center conversion](https://www.w3.org/TR/SVG/implnote.html#ArcConversionEndpointToCenter), [radius correction](https://www.w3.org/TR/SVG/implnote.html#ArcCorrectionOutOfRangeRadii). These support the proposed interpretation. No new algorithm/runtime proof has executed yet.
+
+## Explicit public source5-to-editable29 consumer construction
+
+Reuse examples/canvas2d-scene/svg-v5.html with explicit `?arcs=1` mode and a new consumer/svg-arcs.mjs. Preserve the default old branch, fixed old fixtures and evidence. Provide accurate heading/caption explaining approximate normalized controls. No invisible 5-to29 version relabel: createDisplayTreeFromScene rejects Scene0..5.
+
+Keep the importer SceneV5 and unchanged diagnostics as separate source records. Construct the editable tree through public createDisplayTree(source.contextId), recursively using ONLY createFrame, createContainer and createPath plus parent.addChild in source order. Check kinds before field access. Preserve IDs/layers/transform/clip/dimensions/fill/stroke and every copied command. Current snapshot29 obtains explicit visible=true, alpha=1, hitMode=auto and current stroke defaults butt/bevel/empty-zero dash/miterLimit4. Omitted pivot/mask/hitArea remain omitted. Do not infer extra author state. Probe every authored field/hierarchy relation by ID and order; compare defaults separately and prove independent command ownership.
+
+The resulting current Scene29 supports public PathHandle.setPath. A v1 Save contains current Scene29 with zero assets. Fresh public stageCanvasDocument and createDisplayTreeFromScene reconstruct29 directly. Cold Open performs no SVG parsing/arc conversion, font preparation or source-profile inference. Saved source5/diagnostics are not falsely restored from the current document. Clear source-only provenance on cold Open and show that it opened an editable normalized document.
+
+## Fixed source SVG and edits
+
+Commit evidence/svg-arcs/source.svg BEFORE runtime; it is a bounded authored input fixture, not a manufactured download. Logical600x300, DPR2, backing1200x600, full2880000 RGBA bytes. Root SVG id SVGArcBoard, width600, height300, viewBox0 0 600 300. Two authored root children:
+
+- SourceBackgroundPath, sibling layer0: closed full600x300 rectangle, solid #202838.
+- SourceGroup, sibling layer1: `translate(90 15) rotate(5) scale(2)`. Child ArcPath, layer0: `M 60 120 L 140 120 A 20 40 90 0 1 100 100 L 60 100 Z`, fill #2266cc, stroke #eef2ff, width4, bevel join, butt cap, nonzero fill.
+
+The input quarter has analytic center(140,100), radii(20,40), axis rotation90degrees and sweep+pi/2. It yields two <=pi/4 C segments within the same authored path. Source IDs, two generated wrapper IDs and order are recorded completely; no source ID collision is silently retagged.
+
+First edit: copy all ArcPath commands; change first generated C.c1y by -12 through public PathHandle.setPath while preserving fill/stroke/other commands. Save this edit once. Restored edit: copy the reopened commands and change the last generated C.c2x by +10. These are ordinary C edits, not recovered ellipse parameters. Caller arrays are mutated after candidate admission to prove copied ownership.
+
+Refusals before any new candidate renderer: malformed flag, too-small nonzero radius/derived out-of-range geometry, and normalized-command budget excess, each from a separate retained source draft. Capture actual causal error messages/codes, draft, canonical acceptedScene, IDs, arrays, full frame, hits and candidate/draw/resource counts. Reading observations for proof is not a zero-GL-read claim. A refused call preserves all accepted state. A source5 failure does not alter editable29.
+
+## Host operations and lifetime population
+
+New mode has a typed operation status and generation/disposal checks at every await boundary. Entry disposed allocates nothing. Stage a copied current tree and render it on a candidate canvas before replacing the accepted canvas; catch candidate failure and dispose exactly once. Store copied CPU Scene/source records. Rebind the accepted pointer and release all prior owned subscriptions before/at swap. Do not claim general atomic renderer transactions.
+
+For this ONE flow the accepted renderer population is FIVE: default, source import, first C edit, document Open, restored C edit. Each edit deliberately uses a copied tree and candidate renderer before swap. Refused source drafts create no renderer. Each GL expects shader4/program2/buffer3/VAO2; textures/FBO/renderbuffer0. Track actual created/deleted object identities and native is*0/error0/not-lost for all5 before closure.
+
+One native pointerdown callback per accepted canvas, plus two renderer context callbacks per canvas:15 actual canvas identities total. Eight owned controls: open-svg change; edit click; refuse click; Save click; Open-button click; Open-input change; Dispose click; window pagehide. Total23 DOM callback identities, each add/remove once and active0. One public stage pointer subscription per accepted session:5 added/5 removed separately. Pointer dispatch uses public hitTest and dispatchPointer; real events and semantic ArcPath/source-background hits are recorded. Terminal late pointer is inert; controls disable; repeated Dispose is stable. Track actual identities, not literal totals alone.
+
+The actual native SVG reference is oracle-only, never a renderer fallback or displayed accepted replacement. Driver makes one same-origin Blob URL from the actual uploaded source SVG, calls native HTMLImage.decode once, draws into one private2D scratch at1200x600, reads reference pixels, then clears image src/revokes URL/resets scratch in finally. Save creates and revokes one additional URL. Expected actual image1/decode1/private2D1/bitmap0/URLs2. Every created backing and URL remains in the ledger, including failed candidates. Query native dimensions zero before page closure. No font work, ticker, pointer capture, PNG generation/export/decoding or JSON asset preparation.
+
+## Independent focused and native acceptance
+
+Use Node22 existing direct primary runtime, no install. One affected build; final existing common plus new scoped actual checkJs host/explicit source+emitted types. One eventual successful paired probe, preserving all initial failures and no successful rerun. Tests use actual profile/bridge source, not a mirrored implementation.
+
+- Independent high-precision endpoint/ellipse/conic calculations and binary Bernstein evaluation; literal90degree quarter; all four flag combinations; radius correction; zero/equal endpoints; rotated/noncircular arcs; derived conditioning refusal; exact endpoints/sequence; source and result copies.
+- New DOM attr/element/all-node/depth/string/UTF8, explicit/normalized command and path budgets, normalized wrapper depth; refusals before unbounded collection and excess accumulation. Max32 paths/256 commands each remain subject to existing geometry limits.
+- Compare all legacy import results and errors, including A refusal, against an exact parent provider. No old browser campaign. Complete bridge authored fields/order/defaults and copies. Current source5 remains5; editable29 is constructed through public APIs, not a tag mutation.
+
+Sole actual browser flow:
+
+1. Open the new query mode once. Record browser/version, exact default population and all init facilities.
+2. ONE separate physical SVG chooser/upload of committed source.svg. Record actual File.text1/inputchange and bytes. Import with new profile, build editable29 publicly, admit candidate before swap and prove all fields/copies. Native reference uses the actual uploaded file, not converted C commands as expected pixels. Check fixed deep interior/stroke/background points at actual backing pixel centers with independent literal inverse Group affine and tolerance2. No edge/whole-frame cross-renderer parity claim.
+3. Use real source pointer, first public C edit and independent Bernstein/retained-other-fields witnesses. Run the three early source refusals, keeping all first errors and drafts. ONE v1 Save fully RETURNED, running=false/completed=true, genuine native file fresh mtime/SHA and canonical bytes. STOP for Root actual artifact verification BEFORE any JSON chooser.
+4. ONE separate physical JSON chooser/upload of that genuine file. Fresh canvas/renderer/tree29, zero assets, all nodes/commands/IDs/transforms/paint/clip/order/canonical and complete2880000 frame equal to saved frame; actual File.text and no importer/arc calls. Public restored C edit leaves the reopened source-independent data and unrelated fields intact. Real restored pointer. Return screenshot for Root inspection BEFORE terminal cleanup.
+5. Dispose once, late real pointer, repeat Dispose and disabled controls. ALL5 GL/native resources, all23 DOM identities/public5 subscriptions, scratch/image/2URLs cleaned before page close. Preserve every warning, first failure and population. Browser/server close only after full proof. PNG0. No accepted replay or source/approved-driver changes after first accepted input.
+
+Initial native points are local(80,110) inside straight band, (110,117) inside arc region, (120,108) outside arc, (80,121) lower stroke-only, (80,99) upper stroke-only, (50,110) left background, (150,110) right background, plus root(20,20) background. At actual backing pixel centers invert only the literal transform; fill #2266cc, stroke #eef2ff, background #202838. These fixed points are away from curved boundaries; source SVG and C approximation are compared only at these interior witnesses. Edits use separate independent Bernstein/paint witnesses fixed before browser GO.
+
+## Exact proposed sixteen paths
+
+Root owns index and both additive README suffixes. Worker owns the other13 and sole ignored build/runtime/browser/server.
+
+1. packages/barocss-canvas2d/src/svg.ts
+2. packages/barocss-canvas2d/src/index.ts
+3. packages/barocss-canvas2d/README.md
+4. packages/barocss-canvas2d/consumer/README.md
+5. examples/canvas2d-scene/svg-v5.html
+6. packages/barocss-canvas2d/consumer/svg-arcs.mjs
+7. packages/barocss-canvas2d/consumer/svg-arc-types.ts
+8. packages/barocss-canvas2d/consumer/tsconfig.svg-arc.json
+9. packages/barocss-canvas2d/consumer/evidence/svg-arcs/probe.mjs
+10. packages/barocss-canvas2d/consumer/evidence/svg-arcs/focused.json
+11. packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-flow.js
+12. packages/barocss-canvas2d/consumer/evidence/svg-arcs/browser-observations.json
+13. packages/barocss-canvas2d/consumer/evidence/svg-arcs/source.svg
+14. packages/barocss-canvas2d/consumer/evidence/svg-arcs/saved-document.json
+15. packages/barocss-canvas2d/consumer/evidence/svg-arcs/screenshot.png
+16. packages/barocss-canvas2d/consumer/evidence/svg-arcs/observation.md
+
+Build/types receipts live in focused.json/observation.md and private logs; no seventeenth build file. Do not touch original SVG importer proofs or existingarc/ellipse/gradient/Manual/core/schema/lock/common config files. No 1406/1393 dependency or rerun. Broader1254/integrated producer/pack/install/performance/GC/context-loss/release acceptance remains separate and UNRUN. Report exact parent/native scope and first records; Root alone commits/handoffs. No product push, PR, publication, new chat or cadence change.
+
+
+---
+work_id: canvas2d-image-color-key
+artifact_type: contract
+status: ready_for_review
+owner_role: ExecuteCanvas2D
+source_request: currentcanvas2dheartbeat
+last_updated: 2026-10-11
+---
+
+# Encoded RGB color-key cutout preparation
+
+Private draft only. No Wiki/Issue/claim/code/build/probe/browser acceptance is claimed. Publish the functional contract and exact author freeze before implementation. Latest intended parent `c8a914debde531fcb78c225e4f1e637bf5d78894` adopts #1428 and adds the root `exportSceneGradientSVG` export. Compared with its `3d73185e2d2adddc22bbed60afaf2a1d278af6a5` parent, image-color.ts/image-alpha-mask.ts/image-alpha-matte.ts and their public image exports are unchanged. Exact author parent is frozen only later. Existing ready #1447 proceeds independently first. Other worktrees and immutable completed native proof remain untouched.
+
+## User result and alternatives
+
+Remove a flat encoded-RGB background from an icon/sprite without replacing the original source pixels or reducing nonmatched partial alpha. image-color.ts55–72 preserves alpha; image-alpha-mask.ts55–71 uses one clamped affine RGB factor; image-alpha-matte.ts36–52 needs a caller-built mask. A single affine factor cannot remove an interior key while fully preserving colors on both sides along the same RGB line. A private matte-generation loop or elaborate multi-pass composition can implement the predicate; this is not a claim of mathematical impossibility. A named bounded one-pass operation avoids that private algorithm and its extra temporary images.
+
+All-state exact applyImageColorKey/colorKeyImageAsset/chroma-key/background-removal searches returned0. Broader color-key results338/976/908 are unrelated. No existing matching ready implementation is identified. Existing libraries, image providers and old consumers are reused.
+
+## Required public API and exact byte semantics
+
+Export `type ImageRGBKey = [number, number, number]` and synchronous `applyImageColorKey(asset: ImageAssetInput, key: ImageRGBKey, tolerance: number): ImageAssetInput` from the root entry. All three arguments are required; no alias, optional default, normalized Color4, new Scene effect, or new document field.
+
+Key channels and tolerance are primitive integer bytes0..255, finite and not negative zero. For each source texel, match iff `abs(R-keyR)<=tolerance && abs(G-keyG)<=tolerance && abs(B-keyB)<=tolerance`. Equivalent maximum-component-distance semantics are allowed. Bounds are inclusive. Matched output alpha is0. Every RGB byte remains EXACT, including newly hidden keyed RGB and already hidden RGB. Every nonmatched alpha remains EXACT, including1/64/128/255 and existing0. Alpha is not used for key membership. Extent and top-to-bottom rows are unchanged.
+
+Tolerance0 keys exact RGB only;255 keys every texel. No feathering, desaturation, foreground extraction, physical color distance, linear-light, decoded cross-device key quality, ICC/HDR/EXIF, or photo-background quality claim.
+
+## Full preflight, errors and resources
+
+Admit the complete asset, complete key and tolerance before budgets or copied typed pixels. Asset: Object.prototype ORnull ordinary record with exactly enumerable own data width/height/pixels; integer dimensions1..4096/no-0; ordinary exact-prototype Uint8Array/exact nonshared RGBA8 extent. Reject ANY own override of buffer/byteLength/byteOffset/length. Do not enumerate pixel indices/own keys; unrelated pixel getters are not read. Key: ordinary Array.prototype array with own length3 data and exact length+three enumerable own data indices, no holes/extras/symbols/accessors. Values/tolerance are checked without coercion/getter invocation.
+
+Malformed asset/key/tolerance throws INVALID_ASSET. A valid oversized asset throws ASSET_LIMIT only AFTER complete option validation; valid oversized asset plus malformed key/tolerance is INVALID_ASSET with typed-copy0. Input and same-size output each≤1MiB. One owned source RGBA copy and one independent output RGBA array, maximum2MiB internal typed payload. No pixel scratch, DOM/GPU/fetch/global retention/automatic registration. O(N) copy/pass. Output object/array independent from input/caller. Budget is internal typed payload, not process peak/GC or renderer/host copies.
+
+## Exact sixteen owned paths
+
+All paths below have package prefix `packages/barocss-canvas2d/`.
+
+Root owns only additive index export and two README suffixes, preserving FULL existing contents:
+
+- `src/index.ts`
+- `README.md`
+- `consumer/README.md`
+
+Future worker owns the remaining thirteen:
+
+- `src/image-color-key.ts`
+- `consumer/sprite-blend.html`
+- `consumer/sprite-blend.mjs`
+- `consumer/image-color-key-types.ts`
+- `consumer/tsconfig.image-color-key.json`
+- `consumer/evidence/image-color-key/probe.mjs`
+- `consumer/evidence/image-color-key/focused.json`
+- `consumer/evidence/image-color-key/browser-flow.js`
+- `consumer/evidence/image-color-key/browser-observations.json`
+- `consumer/evidence/image-color-key/saved-document.json`
+- `consumer/evidence/image-color-key/exported.png`
+- `consumer/evidence/image-color-key/screenshot.png`
+- `consumer/evidence/image-color-key/observation.md`
+
+No schema/renderer/document/provider/default fixture/root/config/lock/dependency changes. Ignored affected build/dist and isolated server/browser/private raw output are worker-owned. Root sole commit/handoff/serial Integration, no worker commit or product push/release.
+
+## Existing consumer mode and EXACT fixture
+
+Reuse sprite-blend with explicit `?key=1`. The no-query red1×1 default, normal/add/invalid/mask/Save/Open/edit/PNG controls and their live behavior remain. Key mode changes only its inline source asset and adds a Key control/mode-specific explanatory text; no second host or external fixture edit.
+
+Context `BlendConsumer`, current authored Scene29, logical100×80/DPR2/back200×160. Back layer0 at10,10/80×60, fill[.25,.25,.25,1]. Main Sprite layer1 at20,20/30×30/anchor0/opacity1/nearest/full3×2. Original Follower layer2 at55,20/30×30 with the same source Atlas/full3×2/identity tint/normal blend. Transform scales1/rotation0; stage IDs/order Back/Sprite/Follower stay exact. GL clear outside Back is transparent; CSS white is not the framebuffer oracle.
+
+Row-major Source Atlas3×2, exactly24 bytes:
+
+```
+[40,160,80,255], [35,165,75,128], [34,160,80,255],
+[46,160,80,64],  [40,160,86,1],   [7,8,9,0]
+```
+
+Required key[40,160,80], tolerance5. Derived Keyed3×2 RGB bytes identical, row-major output alpha `[0,0,255,64,1,0]`. First exact key and the ±5 corner clear; -6/+6 red and +6 blue miss. The already hidden7/8/9 stays exact. Nonmatched64/1 remain exact. Original Follower retains all24 original bytes and display/data; Main Sprite alone switches to `Keyed` full crop. Preserve its30×30 geometry/20,20 position; reset only main styling to tint identity/RGBmatrix null/alphaMask null/opacity1/normal blend for literal key acceptance. Existing normal/add controls continue to work with current pixels; no blend renderer change.
+
+## Host admission, snapshots and cold Open
+
+Call the required public helper BEFORE cloned-tree edits, canvas/candidate construction, registration, counters, status or swap. Preparation refusal retains complete accepted scene/tree/resources/pixels/hits/canonical document/identities, with getter0 and no candidate/GL allocation/draw before diagnostic observations. Compare accepted stable fields separately from GL diagnostic counters; do not mask document differences.
+
+On success construct a copied tree, resolve all three kinds, set derived full crop, register Atlas+Keyed in a fresh renderer, submit/render candidate, and acquire separate renderer-owned CPU snapshots BEFORE swap. Failed candidate is disposed and prior scene remains. Only successful adoption increments key preparation counter. The returned prepared pixels stay caller-owned; mutations after the ONE actual Key button result must not change renderer/host snapshots or later Save. Expose a narrow observation of that exact first physical-handler result if needed; never call helper a second time merely to test mutation.
+
+Visible generation1 default →2 Key adoption →3 fresh Open; edit/PNG do not increment host generation. Serialize accepted Scene29 and exactly referenced Atlas24+Keyed24. Cold Open stages saved assets on fresh renderer/tree; retain loaded Atlas (do not overwrite it with hardcoded default), add a missing default Atlas only where the existing default control contract needs it. Current Back/Sprite/Follower ID/kind/context/crop admission stays explicit. No key helper on Open, no inferred saved key/tolerance/profile or scheduler state. The file stores pixels, not the key rule. A public restored position edit moves Main Sprite to8,0; Follower stays55,20.
+
+Preserve entry disposed guard before Open canvas/stage and post-await guard that closes the staged renderer before binding/swap if disposed. No general competing-Open feature is added. Keep terminal CPU snapshots readable after Dispose; late physical pointer must be inert, controls disabled, repeated Dispose idempotent. No product/source/driver changes after accepted flow.
+
+## Lifecycle scope frozen before browser
+
+Expected ALL4 actual GLs: initial, Key candidate, fresh Open and public PNG export; textures1/2/2/2 respectively because Follower keeps Atlas referenced. EACH shader4/program2/buffer3/VAO2/FBO0; all created/deleted match/native is*live0/getError0/noLoss before page closure. No actual context may be omitted, including failed setup/candidate contexts.
+
+Native DOM callback EXPECTATION in the successful key-mode flow: three exact canvas pointerdown bindings (one per visible generation), eight renderer webglcontext callbacks (two per GL), four host diagnostic webglcontextlost callbacks (one per GL), and ten control callbacks (nine buttons including Key plus one JSON input). Total25 exact target/type/callback/capture identities. This classification is traced to existing sprite-blend.mjs15 (diagnostic callback),79–81 (pointer binding),108–110 (eight old buttons and JSON input), plus the new Key button; renderer.ts568–569 adds and890–891 removes its two callbacks per renderer. Public exportCanvasDocumentPNG in document.ts163–190 stages another renderer on the instrumented factory canvas and disposes it in finally, so its fourth GL and diagnostic listener are included. Existing anonymous diagnostic/control callbacks must be retained for their idempotent removal; all actual native identities inactive before closure. Keep all contexts audit-visible.25 is the planned successful population, not permission to omit an unexpected context/listener: retain every created target/identity and explain any count difference. Private tree-route subscriptions are a separate scope, not counted as native DOM identities; clear obsolete/terminal subscriptions or guard terminal routes without claiming a DOM count for them. Actual physical late-pointer safety is measured through the canvas binding.
+
+ONE public PNG decode uses one real ImageBitmap and one private2D scratch; close bitmap once/reset scratch0×0 in finally. Native Save/PNG Blob URLs each revoke once and their timers settle or are explicitly disposed before closing the page. No context-loss/performance/GC campaign. Root reviews source/probe/driver and freezes actual source/driver/hash inventory before any navigation.
+
+## Independent gates and ONE actual flow
+
+ONE Node22 affected build, current common check and scoped strict actual source host+explicit source/emitted-root required synchronous typings. ONE successful paired numerical probe. Independent oracle uses per-channel lower/upper interval membership, not provider maximum-distance math. Whole-byte cases include fixed24 literal, all8 ±5 corners and ±6 misses in each channel/direction, all256 source alpha values, tolerance0/255, black/white keys, thin/nonsquare/random input, no-match copy/source mutation/output isolation. Full asset/key/tolerance getter/refusal priority and four metadata guards; no indexed pixel-key scan/unrelated getter reads; typed-allocation0 on refusals; measured4096×64 source/output exact1MiB each/2MiB. Preserve first failures; do not rerun successful probes or completed flows.
+
+Actual mode flow on ONE page:
+
+1. Observe original Main/Follower source24. ONE physical Key button calls helper once. Assert derived literal24/source unchanged/originalFollower24; exact Scene29/three IDs/full crop; all128000 framebuffer bytes against independent pixel-centre nearest/premultiplied gray Back/transparent-clear oracle with tolerance2, and real pointer Sprite/Back/Follower routes for keyed holes/remaining pixels. Capture actual physical-handler prepared result and mutate its returned pixels; renderer/CPU document stay original literal. Valid malformed/key getter/oversized options refuse BEFORE any candidate/registration/draw; diagnostic reads are counted honestly, not called zero.
+2. ONE Save must fully RETURN; verify actual genuine file bytes/SHA/mtime/events/canonical48 referenced bytes before root approval. Only then use a SEPARATE physical JSON chooser and ONE upload. Fresh generation3 restores EVERY Scene29 field, Atlas24+Keyed24/IDs/context/fullcrop/canonical/file/frame/identities, helperOpen0. No duplicate upload, helper replay or inferred key rule.
+3. Restored public edit to8,0; ONE public PNG download, verify actual native bytes/header/SHA/mtime/events before decode. Public decoder/new bitmap/private2D readback must match ALL128000 premultiplied framebuffer bytes within2, using the independent full-frame oracle including areas outside gray Back. Return the readable screenshot; root views BEFORE terminal cleanup.
+4. Owned API Dispose, disabled controls, one late real canvas pointer and repeated Dispose; ALL4GL/25 native callback identities/source-route safety/bitmap/private2D/URL cleanup before page/browser/server closure. CPU Atlas/Keyed24+24 and canonical serialization remain exact after Dispose. Retain all raw logs/native artifacts/first failures and source/driver after hashes. No original normal/add/mask full producer replay, Source29 migration, packed/install/release/broaderRoot1254/674 acceptance is claimed.
+
+
 # Three independent Canvas2D natives and separate refusal correction (2026-10-11)
 
 Root and three transient workers implemented disjoint source/build/browser lanes concurrently. Existing ready #1425 was selected first. Functional Wiki541580a preceded direct1428/1429, authorfreeze536157df and claims6103664977/5178/5371 preceded code. Separate actual1425button cause defect was preserved, contractWiki d92f41ec preceded direct1435; exactfreeze00493797/claim6103952685 preceded correction code. Planner received only new1428/1429/1435 numbers/titles. Root reviewed source/probe/drivers before navigation, inspected every readable screenshot before terminal Dispose, verified every genuine downloaded artifact before separate physicalupload, made sole local native commits. No new permanentchat/model/cadence or productpush/PR/npm/install/pack/fullproducer/performanceGC/contextloss campaign.
