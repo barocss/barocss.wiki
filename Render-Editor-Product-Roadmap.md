@@ -1,5 +1,12 @@
 ## Continuous authoring flow and provider readiness — 2026-10-11
 
+### Two separate next authoring outcomes
+
+- [#1443 native body gizmos](https://github.com/barocss/barocss/issues/1443) composes display-pose gestures with existing global lighting/history/files. It excludes new light objects and preserves native CAD geometry.
+- [#1445 authored light objects](Render-Editor-Authored-Light-Objects-Plan) requires stable IDs, Add/Edit/Remove, at least two independently rendered directional lights, selection/history and complete versioned Save/fresh Open. GPU/Viewer typed catalog/frame/program/accepted-state subtasks are missing dependencies. Point and spot lights retain named position/attenuation/cone/transform/render/file stages. Global strength editing does not close this requirement.
+
+Both follow existing #1029/#1049; authors select ready work. No dates, new provider availability or graphics proof is implied. Original denied target gates remain; currentCPU/adopted code and real rendered/editor completion stay separate.
+
 Existing #1029/#1049 track selection→gizmo→light authoring→Save/fresh Open as one compatible app workflow. Actual Source1/SDF gizmos #1242/#1306 remain accepted; NativeCanvas native material/light/camera/files remain a separate accepted route. No current combined completion is inferred from these separate receipts. Preserve existing gestures and freeze the native display-pose bridge, authored light identities/profile/versioning and complete file authority before widening the app. Existing singleton ambient/directional values are not a multi-light object catalog.
 
 GPU #1432 material grammar `ee28a1a7` and #1434 original-Surface normalized UV01 geometry `771ba2e1` are adopted; #1439 CPU binding is active. Real compatible frame/attribute/program rendering with material pixels and lifetime must qualify before this Editor consumes it. Do not cast the new IR into a legacy binding. #1236 V3 eight-primitive CPU/files are adopted `4b4112ff`; rendered V3 remains separately required. Root roadmap audit ran no new browser or build and leaves original first-mount denial intact.
