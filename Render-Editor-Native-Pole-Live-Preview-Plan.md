@@ -41,3 +41,8 @@ Actual IAB3/tab72/52139 normal desktop: physical genuine43 Open, U2V2/X capture 
 Immutable manifest `/Users/user/.barocss-ai/v3/render-editor-native-pole-preview/handoff-5b726664.json` SHA256 `5adb51d4604cc829df2a6a8219aea365ca40ea639eec3b2089b6e677d92bd672`:10blobs/45artifacts/867compiled files. completion.md and browser/during.jpg/final.jpg beside it. Publication ordering error and two concurrent Wiki push refusals before code recorded6108908906/publication-order.json; third normal rebase/push6fc459e succeeded before product edits, no force/silent rewrite.
 
 Native scope closed; exact local Integration adoption/current Root qualification separate under #674. No general mesh topology, occlusion/pole-on-surface certification, animation, authored multi-Light, shader-material preview1507, new backend, Blender parity, broad1254/674 or release claim. Next independent bounded requirement: live qualified material preview/cancel through the same ownership boundary, keeping portable material files separate from whole-scene authority. User67-72 tabs/livehosts retained. Product not pushed.
+
+
+## Exact local adoption — 2026-10-11
+
+Fixed local adoption independently verified at `d62cde2fec31c73ec70257b908c72a7e4b5779dd`: all 10 native `5b72666472d5ae1611389cdee092d873a158f79b` blobs and exact aggregate path delta match. Receipt `/Users/user/.barocss-ai/v3/render-editor-native-pole-preview/actual-adoption-d62cde2f.json`. Local code availability confirmed; current Root build/UI/file/global qualification remains separate under #674. Native immutable manifest, actual files/screens and previous publication errors remain unchanged.
