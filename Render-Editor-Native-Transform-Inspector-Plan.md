@@ -40,3 +40,11 @@ Actual same Canvas: clickB -> raw invalid Position/Scale and refused provider va
 ## Implicit identity zero precision
 
 Before first build, clarify the existing zero/no-op rule: only when current poses[] is empty identity intent, numeric+0/-0 translations with unit scale are the same zero edit and leave[] unchanged. Explicit authored poses continue Object.is comparisons and preserve edited versus unedited signed zeros. UI lexical -0 remains during same-value correction because resetEpoch does not change; no silent authored pose rewrite occurs.
+
+## Native author completion1471
+
+Exact nativec4e7846c -> 90a1f7b7cea657ec51360a30b5258b1b8ae1cce6, onecommit/elevenapp-onlypaths. Five dependency builds0; firstsource/emitted/cold0 (344source/0dist vs0source/225dist/global5reads0). FirstappTS2352 intentionalmalformedfixturecast preserved; type-onlyunknownboundaryrepair andapp0, passedruntimegatesnotreplayed. Authenticstructural-valid B X overwrite1e-50 refusedactualCPUpreflight andactualGUI with RangeError 'Native Surface coordinate underflows in Float32 display'; raw/lastvaliddraft/applied/history retained.
+
+ActualsameCanvas CUAtab61/52117 normaldesktop: Bclick -> incompletePosition/Scale0/rawguards/saveApplyrefused -> valid0900.0same-numbercorrectionkeepslexical/epoch -> realF32refusal/Helprawkept -> numericPosition[1050,-25,80]/Scale[1.2,.8,1.1]+Bmaterial.5+light.65/.35 staged, ONEApply2/wholeUndo3/Redo4 -> genuineFIRST4/5281B/e375ecc8d42d44a16c844047abdca11de61d46a9d1c5880d4fc2225f7a15ecb2 -> physicalOpen/reset -> numeric[1120,-35,95]/[1.3,.9,1.15]+material.35+light.6/.4 ONEApply5 -> genuineSECOND5/5281B/7c82c04663a3e47dbacb63246c7c2fda21f5f45ad18baf24737f33b6341649b0. ExplicitDiscard1200→1120 resetsraw/epoch7withoutrev/history. Originalsource/TEN/q/Apose/material/camera verifiedactualemittedfiles+freshFIRSTchild0. Consolewarn/errors0,noresponsive.
+
+Evidence /Users/user/.barocss-ai/v3/render-editor-native-transform-fields/report.md/completion.json; immutablehandoff-90a1f7b7.json SHA564b9fe87c8516b6f20429ec4b82cdf0cf6b6b274a8c740e0ba969b4e1cb240a (46artifacts/11compiledapp). Nativeauthorcomplete, soleIntegrationadoption/integratedvalidation pending; Source1332/Light1445/genericgraphics/nativeUV/topology/animation/fullRoot resources-loss-parity/publication remainseparate.
