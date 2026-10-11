@@ -37,3 +37,30 @@ Agents are not alone; do not revert peers. Helpers do not build/run GUI/commit/r
 Actual normal desktop new production NativeCreate→physical Open user31. Select the imported body, Frame selected button/F gives real posed native-bound camera; F/ShiftF and Frame all change local camera only. Show Source, type invalid fragment, hide; selected/all framing preserve exact raw and accepted/history. Cancel/Discard explicit recovery, local Help blocks shortcuts. No random background drag over projected handles. All label and Pivot:Object origin are visibly readable in Scale mode after Frame all. Physical SaveFIRST same31 must preserve whole original file bytes; physical OpenFIRST clears history and keeps original source/TEN/q/nonuniform scale/material/light/authored camera. Actual re-edit one supported material parameter/Apply→SECOND next real revision; physical files qualified through actual public Native codec/appearance with exact allowed delta and first failures retained. No user session mutation except its initial preservation Save.
 
 Focused CPU source/emitted public maps: real Native preparation/source metadata plus explicitly declared Viewer-state model (not graphics) checks selected request, display-vs-original namespace, native-vs-outer revision, allten-pin stale/ref/doc/source/material/visibility refusals, ordinary raw admission, pose/unavailable refusal and no input mutation. This is meaningful frame-target protocol verification, separate from actual Viewer bounds/GUI. Preserve original source1/native graphics denial, animation/mesh/light/full1048_1049/current1254/674/parity/publication gaps.
+
+
+---
+
+# Native selected framing and pivot clarity — #1531
+
+Native verified at6ab32d15 after7ad70eb8f3b1c2c8198071ee30ca75f3bb23ac9d. One clean eight-path commit on codex/render-editor-frame-selected. Sole Integration adoption/current integrated acceptance remain separate.
+
+Native F/Frame selected uses actual Viewer.fitNativeDocumentBody after original source/document/TEN10/display namespace/material/visibility/owner/camera/Canvas checks. Native Shift+F/Frame all fits all. Both change local camera only and retain ordinary raw. All replaces the ambiguous uniform Scale glyph; actual uniform key, anchor, hit/derivation remain. Pivot:Object origin is visible. No pivot math or geometry is changed; geometry framing can leave an offset original origin/handles outside the view.
+
+## Executed evidence
+
+Fresh own Node22 GPU/CAD/Interop/Viewer FIRST builds0; SDK FIRST failed2 because copied installed workspace links lacked cad-interop/viewer. First log retained; only own ignored @barocss symlinks repaired, SDK repair1 passed0. No source/manifest/lock/install repair. App FIRST build0. Existing upstream client-directive warnings remain.
+
+Focused metadata protocol FIRST source376/dist0 and emitted0/dist239 passed;24refusals, getters0, browser globals0. Real public Native metadata/host with explicitly declared Viewer-state CPU model verifies native4 versus outer31, display namespace versus original Model, every TEN pin/stale Source/ref/document/material/visibility/pose/unavailable association and ordinary corrective drafts. This does not execute Viewer fit or certify graphics.
+
+Actual IAB3/tab68/52131 desktop flow: physical preserved user31 Open, selected imported body button/F gives same actual posed native-bound camera; ShiftF gives distinct whole-scene camera. Authored document31 is unchanged. Invalid @shader fragment stays exact after hiding and both framings; explicit Discard restores. Local transform Help blocks ShiftF. All and Pivot:Object origin visibly readable. No random pointer drag or responsive/viewport override. Existing user67/52129 remains untouched except its preservation Save.
+
+User file/FIRST are7370B/revision31/SHA256c58c0de3edae6604ac8b1f0d93dc77de9ee789ccaeea8480fb31ecefe62ef0b6, byte-exact. Physical user31: /Users/user/Downloads/first.native-scene (10).json. Physical FIRST31: /Users/user/Downloads/user.native-scene.json. FIRST physical Open resets history/restores authored camera. One imported-body amount.45→.5 scene Apply32, genuine SECOND7369B/revision32/SHA256dd78ae8b7c44ca7116ee73dec95ced349352621e3228ac0314768f0dd099ebb6; physical /Users/user/Downloads/first.native-scene (11).json.
+
+Actual emitted public codec/appearance file verifier FIRST passed. Whole object comparison allows only selected amount/nestedmaterialrev/outerrev32. Original Source/TEN/assets/all poses/quaternions/nonuniform scales/other materials/light/authored camera/-0 retained. Camera framing/layout/pivot label are excluded from files. Browser warnings/errors0. Screenshot final.jpg and selected.jpg are actual views, not RGB/framebuffer certificates.
+
+Artifacts: before-code, toolchain-repair-1, build logs, source-first/emitted-first/files-first receipts/metafiles/actual bundles, browser/receipt.json/framing.json/raw-and-help.json/user-state-before.json/open-state.json/final-state.json/final-dom.txt/console.json/genuine three files/selected.jpg/final.jpg.
+
+First Wiki push non-FF and premature Issue creation are recorded in6107942661; no Wiki-first claim. Exact contract was actually published d987d73 BEFORE product code. Normal rebase/push preserved concurrent writers. Old Source picking/graphics denial, general mesh/topology/animation/light entities/UV/resource/current1254/674/full1048_1049/parity/publication remain separate. No current integrated/global gate replay. Next ready pivot follow-up can use actual public CAD bounds center with explicit rotation/scale translation compensation; static feasibility is not its implementation.
+
+Immutable handoff-6ab32d15.json SHA256be41c4c8bdd8e8177924af67507bde62e368cb2fbb101b36c03b1507afa64e60.
