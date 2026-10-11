@@ -412,7 +412,7 @@ and matching commit/Save. Resource requests3, Saves2, source/page errors0. #1459
 scoped result. Compiler v0 schema and emitted bytes are unchanged. CSS-only artifact identity is a
 separate contract question; global1254/674 and publication remain separate.
 
-### CSS-only artifact identity — cross-owner #1460 contract decision open
+### CSS-only artifact identity — #1460 contract agreed, Compiler native ready
 
 [Issue #1460](https://github.com/barocss/barocss/issues/1460) records one actual Chrome probe using
 the adopted Runtime source at`f06bdeca` and the #1422 emitted Compiler bundle. The host prepared red
@@ -420,9 +420,21 @@ CSS for a first stream and blue CSS for a second valid stream with the same modu
 digest. Runtime reused the same iframe, made one resource call total, and the second visible frame
 remained red; source/page errors0. The local probe/result hashes and exact limits are in the Issue.
 This demonstrates that the current v0 record cannot signal CSS-only presentation changes during
-same-frame reuse. It does not show current Compiler CSS drift or a production exploit. Compiler and
-Runtime owners must agree on a versioned artifact/CSS identity and compatibility rule before either
-lane edits the frozen v0 schema. No product fix, serial adoption or global acceptance is claimed.
+same-frame reuse. It does not show current Compiler CSS drift or a production exploit.
+[The cross-owner contract](https://github.com/barocss/barocss/issues/1460#issuecomment-6105420115)
+uses an opt-in version2 artifact/module/commit `cssDigest = SHA256(UTF-8(css))`, preserves the exact
+version1 wire shape, revalidates version1 CSS before same-frame reuse, and carries last accepted
+bridge state into a CSS-only new frame. Cancel/error restores the old committed frame; matching
+commit, EOF and mount still gate Save.
+
+[Compiler native commit `517d985212abd2759bc3ea870372f3d992e3389d`](https://github.com/barocss/barocss/issues/1460#issuecomment-6105449603)
+adds the opt-in version2 output and declaration in owned package/example paths from fixed parent
+`705ea16d17d23492900b92b3ff1e19e07125ef01`. Default output retains exact version1 fields.
+One Node22 emitted build, staged public consumer, strict TypeScript consumer and actual Chrome155
+Compiler example passed. The same source yielded JS digest `1b26d5a2...`/214234 bytes and CSS digest
+`308cea3b...`/494 bytes; page errors0. This is Compiler-only native evidence. Next: Runtime-owned
+legacy revalidation and CSS-aware remount, then serial Integration adoption and one combined red-to-blue
+browser flow with state, cancel and Save. Those results and global #1254/#674 acceptance are pending.
 
 ### Stream JSONL duplicate-member refusal — #1420 adopted
 
