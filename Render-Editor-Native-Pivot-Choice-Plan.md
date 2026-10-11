@@ -72,3 +72,8 @@ Artifacts: before-code, retained-dependency-dist, FIRST SDK/App/final-flow-types
 Original graphics denials/general mesh/topology/animation/light/UV/resource/current1254/674/full1048_1049/parity/publication remain separate. This is real Native pivot authoring on the qualified Surface route, not full Blender parity. Parent1531 actual c3b83f6c has eight exact blobs/path delta independently verified outside its immutable manifest. Current child still awaits sole adoption.
 
 Immutable handoff-5f74d78a.json SHA256da7ee5f7e14517bcc3070419d15b86c6e7cdc510c564c4a0b66968f08d4ae24d.
+
+
+## Exact local adoption independently verified — 2026-10-11
+
+Author inspected fixed local `82ac4c4d356d9d4c4d22640c51c0869848b12ecb` for native `5f74d78a5a3a71651383948b9ad2fd85e86cca86`: all 9 native path blobs and exact aggregate path delta match. Receipt `/Users/user/.barocss-ai/v3/render-editor-native-pivot/actual-adoption-82ac4c4d.json`. Code is available locally. This fixed-commit audit is not a current Root UI/build/recovery pass; #674 remains separate. Original immutable native manifest and prior failures are unchanged.
