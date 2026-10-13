@@ -1,3 +1,16 @@
+## Verified Light delivery checkpoint — 2026-10-13, 10:48 UTC
+
+This checkpoint supersedes older pending-status wording; the complete roadmap and historical evidence below are preserved. Core workflow software, source adoption, public documentation and physical GPU/file acceptance remain distinct.
+
+- [#1734 Duplicate and Remove bodies in Light](https://github.com/barocss/barocss/issues/1734) is CLOSED. Adopted [59232cc621a8a7851e578d1891ffcd7f931cfc54](https://github.com/barocss/barocss/commit/59232cc621a8a7851e578d1891ffcd7f931cfc54); [exact CI 38376080393 SUCCESS](https://github.com/barocss/barocss/actions/runs/38376080393). This software milestone does not close the separate physical GPU, pointer or file-dialog gates.
+- [#1789 Light command guide and limits](https://github.com/barocss/barocss/issues/1789) is CLOSED. Two reviewed documentation pages adopted at [0f38e43b9962d57c860dc993126b9e765d667907](https://github.com/barocss/barocss/commit/0f38e43b9962d57c860dc993126b9e765d667907). The [delivery receipt](https://github.com/barocss/barocss/issues/1789#issuecomment-6143294944) records source and public Manual completion.
+- [#1809 original CAD Surface files in Light](https://github.com/barocss/barocss/issues/1809) remains OPEN and not adopted. The bounded workflow preserves original source, real Surface choice, selected accepted material, owned async scene/history transactions and existing capacity/refusal rules. Prior-base qualification and a targeted current-base supplement are reported; one full current-base run ended with unexplained SIGKILL. A complete current-base pass, adopted source and physical acceptance are not claimed.
+- Screen QA is stopped and GPU-environment research deferred at the owner's direction. No new screen, physical GPU, actual file-dialog or pixel proof is inferred from controlled React/CPU/source checks.
+
+The delivered [Manual](https://barocss.github.io/manual/packages/render-editor/guides.html#duplicate-or-remove-a-body) uses immutable source [67a5636c0005858b399144785e3d98e60c5a9e9a](https://github.com/barocss/barocss/commit/67a5636c0005858b399144785e3d98e60c5a9e9a), [Manual run 38381223465 SUCCESS](https://github.com/barocss/manual/actions/runs/38381223465). Exact artifact verification records 82 public assets, 26 downloads and 115 built crosslinks. The [limits section](https://barocss.github.io/manual/packages/render-editor/limits.html#body-duplicate-and-remove-limits) was also delivered. [#1811](https://github.com/barocss/barocss/issues/1811) route-checker correction is CLOSED at [502aeb47](https://github.com/barocss/barocss/commit/502aeb47df601b3d3d569b23240e9c9abbdc6570), [CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38381947031); the prior [Manual run 38380199475 FAILURE](https://github.com/barocss/manual/actions/runs/38380199475) remains recorded. [#1712 current-develop manifest parity](https://github.com/barocss/barocss/issues/1712) remains OPEN. The qualified snapshot is not relabelled moving develop.
+
+---
+
 ## Light workbench delivery and core workflow gates — 2026-10-13
 
 This update reconciles actual develop, issue states and CI while preserving #1048/#1049, Core Editing v1 and the earlier evidence below. It supersedes stale current-status text only. See [3D Library Progress](3D-Library-Progress) for the exact cross-package snapshot.
