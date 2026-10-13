@@ -1,3 +1,11 @@
+## Directional Light physical checkpoint link — 2026-10-13, 13:17 UTC
+
+The owner-requested Execute Tester checkpoint is linked separately from the older stopped cloud QA below. [Existing #1861 receipt](https://github.com/barocss/barocss/issues/1861#issuecomment-6146013277) and [public GPU QA report](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13) record real WebGPU on pinned develop `31ad07d5234326bf68b937c070000e94d2c45501`: directional Light Add Surface → Frame → original U0/V0 Z −700 to −600 mm → visible Undo/Redo, with WebGPU ready. Accepted JSON reopened through controlled confirmation; three earlier automated Open attempts reported `STALE_CANDIDATE`.
+
+Ordinary file chooser/confirmation and full #1809 material-copy semantics remain unproven by that checkpoint. It does not test later Reset transform #1881, source export #1901, or current develop. See the bounded [#1809 linkage](https://github.com/barocss/barocss/issues/1809#issuecomment-6146395477) and [#1048 roadmap linkage](https://github.com/barocss/barocss/issues/1048#issuecomment-6146397801). Separately, [#1809 software adoption and descendant CI acceptance](https://github.com/barocss/barocss/issues/1809#issuecomment-6144248939) supersede its older pending-status text below. Historical failures and broader physical file/recovery gates are preserved.
+
+---
+
 ## Verified Light delivery checkpoint — 2026-10-13, 10:48 UTC
 
 This checkpoint supersedes older pending-status wording; the complete roadmap and historical evidence below are preserved. Core workflow software, source adoption, public documentation and physical GPU/file acceptance remain distinct.
