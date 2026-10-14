@@ -1,0 +1,35 @@
+- generic [ref=e1]:
+  - heading "Import and edit SVG elliptical edges" [level=1] [ref=e2]
+  - paragraph [ref=e3]: Import a bounded SVG, edit its approximate cubic controls, and save an editable document.
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - text: Import SVG
+      - button "Import SVG" [ref=e6]
+    - button "Edit curve" [ref=e7]
+    - button "Check sample draft refusals" [active] [ref=e8]
+    - button "Save document" [ref=e9]
+    - button "Open document" [ref=e10]
+    - button "Dispose" [ref=e11]
+  - region "Cubic control editor" [ref=e12]:
+    - generic [ref=e13]:
+      - text: Path
+      - combobox "Path" [ref=e14]:
+        - option "Polygon" [selected]
+    - generic [ref=e15]:
+      - text: Cubic command
+      - combobox "Cubic command" [disabled] [ref=e16]
+    - generic [ref=e17]:
+      - text: Control
+      - combobox "Control" [disabled] [ref=e18]:
+        - option "C1" [selected]
+        - option "C2"
+    - generic [ref=e19]:
+      - text: X
+      - spinbutton "X" [disabled] [ref=e20]
+    - generic [ref=e21]:
+      - text: "Y"
+      - spinbutton "Y" [disabled] [ref=e22]
+    - button "Apply control" [disabled] [ref=e23]
+  - status [ref=e24]: Operation refused
+  - generic "Editable normalized SVG arc Scene" [ref=e27]
+  - generic [ref=e26]: "{ \"generation\": 2, \"scene\": { \"version\": 29, \"unit\": \"logical-px\", \"contextId\": \"PolygonBoard\", \"nodes\": [ { \"kind\": \"frame\", \"id\": \"SvgViewport1\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"visible\": true, \"alpha\": 1, \"hitMode\": \"auto\", \"width\": 600, \"height\": 300, \"fill\": [ 0, 0, 0, 0 ], \"clip\": true, \"children\": [ { \"kind\": \"group\", \"id\": \"SvgViewBox1\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"visible\": true, \"alpha\": 1, \"hitMode\": \"auto\", \"children\": [ { \"kind\": \"path\", \"id\": \"Polygon\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"visible\": true, \"alpha\": 1, \"hitMode\": \"auto\", \"commands\": [ { \"kind\": \"M\", \"x\": 110, \"y\": 70 }, { \"kind\": \"L\", \"x\": 250, \"y\": 45 }, { \"kind\": \"L\", \"x\": 340, \"y\": 160 }, { \"kind\": \"L\", \"x\": 190, \"y\": 240 }, { \"kind\": \"L\", \"x\": 80, \"y\": 160 }, { \"kind\": \"Z\" } ], \"fill\": { \"color\": [ 0.1568627450980392, 0.6274509803921569, 0.47058823529411764, 1 ], \"rule\": \"nonzero\" } } ] } ] } ] }, \"canonical\": \"{\\\"version\\\":29,\\\"unit\\\":\\\"logical-px\\\",\\\"contextId\\\":\\\"PolygonBoard\\\",\\\"nodes\\\":[{\\\"kind\\\":\\\"frame\\\",\\\"id\\\":\\\"SvgViewport1\\\",\\\"layer\\\":0,\\\"transform\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"width\\\":600,\\\"height\\\":300,\\\"fill\\\":[0,0,0,0],\\\"clip\\\":true,\\\"children\\\":[{\\\"kind\\\":\\\"group\\\",\\\"id\\\":\\\"SvgViewBox1\\\",\\\"layer\\\":0,\\\"transform\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"children\\\":[{\\\"kind\\\":\\\"path\\\",\\\"id\\\":\\\"Polygon\\\",\\\"layer\\\":0,\\\"transform\\\":{\\\"x\\\":0,\\\"y\\\":0,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"commands\\\":[{\\\"kind\\\":\\\"M\\\",\\\"x\\\":110,\\\"y\\\":70},{\\\"kind\\\":\\\"L\\\",\\\"x\\\":250,\\\"y\\\":45},{\\\"kind\\\":\\\"L\\\",\\\"x\\\":340,\\\"y\\\":160},{\\\"kind\\\":\\\"L\\\",\\\"x\\\":190,\\\"y\\\":240},{\\\"kind\\\":\\\"L\\\",\\\"x\\\":80,\\\"y\\\":160},{\\\"kind\\\":\\\"Z\\\"}],\\\"fill\\\":{\\\"color\\\":[0.1568627450980392,0.6274509803921569,0.47058823529411764,1],\\\"rule\\\":\\\"nonzero\\\"}}]}]}]}\", \"source5\": { \"version\": 5, \"unit\": \"logical-px\", \"contextId\": \"PolygonBoard\", \"nodes\": [ { \"kind\": \"frame\", \"id\": \"SvgViewport1\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"width\": 600, \"height\": 300, \"fill\": [ 0, 0, 0, 0 ], \"clip\": true, \"children\": [ { \"kind\": \"group\", \"id\": \"SvgViewBox1\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"children\": [ { \"kind\": \"path\", \"id\": \"Polygon\", \"layer\": 0, \"transform\": { \"x\": 0, \"y\": 0, \"scaleX\": 1, \"scaleY\": 1, \"rotation\": 0 }, \"commands\": [ { \"kind\": \"M\", \"x\": 110, \"y\": 70 }, { \"kind\": \"L\", \"x\": 250, \"y\": 45 }, { \"kind\": \"L\", \"x\": 340, \"y\": 160 }, { \"kind\": \"L\", \"x\": 190, \"y\": 240 }, { \"kind\": \"L\", \"x\": 80, \"y\": 160 }, { \"kind\": \"Z\" } ], \"fill\": { \"color\": [ 0.1568627450980392, 0.6274509803921569, 0.47058823529411764, 1 ], \"rule\": \"nonzero\" } } ] } ] } ] }, \"diagnostics\": { \"viewport\": { \"width\": 600, \"height\": 300 }, \"viewBox\": { \"x\": 0, \"y\": 0, \"width\": 600, \"height\": 300 }, \"generatedIds\": [ \"SvgViewBox1\", \"SvgViewport1\" ], \"pathIds\": [ \"Polygon\" ], \"groupIds\": [] }, \"sourceText\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" id=\\\"PolygonBoard\\\" width=\\\"600\\\" height=\\\"300\\\" viewBox=\\\"0 0 600 300\\\">\\n <path id=\\\"Polygon\\\" fill=\\\"#28a078\\\" d=\\\"M 110 70 L 250 45 L 340 160 L 190 240 L 80 160 Z\\\"/>\\n</svg>\\n\", \"ids\": [ \"SvgViewport1\", \"SvgViewBox1\", \"Polygon\" ], \"pointers\": [], \"routes\": [], \"disposed\": false, \"busy\": false, \"counts\": { \"imports\": 1, \"svgUploads\": 1, \"jsonUploads\": 0, \"edits\": 0, \"saves\": 0, \"opens\": 0, \"candidates\": 2, \"accepted\": 2, \"disposes\": 1, \"binds\": 2, \"unbinds\": 1, \"subscriptions\": 2, \"subscriptionsRemoved\": 1 }, \"failure\": { \"code\": \"UNSUPPORTED_FEATURE\", \"message\": \"Canvas2DError: Sample draft check requires all three original SVG replacement patterns\" }, \"refusals\": [], \"PNG\": 0 }"

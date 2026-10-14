@@ -1,0 +1,42 @@
+{
+  "issue": 1567,
+  "developCommit": "a82d8a994d7c40fcd474b7f0a365a7c9aaa8f9dd",
+  "sourceFile": "packages/barocss-canvas2d/consumer/evidence/svg-draft-applicability/source.svg",
+  "sourceSha256": "618a7595e5069c439bcc93adbea7cbd0fb69e0bd531c2ad33f93f042a9b9dc5f",
+  "browser": "Chromium 155.0.0.0, headed Playwright CLI, macOS",
+  "graphics": "WebGL 2.0 (OpenGL ES 3.0 Chromium), ANGLE Metal Renderer: Apple M3 Max",
+  "route": "http://127.0.0.1:8767/examples/canvas2d-scene/svg-v5.html?arcs=1",
+  "flow": "Native SVG file chooser uploaded the supported Polygon fixture; the visible Check sample draft refusals button was clicked once; a screenshot was taken before Dispose.",
+  "acceptedBefore": {
+    "sceneVersion": 29,
+    "contextId": "PolygonBoard",
+    "ids": ["SvgViewport1", "SvgViewBox1", "Polygon"],
+    "sourceBytes": 204,
+    "frameBytes": 2880000,
+    "counts": {"imports": 1, "svgUploads": 1, "candidates": 2, "accepted": 2, "disposes": 1, "binds": 2, "unbinds": 1, "subscriptions": 2, "subscriptionsRemoved": 1}
+  },
+  "refusal": {
+    "status": "Operation refused",
+    "code": "UNSUPPORTED_FEATURE",
+    "message": "Sample draft check requires all three original SVG replacement patterns",
+    "sceneCanonicalSourceDiagnosticsIdsFieldsGenerationAndRefusalRowsUnchanged": true,
+    "treeRendererCanvasIdentitiesUnchanged": true,
+    "frameByteDifferences": 0,
+    "observedOperationCalls": {"DOMParser.parseFromString": 0, "HTMLCanvasElement.getContext": 0, "WebGL2CreateDrawRead": 0},
+    "countsUnchanged": true
+  },
+  "teardown": {
+    "status": "Disposed",
+    "disposed": true,
+    "allControlsDisabled": true,
+    "counts": {"imports": 1, "svgUploads": 1, "candidates": 2, "accepted": 2, "disposes": 2, "binds": 2, "unbinds": 2, "subscriptions": 2, "subscriptionsRemoved": 2}
+  },
+  "screenshot": "refusal-before-dispose.png",
+  "screenshotSha256": "9faaf3e27b06acf2fc96290335d8eabf2537cf313ed912a4b6076884ba857ad7",
+  "console": "Only the unrelated favicon.ico HTTP 404; no application console error or warning.",
+  "firstFailures": [
+    "The first Playwright CLI open attempt failed because zsh expanded the unquoted URL question mark; the URL was quoted for the next attempt.",
+    "The next attempt used the host Node 18/npm combination and failed in npm tar/read-entry.js before browser launch; Node 22.22.0 was selected and the headed browser opened."
+  ],
+  "limits": "The original applicable draft recipes were not rerun. This flow did not test Save/Open, hardware resource reclamation, or other Canvas2D issues."
+}
