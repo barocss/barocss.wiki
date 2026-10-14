@@ -1,0 +1,44 @@
+[
+  {
+    "path": "apps/render-editor/src/material-app.tsx",
+    "expected": "4128909d4f28ab4c4a392c820f74bd716d345f47583ea2c0102e7d20b69244c3",
+    "actual": "4128909d4f28ab4c4a392c820f74bd716d345f47583ea2c0102e7d20b69244c3",
+    "match": true
+  },
+  {
+    "path": "apps/render-editor/src/native-scene-host.ts",
+    "expected": "e95a9f744ebf679428acb18a6f7d292a338684548c2dbb0b9ebb63a22e1753ae",
+    "actual": "e95a9f744ebf679428acb18a6f7d292a338684548c2dbb0b9ebb63a22e1753ae",
+    "match": true
+  },
+  {
+    "path": "apps/render-editor/src/material-preview.tsx",
+    "expected": "04c1f2ca4fb1a8891febbfd251bbe84ad3719543905025ad7f7c5a0ae3ac4868",
+    "actual": "04c1f2ca4fb1a8891febbfd251bbe84ad3719543905025ad7f7c5a0ae3ac4868",
+    "match": true
+  },
+  {
+    "path": "packages/barocss-render-editor/src/material-document.ts",
+    "expected": "7da181cb516ecb74e21c682bc02dbbc328aaf2053b61b55da0f384cd638f0459",
+    "actual": "7da181cb516ecb74e21c682bc02dbbc328aaf2053b61b55da0f384cd638f0459",
+    "match": true
+  },
+  {
+    "path": "packages/barocss-render-editor/src/material-session.ts",
+    "expected": "81278af311dfe39c7e232fd5ef54deee6cbad675623d0eaadb97130dda901ab9",
+    "actual": "81278af311dfe39c7e232fd5ef54deee6cbad675623d0eaadb97130dda901ab9",
+    "match": true
+  },
+  {
+    "path": "apps/render-editor/README.md",
+    "expected": "5054e583f95cfe5f1b26220b850b6165f52f9ddc626c769a84da30ec19d813a3",
+    "actual": "5054e583f95cfe5f1b26220b850b6165f52f9ddc626c769a84da30ec19d813a3",
+    "match": true
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "expected": "948568f276c272b9aa93a2bec47b9c580a698c97520defd89f412003065db919",
+    "actual": "948568f276c272b9aa93a2bec47b9c580a698c97520defd89f412003065db919",
+    "match": true
+  }
+]

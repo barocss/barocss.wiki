@@ -1,0 +1,38 @@
+{
+  "diff-since-physical.txt": {
+    "bytes": 976,
+    "sha256": "4d69e034dce8d61c103cec428e1b273202c56374ec6217839f9f7d85e0cd22c4"
+  },
+  "harness-first-failure.txt": {
+    "bytes": 403,
+    "sha256": "d98eae86e0f4cfbcfb60c18a65c10c9c1516c77a1409951ca52f4aa0af0a1634"
+  },
+  "head.txt": {
+    "bytes": 41,
+    "sha256": "306a04f3cc2d4e7dc1c497ffac1106921fa9da8f6321bb1dfccc2c82b0ca31e9"
+  },
+  "pixel-comparison.json": {
+    "bytes": 1179,
+    "sha256": "7bcf67e673b95d01bd456ddd2475685c88fdf9104bb799caba78b20e6688e2d2"
+  },
+  "provenance-match.json": {
+    "bytes": 1742,
+    "sha256": "fdee596e94fb9356c7195eb0a0492933ef7b9ebf93df595c0207c8e254eb11c9"
+  },
+  "receipt.json": {
+    "bytes": 11731,
+    "sha256": "4741715caea42911e201bcc794eeb7191fb52e40f14b4f6f3078c3e14befee09"
+  },
+  "source-provenance.json": {
+    "bytes": 1529,
+    "sha256": "4fe19c1696e4d8c8ed0b21805acde799476bd215b9a8f8dfcd9e1b6b86979f9f"
+  },
+  "verification-summary.json": {
+    "bytes": 1120,
+    "sha256": "a3e693603e56df15fea8071b0795f86c75f1b4fe4188438bf085d10c8d9daf2b"
+  },
+  "verification.json": {
+    "bytes": 2752,
+    "sha256": "9ecf7ee26e365387ba14922a4c8f2ad852dee3fb9aa97b80cb2ca955f484a7bd"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "latestDevelop": "96356fc44a2a4f0a65a3ef3e3333920bd938e1b7",
+  "physicalEvidenceSource": "78e84bf55391cc82b9552b3bec84559a2be388bf",
+  "physicalEvidenceApplies": true,
+  "reason": "All physical evidence source files listed in source-provenance.json match byte-for-byte on latest develop.",
+  "rerunCommands": [
+    "pnpm --filter @barocss/render-editor type-check",
+    "pnpm --filter @barocss/render-editor build:library",
+    "pnpm --filter @barocss/render-editor-app build",
+    "node apps/render-editor/native-material-preview-ci.mjs",
+    "bundled apps/render-editor/src/native-material-transfer-flow.ts with esbuild and called runNativeMaterialTransferFlow",
+    "bundled apps/render-editor/src/native-material-transfer-ui-flow.tsx with jsdom and called runNativeMaterialTransferUiFlow"
+  ],
+  "rerunStatus": "PASS",
+  "knownBuildWarnings": ["Vite/Rolldown module-level 'use client' directive warnings", "large chunk warning"],
+  "transientFirstFailure": "One jsdom UI replay first failed at Add cancellation focus; immediate rerun of the same source and command shape passed. Product code was not changed."
+}
