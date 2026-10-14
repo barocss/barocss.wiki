@@ -1,0 +1,77 @@
+{
+  "issue": "https://github.com/barocss/barocss/issues/1284",
+  "scope": "Physical Canvas2D crop refusal and retention only; no Save/Open file acceptance claimed",
+  "source": {
+    "developSha": "ec7b5cd8517ee4510730192e0e6086a86e1d82af",
+    "page": "packages/barocss-canvas2d/consumer/sprite-crop.html",
+    "consumer": "packages/barocss-canvas2d/consumer/sprite-crop.mjs",
+    "build": "pnpm --filter @barocss/canvas2d build:library PASS on Node 22"
+  },
+  "environment": {
+    "browser": "headed Chromium 155.0.0.0",
+    "graphics": "WebGL2 ANGLE Metal Apple M3 Max",
+    "localhostPort": 8784
+  },
+  "baseline": {
+    "status": "Ready with red source cell",
+    "canonicalDocumentBytes": 1121,
+    "canonicalDocumentSha256": "a18bed31b5bcdd1fe0f1b508d09d2025f9d83f6e2402084bd739be0077c79fbd",
+    "wholeFrameBytes": 307200,
+    "atlasAssetBytes": 16,
+    "treeIds": ["Team", "Back", "Sprite"],
+    "glCalls": {"draw": 2, "read": 11}
+  },
+  "physicalClicks": [
+    {
+      "button": "Invalid crop",
+      "status": "Rejected crop INVALID_SCENE; retained true",
+      "glClickDelta": {"draw": 0, "read": 15},
+      "readAttribution": "Three built-in observe calls each sample five pixels; rejected mutation adds no draw/read",
+      "canonicalDocumentUnchanged": true,
+      "sceneAndTreeUnchanged": true,
+      "atlasBytesUnchanged": true,
+      "treeRendererCanvasIdentityUnchanged": true,
+      "wholeFrameDifferingBytes": 0,
+      "fiveSamplesRgba": [255, 0, 0, 255],
+      "fiveHits": "Sprite",
+      "glError": 0
+    },
+    {
+      "button": "Out of bounds",
+      "status": "Renderer refused crop INVALID_ASSET; retained true",
+      "glClickDelta": {"draw": 0, "read": 15},
+      "readAttribution": "Three built-in observe calls each sample five pixels; rejected mutation adds no draw/read",
+      "canonicalDocumentUnchanged": true,
+      "sceneAndTreeUnchanged": true,
+      "atlasBytesUnchanged": true,
+      "treeRendererCanvasIdentityUnchanged": true,
+      "wholeFrameDifferingBytes": 0,
+      "fiveSamplesRgba": [255, 0, 0, 255],
+      "fiveHits": "Sprite",
+      "glError": 0
+    }
+  ],
+  "trustedPointerAfterRefusals": {
+    "trusted": true,
+    "canvasOffset": [50, 51.2421875],
+    "route": ["Sprite", "Team", "stage"]
+  },
+  "physicalDispose": {
+    "status": "Disposed",
+    "disposed": true,
+    "binds": 1,
+    "unbinds": 1,
+    "disabledButtons": 13,
+    "glResourcesLive": {"shader": 0, "program": 0, "buffer": 0, "vao": 0, "texture": 0, "fbo": 0},
+    "canvasPointerListeners": 0,
+    "glError": 0
+  },
+  "firstFailuresAndLimits": [
+    "First baseline evaluation found about:blank after an unexpected browser navigation; route was reopened before baseline measurement.",
+    "Page screenshot timed out at 5 seconds; 30-second retry produced no image.",
+    "CDP Page.captureScreenshot stalled for over 60 seconds and was interrupted; no image was produced.",
+    "Canvas element screenshot timed out at 5 seconds while waiting for stability; no image was produced.",
+    "Native Chrome for Testing screen binding timed out; no image was produced.",
+    "No screenshot or physical Save/Open file proof is claimed. Favicon 404 was the only browser console error."
+  ]
+}
