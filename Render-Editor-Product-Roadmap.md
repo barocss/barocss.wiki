@@ -1,3 +1,9 @@
+## Execute Tester perspective preset checkpoint — 2026-10-14 KST
+
+On clean GitHub develop `eb14c25bd859800b18f4abdb552a7929fb95a8cf`, actual directional Render Editor WebGPU displayed distinct Front/Right/Top polygons after ordinary Body rotation. Navigation retained Accepted2 and three actual3815-byte saved files byte for byte; Scene camera and repeated Front restored exact PNGs. An invalid Body X draft survived Right navigation, blocked Set scene camera, and was restored by Discard. This resolves the earlier fixture's missing Front/Right pixel discrimination for this bounded consumer. [Evidence, limits and receipt](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13#render-editor-distinct-perspective-presets-at-eb14c25b-1915-pr-1916). Physical device loss, other consumers, Open/#1961 and full #1049 remain separate. No product code edits.
+
+---
+
 ## Directional Light physical checkpoint link — 2026-10-13, 13:17 UTC
 
 The owner-requested Execute Tester checkpoint is linked separately from the older stopped cloud QA below. [Existing #1861 receipt](https://github.com/barocss/barocss/issues/1861#issuecomment-6146013277) and [public GPU QA report](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13) record real WebGPU on pinned develop `31ad07d5234326bf68b937c070000e94d2c45501`: directional Light Add Surface → Frame → original U0/V0 Z −700 to −600 mm → visible Undo/Redo, with WebGPU ready. Accepted JSON reopened through controlled confirmation; three earlier automated Open attempts reported `STALE_CANDIDATE`.
