@@ -1,3 +1,22 @@
+## 현재 문서 포털 체크포인트 · 2026-10-11
+
+아래의 오래된 수량·채택·지원 상태 문구는 이 표를 기준으로 읽습니다. 문서 수, native 완료, 정확한 채택, 사용자가 실제 작업을 끝낼 수 있는지는 서로 다른 단계입니다. [현재 Manual 인덱스 #1247](https://github.com/barocss/barocss/issues/1247)
+
+| 범위 | 현재 상태 | 다음 유한한 결과·남은 조건 |
+| --- | --- | --- |
+| 최신 generated-Scene 문서 | native 7bf12a61에 110페이지·45예제·57이미지가 있습니다. 정확한 채택은 미확인입니다. | 실제 확인된 Scene 상자 5개는 진단용이며 GPU Surface 렌더링이 아닙니다. [native 증거](https://github.com/barocss/barocss/issues/1247#issuecomment-6109203481) |
+| 이전 Viewer/adaptive 문서 | 494f9a95로 채택됐습니다. | 이전 wave의 채택을 최신 native wave의 채택으로 확대하지 않습니다. [채택 증거](https://github.com/barocss/barocss/issues/1247#issuecomment-6108992469) |
+| 선택된 다음 문서 결과 | Material 12경로 compile bench 다음에 retrieval-only #1560을 계획합니다. #1571 Physics map은 queued입니다. | 사용자가 필요한 guide를 찾아 정해진 작업을 따라갈 수 있는 결과를 확정합니다. #1560은 install/download/encoding 0인 retrieval 범위이며 GPU 실행 증거가 아닙니다. [12경로 계획](https://github.com/barocss/barocss/issues/1247#issuecomment-6109217332) · [#1560](https://github.com/barocss/barocss/issues/1560) · [#1571](https://github.com/barocss/barocss/issues/1571) |
+| 패키지 목록 | 기존 12개는 과거 수량입니다. #1366/#1367/#1368을 더한 15개는 이슈에서 도출한 후보 목록입니다. | 현재 manifest/registry를 검증한 수량으로 표기하지 않습니다. [목록의 확인 경계](https://github.com/barocss/barocss/issues/1247) |
+
+Guide는 작업 중심으로 유지합니다. [Raw signature 제거 결정](https://github.com/barocss/barocss/issues/1247#issuecomment-6107836233)은 parent M2에도 반영됐으며, 과거의 raw API signature 요구를 다시 실행 지시로 읽지 않습니다. 원래 source/native geometry와 display 결과, 지원 프로필·한계·거부·lifecycle의 구분은 유지합니다.
+
+WebGPU는 [#1512](https://github.com/barocss/barocss/issues/1512) 최우선이며, 초기 단일 Surface의 사람 조작 화면·선택 성공과 아직 남은 업데이트·정량 비교·파일·lifecycle 증거를 구분합니다. Motion은 retired이고 AI 관련 4개 작업은 정지 상태를 유지합니다. Core CSS kit/browser/server의 현재 담당자와 checkpoint는 미확인이고 #301은 LATER입니다. 문서 페이지가 있다는 이유로 실행·채택·제품 지원을 추정하지 않습니다.
+
+Integration의 exact-SHA 직렬 채택·즉시 통지와 [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674)의 별도 현재 통합 수용을 유지합니다. 기존 앱·배포·Release 0.12.2 경계는 변경하지 않습니다.
+
+---
+
 # Package documentation portal
 
 Direct owner request, 2026-10-10: create one existing-project Execute Manual for public-facing package documentation. This specific new Work is authorized; it does not authorize other permanent Works, automations or deployment. Owner also requests Issue backlog cleanup. English docs/Issues/Wiki; concise Korean user messages.

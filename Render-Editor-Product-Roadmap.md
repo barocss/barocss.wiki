@@ -1,3 +1,63 @@
+## Execute Tester Native material preview checkpoint — 2026-10-14 KST
+
+Actual WebGL2 Native Scene Editor on clean develop `d4a3bb3abdd4065f1ca78021772905f1a057521e` passed selected-uniform Preview/Cancel, exact lexical input retention, invalid-minus refusal, one whole-scene Apply, exact GPU Undo/Redo and actual file fresh Open/re-edit. A17262-pixel change was confined to Surface A; B/native source/poses/light/camera retained. [Evidence and bounded limits](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13#render-editor-native-material-preview-cancel-apply-at-d4a3bb3a-1565-pr-1822). This qualifies the listed physical consumer workflow and supersedes older wording that no such screen run exists. Wider #1565/#1049 gates remain open. No product edits.
+
+---
+
+## Execute Tester perspective preset checkpoint — 2026-10-14 KST
+
+On clean GitHub develop `eb14c25bd859800b18f4abdb552a7929fb95a8cf`, actual directional Render Editor WebGPU displayed distinct Front/Right/Top polygons after ordinary Body rotation. Navigation retained Accepted2 and three actual3815-byte saved files byte for byte; Scene camera and repeated Front restored exact PNGs. An invalid Body X draft survived Right navigation, blocked Set scene camera, and was restored by Discard. This resolves the earlier fixture's missing Front/Right pixel discrimination for this bounded consumer. [Evidence, limits and receipt](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13#render-editor-distinct-perspective-presets-at-eb14c25b-1915-pr-1916). Physical device loss, other consumers, Open/#1961 and full #1049 remain separate. No product code edits.
+
+---
+
+## Directional Light physical checkpoint link — 2026-10-13, 13:17 UTC
+
+The owner-requested Execute Tester checkpoint is linked separately from the older stopped cloud QA below. [Existing #1861 receipt](https://github.com/barocss/barocss/issues/1861#issuecomment-6146013277) and [public GPU QA report](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13) record real WebGPU on pinned develop `31ad07d5234326bf68b937c070000e94d2c45501`: directional Light Add Surface → Frame → original U0/V0 Z −700 to −600 mm → visible Undo/Redo, with WebGPU ready. Accepted JSON reopened through controlled confirmation; three earlier automated Open attempts reported `STALE_CANDIDATE`.
+
+Ordinary file chooser/confirmation and full #1809 material-copy semantics remain unproven by that checkpoint. It does not test later Reset transform #1881, source export #1901, or current develop. See the bounded [#1809 linkage](https://github.com/barocss/barocss/issues/1809#issuecomment-6146395477) and [#1048 roadmap linkage](https://github.com/barocss/barocss/issues/1048#issuecomment-6146397801). Separately, [#1809 software adoption and descendant CI acceptance](https://github.com/barocss/barocss/issues/1809#issuecomment-6144248939) supersede its older pending-status text below. Historical failures and broader physical file/recovery gates are preserved.
+
+---
+
+## Verified Light delivery checkpoint — 2026-10-13, 10:48 UTC
+
+This checkpoint supersedes older pending-status wording; the complete roadmap and historical evidence below are preserved. Core workflow software, source adoption, public documentation and physical GPU/file acceptance remain distinct.
+
+- [#1734 Duplicate and Remove bodies in Light](https://github.com/barocss/barocss/issues/1734) is CLOSED. Adopted [59232cc621a8a7851e578d1891ffcd7f931cfc54](https://github.com/barocss/barocss/commit/59232cc621a8a7851e578d1891ffcd7f931cfc54); [exact CI 38376080393 SUCCESS](https://github.com/barocss/barocss/actions/runs/38376080393). This software milestone does not close the separate physical GPU, pointer or file-dialog gates.
+- [#1789 Light command guide and limits](https://github.com/barocss/barocss/issues/1789) is CLOSED. Two reviewed documentation pages adopted at [0f38e43b9962d57c860dc993126b9e765d667907](https://github.com/barocss/barocss/commit/0f38e43b9962d57c860dc993126b9e765d667907). The [delivery receipt](https://github.com/barocss/barocss/issues/1789#issuecomment-6143294944) records source and public Manual completion.
+- [#1809 original CAD Surface files in Light](https://github.com/barocss/barocss/issues/1809) remains OPEN and not adopted. The bounded workflow preserves original source, real Surface choice, selected accepted material, owned async scene/history transactions and existing capacity/refusal rules. Prior-base qualification and a targeted current-base supplement are reported; one full current-base run ended with unexplained SIGKILL. A complete current-base pass, adopted source and physical acceptance are not claimed.
+- Screen QA is stopped and GPU-environment research deferred at the owner's direction. No new screen, physical GPU, actual file-dialog or pixel proof is inferred from controlled React/CPU/source checks.
+
+The delivered [Manual](https://barocss.github.io/manual/packages/render-editor/guides.html#duplicate-or-remove-a-body) uses immutable source [67a5636c0005858b399144785e3d98e60c5a9e9a](https://github.com/barocss/barocss/commit/67a5636c0005858b399144785e3d98e60c5a9e9a), [Manual run 38381223465 SUCCESS](https://github.com/barocss/manual/actions/runs/38381223465). Exact artifact verification records 82 public assets, 26 downloads and 115 built crosslinks. The [limits section](https://barocss.github.io/manual/packages/render-editor/limits.html#body-duplicate-and-remove-limits) was also delivered. [#1811](https://github.com/barocss/barocss/issues/1811) route-checker correction is CLOSED at [502aeb47](https://github.com/barocss/barocss/commit/502aeb47df601b3d3d569b23240e9c9abbdc6570), [CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38381947031); the prior [Manual run 38380199475 FAILURE](https://github.com/barocss/manual/actions/runs/38380199475) remains recorded. [#1712 current-develop manifest parity](https://github.com/barocss/barocss/issues/1712) remains OPEN. The qualified snapshot is not relabelled moving develop.
+
+---
+
+## Light workbench delivery and core workflow gates — 2026-10-13
+
+This update reconciles actual develop, issue states and CI while preserving #1048/#1049, Core Editing v1 and the earlier evidence below. It supersedes stale current-status text only. See [3D Library Progress](3D-Library-Progress) for the exact cross-package snapshot.
+
+- **Body material Import/Export #1676: CLOSED and adopted.** [f4d66c12](https://github.com/barocss/barocss/issues/1676#issuecomment-6139699288) supports both Light workspace kinds. Import copies shader source and supplied uniforms into the captured existing body binding; one ordinary Apply/history entry commits it. Accepted-only Export is independent of scene Save. Destination metadata stays owned and repeated material IDs never link bodies. Actual React/controller/session/codec/compiler software flow, app types/build and [exact CI 38356443262](https://github.com/barocss/barocss/actions/runs/38356443262) passed.
+- **Workflow guide #1681: CLOSED and deployed.** Three pages at [572bb4d9](https://github.com/barocss/barocss/issues/1681#issuecomment-6139850276), [product CI](https://github.com/barocss/barocss/actions/runs/38357374022) and [Manual deployment 38357560073](https://github.com/barocss/manual/actions/runs/38357560073) passed; 80 public assets and 24 downloads are retained. [Import/export guide](https://barocss.github.io/manual/packages/render-editor/guides#import-and-export-a-body-material), [limits](https://barocss.github.io/manual/packages/render-editor/limits#portable-material-transfer-limits) and [authority reference](https://barocss.github.io/manual/packages/render-editor/api#portable-material-authority) are live. This Manual deployment is not a public editor deployment.
+- **Degree-based rotation #1693: software reviewed, adoption pending.** The frozen four-app-path task adds selected-body Rotate by, Local body axes/World axes, signed degrees and ±90° shortcuts as explicit delta commands. Quaternions remain underlying pose authority, position/scale stay fixed, and command preferences are not saved authorship. [The issue](https://github.com/barocss/barocss/issues/1693) has the current receipt; the bounded software review passed, but no adoption or physical result is claimed at this checkpoint.
+- **Physical acceptance remains OPEN:** [#1573](https://github.com/barocss/barocss/issues/1573) current arrow/gizmo usability and complete real editing loop; [#1577](https://github.com/barocss/barocss/issues/1577) actual portable-material workflow; #1512 device qualification; #1048/#1049 and #1254/#674 integrated screen/file/recovery/resource acceptance. Controlled Viewers and DOM transports in software tests do not establish physical GPU, pointer, focus or file-dialog behavior.
+- **CI correction:** #1674 lint/build-order repairs and #1685 material/UV regression are merged. Exact 6baa9a3b has [CI SUCCESS](https://github.com/barocss/barocss/actions/runs/38360803067). Newer CAD consumer head 59b44b6f has [CI running](https://github.com/barocss/barocss/actions/runs/38362336763) at the 07:25 UTC checkpoint; old CAD lint failures remain historical. #1670's EngineUV readback failure-injection requirement is separate from the merged primitive-readback PR #1698 and pending pixel-window helper PR #1700.
+
+Continue real selection, camera, Move/Rotate/Scale, numeric editing, history and Save/fresh Open/re-edit under the existing core workflow contract. No general shader-language, rendering-quality, physical-gizmo or commercial-editor completion follows from these bounded deliveries.
+
+---
+
+## 2026-10-11 검토 체크포인트: Core Editing v1을 먼저 완성
+
+사용자가 보고한 현재 장면의 화살표/gizmo 불편은 [P1 #1573](https://github.com/barocss/barocss/issues/1573)에서 실제 재현과 결과를 추적한다. 아직 재현 완료나 해결로 선언하지 않는다. 과거의 범위 제한 PASS는 현재 사용자 장면의 문제를 해결했다는 증거가 아니다. [상세 검토 #1029](https://github.com/barocss/barocss/issues/1029#issuecomment-6110024230), 기존 #1048/#1049가 전체 편집기 진행의 기준이다.
+
+1. 유한한 Core Editing v1: Open/Create → 실제 객체 선택 → Frame/카메라 탐색 → Move/Rotate/Scale → 정확한 수치 입력 → Undo/Redo → Save/fresh Open → 다시 편집을 하나의 현재 앱 흐름으로 확인한다. #1573의 축 방향·hit target·drag gain·가림·pivot·카메라/zoom·Escape/cancel·pointer loss 매트릭스를 포함한다.
+2. 이미 확보한 제한된 native/채택 기반: #1443 transform, #1465 selection, #1471 numeric inspector, #1477 camera, #1481 duplicate/#1484 delete/#1495 add. 이 기반과 현재 통합 UI qualification을 구분한다. #1535의 Bounds-center는 bounding box/control-hull 중심이며 질량중심이 아니다. 원본 point 관련 #1541/#1546 및 live #1555 d62cde2f도 현재 통합 UI 결과는 별도 대기 상태다.
+3. 기본 편집 흐름 다음은 #1049/#1565의 실제 material Preview → Cancel/Apply다. #1565는 OPEN 계약이며 실행 결과가 아니다. CPU prepareDraft나 기존 Apply만으로 pre-Apply 실제 렌더 preview/cancel을 완료 처리하지 않는다.
+4. authored lights #1445와 generic mesh #1236은 필요한 GPU provider의 실제 qualification에 맞춰 연결한다. native Surface, Source1, generic mesh의 지원 범위와 파일 authority를 합쳐서 주장하지 않는다.
+
+전역 최우선 #1512 WebGPU 실제 qualification과 각 모듈 자율성을 유지한다. native 완료·Integration 채택·현재 통합 qualification은 세 단계로 기록한다. 이번 검토는 기존 owner를 중지/재시작하거나 코드·테스트·릴리스를 실행한 것이 아니며, 아래 과거 증거와 요구사항은 그대로 보존한다.
+
+---
+
 [Native Bounds-center pivot](Render-Editor-Native-Pivot-Choice-Plan)1535 nativeverified5f74d78a: actual CAD control-hullcenter/publicGPUmatrix, Rotate/Scale compensation, guardedlocalOrigin/Boundschoice. RealcenteredRotate/ScaleY/FIRST34/Open/reeditScaleX/SECOND35 preserves source/TEN/otherdata. PublicAPI omittedOrigin remainscompatible; Nativeapp defaultsBoundscenter. Nativecomplete; soleadoption/currentglobalvalidation pending.1531 exact8pathadoption is c3b83f6c, merged with integration validation pending. No broader topology/animation/light/UV/resource/parity/release claim.
 
 [Native selected framing and pivot clarity](Render-Editor-Native-Selected-Framing-Plan)1531 is native verified at6ab32d15: F selected/ShiftF all on actual Native bounds, retained raw and same authored files, All label and explicit Object origin. User31 preserved byte-exact; second32 changes one material. Native completed; sole adoption/current integrated acceptance pending. Optional Bounds-center pivot is a separate planned follow-up using public CAD bounds and actual normalized pose matrix, with rotation/scale translation compensation and no original geometry mutation.
