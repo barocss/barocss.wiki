@@ -1,0 +1,56 @@
+{
+  "issue": 1568,
+  "developCommit": "a82d8a994d7c40fcd474b7f0a365a7c9aaa8f9dd",
+  "consumerSourceSha256": "2d756391f7b5e6f309e14bad7bf7b0432cd29d4c5b4dd00eefa5453f9781daea",
+  "route": "http://127.0.0.1:8768/packages/barocss-canvas2d/consumer/sprite-atlas.html",
+  "browser": "Headed Chromium 155.0.0.0 on macOS",
+  "graphics": "WebGL 2.0 (OpenGL ES 3.0 Chromium); ANGLE Metal Renderer: Apple M3 Max",
+  "build": "Node 22.22.0 pnpm --filter @barocss/canvas2d build:library PASS",
+  "flow": [
+    {"action": "Start", "frame": "Red", "playing": true, "tickerRunning": true},
+    {"action": "Tick 40 ms", "reportedDeltaMS": 0, "frame": "Red"},
+    {"action": "Tick 20 ms", "reportedDeltaMS": 20, "frame": "Red"},
+    {"action": "Trusted keyboard typeahead b on the visible Seek frame selector", "changeEventTrusted": true, "frame": "Blue", "index": 1, "playing": true, "tickerRunning": true},
+    {"action": "Tick 40 ms", "frame": "Blue", "index": 1},
+    {"action": "Tick 20 ms", "frame": "Clear", "index": 2},
+    {"action": "Trusted pointerdown on Blue Sprite after a second trusted selector seek", "pointerEventTrusted": true, "route": ["Sprite", "stage"]}
+  ],
+  "pixelsAndHits": {
+    "Red": {"rgba": [255, 0, 0, 255], "hit": "Sprite"},
+    "Blue": {"rgba": [0, 0, 255, 255], "hit": "Sprite"},
+    "Clear": {"rgba": [255, 255, 0, 255], "hit": "Back", "note": "The Clear atlas pixel is transparent and the yellow Back is visible."}
+  },
+  "retention": {
+    "wholeSceneDiffOnlySpriteSourceRect": true,
+    "treeSpriteRendererCatalogCanvasAndAtlasAssetReferencesUnchangedEveryStep": true,
+    "originalAtlasBytes": [255, 0, 0, 255, 0, 0, 255, 255, 0, 255, 0, 0],
+    "atlasBytesUnchangedEveryStep": true,
+    "webGLContexts": 1,
+    "webGLErrors": 0,
+    "resourceCountsUnchangedDuringFlow": true
+  },
+  "teardown": {
+    "disposed": true,
+    "playing": false,
+    "tickerRunning": false,
+    "binds": 1,
+    "unbinds": 1,
+    "selectorDisabled": true,
+    "allButtonsAndOpenInputDisabled": true,
+    "selectorChangeCallbacksRemainingByCDP": 0,
+    "canvasPointerCallbacksRemainingByCDP": 0,
+    "originalDOMCallbacksRemainingByCDP": 12,
+    "webGLResourceLiveAfterDispose": {"shader": 0, "program": 0, "buffer": 0, "vao": 0, "texture": 0, "fbo": 0},
+    "webGLError": 0
+  },
+  "screenshotsBeforeDispose": {
+    "Blue": {"file": "blue-before-dispose.png", "sha256": "86fb7afe52580514b6f19b76b34060732120ed2d002c2fdff539cda68e1d59cd"},
+    "Clear": {"file": "clear-before-dispose.png", "sha256": "5336cbe8a80da0570e144f3f2c544ca2a38d2933721c45e0f5edab3aca2af36b"}
+  },
+  "console": "0 application errors and 0 warnings",
+  "firstFailures": [
+    "The first physical select attempt used ArrowDown then Enter; macOS Chromium kept Red and emitted no change event. The next keyboard typeahead b emitted a trusted change event and selected Blue.",
+    "An exploratory CDP listener query first passed bare statements to Playwright CLI run-code and received SyntaxError: Unexpected token const; the required async page function form succeeded without changing page state."
+  ],
+  "limits": "The manual scheduler's exact request/cancel count was not instrumented in this physical run. Existing deterministic host/provider evidence separately covers five requests and one final cancellation. Pack, Gold, Save/Open, PNG, operating-system timing, global Canvas2D acceptance and release were not tested."
+}

@@ -1,0 +1,23 @@
+- generic [ref=e1]:
+  - heading "Canvas2D named sprite atlas animation" [level=1] [ref=e2]
+  - paragraph [ref=e3]: Pack four owned RGBA images into one named atlas. Manual scheduler steps drive the public ticker and a named atlas catalog and one stable sprite handle.
+  - button "Pack images" [ref=e4]
+  - button "Start" [ref=e5]
+  - button "Tick 40 ms" [ref=e6]
+  - button "Tick 60 ms" [ref=e7]
+  - button "Tick 20 ms" [active] [ref=e8]
+  - text: Seek frame
+  - combobox "Seek frame" [ref=e9]:
+    - option "Red"
+    - option "Blue"
+    - option "Clear" [selected]
+    - option "Manual crop" [disabled]
+  - button "Pause" [ref=e10]
+  - button "Save document" [ref=e11]
+  - button "Edit restored Gold" [disabled] [ref=e12]
+  - button "Export PNG" [ref=e13]
+  - button "Dispose" [ref=e14]
+  - text: Open document
+  - button "Open document" [ref=e15]
+  - status [ref=e16]: Tick 20 ms
+  - generic [ref=e18]: "{ \"generation\": 1, \"frameIndex\": 2, \"playing\": true, \"tickerRunning\": true, \"imageId\": \"Atlas\", \"sourceRect\": { \"x\": 2, \"y\": 0, \"width\": 1, \"height\": 1 }, \"scene\": \"{\\\"version\\\":29,\\\"unit\\\":\\\"logical-px\\\",\\\"contextId\\\":\\\"SpriteAtlasConsumer\\\",\\\"nodes\\\":[{\\\"kind\\\":\\\"rect\\\",\\\"id\\\":\\\"Back\\\",\\\"layer\\\":0,\\\"transform\\\":{\\\"x\\\":10,\\\"y\\\":10,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"width\\\":70,\\\"height\\\":60,\\\"fill\\\":[1,1,0,1]},{\\\"kind\\\":\\\"image\\\",\\\"id\\\":\\\"Sprite\\\",\\\"layer\\\":1,\\\"transform\\\":{\\\"x\\\":20,\\\"y\\\":20,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"imageId\\\":\\\"Atlas\\\",\\\"width\\\":50,\\\"height\\\":50,\\\"opacity\\\":1,\\\"sampling\\\":\\\"nearest\\\",\\\"anchorX\\\":0,\\\"anchorY\\\":0,\\\"tint\\\":[1,1,1],\\\"blendMode\\\":\\\"normal\\\",\\\"sourceRect\\\":{\\\"x\\\":2,\\\"y\\\":0,\\\"width\\\":1,\\\"height\\\":1}}]}\", \"treeScene\": \"{\\\"version\\\":29,\\\"unit\\\":\\\"logical-px\\\",\\\"contextId\\\":\\\"SpriteAtlasConsumer\\\",\\\"nodes\\\":[{\\\"kind\\\":\\\"rect\\\",\\\"id\\\":\\\"Back\\\",\\\"layer\\\":0,\\\"transform\\\":{\\\"x\\\":10,\\\"y\\\":10,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"width\\\":70,\\\"height\\\":60,\\\"fill\\\":[1,1,0,1]},{\\\"kind\\\":\\\"image\\\",\\\"id\\\":\\\"Sprite\\\",\\\"layer\\\":1,\\\"transform\\\":{\\\"x\\\":20,\\\"y\\\":20,\\\"scaleX\\\":1,\\\"scaleY\\\":1,\\\"rotation\\\":0},\\\"visible\\\":true,\\\"alpha\\\":1,\\\"hitMode\\\":\\\"auto\\\",\\\"imageId\\\":\\\"Atlas\\\",\\\"width\\\":50,\\\"height\\\":50,\\\"opacity\\\":1,\\\"sampling\\\":\\\"nearest\\\",\\\"anchorX\\\":0,\\\"anchorY\\\":0,\\\"tint\\\":[1,1,1],\\\"blendMode\\\":\\\"normal\\\",\\\"sourceRect\\\":{\\\"x\\\":2,\\\"y\\\":0,\\\"width\\\":1,\\\"height\\\":1}}]}\", \"packed\": false, \"packCalls\": 0, \"disposed\": false, \"binds\": 1, \"unbinds\": 0, \"pointerEvents\": 0, \"asset\": { \"width\": 3, \"height\": 1, \"bytes\": 12 }, \"contexts\": [ { \"lost\": false, \"calls\": { \"draw\": 6, \"read\": 32 }, \"error\": 0, \"resources\": { \"shader\": { \"created\": 4, \"deleted\": 4, \"live\": 4 }, \"program\": { \"created\": 2, \"deleted\": 0, \"live\": 2 }, \"buffer\": { \"created\": 3, \"deleted\": 0, \"live\": 3 }, \"vao\": { \"created\": 2, \"deleted\": 0, \"live\": 2 }, \"texture\": { \"created\": 1, \"deleted\": 0, \"live\": 1 }, \"fbo\": { \"created\": 0, \"deleted\": 0, \"live\": 0 } } } ], \"samples\": [ { \"x\": 35, \"y\": 40, \"rgba\": [ 255, 255, 0, 255 ], \"hit\": \"Back\" }, { \"x\": 60, \"y\": 40, \"rgba\": [ 255, 255, 0, 255 ], \"hit\": \"Back\" } ], \"pointerLog\": [] }"

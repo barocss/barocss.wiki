@@ -1,0 +1,13 @@
+# Canvas2D named atlas seek physical QA — 2026-10-14
+
+Issue: [#1568](https://github.com/barocss/barocss/issues/1568). The bounded example implementation was adopted at `1d41c8edce9e3b9971930f2862baf580d8f2b4d0`. This later physical run used develop `a82d8a994d7c40fcd474b7f0a365a7c9aaa8f9dd` in headed Chromium 155/WebGL2 on macOS.
+
+The single browser session followed **Start → 40 ms** (reported delta 0) **→ 20 ms Red → trusted keyboard seek Blue → 40 ms still Blue → 20 ms Clear**. The selector change from keyboard typeahead `b` had `isTrusted=true`. Playback and ticker remained running through the seek. Blue reported pixel `[0,0,255,255]` and a Sprite hit; Clear was transparent over the yellow Back, pixel `[255,255,0,255]` and a Back hit. A separate trusted pointer routed Sprite → stage. The same tree, Sprite, renderer, catalog, canvas and 12 atlas asset bytes remained; only the accepted crop changed. One WebGL2 context stayed active with GL error zero and unchanged resource populations during the flow.
+
+Both screenshots were captured before Dispose. After Dispose, shader/program/buffer/VAO/texture/FBO tracked live counts were all zero, bind/unbind were 1/1, playback/ticker stopped, and the new selector callback was removed. CDP observed zero remaining selector-change or canvas-pointer callbacks while the 12 existing DOM callbacks remained until page close. The app console recorded zero errors and warnings.
+
+- [Full receipt](evidence/canvas2d-atlas-seek-1568-2026-10-14/receipt.json), SHA-256 `69265fdc3ea2ec390b207e59123c710b1febf86486b42e4bd5da7fd81491ad23`.
+- [Blue screenshot](evidence/canvas2d-atlas-seek-1568-2026-10-14/blue-before-dispose.png), SHA-256 `86fb7afe52580514b6f19b76b34060732120ed2d002c2fdff539cda68e1d59cd`; [Clear screenshot](evidence/canvas2d-atlas-seek-1568-2026-10-14/clear-before-dispose.png), SHA-256 `5336cbe8a80da0570e144f3f2c544ca2a38d2933721c45e0f5edab3aca2af36b`; [browser snapshot](evidence/canvas2d-atlas-seek-1568-2026-10-14/clear-snapshot.yml).
+- The first keyboard attempt, ArrowDown then Enter, left Red selected in macOS Chromium; the second typeahead attempt succeeded. A CDP listener query syntax failure was also corrected before read-only inspection. Both are preserved in the receipt.
+
+The exact manual-scheduler request/cancel counts were not instrumented in this physical run; previous deterministic host/provider evidence covers five requests and one final cancellation. Pack, Gold, Save/Open, PNG, OS time, wider [#1254](https://github.com/barocss/barocss/issues/1254)/[#674](https://github.com/barocss/barocss/issues/674) integration and release were not tested. This evidence closes the narrow #1568 playhead operation.
