@@ -1,0 +1,10 @@
+Command: /Users/user/.codex/skills/playwright/scripts/playwright_cli.sh --session cache1285 open http://127.0.0.1:51285/packages/barocss-canvas2d/consumer/image-cache.html
+Environment: default PATH selected /Users/user/.nvm/versions/node/v18.19.0/bin/node
+Exit: 1, before page navigation or product execution
+Output:
+TypeError: Class extends value #<Object> is not a constructor or null
+    at Object.<anonymous> (/usr/local/lib/node_modules/npm/node_modules/tar/lib/read-entry.js:91:4)
+    at Module._compile (node:internal/modules/cjs/loader:1149:14)
+    at Module.load (node:internal/modules/cjs/loader:1027:32)
+
+Recovery: use PATH=/Users/user/.nvm/versions/node/v22.22.0/bin:$PATH with the same CLI invocation. No product file changed. The successful CLI page then had one static-server favicon.ico 404; the dedicated browser verifier intercepted favicon and reported zero console errors/warnings.
