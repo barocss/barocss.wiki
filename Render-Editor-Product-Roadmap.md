@@ -1,3 +1,9 @@
+## Execute Tester Native material preview checkpoint — 2026-10-14 KST
+
+Actual WebGL2 Native Scene Editor on clean develop `d4a3bb3abdd4065f1ca78021772905f1a057521e` passed selected-uniform Preview/Cancel, exact lexical input retention, invalid-minus refusal, one whole-scene Apply, exact GPU Undo/Redo and actual file fresh Open/re-edit. A17262-pixel change was confined to Surface A; B/native source/poses/light/camera retained. [Evidence and bounded limits](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13#render-editor-native-material-preview-cancel-apply-at-d4a3bb3a-1565-pr-1822). This qualifies the listed physical consumer workflow and supersedes older wording that no such screen run exists. Wider #1565/#1049 gates remain open. No product edits.
+
+---
+
 ## Execute Tester perspective preset checkpoint — 2026-10-14 KST
 
 On clean GitHub develop `eb14c25bd859800b18f4abdb552a7929fb95a8cf`, actual directional Render Editor WebGPU displayed distinct Front/Right/Top polygons after ordinary Body rotation. Navigation retained Accepted2 and three actual3815-byte saved files byte for byte; Scene camera and repeated Front restored exact PNGs. An invalid Body X draft survived Right navigation, blocked Set scene camera, and was restored by Discard. This resolves the earlier fixture's missing Front/Right pixel discrimination for this bounded consumer. [Evidence, limits and receipt](https://github.com/barocss/barocss/wiki/GPU-Screen-QA-2026-10-13#render-editor-distinct-perspective-presets-at-eb14c25b-1915-pr-1916). Physical device loss, other consumers, Open/#1961 and full #1049 remain separate. No product code edits.
