@@ -11,7 +11,7 @@ last_updated: 2026-10-17
 
 **The product is incomplete.** The new app has a bounded working CAD-to-image foundation. It does not yet have a complete basic scene-authoring toolset. This inventory reorganizes existing requirements for the new `apps/rendering-editor` product. Closed legacy Issues do not mean those features exist in the new app.
 
-Canonical delivery status and the next executable leaf belong to [Rendering Studio Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap) and [#2098](https://github.com/barocss/barocss/issues/2098). This page supplies the requirement-to-feature mapping. Planner is updating that canonical roadmap; this research does not overwrite its concurrent edits, create duplicate execution cards or transfer other owners' work.
+Canonical delivery status and the next executable leaf belong to [Rendering Studio Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap) and [#2098](https://github.com/barocss/barocss/issues/2098). This page supplies the requirement-to-feature mapping. The current execution leaf is [#2113 authored directional/point/spot lights](https://github.com/barocss/barocss/issues/2113). This supporting research does not overwrite concurrent canonical-page edits, create duplicate execution cards or transfer other owners' work.
 
 ## Product outcome and boundaries
 
@@ -69,20 +69,26 @@ Every feature also records source availability, local implementation/actual flow
 | F17 Coherent workspace and help | Partial | One Canvas, source groups and Object/Scene inspector exist. Entity-aware actions, discoverable shortcuts, concise limits/recovery help and accessible dialog/focus behavior must cover the new basic tools. | #1196, #1205, #1290, #1944; [Professional Workbench](https://github.com/barocss/barocss/wiki/Render-Editor-Professional-Workbench) |
 | F18 Resource reliability and integration | External dependency / partial | Named current device-recovery checks exist; rejected construction cleanup #2107 is open. Complete affected lifecycle checks alongside delivered features; Integration owns shared adoption and broader product acceptance. | #2107, #2098, #674, #1254 |
 
-## Proposed product order
+## Product stages and functional order
 
-This order is based on missing user actions and ready app/provider seams. It is a prioritization input for the canonical roadmap, not a dispatch into legacy Issues.
+The eight stages below follow the corrected current #2098 product roadmap. Stage numbers describe product coverage; they are not a command to stop all work at an unresolved external dependency.
 
-| Stage | User result | Functional slices | Exit criterion |
+| Stage | User result | Current boundary and next functional outcome | Exit criterion |
 |---|---|---|---|
-| B0 Existing foundation | Open CAD and produce a basic image | Retain current imports, selection, numeric transforms, basic material, two-Part files, PNG and named-view/data handoffs. | Existing native receipts stay intact. Label the admitted profiles. Do not spend the next iteration repeating the foundation's passed tests. |
-| B1 Light authoring — next | Place and edit scene illumination | First independent directional light entities; then point and spot controls. Freeze explicit new saved light/entity contract and preserve v1/v2/read-only pins. | Add two lights, select/edit each, disable/remove one, Undo/Redo, actual Save/fresh Open/re-edit, distinct rendered effects. Point/spot stay explicit follow-up rows until delivered. |
-| B2 Scene composition and direct manipulation | Build a useful scene without repeatedly importing CAD | Instance duplicate/delete/rename; numeric reset and pivot; real Move/Rotate/Scale gizmos; supported local/world/scale policy. | Two instances share source authority but have independent display edits; real canvas gesture, Cancel, one history action, Save/fresh Open. Schema rules for deleting source output instances are explicit. |
-| B3 Camera and material workflow | Inspect freely and commit the desired image | Local viewport versus render camera, Fit selected/orientation; update/manage saved views; material Preview/Cancel/Apply and copy/presets. | Inspection leaves saved render camera unchanged until explicit Set; cancel restores accepted appearance; saved selected material/view reopens accurately. |
-| B4 Project and output finish | Name, continue and export real work | Rename/Save copy/project recovery; supported environment/output settings and contextual help. | Genuine named project reopened in a fresh session, then changed and rendered through the chosen camera/settings without source/identity loss. |
-| B5 Basic-product acceptance | One consistent production-style authoring loop | Fix real defects in B1-B4; apply the outstanding provider fix and perform the affected integration/lifecycle flow. | One supported CAD scene -> compose objects -> transform -> material -> multiple lights -> render camera -> Save/fresh Open -> re-edit -> PNG. Exact supported profiles/limits documented. |
+| RS1 CAD connection | Import supported original CAD and refresh it safely | Bounded current profiles and two-Part v2 work. Wider producer identity/approval remains with CAD; independent Editor features can continue. | A declared supported profile preserves source/revision/units/bindings across files and explicit updates. |
+| RS2 Scene authoring | Compose and manipulate a useful scene | Pick/numeric pose/visibility/history exist. After lights: source-safe instance duplicate/remove/rename. Later: multi-select/groups, gizmos/reset/pivot. | Independent display instances retain original CAD authority; commands, real canvas interactions, Undo/Redo and files agree. |
+| RS3 Material workflow | Reuse and safely adjust appearance | Basic PBR fields exist. After object lifecycle: material copy/assignment, then Preview/Cancel/Apply and bounded presets/transfer. | A selected destination changes, the source/other objects remain exact, Cancel restores appearance and saved state reopens. |
+| RS4 Lighting and staging | Arrange real illumination | **NEXT: #2113**, authored directional/point/spot objects in one explicit project format. Later: environment/ground/shadows through supported providers. | Add key/fill/accent, edit/select/disable/remove, Undo/Redo, actual Save/fresh Open/re-edit/PNG with stable IDs and genuine image changes. |
+| RS5 Camera and composition | Inspect freely and choose an intended shot | Numeric camera and two-view sidecar exist. Local viewport versus saved render camera, Fit selected/orientation and scene-format shot/lens/view management remain. | Inspection leaves saved camera unchanged until explicit Set; the chosen shot/camera survives file reopen and renders coherently. |
+| RS6 Image output | Export a reproducible intended image | Actual current-view PNG exists. Named-shot output settings and supported render controls follow camera/staging contracts. | The chosen camera/settings/resolution produce an actual image that matches saved authored intent. |
+| RS7 Complete project and exchange | Name, save and continue supported work | v1/v2 files and immutable consumers exist. Explicit new formats/upgrades, rename/Save copy/recovery and complete authored state accompany feature delivery. | One complete supported project reopens with all authored objects/materials/lights/cameras/settings and original source pins. |
+| RS8 Composed product acceptance | Use the whole basic authoring flow reliably | Named local receipts exist. GPU cleanup #2107, shared Integration adoption and supported product acceptance remain separate. | CAD -> compose -> transform -> material -> multiple lights -> render camera -> Save/fresh Open -> re-edit -> PNG, at an exact supported integrated head. |
 
-B1 should start with the smallest complete visible light-entity flow. It must not stop permanently at another global intensity slider. B2-B4 remain visible now; they must not disappear while B1 is implemented. Cad producer approval and the GPU cleanup dependency proceed under their existing owners alongside independent authoring work. No dates or release promise follow from this order.
+Current delivery order is **RS4 lights (#2113) -> RS2 instance lifecycle -> RS3 material workflow -> staging/shot/output increments**. The canonical roadmap selects one bounded child at a time. Direct manipulation and broader camera/project requirements remain visible in their stages rather than being silently removed.
+
+#2113 admits all three existing public light kinds under a finite rig contract. It requires one complete authored project, not another user-managed light sidecar. Existing v1/v2 and immutable scene/views consumers retain their meanings and pins. Do not broaden that leaf into gizmos, environment, materials or every later lighting feature.
+
+CAD producer approval and GPU cleanup proceed under their existing owners alongside independent authoring work. Necessary validation accompanies each changed feature; repeated foundation checks do not replace missing basic tools. No dates or release promise follow from this order.
 
 ## Current implementation decisions to freeze, not guess
 
@@ -120,4 +126,4 @@ For every functional slice:
 
 ## Audit checkpoint
 
-The earlier `2098-r2-two-asset-recovery` comment was a frozen test proposal only. At this owner-directed roadmap checkpoint, no new test/product code was written and no new recovery failure was observed. That proposal is not the next active feature. Product checkpoint stays clean at `394ebbe0…`; this change adds research/documentation only. The current canonical next contract is being prepared by Planner for authored light objects.
+The earlier `2098-r2-two-asset-recovery` comment was a frozen test proposal only. At this owner-directed roadmap checkpoint, no new test/product code was written and no new recovery failure was observed. That proposal is not the next active feature. Product checkpoint stays clean at `394ebbe0…`; this change adds research/documentation only. The canonical next contract is READY in #2113 for authored directional/point/spot light objects. The owner's roadmap reconstruction is completed before that implementation starts.
