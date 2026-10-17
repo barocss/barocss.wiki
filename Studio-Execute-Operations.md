@@ -87,3 +87,12 @@ Rendering's [two-asset native receipt #2106](https://github.com/barocss/barocss/
 [GPU construction cleanup #2107](https://github.com/barocss/barocss/issues/2107) is an actual blocking engine dependency of [Game #2103](https://github.com/barocss/barocss/issues/2103). Game has positive scene/HUD/file checks but reproduced an orphan device after failed public Viewer construction and Game Stop. The existing GPU owner retains the engine lease. Planner recorded the Issue without messaging another existing chat. Studio authors preserve their source pins and failures until a compatible immutable fix supports consumer reruns; they do not patch GPU or overwrite old snapshots.
 
 The [Planner supply receipt in #2096](https://github.com/barocss/barocss/issues/2096) links exact native heads, checks and new bounded Issues. Code availability, native/browser evidence, the remaining failure gate, Integration adoption and public release remain separate.
+
+
+## Two authored views and World admission — 2026-10-17
+
+[Rendering named views #2109](https://github.com/barocss/barocss/issues/2109#issuecomment-6230935964) now supplies two actual camera states at native provider `81bff1af808029dda99fac9a980be54415f1dc51`, with a separate saved view-set pinned to the original v1 base file. Actual browser authoring/Save/fresh Open and independent CPU-data checks are recorded there. Planner independently verified both committed file hashes; no new browser run by Planner is claimed.
+
+[World's final one-camera receipt #2108](https://github.com/barocss/barocss/issues/2108#issuecomment-6230960815) fixes native `63b432099bfbe824a9a67bbe0c615ddbdb285579` and evidence-only child `1467d40e`. Its real file/CPU scene flow remains one camera. [World two-view admission #2111](https://github.com/barocss/barocss/issues/2111) is the next bounded connection: a new composed scenePin, exact base/view-set pins and two actual view-ID bookmark mappings. Original one-camera and fixture-only metadata contracts remain preserved.
+
+Virtual's actual two-view playback requires the completed World two-view result. Rendering camera availability alone does not satisfy that dependency. The existing GPU construction failure #2107 remains a separate lifecycle gate for visual consumers. No extra placeholder adapter or arbitrary Rendering task is supplied while these dependencies are pending. Exact checks, first failures, current readiness and native/Integration boundaries remain in the Issues.
