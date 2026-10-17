@@ -44,3 +44,13 @@ Starting remote develop was `7bd82291afe9fedaedd7b92b940623604209ec70`. Temporar
 The owner asked Planner to keep supplying necessary Issues. The current-chat heartbeat `studio-planner` checks the four dedicated Executes every 10 minutes. Existing unrelated or paused automations are unchanged. It notifies only for meaningful issue supply, completion, a real failure/blocker, or a required user decision. An unchanged or non-actionable check stays quiet.
 
 Planner first checks current work, original acceptance, actual dependencies, existing open/closed Issues and path ownership. It reuses an existing task when it covers the requirement. A new bounded Issue needs a real user flow, owner/path set, priority, dependencies, measurable acceptance and reproducible checks. The next small ready task follows actual evidence. No arbitrary backlog growth or duplicate shared scene/provider work is allowed. Current #2097–#2101 remain the startup queue; no duplicate first-contract Issue is needed.
+
+## First local contract receipts and next gates — 2026-10-17
+
+World W0 (`04390c0e`), Game G0 (`234eeed8`) and Virtual V0 (`2e7c828e`) have local commit receipts in #2099, #2100 and #2101. These are bounded software/metadata/clock increments. They do not prove actual shared scene, browser, GPU, Integration or product acceptance. Rendering's first visible workflow remains in #2097/#2098.
+
+- [World metadata artifact and verified file provider #2102](https://github.com/barocss/barocss/issues/2102) supplies the next missing World-only file/integrity seam. It does not resolve a Rendering scene.
+- [Game real scene and success HUD #2103](https://github.com/barocss/barocss/issues/2103) carries the actual Rendering handoff prerequisite. Do not substitute the source proposal for a completed provider/file fixture.
+- Virtual's existing #2101 needs the real World artifact/reference and Rendering camera/appearance contract. A duplicate adapter task is not needed while those prerequisites are missing.
+
+The linked Issues own readiness, path leases, exact checks and current progress. The software receipts remain distinct from future composed acceptance. Planner's first World handoff was delivered once through the dedicated chat tool; delivery acceptance is not recipient completion.
