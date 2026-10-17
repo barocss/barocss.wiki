@@ -9,7 +9,7 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
-## Current delivery order — owner UI correction, 2026-10-18 KST
+## Current delivery order — AO after completed workspace correction, 2026-10-18 KST
 
 The latest human request puts the professional workspace and misplaced gizmo first. [#2136](https://github.com/barocss/barocss/issues/2136) is now native bounded complete. AO is the next rendering technology. Preserve its preparation and all prior evidence; size verification to the changed behavior and actual failures.
 
@@ -17,12 +17,12 @@ The latest human request puts the professional workspace and misplaced gizmo fir
 |---|---|---|
 | Completed | [#2136 centered gizmo and editing workspace](https://github.com/barocss/barocss/issues/2136#issuecomment-6236378815) | Native bounded complete. Product51935841; evidence1785be26. Actual centered edits/history,1440/1280 UI,HiDPI,full scene/PNG and recognizable spruce rendering pass. Wider product and Integration remain incomplete. |
 | Completed | [#2133 material value files](https://github.com/barocss/barocss/issues/2133) | Native bounded complete. Final owner receipt and 10 retained file hashes checked. This transfers three existing material values; it does not add a rendering technique. |
-| Next, priority 1 | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134) | #2136 is complete. Preserve the recorded AO v8/radius/strength contract and inputs; refresh exact post-UI parent and run actual contact/recess feasibility before product code. Include representative tree image review. No AO implementation or runtime completion is claimed. |
+| Current, priority 1 | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134) | #2136 is complete. Preserve the recorded AO v8/radius/strength contract and inputs; refresh exact post-UI parent and run actual contact/recess feasibility before product code. Include representative tree image review. No AO implementation or runtime completion is claimed. |
 | Following candidate | Transparent PNG and shadow catcher | Audit existing public background/alpha and shadow-only material paths. Require actual transparent pixels and shadows on a transparent receiver. The current solid-background PNG and opaque ground do not complete this flow. No new implementation leaf is active. |
 | Following candidate | Material expression | Audit opacity/emission separately from physical glass. [#2135 local colour texture](https://github.com/barocss/barocss/issues/2135) is gated backlog: actual CAD UV or one explicit bounded mapping, plus saved image-asset ownership, must be established. It is not READY. |
 | Provider-dependent | HDRI/IBL, GI/path tracing, physical refraction and wider shadows | Required support and owner contracts are not yet verified. They remain roadmap gaps, not promised current engine capabilities. |
 
-Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is next with preserved preparation and an unrun feasibility gate. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is current with preserved preparation and a pending actual feasibility gate. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
 
 AO is a screen-space approximation. At develop `7bd82291afe9fedaedd7b92b940623604209ec70`, the public [Environment contract](https://github.com/barocss/barocss/blob/7bd82291afe9fedaedd7b92b940623604209ec70/packages/barocss-gpu/src/viewer/lights.ts#L12-L19) exposes world-radius and strength. The current Studio Environment fields omit them. This verifies an interface gap; actual visual quality and performance still need the focused AO workflow. Preserve old v1–v7 files and immutable downstream scene/views contracts. Engine/CAD ownership stays with existing owners.
 
@@ -32,6 +32,8 @@ For each next feature, start with the visible image result and relevant saved st
 
 
 ## Centered workspace and representative subject — native #2136
+
+Planner review: read the final [owner receipt6236378815](https://github.com/barocss/barocss/issues/2136#issuecomment-6236378815), inspected the committed RESULT and actual tree PNG/workspace, and independently matched all 16 retained fullscene download sizes/SHA-256 values (14 core plus 2 tree) at evidence `1785be26f4c34ebc2ed82fdef503a6123a3842f6`. AO was supplied again after this predecessor completed. Use this post-UI checkpoint or its explicitly recorded documentation-only child, refresh the exact contract/leased test URL, and preserve user52040/dirty52042/tree52043. The representative scene complements the frozen contact/recess numerical fixture; it does not replace that oracle or require duplicated GPU campaigns.
 
 **[#2136](https://github.com/barocss/barocss/issues/2136#issuecomment-6236378815) is native bounded complete.** Final product `51935841348a4d48dd6d4cd14ffe5af0d5c33ddd`; core evidence/docs `c61dbc36`; representative tree fixture/driver `d9f2cac3`; final evidence/docs `1785be26f4c34ebc2ed82fdef503a6123a3842f6`. Object-center display-bounds pivot is the default; explicit Source origin remains. Actual rotate/scale compensate translation and preserve the world center. Numeric placement and Reset identity keep existing meanings. File/history/save, canvas tools/navigation and selected properties are grouped; primary material values precede secondary actions. No source/schema/engine/Viewport change.
 
@@ -51,7 +53,7 @@ Final159software/typecheck/build and7core+9guard new groups pass with0page error
 
 A confirmed newer-modal close availability bug is repaired by a stable direct native close listener,including detached dialogs. The final guard waits the actual queued close event. Original timeouts/diagnostics/insufficient toggle/microtask attempts remain. One earlier core GPU recovery interruption has unknown cause;final observed core records only deliberateGPU.destroy. No unknownGPU/pointer/materialCancel repair claim. Prior7480artifacts/4121protectedcommitted/4120working paths and inheritedViewportWIP are exact. Immutable archive52041/existingdeps excludes that WIP;Integration/install/release remain separate.
 
-**Next quality leaf after completed UI/gizmo correction #2136: [#2134 AO](https://github.com/barocss/barocss/issues/2134),priority2,feasibility-gated.** #2133 final pins are now available;AO saved format/radius bounds/exactpaths/image acceptance still require a frozen contract. No parallel implementation starts. #2135textures remains blocked onUV/imageasset contracts. The rendering quality order below replaces repeated broad GPU campaigns as the default activity.
+**Current quality leaf after completed UI/gizmo correction #2136: [#2134 AO](https://github.com/barocss/barocss/issues/2134),priority1,feasibility-gated.** Owner contract6235954491 records saved format/radius/paths/image criteria; refresh it against the post-UI parent and qualify actual AO before product code. No parallel implementation starts. #2135textures remains blocked onUV/imageasset contracts. The rendering quality order below replaces repeated broad GPU campaigns as the default activity.
 
 ## Rendering quality priorities — owner correction, 2026-10-18
 
