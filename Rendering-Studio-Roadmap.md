@@ -21,7 +21,7 @@ The extended final7-group run explicitly fresh-opens the renamed original as wel
 
 71 software tests,7 final real project-action groups,old Camera8/output8 and committed cold scene13/views14 pass. Headed Chrome155/Apple Metal-3 nonfallback. Invalid/Unicode/control/length,Cancel/Escape/IME/focus,no-op/checkpoint,clean/dirty/redo,URL/anchor/collision failures and actual Retry,existing drafts/pending output/delayed files,actual recovery/stale dialog,one URL and DPR3→1.25 are verified. Entire Viewport plus1,958 prior generated artifacts/223 protected tracked files remain exact. New immediate draft-lock button-state defect was repaired and its failure retained. The intermittent zero-delta initial drag remains unconfirmed; standalone final and old-Camera flows pass without weakening assertions. No pointer repair is claimed.
 
-V1–v5 controls remain unavailable with existing Save/PNG semantics. Names/filename suggestions are distinct; no schema upgrade,physical filesystem overwrite/OS write guarantee,autosave/recovery/cloud/recent library or wider feature result. Next is ordered item3: clarify save state and freeze bounded recovery semantics before implementation. Other rows remain candidates requiring real provider checks. #2107/#2097,Integration/clean install/physical monitors/other hardware and release remain separate.
+V1–v5 controls remain unavailable with existing Save/PNG semantics. Names/filename suggestions are distinct; no schema upgrade,physical filesystem overwrite/OS write guarantee,autosave/recovery/cloud/recent library or wider feature result. Ordered item3 is now supplied as #2126: clarify save state and implement one explicitly requested local checkpoint after freezing its exact bounded semantics. Other rows remain candidates requiring real provider checks. #2107/#2097,Integration/clean install/physical monitors/other hardware and release remain separate.
 
 ## Camera and image-output progress — 2026-10-17
 
@@ -121,7 +121,7 @@ Work through one user action at a time. The first two actions share existing #21
 |---|---|---|---|
 | 1 | Rename current project | #2121,#1136,#1927; F13/RS7 | Native bounded complete for v6: name-only history,Undo/Redo/no-op,actual Save/fresh Open/PNG. |
 | 2 | Save a named independent copy | #2121,#1153; F13/RS7 | Native bounded complete for v6: actual detached new-ID file,fresh Open/independent edits,original state retained. |
-| 3 | Clear save-state guidance and bounded recovery | #1163,#1961; Applied Unsaved Scene Wiki; F13/RS7 | Next scope review: existing dirty/leave guards are not recovery. Freeze persistence/retention/failure behavior before a separate bounded implementation. |
+| 3 | Clear save-state guidance and one manual local checkpoint | #2126,#1163,#1961; F13/RS7 | **Active [#2126 save-state guidance and one manual local checkpoint](https://github.com/barocss/barocss/issues/2126).** Freeze one native IndexedDB record, explicit keep/replace/Restore/Clear, exact accepted-source/scene validation, stale-generation/failed-write preservation and recovered-unsaved semantics before code. Real reload/file/PNG proof pending. |
 | 4 | Frame the selected object | #1228, #1477, #1531; F06/RS5 | Remaining: current Fit frames all. Check the current public bounds/camera API before selecting this leaf. |
 | 5 | Move/rotate/scale directly in canvas | #1242, #1276, #1306, #1443, #1535, #1881; F05/RS2 | Remaining: numerical controls exist. Freeze display-only gizmo/axis/cancel/history and provider dependencies. |
 | 6 | Reuse material presets | #1565, #1577, #1676, #1917; F09/RS3 | Remaining: Copy/draft/Preview/Cancel/Apply is complete; preset/library/profile admission stays separate. |
@@ -130,6 +130,8 @@ Work through one user action at a time. The first two actions share existing #21
 Always-on display HiDPI applies to every row, including silent and fractional DPR changes. Native implementation, actual browser/file proof, Integration and release remain separate.
 
 ## Execution order and small queue
+
+**Current: [#2126 save-state guidance and one manual local checkpoint](https://github.com/barocss/barocss/issues/2126), priority10, supplied to the existing Rendering Execute.** #2121 Rename/copy is bounded native complete: code `f26324f38ace665d6b236df16803f5af2ef43f8a`, validation child `56e39eed9bb83e00d8ca870edc31e4543f07e44c`, final evidence `a9be779815570b71fe0eaddd70fea8be17f2dc4f`, docs `1167a55ce8f70315bbbe365bdadc6dd3b7871c97`. Ordered item3 is now one explicit same-browser/origin v6 checkpoint plus truthful dirty/download/recovered state. Actual storage/reload/file/image proof is pending. No timed autosave, automatic restore, project-schema change, cloud or multi-checkpoint library is claimed.
 
 **Latest completed: [#2121 project Rename and Save a copy](https://github.com/barocss/barocss/issues/2121), bounded native v6.** Code/actual downloaded fixtures `f26324f38ace665d6b236df16803f5af2ef43f8a`, final evidence `a9be779815570b71fe0eaddd70fea8be17f2dc4f` (validation-only child `56e39eed9bb83e00d8ca870edc31e4543f07e44c`; original evidence `83ed4065509fb55902a33c0e058aa42b385bdb7c`). Ordered items1/2 are verified. Next scope review is item3 save-state guidance/bounded recovery; freeze its own contract before implementation. No new card or future feature is activated here.
 
