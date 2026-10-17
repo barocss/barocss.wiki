@@ -9,9 +9,23 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Selected-object local isolation — #2156 active, 2026-10-18
+## Selected-object local isolation — #2156 native bounded complete, 2026-10-18
 
-[#2156](https://github.com/barocss/barocss/issues/2156), priority1, is the sole current Rendering leaf after #2155. [Goal, four-item scope, exact paths and checks](https://github.com/barocss/barocss/issues/2156#issuecomment-6242952904). Frozen contract `1afcb35bbe1ccd226224fde02bc9d0feb4fc511a`, parent `a628fe5e370afeeb76e059a2af13fb26a2e83149`; provider remains `7bd82291afe9fedaedd7b92b940623604209ec70`. One selected authored-visible current12/13 object can be shown alone through temporary active-mesh visibility, with Outliner/local-view guidance. Accepted visibility/data/history/files stay unchanged; PNG always uses the full accepted Shaded scene and restores isolation before selection only in the same live epoch. Actual native controls/picking/Fit/materialCancel/Color/selection/reset/Cancel-error-Retry/SavefreshOpen/HiDPI proof remains pending its exact consumer freeze. No new codec/groups/isolatedPNG/shared modeling/engine/CAD/parallel leaf or release action.
+[Completion receipt](https://github.com/barocss/barocss/issues/2156#issuecomment-6243032686). One authored-visible complete12/13 object can use **Isolate selected**, then **Show all objects**. The named local-view note and Outliner distinguish this from authored visibility. Ground and lights remain. Other-object/Shift selection or accepted edit/history ends isolation; blank/same selection, no-op Apply and material Preview/Cancel retain it. Hidden texture bases stay hidden. The [P1 scope](https://github.com/barocss/barocss/issues/2156#issuecomment-6242952904) remains bounded to this F06 increment.
+
+Product `ecdaea02d6984d68e6c5cc4b687aebf95c158662`; native `9e6ddb9c3a794b5db0664332023071b6051d17a1`; docs2ec80a62/final evidencefd697f31. Provider stays `7bd82291afe9fedaedd7b92b940623604209ec70`.311existing software tests/exact type/build pass;6486 committed app blobs exclude both foreign Viewport working lines. No engine/CAD/shared/codec or dependency change.
+
+Six finite native groups pass:18PNGs,12 image comparisons (11full-RGBA exact),91133 local changed pixels and0 changes among484590 independently source-projected background pixels. Four actual CPU/GPU source-witness pairs prove selected geometry and excluded-object absence. Native Fit/Color/material Cancel/no-op/selection/hidden/draft/modal/read refusals and Apply/Undo pass. All five full-scene output/retry/fresh PNGs equal original999d9048 bytes exactly, including isolated Color/Fit inspection. Actual fulfilled native encoder Cancel/drain publishes nothing; labeled null encoder failure and native Retry restore exact isolated Color. Same live epoch restores isolation before selection.
+
+Three actual16876-byte complete13 downloads before/while/fresh isolation equal original49dda152 bytes. Root independent checker verifies every JSON field, source SHA and embedded PNG SHA/CRC/inflate. Actual freshDPR3 Open starts Show all; native re-isolate/re-edit/Undo/Save/PNG pass. CurrentDPR1.25 CSS932×822→1165×1028 and fresh3 CSS808×822→2424×2466; PNG1280×800. Browser155/nonfallback/exit0/noerrors. Root viewed actual isolated/fresh workspaces and full-scene output.
+
+First62401891 FAIL remains: the intended blank CSS point was under the existing Scale toolbar. Native actionability correctly timed out. Retry06d8c71c changed only that blank coordinate and fresh output; same product/fixtures/IDs/state/pick/image oracles and thresholds. Final driver0646415a, strict52070/session93330, fresh native-retry-blank-coordinate. Manifest52 SHA322ef8a6 verifies immutable blobs.191 prior artifacts and inherited WIP/servers remain.
+
+This closes single-object local isolation only. Broader F06/RS5, groups/clipping/isolated PNG, material/render quality and shared mesh/sculpt remain partial; #2137–2141 and GPU#2144 keep their owners/dependencies. Native Chrome DPR emulation is not physical-display proof. Geometric spruce results do not qualify photorealism. Integration/adoption/merge/deployment/release are separate. No next leaf is activated; refresh current Issues/Wiki/provider before the next serial functional selection.
+
+![Actual isolated mapped tree and local-view guidance](images/rendering-studio/2156-isolated-tree.png)
+![Full accepted scene PNG exported while isolated](images/rendering-studio/2156-full-scene-output.png)
+![Fresh DPR3 Open and native re-isolation](images/rendering-studio/2156-fresh-isolation.png)
 
 ## Local XYZ canvas Scale — #2155 native bounded complete, 2026-10-18
 
