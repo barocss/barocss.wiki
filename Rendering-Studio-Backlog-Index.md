@@ -9,7 +9,7 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Current delivery order — transparent output complete, 2026-10-18 KST
+## Current delivery order — material expression after transparent output, 2026-10-18 KST
 
 The latest human request puts the professional workspace and misplaced gizmo first. [#2136](https://github.com/barocss/barocss/issues/2136) is now native bounded complete. AO #2134 is also native bounded complete. Keep representative rendering/image review and size verification to changed behavior and actual failures.
 
@@ -19,10 +19,10 @@ The latest human request puts the professional workspace and misplaced gizmo fir
 | Completed | [#2133 material value files](https://github.com/barocss/barocss/issues/2133) | Native bounded complete. Final owner receipt and 10 retained file hashes checked. This transfers three existing material values; it does not add a rendering technique. |
 | Completed | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134#issuecomment-6236639278) | Native bounded complete. Productb0dd74b5,evidenced97d6073. Explicit v8copy,EnvironmentAO/Apply/history,actual contact/recess/tree images,fullfiles/freshOpen/savedshotPNG/currentHiDPI pass. Wider rendering quality remains partial. |
 | Completed | [#2142 transparent PNG and optional shadow-only ground](https://github.com/barocss/barocss/issues/2142#issuecomment-6237201555) | Native bounded complete. Product07591567; evidence08f0711a. Real tree/contact RGBA, two-background composites, fullSave/freshOpen,Cancel/error/Retry/staleauthority and currentHiDPI pass. Same publicprovider,transientoutputonly. Exact5080sourceblobchecks/0mismatches;191software/typecheck/build. Wider rendering and Integration remain partial. |
-| Following candidate | Material expression | Audit opacity/emission separately from physical glass. [#2135 local colour texture](https://github.com/barocss/barocss/issues/2135) is gated backlog: actual CAD UV or one explicit bounded mapping, plus saved image-asset ownership, must be established. It is not READY. |
+| Current, priority 1 | [#2143 per-instance opacity and emissive appearance](https://github.com/barocss/barocss/issues/2143) | Selected after verified #2142 completion. Freeze actual public behavior, strict new-version/copy and exact app paths before product code. Reuse material draft/history; verify the selected tree part, fullfile fresh Open and saved-shot/transparent PNG with current HiDPI. This is blended opacity and surface emission, not physical glass, bloom or illumination of nearby objects. #2135 texture remains UV/imageasset-gated. |
 | Provider-dependent | HDRI/IBL, GI/path tracing, physical refraction and wider shadows | Required support and owner contracts are not yet verified. They remain roadmap gaps, not promised current engine capabilities. |
 
-Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is complete. The #2142 transparent PNG/shadow-only ground workflow is now native bounded complete. The next candidate requires a bounded material-expression/UV/imageasset audit; #2135 remains gated and no later implementation leaf is active. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is complete. The #2142 transparent PNG/shadow-only ground workflow is now native bounded complete. The current leaf is #2143 opacity/emissive appearance, with its exact app contract and public behavior gate before implementation. #2135 UV/imageasset texture remains separate gated backlog. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
 
 Recorded Modeling/Sculpting roadmap: [#2137](https://github.com/barocss/barocss/issues/2137) links original editable mesh assets [#2138](https://github.com/barocss/barocss/issues/2138), public geometry refresh [#2139](https://github.com/barocss/barocss/issues/2139), sphere component editing [#2140](https://github.com/barocss/barocss/issues/2140) and bounded head sculpting [#2141](https://github.com/barocss/barocss/issues/2141). These remain dependency work until exact shared-module/provider owners and paths are frozen. Their presence does not dispatch a new lane or authorize this app owner to change engine/CAD/shared files. No Modeling/Sculpting implementation was part of #2142; no new lane is dispatched.
 
@@ -34,6 +34,11 @@ For each next feature, start with the visible image result and relevant saved st
 
 
 ## Transparent PNG and shadow-only ground — native #2142
+
+### Final tree composition review
+
+Planner verified #2142's 7 actual fullscene files, native/QA PNG and two composite hashes, and inspected both full tree images. See the [two published tree composites and exact final acceptance boundary](Rendering-Studio-Roadmap#transparent-tree-composites). Light `#f2ece2` and dark `#15324d` both have maximum1/255 channel error and0pixels over2. The1280×800 native PNG has934670clear/3433partial/85897opaquepixels. Dense black shadow cores remain a support limit; local native proof is separate from Integration/release.
+
 
 **[#2142](https://github.com/barocss/barocss/issues/2142#issuecomment-6237201555) is native bounded complete.** Exact parentfaeeaf8980f4fba77954a51a85ff41c123de1ee4; finalproduct07591567be6bd4307aa005ad0ae55ac7069a5582; driver-onlycontinuationf537e48f0df5c84ee0ff4f8df69a3c1370b25a07; evidence/docs08f0711ad7d9464766aa11b782a00d340ffc6671. Provider7bd82291 and oldcodecs/publicscene/views unchanged; app-only scope. Public-alpha gate6236973378 preceded product work.
 

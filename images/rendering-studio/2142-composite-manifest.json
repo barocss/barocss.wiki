@@ -1,0 +1,31 @@
+{
+  "issue": 2142,
+  "product": "07591567be6bd4307aa005ad0ae55ac7069a5582",
+  "evidence": "08f0711ad7d9464766aa11b782a00d340ffc6671",
+  "method": "CPU sRGB source-over composition of actual exported straight RGBA PNG, no image editing",
+  "sourcePngSha256": "b7bbd44b3f9682635492f227d51911896bb54402a8a5c6a08f947766af3fd2b0",
+  "images": [
+    {
+      "file": "images/rendering-studio/2142-tree-shadow-f2ece2.png",
+      "background": "#f2ece2",
+      "sourceEvidencePath": "apps/rendering-editor/evidence/transparent-output/native-first/tree-shadow-only-UI-composite-f2ece2.png",
+      "bytes": 117848,
+      "sha256": "32513a7a2f1ebc768c9bb764c9e8236542c9728e25d93decbd4b5917257d601b",
+      "width": 1280,
+      "height": 800,
+      "maxChannelError": 1,
+      "pixelsOver2": 0
+    },
+    {
+      "file": "images/rendering-studio/2142-tree-shadow-15324d.png",
+      "background": "#15324d",
+      "sourceEvidencePath": "apps/rendering-editor/evidence/transparent-output/native-first/tree-shadow-only-UI-composite-15324d.png",
+      "bytes": 115158,
+      "sha256": "ac570bc83a1f613159559963c1e0c96781adf1cf65da61ea9a3abf92f8b922b9",
+      "width": 1280,
+      "height": 800,
+      "maxChannelError": 1,
+      "pixelsOver2": 0
+    }
+  ]
+}
