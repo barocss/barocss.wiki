@@ -9,9 +9,25 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Current bounded next task — multi-selection Move, #2147
+## Multi-selection and common world Move — #2147 native bounded complete, 2026-10-18
 
-[#2147](https://github.com/barocss/barocss/issues/2147) is READY for Rendering Execute, priority1, after native #2146. It covers the explicit remaining RS2/F05 multi-selection gap: select several visible placements and move them by one world XYZ delta with one Undo/Redo, retaining their relative arrangement. Existing complete v12 source/image/axis-scale data is preserved; selection is transient and adds no saved groups or file version.
+[#2147](https://github.com/barocss/barocss/issues/2147) is native bounded complete. Complete formats6–12 now support visible selected IDs/anchor, Outliner/canvas Shift/Ctrl/Command toggles and native Space/Enter. The existing inspector and Move handles apply one common world delta as one Undo/Redo. Public union bounds center the gizmo and Fit; all selected meshes have warm outlines. Single-object commands cannot accidentally act on the anchor. Full files retain only existing positions, original CAD and images; selection is transient.
+
+[Owner completion receipt](https://github.com/barocss/barocss/issues/2147#issuecomment-6240401436). Final local product `193c031fa9e5826ab29abbaff31f4381df272d25`; evidence `2ef470a2753fe2935646e48be1dc3d07290f7c7d`; provider stays `7bd82291afe9fedaedd7b92b940623604209ec70`. Public provider gate48checks, native selection1group, core4groups/142checks and focused final3groups/48checks pass. Core/final22actual UI PNG downloads and22exact full-image comparisons plus1 source-only selected-footprint comparison;64,809changed pixels/0outside, including4,628exact unselected controls/1,350same-binding sibling pixels. Two delivered-native worldX gestures, whole-set invalid refusal/modal rollback/no-op redo, union Fit and full Save/freshDPR3Open/re-edit pass.5 actual complete files/5 independently decoded embedded PNG occurrences retain CAD/image/factor arrays exactly.
+
+![Actual saved tree after moving two selected placements](images/rendering-studio/2147-selection-move.png)
+
+![Final multi-selection inspector and union-centered Move gizmo](images/rendering-studio/2147-selection-workspace.png)
+
+Actual complete/native-world-x-primary/fresh Save16,131B/SHA `611407219eeee1ba5ca64446f79d80e9f11cf32dfd1b73402603b78b9af8ae18`. Actual PNG SHA `084842eef2a3f06a429bf4a9bcd98cb5fdbae3681745ae697df1e28213af7193`. Final screenshot shows both outlines/count/anchor, full164px pivot label and33px themed fields; native TabXYZ/2px focus and locked guidance pass. Current DPR1.25 CSS932×822/backing1165×1028 and freshDPR3 CSS808×822/backing2424×2466; fixed output1280×800. Chrome emulation is not physical OS/monitor/other-hardware proof. This is a recognizable CAD tree fixture, not photorealism acceptance.
+
+258software tests pass; final exact type/build/5,864app blobs pass.107tracked manifest artifacts match bytes/SHA256; manifest `9e42423330b04302bbf4999ee5409a1e27c0993ab216d9cb91213b435ffb2149`.5,769protected prior paths and both inherited Viewport working lines remain exact;7declared old paths only. All4native first failures and focused source fixes are retained. First context-close timeout then browserexit0 are both recorded; final runs exit0/no page/console/cleanup errors. Old codecs1–12/publicscene/views/providers/CAD/shared/root/lock/other Studios and old tabs/servers remain.
+
+Only common Move: no persistent groups, box select, multi Rotate/Scale, bulk Duplicate/Delete or modeling expansion. Precise single positions now accept valid decimals within±10m. Wider RS2/RS3/product, Integration/adoption/merge/deploy/release remain partial/separate. Existing #2144 and #2137–2141 retain owners/dependencies. No next leaf is activated; the next overnight selection must audit current Issues/Wiki/actual provider readiness. This supersedes the earlier #2147 READY scope below.
+
+## Prior admitted scope — #2147 before native execution
+
+[#2147](https://github.com/barocss/barocss/issues/2147) was admitted for Rendering Execute, priority1, after native #2146; its bounded completion is recorded above. It covers the explicit remaining RS2/F05 multi-selection gap: select several visible placements and move them by one world XYZ delta with one Undo/Redo, retaining their relative arrangement. Existing complete v12 source/image/axis-scale data is preserved; selection is transient and adds no saved groups or file version.
 
 Freeze exact selected-ID/anchor/toggle/keyboard rules, public per-mesh outlines, union-bounds Move gizmo/Fit, full-set candidate validation and rollback before code. Multiple selected targets must not send single-object material/Rotate/Scale/Rename/Delete actions to an arbitrary anchor. Prove actual native selection/Move/Cancel/Apply/history, one-target-invalid whole-set refusal, untouched same-source sibling, full Save/fresh Open/re-edit/PNG and currentDPR1.25/3. Only Move is admitted; no persistent grouping, bulk delete/duplicate, multi-rotate/scale, new scene graph or provider/CAD/shared edits. One current leaf; #2144 and modeling/shared mesh items retain their owners.
 
