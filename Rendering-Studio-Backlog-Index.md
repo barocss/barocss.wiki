@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+## Selected-object local isolation — #2156 active, 2026-10-18
+
+[#2156](https://github.com/barocss/barocss/issues/2156), priority1, is the sole current Rendering leaf after #2155. [Goal, four-item scope, exact paths and checks](https://github.com/barocss/barocss/issues/2156#issuecomment-6242952904). Frozen contract `1afcb35bbe1ccd226224fde02bc9d0feb4fc511a`, parent `a628fe5e370afeeb76e059a2af13fb26a2e83149`; provider remains `7bd82291afe9fedaedd7b92b940623604209ec70`. One selected authored-visible current12/13 object can be shown alone through temporary active-mesh visibility, with Outliner/local-view guidance. Accepted visibility/data/history/files stay unchanged; PNG always uses the full accepted Shaded scene and restores isolation before selection only in the same live epoch. Actual native controls/picking/Fit/materialCancel/Color/selection/reset/Cancel-error-Retry/SavefreshOpen/HiDPI proof remains pending its exact consumer freeze. No new codec/groups/isolatedPNG/shared modeling/engine/CAD/parallel leaf or release action.
+
 ## Local XYZ canvas Scale — #2155 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2155#issuecomment-6242840482). Current complete12/13single-objectScale offers localXYZsquares plus uniformS. FullRzRyRx axes, signed captured CSS gain, shared numeric center compensation, candidate factors and placement+factor Cancel/no-op/onecommandhistory keep the gizmo coherent. CurrentS uses a clear deterministic diagonal; olderuniform-onlygeometry/filemeaning remain. [Planner P1 scope](https://github.com/barocss/barocss/issues/2155#issuecomment-6242666908), c32fde68 and the read-guard amendment are the contracts.
@@ -24,6 +28,8 @@ Manifest55SHA `fa5b22b78eeefa33c11de0a8115a73b88ef70345b2a085a85c3afce35a3c72f7`
 ![Actual local XYZ and uniform S handles](images/rendering-studio/2155-local-xyz-handles.png)
 ![Actual accepted resized tree output](images/rendering-studio/2155-scaled-tree.png)
 ![Actual fresh DPR3 handle workspace](images/rendering-studio/2155-fresh-handles.png)
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all55 manifest entries against actual bytes and immutable final seal `af84760a2582807d79bc057456e9f3ff1435d784`, all2 complete downloads and2 embedded PNG digest records. All3 published Wiki PNGs return HTTP200 and match retained bytes. Reviewed actual localXYZ/S handle workspace and accepted resized-tree output. Four native groups and311software/type/build pass after the file-wait canvas-selection repair; both original native failures remain. No forced selection/private generation/provider or threshold change is inferred. Bounded native completion is separate from Integration, physical display and release; #2156 above is the sole next leaf.
 
 ## Gradient PNG backdrop — #2153 native bounded complete, 2026-10-18
 
