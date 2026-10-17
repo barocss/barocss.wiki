@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Gradient PNG backdrop — #2153 active, 2026-10-18
+
+[#2153](https://github.com/barocss/barocss/issues/2153) is the single next app leaf after closed2152. RS6/F15 explicitly retains gradient backgrounds; public7bd82291 BackgroundInput accepts top/bottom colors and outputWGSL mixes/composites the vertical sRGB backdrop. App-owned contractce525bee and frozen UI/Fine-reference amendment precede code. Planned Custom gradient adds strict corrective Top/Bottom colors only in PNG output, independently frozen nested attempt values, existing finally restoration and allShaded-output/Color-inspection rules. No project/file/history/schema field, environment light/HDRI or new renderer. Original13 and pre-authored opacity.55 tree public gate on old68b6/52065 must pass fixed source-mask/analytic-lerp/full-image-composition/repeat/restoration thresholds before product. Native UI/files/HiDPI acceptance remains pending. Preserve both foreignViewportWIP, old codecs/public/provider/CAD/shared/otherStudio/hosts/evidence; no parallelleaf/GPUcampaign/productpush/merge/deploy/release.
+
 ## Current-project four directions — #2152 native bounded complete, 2026-10-18
 
 [#2152](https://github.com/barocss/barocss/issues/2152) restores existing **Front+Z / Back-Z / Left-X / Right+X** inspection buttons in complete12/13. The handler already supported these versions; only the parent row's hidden predicate still stopped at11. One main.ts predicate is repaired. Camera math, four actions, files/guards/renderers remain unchanged. [Planner P1 scope](https://github.com/barocss/barocss/issues/2152#issuecomment-6241934472) and original#2130/RS5/F06 remain the requirements. No Top/Bottom/new camera profile or rendering technique.
