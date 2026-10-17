@@ -9,9 +9,23 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
-## Current bounded editing workflow — #2149
+## One complete editing copy — #2149 native bounded complete, 2026-10-18
 
-[#2149](https://github.com/barocss/barocss/issues/2149), priority1, is the sole current Rendering Execute task after native #2148. One File action creates an independent complete editing copy from admitted v6–v11 directly into the existing v12 contract. It removes the actual retained tree’s sequence of unrelated feature-specific copy dialogs. Preserve source/image capabilities and authored appearance; add only missing neutral defaults, one new root identity and one history command. Confirmation/Cancel/stale guards, actual v10 tree plus earlier v6, immediate existing XYZ edit, exact before/after PNG, Save/fresh Open/re-edit and current HiDPI are the exit. [Exact scope, prerequisites and checks](https://github.com/barocss/barocss/issues/2149#issuecomment-6240923494). Frozen app contract `1b07dd0bfe137cf969e6fae200a29b81dbc41775`; provider remains `7bd82291afe9fedaedd7b92b940623604209ec70`. This is active implementation, not native completion. No v13, per-object shadow flags, Viewport/old-codec/provider/CAD/shared changes or second parallel leaf.
+[#2149](https://github.com/barocss/barocss/issues/2149) now adds **File → Create editing copy…**. One confirmation moves admitted completev6–v11scenes directly to the existingv12tools. It makes one independent root/name, preserves authored appearance/originalCAD/image capabilities and adds only missing neutral defaults. The actualv10tree no longer needs unrelated planar/axis-copy dialogs. Existingv12shows an already-current reason; older1–5workflows remain. This does not addv13 or per-objectshadowflags.
+
+[Owner completion receipt](https://github.com/barocss/barocss/issues/2149#issuecomment-6241089796). Product `77f0f4cc86294e0742385effc4eea1d765361e65`; evidence `72a06117986a4cd371d56e3031c6a5486fb0d764`; provider `7bd82291afe9fedaedd7b92b940623604209ec70`. Frozen contract `1b07dd0bfe137cf969e6fae200a29b81dbc41775` and [P1 scope](https://github.com/barocss/barocss/issues/2149#issuecomment-6240923494). Initiala182puremodule/integration passes276software tests/type/build; a pre-native review then finds pendingfileread admission. Finalownedmainonlyguard/syncfix passes exacttype/build and reuses unchanged276pure/software checks.5983qualifiedappblobs exclude both inheritedViewportworkinglines.
+
+First actual native run passes4groups/19actualPNGdownloads/16exact full-RGBA comparisons and2existing-axis edits(13,888/11,917changedpixels). Original/copy Standard/Fine/shadow-only tree outputs match frozen public references; earliercompletev6before/after/wholeUndoRedo images stay exact. ActualCancel/Escape/close/focus, appearance/outputbusy/competing/closedconfirm guards, oneUUID/historyUndoRedo/newID, manualcheckpoint, immediateXYZedit/Undo, Save/freshDPR3Open/reedit/Save/UndoRedo/PNG pass. ActualfulfilledFile.arrayBuffer bytes are held unchanged: copy isdisabled/forgedcommand refuses withoutcancelingwaitingtoken; release→existingcandidate→actualCancel preservesoriginal. Noacceptedstate/rendereridentity injection or newGPUcampaign. Finalbrowserexit0/no page/console/timing/cleanup errors.
+
+![Actual single editing-copy confirmation](images/rendering-studio/2149-editing-copy-dialog.png)
+
+![Actual copied tree retains the original PNG appearance](images/rendering-studio/2149-editing-copy-tree.png)
+
+![Actual fresh-open copy with existing Local X editing](images/rendering-studio/2149-editing-copy-workspace.png)
+
+Fouractualcompletefiles/3embeddedPNGoccurrences pass independent originalfield/literaldefault/UUID/order/CAD/SHA/CRC/RGBA checks. Initial/fresh treecopy16,095B/SHA `f30f601ea99b33c5c7b81a1d7ff5e82a0743dc2305647328a98e251a782cc964` is byte-identical. Manualcheckpoint remains the originaltree. CurrentDPR1.25 CSS932×822/backing1165×1028 and freshDPR3 CSS808×822/backing2424×2466 pass, fixedPNG1280×800. Chromeemulation is not physicalmonitor/otherhardware proof.56artifactmanifest SHA `04abfc66ecbbe871889dbd7cb6540e6a78b5ea6f41b8fd48eca7e994258c77b6` matches actual/committed bytes.5,970priorpaths retain5,966exact/4declaredoldchanges; oldcodecs1–12/publicscene/views/Viewport/provider/CAD/shared/otherStudios and alloldhosts/tabs/evidence stay preserved.
+
+Firstsoftware275/276failure was the newtest expectingouter6MiB while unchangedinnerprojection correctlyrefuses3MiB; onlyexactexpectation changed, UUID0/rejection retained. Pendingfileread gap was found/fixed before native execution and actualheldread proof passes. No nativefailure hidden/overwritten. Recovered-origin Downloadneeded wording retains its existingpolicy. Nativecompletion, Integration and release are separate; no productpush/merge/deploy/release. Nextcandidateper-objectcast/receive needs its own frozenpersistedcontract and actualtree/provider gate using this commoncopyroute; no parallelleaf is activated.
 
 ## PNG directional shadow detail — #2148 native bounded complete, 2026-10-18
 
