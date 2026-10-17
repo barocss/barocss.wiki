@@ -1,0 +1,31 @@
+{
+  "work_id": 2146,
+  "product": "312b35a4159a5f71fa218c4cb41c3b032f7e5c96",
+  "kind": "Actual native complete-v12 saved-shot PNGs and final themed workspaces",
+  "files": [
+    {
+      "local": "evidence/axis-scale/ui-first/arrow-accepted.png",
+      "path": "images/rendering-studio/2146-axis-arrow.png",
+      "bytes": 31830,
+      "sha256": "468c7c271b6e0dbbcd8ce39df8b99e64384c2f530678b5129fb8d0c781b37d8f"
+    },
+    {
+      "local": "evidence/axis-scale/ui-first/plaque-accepted.png",
+      "path": "images/rendering-studio/2146-axis-plaque.png",
+      "bytes": 23380,
+      "sha256": "5933066f50376c922eccef5138352e395c85b3a992f266934597f32974c14973"
+    },
+    {
+      "local": "evidence/axis-scale/ui-first/arrow-themed-workspace.png",
+      "path": "images/rendering-studio/2146-axis-arrow-workspace.png",
+      "bytes": 285423,
+      "sha256": "4121e81b116e80cd2e5f628c42b0d968b211c4c1d4af35944e4a6915e0009337"
+    },
+    {
+      "local": "evidence/axis-scale/ui-first/plaque-themed-workspace.png",
+      "path": "images/rendering-studio/2146-axis-plaque-workspace.png",
+      "bytes": 259971,
+      "sha256": "4fcfca937d5ee628662422e2762a9e53ca28a33a8050d70ab206953b552e6ec2"
+    }
+  ]
+}
