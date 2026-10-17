@@ -4,10 +4,31 @@ artifact_type: product-roadmap
 status: ready_for_build
 owner_role: BaroCSS Planner
 source_request: https://github.com/barocss/barocss/issues/2098
-last_updated: 2026-10-17
+last_updated: 2026-10-18
 ---
 
 # Rendering Studio roadmap
+
+## Current delivery order — 2026-10-18 KST
+
+The next work must add visible rendering capability. Recent editor and file tasks carried too many repeated GPU checks. Keep the existing evidence, but size new verification to the changed behavior and actual failures.
+
+| Order | Feature | Current status and completion condition |
+|---|---|---|
+| Completed | [#2133 material value files](https://github.com/barocss/barocss/issues/2133) | Native bounded complete at product16abf589/evidence1db2a689; final receipt6235849770. Three portable values, explicit draft/Preview/Cancel/Apply, actual files and affected dialog checks pass. This is not a new rendering technique. |
+| Next, priority 1 | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134) | Selected next; **Contract BLOCKED** on a frozen AO radius, saved-format, exact-parent and path contract. #2133 final receipt6235849770 is now available. Show useful contact/recess shading, Apply/Cancel/Undo/Redo, saved values after fresh Open, and the same saved-shot effect in PNG. No AO implementation or runtime completion is claimed. |
+| Following candidate | Transparent PNG and shadow catcher | Audit existing public background/alpha and shadow-only material paths. Require actual transparent pixels and shadows on a transparent receiver. The current solid-background PNG and opaque ground do not complete this flow. No new implementation leaf is active. |
+| Following candidate | Material expression | Audit opacity/emission separately from physical glass. [#2135 local colour texture](https://github.com/barocss/barocss/issues/2135) is gated backlog: actual CAD UV or one explicit bounded mapping, plus saved image-asset ownership, must be established. It is not READY. |
+| Provider-dependent | HDRI/IBL, GI/path tracing, physical refraction and wider shadows | Required support and owner contracts are not yet verified. They remain roadmap gaps, not promised current engine capabilities. |
+
+Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. #2133 is closed with native bounded proof; only #2134 is selected next and remains contract-blocked. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+
+AO is a screen-space approximation. At develop `7bd82291afe9fedaedd7b92b940623604209ec70`, the public [Environment contract](https://github.com/barocss/barocss/blob/7bd82291afe9fedaedd7b92b940623604209ec70/packages/barocss-gpu/src/viewer/lights.ts#L12-L19) exposes world-radius and strength. The current Studio Environment fields omit them. This verifies an interface gap; actual visual quality and performance still need the focused AO workflow. Preserve old v1–v7 files and immutable downstream scene/views contracts. Engine/CAD ownership stays with existing owners.
+
+Camera [#2119](https://github.com/barocss/barocss/issues/2119), saved-shot PNG [#2120](https://github.com/barocss/barocss/issues/2120), size presets [#2129](https://github.com/barocss/barocss/issues/2129), and finite ground/shadows [#2128](https://github.com/barocss/barocss/issues/2128) have bounded native receipts below. Broader rendering quality remains incomplete. Native results do not establish Integration adoption or release.
+
+For each next feature, start with the visible image result and relevant saved state. Then check affected Undo/Cancel, output and current HiDPI. Run broader GPU/lifecycle checks only when ownership changes, the feature requires them, or a concrete regression needs them. AO changes the renderer environment, so one focused recreation and empty-scene check remains appropriate. A repeated all-feature recovery matrix is not the default. Record first failures and the limits of injected tests.
+
 
 ## Portable material values — native #2133
 
@@ -23,7 +44,7 @@ A confirmed newer-modal close availability bug is repaired by a stable direct na
 
 ## Rendering quality priorities — owner correction, 2026-10-18
 
-The owner asked why repeated GPU state checks were displacing rendering technology. The preceding queue over-weighted basic editor/file actions and broad safety campaigns. A passing GPU check is not a new rendering capability. Finish the current #2133 leaf with its affected functional checks; do not launch another broad GPU campaign merely because this is a new editor action. Preserve previous receipts and unknown failures.
+The owner asked why repeated GPU state checks were displacing rendering technology. The preceding queue over-weighted basic editor/file actions and broad safety campaigns. A passing GPU check is not a new rendering capability. #2133 is now complete with its affected functional checks; do not launch another broad GPU campaign merely because this is a new editor action. Preserve previous receipts and unknown failures.
 
 Current Studio already exposes opaque color/roughness/metallic, directional/point/spot lights, hemisphere sky/ground ambient, exposure/ACES, finite opaque ground and one directional shadow. The product remains partial.
 
@@ -35,7 +56,7 @@ Next quality candidates, in order, require bounded Issues before implementation:
 
 HDRI/IBL, physically based refraction, GI/path tracing and area-light/soft-shadow expansions need separate engine support audits and owner scopes. The current Viewer Environment contract only exposes hemisphere/exposure/tone mapping/AO; it does not establish HDRI/IBL support. Do not present a desired capability as engine-ready.
 
-For each quality leaf, lead acceptance with an observable image effect and authored Save/Open where applicable, then relevant Undo/Cancel and current HiDPI. Run GPU loss/lifecycle campaigns when GPU resource ownership changes, the feature requires them, or an observed regression needs diagnosis. Repeating every existing GPU flow on a file/UI-only change is not the default. This reprioritization activates no second implementation while #2133 is open; #2097/#2107 and Integration/release retain their owners.
+For each quality leaf, lead acceptance with an observable image effect and authored Save/Open where applicable, then relevant Undo/Cancel and current HiDPI. Run GPU loss/lifecycle campaigns when GPU resource ownership changes, the feature requires them, or an observed regression needs diagnosis. Repeating every existing GPU flow on a file/UI-only change is not the default. AO still awaits its finite contract; #2097/#2107 and Integration/release retain their owners.
 
 Current source audit: packages/barocss-gpu/src/viewer/lights.ts Environment; viewer/shaders.ts outputWGSL/occlusion; viewer/viewer.ts Material/ViewerOptions/occlusionFrame; apps/rendering-editor/src/project-v5.ts AuthoredEnvironment and src/environment-panel.ts. Existing requirements: #2098/RS3/RS4, #2116, #2128 and Rendering-Studio-Roadmap. All display canvases retain explicit current DPR, including values above2.
 
@@ -152,11 +173,11 @@ Saved-shot before/after inspection/Restore/manual recovery PNGs are1280x800,3279
 
 **Earlier completed leaf [#2132](https://github.com/barocss/barocss/issues/2132) is native bounded complete.** Selected placement identity reset/Cancel/UndoRedo/no-op and actual matrix/pixel/file/lifetime proof are recorded above. F05/RS2 and the product remain partial. The next serial task requires a fresh existing-Issue/source/scope review;no parallel latercard,Integration adoption or release is activated.
 
-**Current completed leaf: [#2130 horizontal inspection](https://github.com/barocss/barocss/issues/2130).** Exact native proof is above. The next feature requires a fresh existing-Issue/source/scope review;no parallel feature is active.
+**Earlier completed leaf: [#2130 horizontal inspection](https://github.com/barocss/barocss/issues/2130).** Exact native proof is above. The next feature requires a fresh existing-Issue/source/scope review;no parallel feature is active.
 
 **Earlier completed leaf: [#2129 PNG presets/aspect lock](https://github.com/barocss/barocss/issues/2129).** Native proof and exact pins are above. The following#2130 is now bounded complete above.
 
-**Latest completed leaf: [#2123 source provenance and candidate diagnostics](https://github.com/barocss/barocss/issues/2123),native bounded.** Code/driver `2a38a42bdfd3146952316d97a7ad10189daf4627`,actual fixtures `ea636766db5197b2c5fe546c004a1ea53e4169d2`,evidence `71eac4700aeedfb32522d38b4bb6a22a15f87421`. Original READY scope remains in the Issue;actual v6/v7 identity/refusal/stale/modal/refresh/files/PNG/HiDPI proof is recorded above. F01/F16/RS1 remain partial beyond reporting. No new active parallel card;#2097/#2107 and Integration/release keep owners/gates.
+**Earlier completed leaf: [#2123 source provenance and candidate diagnostics](https://github.com/barocss/barocss/issues/2123),native bounded.** Code/driver `2a38a42bdfd3146952316d97a7ad10189daf4627`,actual fixtures `ea636766db5197b2c5fe546c004a1ea53e4169d2`,evidence `71eac4700aeedfb32522d38b4bb6a22a15f87421`. Original READY scope remains in the Issue;actual v6/v7 identity/refusal/stale/modal/refresh/files/PNG/HiDPI proof is recorded above. F01/F16/RS1 remain partial beyond reporting. No new active parallel card;#2097/#2107 and Integration/release keep owners/gates.
 
 **Earlier completed leaf: [#2128 finite ground and one directional shadow](https://github.com/barocss/barocss/issues/2128),ordered7,native bounded complete.** Product/driver `f856801fdcd9758d0cb24949443eda82e6eb825e`,actual fixtures `1f7d30a117147589c2a732dbe87b32e0c1eb3eb2`,evidence `19eff6ec1ace550bcaf600f97db55fe4f13ff678`. Full v7/file/pixel/tool/recovery/HiDPI proof is recorded above. Prior [dependency admission](https://github.com/barocss/barocss/issues/2128#issuecomment-6233789071) remains historical. No active parallel card;the next source-report scope is fixed in existing #2123 above. #2123 is now native bounded complete above;#2107/#2097 keep owners/gates.
 
@@ -277,6 +298,8 @@ These links retain historical requirements/evidence. No old implementation is ad
 | Motion/Physics | #1050, #1255 | Later requirement decisions; not a prerequisite for a still-image product. |
 
 ## Ordered work list — human request, 2026-10-17
+
+The delivery-order table at the top is current. Earlier entry contracts below preserve the scope and pending checks at the time of issue supply; their later completion receipts supersede those old pending statements.
 
 Work through one user action at a time. The first two actions share existing #2121 and the complete v6 contract. Later rows are candidates requiring their own dependency/scope check; this list creates no bulk Issues or engine ownership transfer.
 
