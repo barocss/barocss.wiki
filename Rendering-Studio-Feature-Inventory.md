@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Current-project four directions — #2152 active, 2026-10-18
+
+[#2152](https://github.com/barocss/barocss/issues/2152) is the single next app repair after closed #2151. Existing #2130/RS5/F06 direction buttons disappear in complete12/13 because the parent row still admits only6–11, although the handler already supports6–13. Product `68b6ca0c69ff19bc5e34fe1574f21b09136f8b2c` changes only that visibility predicate; existing four directions/camera helper/guards/files stay. [Native old-source reproduction and exact software qualification](https://github.com/barocss/barocss/issues/2152#issuecomment-6241917563): old609c/52064 retained13chooser Open has four enabled children inside a hidden row. The reproduction is not acceptance.293software/type/build and6233exactappblobs pass; new52065consumer is pending its frozen driver. Both foreign Viewport WIP lines/old hosts/evidence/providers/other owners remain. Current Top/Bottom need a separate app camera contract because validateCamera enforces Y-up and rejects vertical rays; public engine support alone does not change saved camera admission. No new renderer/codec/parallelleaf/GPUcampaign/productpush/merge/deploy/release.
+
 ## Shaded / Color viewport inspection — #2151 native bounded complete, 2026-10-18
 
 [#2151](https://github.com/barocss/barocss/issues/2151) now adds a transient **View → Shaded / Color** selector at the viewport's upper right. Color displays existing material/image colors without surface lighting or AO; exposure/tone mapping remain. The note explicitly says **PNG uses Shaded**. Same-project material/map/source editing and Undo/Redo retain Color; actual Open (even same ID), New and manual Restore reset Shaded. No new project/schema/file/history/dirty/checkpoint field.
