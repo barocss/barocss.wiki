@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Current serial task — #2158 Scene-list object search, 2026-10-18
+
+[#2158](https://github.com/barocss/barocss/issues/2158), priority2, is the sole next Rendering task. F03 explicitly leaves search unfinished; F17 requires coherent object access. Add native object-name search, Clear, matched/total count and no-match guidance to the current Scene list. Filter placed rows only, retain source grouping and exact object IDs. Canvas visibility, selection, inspector and authored state stay unchanged when a selected object is filtered out. Lights remain available. Native typing/focus, safe-phase refusals, exact state/files/output, accepted edits/Undo and fresh Open/HiDPI proof are required. Native acceptance is pending.
+
+Owner: Rendering Studio Execute. Exact app paths, finite matching contract, dependencies and verify commands are in the Issue. #2157 final evidence `bf2131f817852663bdcd030b9e8b6d1a5f48febb` is the prior completed task; provider stays `7bd82291afe9fedaedd7b92b940623604209ec70`. No second leaf, new shared scene/provider, CAD or GPU work follows. #2137–2141 retain their blocked shared contracts; #2107/#2144 retain their GPU owners. Integration, physical-display validation and release remain separate.
+
 ## Relative Move/Rotate snapping — #2157 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2157#issuecomment-6243257063). Current complete12/13 **Snap 1 cm /15°** applies relative world-Move/local-Euler-Rotate steps from the captured drag start. Off-grid originals retain their offset. Center/source-origin, common multi-Move, literal zero/no-op redo and one-command history remain coherent. Native Space, frozen active preference, guarded/synthetic refusal and actual Open/New reset pass. Scale and Snap-off stay continuous. No setting enters files/history/checkpoints. [P1 scope](https://github.com/barocss/barocss/issues/2157#issuecomment-6243075567).
@@ -21,11 +27,13 @@ Two actual16974-byte complete13 files are exact pair SHA152164f3bb1f069ca4e268b4
 
 First native66d88ee1 FAIL remains: source-origin max-separation ring point hit actual #fit. Retryba905a36 only chooses an exposed intended-SVG midpoint from the same64 source candidates, keeping >7CSSpx ring separation; rejected/chosen hit targets and pointerdown are recorded. Same product/inputs/oracles/thresholds; no force/hide/reframe/product fix. Final driver1faa0bdb, strict52071/session30195/fresh native-retry-actionable-ring. First independent checker variable shadowing also remains with original code/empty stdout/stderr; variable rename only, identical16traces/files then PASS. Manifest43 SHA232b8622c634ef0154e26c6fab6ac5cd16dd8b174c6e70f0def3aa403bb914eb matches immutable blobs.243 prior artifacts/foreignWIP/hosts remain.
 
-This completes fixed relative Move/Rotate steps only. Grid/surface/vertex/custom/Scale snapping, groups/arbitrarypivot/multiScale and wider F05/RS2/render quality remain partial. This geometric bough-rotation exercise is functional proof, not an artistic/photorealistic result or physical-display certification. #2137–2141 and GPU2107/2144 retain owners/dependencies. Integration/adoption/merge/deploy/release remain separate. No next task is activated; refresh current Issues/Wiki/actual provider before another serial functional selection.
+This completes fixed relative Move/Rotate steps only. Grid/surface/vertex/custom/Scale snapping, groups/arbitrarypivot/multiScale and wider F05/RS2/render quality remain partial. This geometric bough-rotation exercise is functional proof, not an artistic/photorealistic result or physical-display certification. #2137–2141 and GPU2107/2144 retain owners/dependencies. Integration/adoption/merge/deploy/release remain separate. The current next task is #2158 Scene-list object search above; its native acceptance is pending.
 
 ![Native Move with relative step control and modified mapped bough](images/rendering-studio/2157-snap-workspace.png)
 ![Actual saved-shot result after pointer edits](images/rendering-studio/2157-snapped-tree-result.png)
 ![Fresh DPR3 Open and snapping re-edit](images/rendering-studio/2157-fresh-snap.png)
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all 43 manifest entries against actual bytes and immutable final seal `bf2131f817852663bdcd030b9e8b6d1a5f48febb`. Both actual complete downloads have the same `152164f3` full-file digest; their original source and embedded PNG digests match. All three published Wiki PNGs return HTTP200 and match retained bytes. Reviewed actual Move/Snap workspace and edited-tree PNG. Owner receipts record four native groups, 16 pointer transactions, 319 software tests and exact type/build. The first covered-ring target failure and checker-variable error remain. Planner ran no new browser campaign. Bounded native #2157 is complete; #2158 above is the sole next task. Integration and release remain separate.
 
 ## Selected-object local isolation — #2156 native bounded complete, 2026-10-18
 
@@ -39,7 +47,7 @@ Three actual16876-byte complete13 downloads before/while/fresh isolation equal o
 
 First62401891 FAIL remains: the intended blank CSS point was under the existing Scale toolbar. Native actionability correctly timed out. Retry06d8c71c changed only that blank coordinate and fresh output; same product/fixtures/IDs/state/pick/image oracles and thresholds. Final driver0646415a, strict52070/session93330, fresh native-retry-blank-coordinate. Manifest52 SHA322ef8a6 verifies immutable blobs.191 prior artifacts and inherited WIP/servers remain.
 
-This closes single-object local isolation only. Broader F06/RS5, groups/clipping/isolated PNG, material/render quality and shared mesh/sculpt remain partial; #2137–2141 and GPU#2144 keep their owners/dependencies. Native Chrome DPR emulation is not physical-display proof. Geometric spruce results do not qualify photorealism. Integration/adoption/merge/deployment/release are separate. The subsequent current task is #2157 relative Move/Rotate snapping above; its native acceptance is pending.
+This closes single-object local isolation only. Broader F06/RS5, groups/clipping/isolated PNG, material/render quality and shared mesh/sculpt remain partial; #2137–2141 and GPU#2144 keep their owners/dependencies. Native Chrome DPR emulation is not physical-display proof. Geometric spruce results do not qualify photorealism. Integration/adoption/merge/deployment/release are separate. The subsequent #2157 snapping task is native bounded complete above; #2158 is now the sole current task.
 
 ![Actual isolated mapped tree and local-view guidance](images/rendering-studio/2156-isolated-tree.png)
 ![Full accepted scene PNG exported while isolated](images/rendering-studio/2156-full-scene-output.png)
