@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Active next leaf — PNG shadow detail, #2148
+
+[#2148](https://github.com/barocss/barocss/issues/2148) is the sole active app-owned increment after native #2147. The existing #2128 fixed1024 boundary and Stage6 measured render-quality requirement motivate Standard/Fine directional shadow detail in the PNG dialog. Source audit confirms the pinned public Viewer.shadowMapSize and replacement ownership; refreshed provider remains7bd82291afe9fedaedd7b92b940623604209ec70. App contract e94b22298 is frozen. Actual native public qualification on the retained complete tree is being prepared **before product edits**; no measured image or quality acceptance is claimed yet.
+
+The setting stays transient: no new file codec, engine/CAD/shared scope, soft/point/spot shadows, GI or photorealism claim. Freeze actual Standard/Fine images, unchanged controls and restoration first, then implement the existing output flow with actual Save/fresh Open/PNG and currentHiDPI proof. All prior native evidence/foreign WIP/tabs/servers remain. The editing-copy candidate is still inactive/read-only. Integration/release remain separate.
+
 ## Multi-selection and common world Move — #2147 native bounded complete, 2026-10-18
 
 [#2147](https://github.com/barocss/barocss/issues/2147) is native bounded complete. Complete formats6–12 now support visible selected IDs/anchor, Outliner/canvas Shift/Ctrl/Command toggles and native Space/Enter. The existing inspector and Move handles apply one common world delta as one Undo/Redo. Public union bounds center the gizmo and Fit; all selected meshes have warm outlines. Single-object commands cannot accidentally act on the anchor. Full files retain only existing positions, original CAD and images; selection is transient.
