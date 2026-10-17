@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Per-object directional shadow controls — #2150 active, 2026-10-18
+
+[#2150](https://github.com/barocss/barocss/issues/2150) is the single active next app leaf after closed #2149. Contract c7dff998 freezes strict complete v13 per-instance Cast shadow/Receive shadow, common File copy directly from complete6–12, hidden-base/mapped-mesh coherence, one history command, Save/Open and HiDPI. Exact provider7bd82291afe9fedaedd7b92b940623604209ec70 and existing app77f0 remain the public preflight source. Actual retained2149 mapped spruce, independently frozen CPU witness masks, separate Cast/Receive effects and exact on/off/on restoration must pass before product implementation. Source availability is confirmed; native gate is pending. Old1–12 codecs/public consumers/providers/CAD/shared/other Studio ownership remain. No parallel feature or product push/merge/deploy/release.
+
 ## One complete editing copy — #2149 native bounded complete, 2026-10-18
 
 [#2149](https://github.com/barocss/barocss/issues/2149) now adds **File → Create editing copy…**. One confirmation moves admitted completev6–v11scenes directly to the existingv12tools. It makes one independent root/name, preserves authored appearance/originalCAD/image capabilities and adds only missing neutral defaults. The actualv10tree no longer needs unrelated planar/axis-copy dialogs. Existingv12shows an already-current reason; older1–5workflows remain. This does not addv13 or per-objectshadowflags.
