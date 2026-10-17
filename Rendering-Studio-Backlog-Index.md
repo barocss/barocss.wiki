@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+## Current bounded editing workflow — #2149
+
+[#2149](https://github.com/barocss/barocss/issues/2149), priority1, is the sole current Rendering Execute task after native #2148. One File action creates an independent complete editing copy from admitted v6–v11 directly into the existing v12 contract. It removes the actual retained tree’s sequence of unrelated feature-specific copy dialogs. Preserve source/image capabilities and authored appearance; add only missing neutral defaults, one new root identity and one history command. Confirmation/Cancel/stale guards, actual v10 tree plus earlier v6, immediate existing XYZ edit, exact before/after PNG, Save/fresh Open/re-edit and current HiDPI are the exit. [Exact scope, prerequisites and checks](https://github.com/barocss/barocss/issues/2149#issuecomment-6240923494). Frozen app contract `1b07dd0bfe137cf969e6fae200a29b81dbc41775`; provider remains `7bd82291afe9fedaedd7b92b940623604209ec70`. This is active implementation, not native completion. No v13, per-object shadow flags, Viewport/old-codec/provider/CAD/shared changes or second parallel leaf.
+
 ## PNG directional shadow detail — #2148 native bounded complete, 2026-10-18
 
 [#2148](https://github.com/barocss/barocss/issues/2148) now adds **Standard/Fine** to the existing Export PNG dialog. The choice uses the supported directional shadow map only for that image and returns the editing preview afterward. Fine requires finite enabled Ground and an eligible enabled directional shadow light; unavailable Fine resets to Standard with a corrective reason. Same-project reopen remembers the choice; fresh Open starts Standard. No file field is added.
@@ -27,7 +31,9 @@ Complete before/after/fresh Save15,285B/SHA `858e7af2a2a869ccd1a3147975a30ddac59
 
 Three first native failures stay separate: two popup ArrowDown paths did not commit Fine (firstcontextclose20stimeout thenbrowserexit0); closed-select actual typeahead f→Tab passes with trusted events/focus. Third run retains2positive groups/3exactPNGs before an observer calls guarded Viewport.cameraState while output owns it; final observer reads the same public Camera.state. No product fix/threshold reduction. Software first expected-default failure and inherited mixed-treeTS2352 remain recorded.
 
-Fine changes sampling and the provider's texel-relative normal offset. It does not promise universally better contacts, soft/area/point/spot shadows, GI or photorealism. #2144/#2107 and engine/CAD ownership remain unchanged. Native completion, Integration and release are separate; no product push/merge/deploy/release. Next is a fresh existing-Issue/Wiki/provider dependency audit before one bounded app-owned leaf. The earlier editing-copy candidate remains inactive/read-only; no parallel activation.
+Fine changes sampling and the provider's texel-relative normal offset. It does not promise universally better contacts, soft/area/point/spot shadows, GI or photorealism. #2144/#2107 and engine/CAD ownership remain unchanged. Native completion, Integration and release are separate; no product push/merge/deploy/release. The subsequent dependency audit selected only #2149 editing copy above. Per-object shadow settings remain a later inactive candidate; no parallel activation.
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all78 manifest artifacts against both actual bytes and immutable evidence `2fe8a6aa0bf1085414fc0f70af687cbf525e7d24`, plus all6 complete downloads/6 embedded PNG byte/digest records. Final17 image records matched; actual Fine tree and focused output dialog were reviewed. All3 published Wiki PNGs return HTTP200 and match the retained bytes. Six native groups and263 software checks are bounded native proof; first keyboard/observer/software failures remain. Integration adoption, physical display acceptance and release remain separate.
 
 ## Multi-selection and common world Move — #2147 native bounded complete, 2026-10-18
 
