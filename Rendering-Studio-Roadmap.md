@@ -9,9 +9,9 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
-## Gradient PNG backdrop — #2153 resumed public gate, 2026-10-18
+## Gradient PNG backdrop — #2153 active after repaired gate PASS, 2026-10-18
 
-[#2153](https://github.com/barocss/barocss/issues/2153) resumes as the sole active leaf after closed prerequisite2154. RS6/F15 retains gradient PNG backgrounds. Public provider `7bd82291afe9fedaedd7b92b940623604209ec70` supports pixel-center vertical top/bottom sRGB backdrop compositing. Contractce525bee and UI amendment remain. No gradient product code yet: freeze repairedapp e6883b05/52066/fresh output and rerun only the all-seven.55 translucent gate. Keep the same43ef fixture, source masks, endpoint colors and analytic/full-image/originalpixel thresholds. Originalopaque/Fine successes may be reused because2154 proves actual neutraldefault PNG byteexact999d9048. Both old aggregate failures remain failures. Only a combined PASS admits product implementation; its later native consumer needs its own exact runtime/driver/output freeze.
+[#2153](https://github.com/barocss/barocss/issues/2153) is the sole active implementation after #2154 native completion. [Existing P1 scope](https://github.com/barocss/barocss/issues/2153#issuecomment-6242079724) and contractce525bee/UI amendment remain. The [combined public gate](https://github.com/barocss/barocss/issues/2153#issuecomment-6242392626) passes at `a7e8fc4c1a6811a204a167a649732ae62654efb5`, after pre-pixel repaired freeze `795ef4504b24d6bbd86902ca648bbf27841f6f1a` on exacte6883b05/52066. All-seven.55 source fixture/masks/endpoints/thresholds remain:11864partial source interiors,1024000pixel full-image composition max1.1537/1.2366 within2/255,484590analytic background controls max.5, exact repeat/restored solid/state/DPR. Originalopaque/Fine successes are reused only with #2154’s actual neutral-default PNG equality; both old aggregate FAILs remain FAIL. Planner read COMBINED-GATE.json and matched7repaired image records. This admits transient Top/Bottom PNG backdrop implementation, not its later UI/output/file/HiDPI consumer. Freeze that consumer’s exact new runtime/driver/command/URL/freshoutput separately. No new schema/history/environment-lighting/provider or parallel leaf; Integration/release remain separate.
 
 ## Current opacity and emission repair — #2154 native bounded complete, 2026-10-18
 
@@ -24,6 +24,8 @@ The two failed gradient gates were caused by the omitted current13effects versio
 ![Actual transparent tree](images/rendering-studio/2154-tree-transparent.png)
 ![Actual emission output](images/rendering-studio/2154-tree-emission.png)
 ![Fresh DPR3 received material effects](images/rendering-studio/2154-fresh-effects.png)
+
+**Planner final repair check — 2026-10-18 KST:** Matched all35 manifest entries against actual bytes and immutable corrected-docs commit `89769b28c7831c99c28bf8b1202fe62af3ad8df1`, all4 complete downloads and4 embedded PNG digest records. All3 published Wiki PNGs return HTTP200 and match retained bytes. Reviewed actual emission/translucent tree output. Five native groups and297software/type/build pass; the checker-format correction is retained. Bounded native repair is complete, with Integration/physical display/release separate. #2153’s prerequisite is resolved; its combined public entry PASS above does not close the gradient product feature.
 
 ## Current-project four directions — #2152 native bounded complete, 2026-10-18
 
