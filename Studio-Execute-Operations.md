@@ -98,3 +98,12 @@ The [Planner supply receipt in #2096](https://github.com/barocss/barocss/issues/
 Virtual's actual two-view playback requires the completed World two-view result. Rendering camera availability alone does not satisfy that dependency. The existing GPU construction failure #2107 remains a separate lifecycle gate for visual consumers. No extra placeholder adapter or arbitrary Rendering task is supplied while these dependencies are pending. Exact checks, first failures, current readiness and native/Integration boundaries remain in the Issues.
 
 Rendering's [final pending-file UI correction](https://github.com/barocss/barocss/issues/2109#issuecomment-6230966110) records a failed new browser case, repaired code `eac8b8f2` and8 final passing view groups. The pure reader/base/sidecar remain byte-identical; #2111 explicitly retains its valid81bff1af data pin. Preserve the original failure and both immutable receipts.
+
+
+## Real Virtual scene and directed-view flow — 2026-10-17
+
+[World two-view receipt #2111](https://github.com/barocss/barocss/issues/2111#issuecomment-6231073841) fixes native code/fixture `2cdbb8e394aa9d909d2b39fe2e880ad4cdb3ee3f`, evidence-only `80dc8584`, and the838-byte World referencing both actual Rendering views. Planner independently checked its file hash and committed public entry. These are actual CPU/file dependencies; World browser/GPU and Integration remain separate.
+
+[Virtual actual scene/view/file flow #2112](https://github.com/barocss/barocss/issues/2112) consumes that public World entry and its original Rendering81bff1af dependency. Virtual owns the desktop host, bounded local transport for the Node/file provider, authored experience and directed timing. The first camera sampling profile is limited to the actual two perspective cameras with equal target/up/fov: linear eye position using the existing CameraState. This is an app-local timing choice; it adds no shared camera engine. Old symbolic experiences remain metadata-only rather than silently acquiring real geometry.
+
+The actual data/positive browser flow is ready. Full failure/lifecycle acceptance remains blocked on the existing engine-owned #2107 and must retain its failing evidence until a compatible immutable fix is tested. Game keeps the same blocker. No engine ownership, shared registration, Integration or release authority changes follow. Issues own exact current checks and pins; the Wiki records this dependency direction.
