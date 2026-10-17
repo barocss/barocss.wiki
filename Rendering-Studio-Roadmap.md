@@ -15,16 +15,27 @@ Canonical product Issue: [#2098](https://github.com/barocss/barocss/issues/2098)
 
 ## Camera and image-output progress — 2026-10-17
 
-**Camera #2119 is now native bounded complete; Image output is next.** Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. Actual8-group browser/file/image proof, preservation/cold consumers and corrected capture/recovery evidence are committed. Earlier WIP checks and genuine failed receipts remain history.
+**Camera #2119 is now native bounded complete; Image output #2120 is supplied.** Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. Actual8-group browser/file/image proof, preservation/cold consumers and corrected capture/recovery evidence are committed. Earlier WIP checks and genuine failed receipts remain history.
 
 | Area | Completed or implemented so far | Remaining work / evidence boundary |
 |---|---|---|
 | Scene foundation | #2113 authored lights, #2114 source-safe instance commands, #2115 material Copy/draft/Preview/Cancel/Apply and #2116 saved environment are bounded native complete with actual file/image receipts. Environment code `5a99864a`, evidence `a5c9cfde`. | Broader staging/material/CAD profiles, Integration adoption and full product acceptance remain separate. |
 | Camera #2119 | Native bounded full v6 shots/local inspection, actual capture/select/restore/lens/history/files/pick/HiDPI/recovery;60 software tests and8 real browser groups pass. Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. | Broader camera profiles/gizmos/composition, Integration and release remain. |
 | Saved-shot PNG | Actual Save/fresh Open active-shot baseline and PNG from visibly different inspection match exactly:1280x800,41500B each, SHA256 ed40b2f142ae4543d70a7ec2e3c901cc5895ff93644b82353a1ed5f863229b1f,0 differing decoded pixels. Other shot and actual inspection differ; restoration is verified. Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. | Expanded output settings/progress/cancel is next. Complete provenance is below. |
-| Image output / RS6 / F15 | Existing actual current-view PNG and explicit pixel dimensions remain the working baseline. | The next bounded Image output Issue is supplied immediately after actual Camera completion. Freeze chosen saved-shot output, size/aspect/background and truthful progress/cancel/error/stale-state behavior from that completed schema; no output-workspace completion or new Issue is claimed yet. |
+| Image output / RS6 / F15 | Existing actual current-view PNG and explicit pixel dimensions remain the working baseline. | [#2120 Image output](https://github.com/barocss/barocss/issues/2120) is supplied from the final Camera contract. Output size/aspect, scene/custom solid background, running Cancel, error/retry and stale-result restoration are the active bounded scope; their new acceptance evidence is pending. |
 
 Update these same rows after the actual browser/file result. Record shot IDs/camera values, downloaded project/PNG hashes and dimensions, decoded-image comparisons and code/evidence pins. Preserve genuine first failures. All display canvases retain always-on HiDPI; image dimensions are output pixels. #2107 is still a separate GPU-owner initialization-cleanup gate. Native code/software checks, actual browser/file/device proof, Integration adoption and release are distinct.
+
+### Image-output checks — pending in #2120
+
+| Check | Required real result | Status |
+|---|---|---|
+| Output size/aspect | Decode PNG at two admitted sizes/aspects; requested integer dimensions match output pixels; invalid/over-cap input refuses; display DPR does not change output size | Pending output-leaf proof; earlier1280x800 camera baseline is qualified |
+| Background | Choose authored scene background or explicit custom solid #rrggbb for output; empty-scene PNG supplies exact color oracle; output override leaves authored environment/background unchanged | Pending; transparency/gradient/HDRI are outside this first leaf |
+| Cancel | Before start and during held readback/encoding, produce no new download or stale ready/success; safely drain operations the browser cannot hard-abort | Pending |
+| Errors/retry/restoration | Real encoder/readback failures and stale/recovered renderer attempts retain accepted project, restore current background/inspection/selection/latest DPR where valid, prevent obsolete download and allow retry | Pending output-leaf proof; Camera's prior encoder/recovery checks stay separate |
+
+Freeze exact output-settings authority/revision, paths, memory and attempt-state/cancellation policy in #2120 before code. Use existing public Viewer APIs and one renderer. Update these rows only from actual results with code/evidence pins, files/hashes/dimensions/shot-camera oracle and retained first failures. Integration, clean install, #2107 and release remain separate.
 
 ## Product outcome and user flow
 
@@ -84,7 +95,7 @@ These links retain historical requirements/evidence. No old implementation is ad
 
 ## Execution order and small queue
 
-**Completed native: [#2119 Camera](https://github.com/barocss/barocss/issues/2119).** Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. Actual shots/local inspection/files/PNG/pick/HiDPI/recovery proof is complete. **Next: Image output**, supplied from this actual v6 schema/API/receipt; no duplicate card or output implementation is created here.
+**Current: [#2120 Image output](https://github.com/barocss/barocss/issues/2120), priority10, supplied to the existing Rendering Execute.** Camera #2119 is bounded native complete at code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`, final docs `d76055836eda076086ca142904140f9216088714`. The new output leaf is in progress/preparation; its size/background/cancel/error proof is pending. Always-on HiDPI and saved-shot PNG provenance remain required.
 
 1. **Completed native increment: [#2113, authored light objects](https://github.com/barocss/barocss/issues/2113#issuecomment-6231484682).** All three kinds now have real UI/document/history/full-file/PNG proof on the supported two-Part scene. Code `febf8a02`, evidence `626745ab`. Preserve the earlier proposal-only recovery checkpoint; do not turn it into another test-only campaign.
 2. **Completed native increment: [#2114, source-safe instance lifecycle](https://github.com/barocss/barocss/issues/2114#issuecomment-6231643141).** Explicit v4 subset/zero-placement files, independent commands/history, matching-refresh custom clone/deleted absence and actual full/empty Open/PNG are verified. Code `1873dd89`, evidence `0d613db2`. Old v1/v2/v3 and consumer meanings remain unchanged.
@@ -95,12 +106,12 @@ These links retain historical requirements/evidence. No old implementation is ad
 |---|---|---|
 | 1. Environment / RS4 — [#2116 complete](https://github.com/barocss/barocss/issues/2116) | Authored ambient/sky/ground colors, exposure multiplier, ACES/None and background in a complete v5 scene | Native real image/Apply/Cancel/history/full fresh Open/re-edit/PNG and retained scene authority verified. Code `5a99864a5ba8972f4a62a8856ca28786bf8b0fc3`, evidence `a5c9cfde25164068229127eb97d444920a2417d9`. Ground meshes/shadows/HDRI/AO stay separate. |
 | 2. Camera / RS5 — [#2119 complete](https://github.com/barocss/barocss/issues/2119) | Saved shots and independent local inspection in a complete v6 project | Actual camera/file/image/history/HiDPI/pick/recovery and old-reader preservation verified. Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. Broader camera/composition remains separate. |
-| 3. Image output / RS6 | Export from the chosen authored camera/shot with explicit size/aspect/background and truthful progress/cancel/error handling | After the real camera/shot result, freeze the output flow. Actual downloaded PNG dimensions/settings match the selected shot; fresh project Open reproduces saved intent; cancel/error retains accepted content. Current image/resource caps remain until separately justified. |
+| 3. Image output / RS6 — [#2120 supplied](https://github.com/barocss/barocss/issues/2120) | Export from the chosen authored camera/shot with explicit size/aspect/background and truthful progress/cancel/error handling | The real Camera result is available; #2120 owns the bounded output flow and its pre-code exact contract. Actual downloaded PNG dimensions/settings match the selected shot; fresh project Open reproduces saved intent; cancel/error retains accepted content. Current image/resource caps remain until separately justified. |
 
 For every delivery, update the same milestone and feature rows with active Issue, implemented behavior, remaining work, exact native/evidence pins and next ready Issue. Keep source availability, software checks, actual browser/file evidence, Integration adoption and release separate. No calendar or release promise is added.
 5. **Finally composed handoff/acceptance (RS7–RS8).** Record ready engine/native results as they arrive; do not postpone all feature work until unrelated release or wider CAD gates close.
 
-The light, instance-lifecycle, bounded material copy/draft and Environment children are native complete. **Environment #2116 is native bounded complete; Camera #2119 is native bounded complete. Image output is the next candidate**, from its actual completed shot/schema/API. Actual camera completion proof is committed; supply the next single output card from it. The milestone table holds the remaining product scope. Planner must inspect real completion and remaining feature gaps on every supply pass, not merely poll existing jobs or create downstream adapters. User-reported editing defects can take precedence with a concrete reproduction. Repeated verification is selected only for an unresolved blocker of the chosen feature or its acceptance.
+The light, instance-lifecycle, bounded material copy/draft and Environment children are native complete. **Environment #2116 is native bounded complete; Camera #2119 is native bounded complete. Image output #2120 is the current supplied leaf**, from its actual completed shot/schema/API. Actual camera completion proof is committed; supply the next single output card from it. The milestone table holds the remaining product scope. Planner must inspect real completion and remaining feature gaps on every supply pass, not merely poll existing jobs or create downstream adapters. User-reported editing defects can take precedence with a concrete reproduction. Repeated verification is selected only for an unresolved blocker of the chosen feature or its acceptance.
 
 ## Display resolution requirement
 
@@ -134,7 +145,7 @@ Current local failure/repair boundary: PNG encoding initially held an export loc
 
 Camera [#2119](https://github.com/barocss/barocss/issues/2119) is **native bounded complete**. Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. The human saved-shot PNG criterion is now verified by the exact actual files, fresh Open, active ID/camera, decoded0-pixel comparison, distinct second shot and inspection/latest-DPR restoration. The full provenance above qualifies this bounded result; no output-workspace or Integration/release completion follows.
 
-Supply the single Image output Issue promptly after the actual Camera result. That next flow carries accepted-shot provenance through output size/aspect/background/progress/cancel/errors and fresh project Open. Update the same RS5/RS6 rows with proved behavior and remaining limits; keep pending checks pending. Always-on display HiDPI and fixed PNG output pixels remain separate. Native proof does not imply Integration adoption or release.
+Image output #2120 is now supplied from the actual completed Camera result. That next flow carries accepted-shot provenance through output size/aspect/background/progress/cancel/errors and fresh project Open. Update the same RS5/RS6 rows with proved behavior and remaining limits; keep pending checks pending. Always-on display HiDPI and fixed PNG output pixels remain separate. Native proof does not imply Integration adoption or release.
 
 ## Planner upkeep and verification
 
