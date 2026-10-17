@@ -9,14 +9,21 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Local XYZ canvas Scale — #2155 active, 2026-10-18
+## Local XYZ canvas Scale — #2155 native bounded complete, 2026-10-18
 
-[#2155](https://github.com/barocss/barocss/issues/2155) is the sole next functional leaf after closed2153. It delivers the explicit remaining F05/RS2 axis-specific canvas handles. Existing2127uniformScale/2136centeredpivot/2146numericXYZ/current13files and public affine qualification are ready. App contract `c32fde68` freezes full localRzRyRx axes, signed captured drag, positive existingfactor/effectivelimits, sharedcenter compensation, placement+factor Preview/Cancel/singlecommand, no-op and file-read refusal. ExistinguniformS and older-filemeaning remain. No newengine/CAD/shared/provider/codec or GPUstatuscampaign.
+[Completion receipt](https://github.com/barocss/barocss/issues/2155#issuecomment-6242840482). Current complete12/13single-objectScale offers localXYZsquares plus uniformS. FullRzRyRx axes, signed captured CSS gain, shared numeric center compensation, candidate factors and placement+factor Cancel/no-op/onecommandhistory keep the gizmo coherent. CurrentS uses a clear deterministic diagonal; olderuniform-onlygeometry/filemeaning remain. [Planner P1 scope](https://github.com/barocss/barocss/issues/2155#issuecomment-6242666908), c32fde68 and the read-guard amendment are the contracts.
 
-Implementation is underway in the existing app geometry/panel/main/axis helpers. No software or actual newhandle browser acceptance is claimed yet. Freeze the exact newproduct/runtime/driver/sourcefixture/oracles/strict52068/freshoutput before native work. Use a real rotated source-offset mappedtree, independent matrices/bounds/pick, actualXYZdrag/Cancel/UndoRedo/SavefreshOpen/re-edit/PNG andalways-onHiDPI. Preserve foreignViewportWIP, allolderfailureevidence/hosts/tabs. Modeling/sculpting2137–2141 retain their shared-owner prerequisites. Integration/productpush/merge/deploy/release remain separate.
+Finalproduct `314876c283290ab50fedacfb720323078b7552f2`; featureec47b571; native `11ff16d2`; final `af84760a`; consumerfreeze585cff19/driver49297338, strict52069/freshnative-retry-read-guard. Provider7bd82291 unchanged.311software checks/exacttype/build and6458appblobs pass excludingbothforeignViewportworkinglines. No newcodec/engine/CAD/shared/provider or GPUcampaign.
 
+Four actual finite groups pass: sixsignedXYZcenterdrags; real waiting-file input refusal; originq-only/no-opredo/Cancel/Escape/invalidpivotcrossing/uniformS/fullSave; freshDPR3Open/re-editUndo/source/map/image/pick/intendedPNG.13pointertransactions/11PNGs show9575actualchangedtreepixels and fourexactrestoration/freshcomparisons. Independentmatrix/bounds/projection and threeactualCPU/GPU source-landmarkpicks pass. Two complete13files are17000bytes/SHA cdb5c02eb60e2b68ebb7cff4f52de0342778bb06640cac43412bc38eccd40883, byteexact afterfreshOpen. Root independentPythonrecomputes pointermath/reachableposes/fullJSON/sourceimageSHA/PNGCRCinflate without product/browser expectedfields. CurrentHiDPI1.25/fresh3 verified; browserexit0/noerrors. Root reviewed actualXYZ/S, scaledmappedtree andfreshworkspace.
 
-[Planner P1 goal, four-item scope, exact paths and verification](https://github.com/barocss/barocss/issues/2155#issuecomment-6242666908) confirm the existing #2155 route. Reuse #2146 affine/numeric qualification and captured local-axis/pivot math; new interaction acceptance still requires the independent native driver/fixture/runtime/strictURL/freshoutput freeze. No GPU status campaign, new codec, shared modeling claim or second parallel leaf.
+Firstnative1eb9af9bFAILdisabledDOMtiming and4f4c0945FAILlateselection remain immutable. The latter is a real appdefect: an underlyingcanvaspick could startattheremovedhandle whilefilebyteswaited. Mainnow synchronouslysyncs controls, refuseswaitingselection andcapture-blocksonlycanvas/gizmo/toolsinput beforepickstarts. Actualreadbytes/candidateCancel/delayedselection/fullstate assertions stay unchanged and nowpass. No forcedselection/privategeneration/provider/threshold change.
+
+Manifest55SHA `fa5b22b78eeefa33c11de0a8115a73b88ef70345b2a085a85c3afce35a3c72f7`, immutableGitblobsverified;136priorclosedartifacts/exactownedoldfilediff/foreignViewportbytes preserved. F05/RS2currentrows below now record completion. Snapping/arbitrarypivot/groups/multiScale andsharedmodeling/sculpting remain later. Next: refresh existingrequirements/enginecapabilities andselectone readyfunctional leaf, withno duplicateIssue or GPUstatuscampaign. Integration/productpush/merge/deploy/release remain separate.
+
+![Actual local XYZ and uniform S handles](images/rendering-studio/2155-local-xyz-handles.png)
+![Actual accepted resized tree output](images/rendering-studio/2155-scaled-tree.png)
+![Actual fresh DPR3 handle workspace](images/rendering-studio/2155-fresh-handles.png)
 
 ## Gradient PNG backdrop — #2153 native bounded complete, 2026-10-18
 
