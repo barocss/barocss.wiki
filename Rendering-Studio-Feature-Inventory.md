@@ -9,11 +9,25 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
-## Active next leaf — PNG shadow detail, #2148
+## PNG directional shadow detail — #2148 native bounded complete, 2026-10-18
 
-[#2148](https://github.com/barocss/barocss/issues/2148) is the sole active app-owned increment after native #2147. The existing #2128 fixed1024 boundary and Stage6 measured render-quality requirement motivate Standard/Fine directional shadow detail in the PNG dialog. Source audit confirms the pinned public Viewer.shadowMapSize and replacement ownership; refreshed provider remains7bd82291afe9fedaedd7b92b940623604209ec70. App contract e94b22298 is frozen. Public capability qualification passed before product edits at `7d2c1cd8bfddc916e0f95129b882e4a0a43ca1c7`:12,920 scene pixels changed with0 changes across484,590 source-disjoint background pixels; same-size repeats, no-shadow equality and original restoration are exact. Planner independently matched all13 retained image records. This admits the app implementation, not its new UI/file/Cancel/Retry acceptance. [Priority1, four-item scope and verification commands](https://github.com/barocss/barocss/issues/2148#issuecomment-6240614745). The separate consumer driver/runtime/command freeze remains required before its native run.
+[#2148](https://github.com/barocss/barocss/issues/2148) now adds **Standard/Fine** to the existing Export PNG dialog. The choice uses the supported directional shadow map only for that image and returns the editing preview afterward. Fine requires finite enabled Ground and an eligible enabled directional shadow light; unavailable Fine resets to Standard with a corrective reason. Same-project reopen remembers the choice; fresh Open starts Standard. No file field is added.
 
-The setting stays transient: no new file codec, engine/CAD/shared scope, soft/point/spot shadows, GI or photorealism claim. Freeze actual Standard/Fine images, unchanged controls and restoration first, then implement the existing output flow with actual Save/fresh Open/PNG and currentHiDPI proof. All prior native evidence/foreign WIP/tabs/servers remain. The editing-copy candidate is still inactive/read-only. Integration/release remain separate.
+[Owner completion receipt](https://github.com/barocss/barocss/issues/2148#issuecomment-6240755557). Local product `59a1070c1ca15c684ed1eae0a9f78ae6381b00b9`; evidence `2fe8a6aa0bf1085414fc0f70af687cbf525e7d24`; provider remains `7bd82291afe9fedaedd7b92b940623604209ec70`. Contract `e94b22298`, native driver `c40814fd9987aeacc77702d2c399398f036839b41c9ece6bca18a2f65d4f52d0`, exact5913app blobs,263software tests/typecheck/build pass. The pre-code public gate5checks/13images/native depth-map replacement remains qualified at7d2c1cd8; Planner independently matched all13images ([entry review](https://github.com/barocss/barocss/issues/2148#issuecomment-6240614745)). It is reused, not another GPU status/device-loss campaign.
+
+Final native consumer passes6groups/10actual UI PNGs and9exact full-RGBA comparisons plus1meaningful comparison: Standard/Fine change12,920pixels,0across484,590source-disjoint background controls. Opaque/transparent shadow-only, held fulfilled native readback/Blob Cancel/drain/Retry, explicit one-null encoder fault/Retry, Ground reason/refusal/actual Undo correction pass. Map1024, inspection view, whole selected set/anchor/outlines, accepted scene/materials/sources/images/history/dirty/file state restore. Final browserexit0/no page/console/cleanup errors.
+
+![Actual Standard directional shadow output](images/rendering-studio/2148-shadow-standard.png)
+
+![Actual Fine directional shadow output](images/rendering-studio/2148-shadow-fine.png)
+
+![Actual output dialog with Fine and native keyboard focus](images/rendering-studio/2148-shadow-output-dialog.png)
+
+Complete before/after/fresh Save15,285B/SHA `858e7af2a2a869ccd1a3147975a30ddac59a32e7dbecbfa5e63a89a0b4ac1a81` equals the original tree. All6retained complete downloads/6embedded PNG occurrences pass independent bytes/SHA/CRC/decode/CAD checks. CurrentDPR1.25 CSS932×822/backing1165×1028 and freshDPR3 CSS808×822/backing2424×2466 pass; fixed output1280×800. Chrome emulation is not physical monitor/other-hardware proof.78artifact manifestSHA `e9040bf8a10b41d3fce0dd8cb13accb4ecbed53447c88899b60fc5c36325d181` matches actual/committed bytes.5,885prior paths retain5,875exact/10declared old changes; both inherited Viewport lines stay working-only/excluded, all prior evidence/hosts/tabs preserved.
+
+Three first native failures stay separate: two popup ArrowDown paths did not commit Fine (firstcontextclose20stimeout thenbrowserexit0); closed-select actual typeahead f→Tab passes with trusted events/focus. Third run retains2positive groups/3exactPNGs before an observer calls guarded Viewport.cameraState while output owns it; final observer reads the same public Camera.state. No product fix/threshold reduction. Software first expected-default failure and inherited mixed-treeTS2352 remain recorded.
+
+Fine changes sampling and the provider's texel-relative normal offset. It does not promise universally better contacts, soft/area/point/spot shadows, GI or photorealism. #2144/#2107 and engine/CAD ownership remain unchanged. Native completion, Integration and release are separate; no product push/merge/deploy/release. Next is a fresh existing-Issue/Wiki/provider dependency audit before one bounded app-owned leaf. The earlier editing-copy candidate remains inactive/read-only; no parallel activation.
 
 ## Multi-selection and common world Move — #2147 native bounded complete, 2026-10-18
 
