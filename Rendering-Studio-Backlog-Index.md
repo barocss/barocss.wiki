@@ -19,8 +19,9 @@ Start at the [current product roadmap](Rendering-Studio-Roadmap). Read the [18-f
 | [#2098](https://github.com/barocss/barocss/issues/2098) / [Roadmap](Rendering-Studio-Roadmap) | Product scope, next feature and milestone exits. |
 | [#2106](https://github.com/barocss/barocss/issues/2106) | Completed bounded two-Part v2 authoring/file increment. |
 | [#2109](https://github.com/barocss/barocss/issues/2109) | Completed two-view v1 authoring/data increment; final UI repair remains recorded. |
-| [#2113](https://github.com/barocss/barocss/issues/2113) | Native bounded complete: authored directional/point/spot light objects and complete v3 project files. Source-safe instances also have native proof in #2114; the next material candidate belongs to the canonical roadmap. |
+| [#2113](https://github.com/barocss/barocss/issues/2113) | Native bounded complete: authored directional/point/spot light objects and complete v3 project files. Source-safe instances also have native proof in #2114; the next material leaf is #2115 in the canonical roadmap. |
 | [#2114](https://github.com/barocss/barocss/issues/2114) | Native bounded complete: independent Duplicate/Rename/Remove; full retained sources/rig,0..8 placements, v4 full/empty files and matching-refresh preservation. |
+| [#2115](https://github.com/barocss/barocss/issues/2115) | READY next: copied scalar/color material values, target draft, real Preview/Cancel/Apply, history and existing v4 files. |
 | [#2104](https://github.com/barocss/barocss/issues/2104) | Immutable read-only one-asset data handoff. Supporting dependency, not the whole product. |
 | [#2107](https://github.com/barocss/barocss/issues/2107) | Existing GPU owner's real rejected-construction cleanup blocker. |
 | [#2096](https://github.com/barocss/barocss/issues/2096) / [Operations](Studio-Execute-Operations) | Four-product coordination and unchanged path ownership. |
