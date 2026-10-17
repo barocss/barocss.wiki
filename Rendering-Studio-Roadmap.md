@@ -13,6 +13,19 @@ last_updated: 2026-10-17
 
 Canonical product Issue: [#2098](https://github.com/barocss/barocss/issues/2098). Input/source contract: [#2097](https://github.com/barocss/barocss/issues/2097). [Issue and Wiki index](Rendering-Studio-Backlog-Index). [Role/path rules](Studio-Execute-Operations). The earlier planning record is retained below, not current status.
 
+## Camera and image-output progress — 2026-10-17
+
+Planner checked the live #2119 Issue, compact Execute status, actual app working files and its local software receipt. **Camera is in progress, not accepted complete. Image output is the next leaf.** The completed scene/material/light/environment increments remain separately qualified native results.
+
+| Area | Completed or implemented so far | Remaining work / evidence boundary |
+|---|---|---|
+| Scene foundation | #2113 authored lights, #2114 source-safe instance commands, #2115 material Copy/draft/Preview/Cancel/Apply and #2116 saved environment are bounded native complete with actual file/image receipts. Environment code `5a99864a`, evidence `a5c9cfde`. | Broader staging/material/CAD profiles, Integration adoption and full product acceptance remain separate. |
+| Camera #2119 | Local WIP includes explicit v6 copy,1..4 stable-ID named shots, active-shot/root-camera consistency, shot commands and inspection-versus-authored-camera handling. Current local type-check, **60/60 software tests** and342-module build pass. | This WIP is not a final native commit/evidence handoff. Actual browser/keyboard/pick/HiDPI/recovery, Save/fresh Open and preserved prior-flow/reader evidence still need the final receipt. #2119 remains OPEN. |
+| Saved-shot PNG | Existing fixed-dimension PNG is already qualified on earlier scene revisions. Current Camera WIP adds accepted-shot capture while inspection differs, with inspection/DPR restoration. | **Saved-shot rendered-image proof pending:** fresh Open the downloaded shot project, compare actual decoded PNG to the accepted-shot baseline while inspection is visibly different, verify a distinct second shot and restoration. No final Camera browser receipt was present at this check. |
+| Image output / RS6 / F15 | Existing actual current-view PNG and explicit pixel dimensions remain the working baseline. | The next bounded Image output Issue is supplied immediately after actual Camera completion. Freeze chosen saved-shot output, size/aspect/background and truthful progress/cancel/error/stale-state behavior from that completed schema; no output-workspace completion or new Issue is claimed yet. |
+
+Update these same rows after the actual browser/file result. Record shot IDs/camera values, downloaded project/PNG hashes and dimensions, decoded-image comparisons and code/evidence pins. Preserve genuine first failures. All display canvases retain always-on HiDPI; image dimensions are output pixels. #2107 is still a separate GPU-owner initialization-cleanup gate. Native code/software checks, actual browser/file/device proof, Integration adoption and release are distinct.
+
 ## Product outcome and user flow
 
 A CAD user can prepare a reusable visual scene and export a still image: **Open CAD → arrange objects → assign materials → set lights and environment → compose a camera view → render/export → Save/fresh Open/re-edit**. CAD source, scene appearance, preview geometry and output files have distinct ownership. Rendering does not edit CAD geometry.
