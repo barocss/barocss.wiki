@@ -74,3 +74,16 @@ The pinned CAD source defines `CadDocumentV1` with document file version1. Embed
 [Rendering scene-v1 receipt #2104](https://github.com/barocss/barocss/issues/2104#issuecomment-6230612220) fixes provider/code/fixture at `44d3c7e4` and evidence-only child `7a65a600`. Its13 cold consumer checks are data-only proof. Planner inspected the private package export and independently verified the tracked3864-byte fixture hash.
 
 [Game #2103](https://github.com/barocss/barocss/issues/2103) now admits that bounded native data dependency and is handed to its Execute for the actual scene/HUD/browser/runtime/file flow. It stays on the immutable one-asset v1 provider. [Rendering two-asset #2106](https://github.com/barocss/barocss/issues/2106) is a separate explicit newv2 scope; it must preserve v1 files/consumer semantics and does not qualify World3-assets/10-instances. [Virtual #2105](https://github.com/barocss/barocss/issues/2105) uses the verified World metadata/file seam with scene/camera still unresolved. Full M1, Integration and release remain separate.
+
+
+## Actual scene and camera dependencies — 2026-10-17
+
+Rendering's [two-asset native receipt #2106](https://github.com/barocss/barocss/issues/2106#issuecomment-6230754522) preserves the original one-asset scene-v1 handoff. New v2 editing does not admit a v2 Studio consumer. [Named actual camera views #2109](https://github.com/barocss/barocss/issues/2109) adds a bounded sidecar against one exact v1 scene, actual camera capture/Save/fresh Open and a read-only view handoff. World owns bookmark mapping; Virtual owns playback timing.
+
+[World real scene link #2108](https://github.com/barocss/barocss/issues/2108) composes the existing verified World metadata/file provider with the immutable Rendering scene-v1 public entry. Its first scope is one real asset, two real instances and one actual camera. Existing fixture-only3-assets/10-instances metadata remains unresolved and unchanged. This pure file/data work can run independently of the two-camera authoring work and does not need GPU.
+
+[Virtual metadata/file receipt #2105](https://github.com/barocss/barocss/issues/2105#issuecomment-6230691999) is native software/file evidence only. Actual two-view playback still needs two authored Rendering cameras and their explicit World mapping. A symbolic camera name or World's one-camera link is insufficient. Virtual must not invent that missing contract.
+
+[GPU construction cleanup #2107](https://github.com/barocss/barocss/issues/2107) is an actual blocking engine dependency of [Game #2103](https://github.com/barocss/barocss/issues/2103). Game has positive scene/HUD/file checks but reproduced an orphan device after failed public Viewer construction and Game Stop. The existing GPU owner retains the engine lease. Planner recorded the Issue without messaging another existing chat. Studio authors preserve their source pins and failures until a compatible immutable fix supports consumer reruns; they do not patch GPU or overwrite old snapshots.
+
+The [Planner supply receipt in #2096](https://github.com/barocss/barocss/issues/2096) links exact native heads, checks and new bounded Issues. Code availability, native/browser evidence, the remaining failure gate, Integration adoption and public release remain separate.
