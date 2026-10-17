@@ -1,0 +1,19 @@
+{
+  "issue": 2135,
+  "evidence": "c917618e600dc5deaddf1923ceac594bb848c5ea",
+  "boundary": "test-only exact CAD planar-cap mapping; Gate B blocked",
+  "images": [
+    {
+      "file": "2135-planar-identity.png",
+      "source": "identity-mapped.png",
+      "bytes": 68007,
+      "sha256": "ef9f8ae1211465718f94bf7ccaa281e134d0b07ec842d3a1c1e297b99e601f14"
+    },
+    {
+      "file": "2135-planar-adjusted.png",
+      "source": "adjusted-mapped.png",
+      "bytes": 67852,
+      "sha256": "bf61fa406a63609e42e94dd7b1e82e90b27ba9d40284991c6396ef6fda766bb4"
+    }
+  ]
+}
