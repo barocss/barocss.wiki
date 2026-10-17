@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Current serial task — #2157 relative Move/Rotate snapping, 2026-10-18
+
+[#2157](https://github.com/barocss/barocss/issues/2157) is the sole current Rendering task. [Planner P1 scope](https://github.com/barocss/barocss/issues/2157#issuecomment-6243075567) fixes transient 1 cm Move and 15 degree Rotate steps, relative to the captured start. This fills the remaining F05/RS2 snapping requirement. Existing transforms, pivots, factors and one-command history remain the authority. Snap is off by default; no snap setting enters project files. Scale stays continuous. Actual tree edits, independent pointer math, Cancel/no-op/Undo, exact Save/fresh Open and DPR1.25/3 proof are required. Native acceptance is pending.
+
+Owner: Rendering Studio Execute; exact app paths and helper leases are in the Issue. Parent checkpoint `e24266d517b143a240e6efbf2c99d66255b687ef`; provider `7bd82291afe9fedaedd7b92b940623604209ec70`. No second task is activated. Grid/surface/vertex/custom-step snapping and shared modeling remain separate. #2137–2141 retain their unresolved shared ownership/provider dependencies; GPU #2107/#2144 retain their owners. Integration and release are separate.
+
 ## Selected-object local isolation — #2156 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2156#issuecomment-6243032686). One authored-visible complete12/13 object can use **Isolate selected**, then **Show all objects**. The named local-view note and Outliner distinguish this from authored visibility. Ground and lights remain. Other-object/Shift selection or accepted edit/history ends isolation; blank/same selection, no-op Apply and material Preview/Cancel retain it. Hidden texture bases stay hidden. The [P1 scope](https://github.com/barocss/barocss/issues/2156#issuecomment-6242952904) remains bounded to this F06 increment.
@@ -21,11 +27,13 @@ Three actual16876-byte complete13 downloads before/while/fresh isolation equal o
 
 First62401891 FAIL remains: the intended blank CSS point was under the existing Scale toolbar. Native actionability correctly timed out. Retry06d8c71c changed only that blank coordinate and fresh output; same product/fixtures/IDs/state/pick/image oracles and thresholds. Final driver0646415a, strict52070/session93330, fresh native-retry-blank-coordinate. Manifest52 SHA322ef8a6 verifies immutable blobs.191 prior artifacts and inherited WIP/servers remain.
 
-This closes single-object local isolation only. Broader F06/RS5, groups/clipping/isolated PNG, material/render quality and shared mesh/sculpt remain partial; #2137–2141 and GPU#2144 keep their owners/dependencies. Native Chrome DPR emulation is not physical-display proof. Geometric spruce results do not qualify photorealism. Integration/adoption/merge/deployment/release are separate. No next leaf is activated; refresh current Issues/Wiki/provider before the next serial functional selection.
+This closes single-object local isolation only. Broader F06/RS5, groups/clipping/isolated PNG, material/render quality and shared mesh/sculpt remain partial; #2137–2141 and GPU#2144 keep their owners/dependencies. Native Chrome DPR emulation is not physical-display proof. Geometric spruce results do not qualify photorealism. Integration/adoption/merge/deployment/release are separate. The subsequent current task is #2157 relative Move/Rotate snapping above; its native acceptance is pending.
 
 ![Actual isolated mapped tree and local-view guidance](images/rendering-studio/2156-isolated-tree.png)
 ![Full accepted scene PNG exported while isolated](images/rendering-studio/2156-full-scene-output.png)
 ![Fresh DPR3 Open and native re-isolation](images/rendering-studio/2156-fresh-isolation.png)
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all 52 manifest entries against actual bytes and immutable final seal `fd697f314ff948650d39b3faa039dc1d406735aa`. The three complete downloads retain the original full-file hash, source digests and three embedded PNG digests. All three published Wiki PNGs return HTTP200 and match retained bytes. Reviewed the actual isolated-tree workspace and full-scene PNG. Owner evidence records six native groups and 311 software tests/type/build; the first blank-coordinate failure remains. This confirms bounded native #2156 completion. No new browser run, Integration adoption, physical-display or release acceptance is claimed. #2157 above is the sole next task.
 
 ## Local XYZ canvas Scale — #2155 native bounded complete, 2026-10-18
 
