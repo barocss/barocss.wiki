@@ -4,10 +4,31 @@ artifact_type: backlog-index
 status: ready_for_build
 owner_role: BaroCSS Planner
 source_request: https://github.com/barocss/barocss/issues/2098
-last_updated: 2026-10-17
+last_updated: 2026-10-18
 ---
 
 # Rendering Studio — Issue and Wiki index
+
+## Current delivery order — 2026-10-18 KST
+
+The next work must add visible rendering capability. Recent editor and file tasks carried too many repeated GPU checks. Keep the existing evidence, but size new verification to the changed behavior and actual failures.
+
+| Order | Feature | Current status and completion condition |
+|---|---|---|
+| Current | [#2133 material value files](https://github.com/barocss/barocss/issues/2133) | Active. Code and downloaded files exist. The final bounded owner receipt is pending. Finish the required import/export, draft and affected dialog checks; do not start another unrelated GPU campaign. This transfers three existing material values; it does not add a rendering technique. |
+| Next, priority 1 | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134) | Selected next; **BLOCKED** on #2133 final receipt and a frozen AO radius, saved-format, exact-parent and path contract. Show useful contact/recess shading, Apply/Cancel/Undo/Redo, saved values after fresh Open, and the same saved-shot effect in PNG. No AO implementation or runtime completion is claimed. |
+| Following candidate | Transparent PNG and shadow catcher | Audit existing public background/alpha and shadow-only material paths. Require actual transparent pixels and shadows on a transparent receiver. The current solid-background PNG and opaque ground do not complete this flow. No new implementation leaf is active. |
+| Following candidate | Material expression | Audit opacity/emission separately from physical glass. [#2135 local colour texture](https://github.com/barocss/barocss/issues/2135) is gated backlog: actual CAD UV or one explicit bounded mapping, plus saved image-asset ownership, must be established. It is not READY. |
+| Provider-dependent | HDRI/IBL, GI/path tracing, physical refraction and wider shadows | Required support and owner contracts are not yet verified. They remain roadmap gaps, not promised current engine capabilities. |
+
+Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. Only #2133 is current; only #2134 is selected next. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+
+AO is a screen-space approximation. At develop `7bd82291afe9fedaedd7b92b940623604209ec70`, the public [Environment contract](https://github.com/barocss/barocss/blob/7bd82291afe9fedaedd7b92b940623604209ec70/packages/barocss-gpu/src/viewer/lights.ts#L12-L19) exposes world-radius and strength. The current Studio Environment fields omit them. This verifies an interface gap; actual visual quality and performance still need the focused AO workflow. Preserve old v1–v7 files and immutable downstream scene/views contracts. Engine/CAD ownership stays with existing owners.
+
+Camera [#2119](https://github.com/barocss/barocss/issues/2119), saved-shot PNG [#2120](https://github.com/barocss/barocss/issues/2120), size presets [#2129](https://github.com/barocss/barocss/issues/2129), and finite ground/shadows [#2128](https://github.com/barocss/barocss/issues/2128) have bounded native receipts below. Broader rendering quality remains incomplete. Native results do not establish Integration adoption or release.
+
+For each next feature, start with the visible image result and relevant saved state. Then check affected Undo/Cancel, output and current HiDPI. Run broader GPU/lifecycle checks only when ownership changes, the feature requires them, or a concrete regression needs them. AO changes the renderer environment, so one focused recreation and empty-scene check remains appropriate. A repeated all-feature recovery matrix is not the default. Record first failures and the limits of injected tests.
+
 
 ## Selected placement reset — native #2132
 
@@ -350,7 +371,7 @@ The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains i
 
 ## Source-report leaf after ordered1–7
 
-**Latest completed leaf: [#2123 source provenance and candidate diagnostics](https://github.com/barocss/barocss/issues/2123),native bounded.** Code/driver `2a38a42bdfd3146952316d97a7ad10189daf4627`,actual fixtures `ea636766db5197b2c5fe546c004a1ea53e4169d2`,evidence `71eac4700aeedfb32522d38b4bb6a22a15f87421`. Original READY scope remains in the Issue;actual v6/v7 identity/refusal/stale/modal/refresh/files/PNG/HiDPI proof is recorded above. F01/F16/RS1 remain partial beyond reporting. No new active parallel card;#2097/#2107 and Integration/release keep owners/gates.
+**Earlier completed leaf: [#2123 source provenance and candidate diagnostics](https://github.com/barocss/barocss/issues/2123),native bounded.** Code/driver `2a38a42bdfd3146952316d97a7ad10189daf4627`,actual fixtures `ea636766db5197b2c5fe546c004a1ea53e4169d2`,evidence `71eac4700aeedfb32522d38b4bb6a22a15f87421`. Original READY scope remains in the Issue;actual v6/v7 identity/refusal/stale/modal/refresh/files/PNG/HiDPI proof is recorded above. F01/F16/RS1 remain partial beyond reporting. No new active parallel card;#2097/#2107 and Integration/release keep owners/gates.
 
 ## Next admitted output leaf
 
@@ -358,16 +379,16 @@ The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains i
 
 ## Current horizontal inspection leaf
 
-**Current completed leaf: [#2130 horizontal inspection](https://github.com/barocss/barocss/issues/2130).** Exact native proof is above. The next feature requires a fresh existing-Issue/source/scope review;no parallel feature is active.
+**Earlier completed leaf: [#2130 horizontal inspection](https://github.com/barocss/barocss/issues/2130).** Exact native proof is above. The next feature requires a fresh existing-Issue/source/scope review;no parallel feature is active.
 
 ## Retained-source removal leaf
 
-**Current leaf [#2132](https://github.com/barocss/barocss/issues/2132) is native bounded complete.** Selected placement identity reset/Cancel/UndoRedo/no-op and actual matrix/pixel/file/lifetime proof are recorded above. F05/RS2 and the product remain partial. The next serial task requires a fresh existing-Issue/source/scope review;no parallel latercard,Integration adoption or release is activated.
+**Latest completed leaf [#2132](https://github.com/barocss/barocss/issues/2132) is native bounded complete.** Selected placement identity reset/Cancel/UndoRedo/no-op and actual matrix/pixel/file/lifetime proof are recorded above. F05/RS2 and the product remain partial. The next serial task requires a fresh existing-Issue/source/scope review;no parallel latercard,Integration adoption or release is activated.
 
 ## Selected placement reset admission
 
-**Current ready leaf: [#2132 reset one selected placement](https://github.com/barocss/barocss/issues/2132),priority10,sole Rendering Execute.** Current parent `26190a89bdf72a2e6c37521653b8058553064216`;#2131 boundedcomplete product `ef2e5e016e45f2b97be70cd7f9f37c004bdf3e95`,actual17files `40b19b2e0e9014d188dd91ea62445f0817001d47`,evidence `0c450e9df8a90c6c55324e9a2f18cf57c38be66d`. Planner independently verified17downloadhashes. Existing #2132 follows the remaining RS2/F05 reset requirement,not a newcard. Confirmed exact visible instance resets only position[0,0,0],Euler[0,0,0],uniformscale1 through existing project/history;sourcegeometry/IDs/siblings/material/shots/v7stage remain exact. Alreadyidentityincluding signedzero is no-op without snapshot normalization/redo/checkpoint change. This is source-relative placement identity,no model centering/implicitFit/camerareset. Actual matrix/pixels/picks/Cancel/UndoRedo/files/freshOpen/re-edit/remaining-sourcev6/stagedv7/checkpoint/HiDPI/guard proof is pending. Newer-dialog/stale authority and inheritedViewportWIP qualification boundaries remain. No parallelfutureleaf,codec/engine/CAD/shared adoption or releaseclaim.
+**Historical entry contract, now completed: [#2132 reset one selected placement](https://github.com/barocss/barocss/issues/2132),priority10,sole Rendering Execute.** Current parent `26190a89bdf72a2e6c37521653b8058553064216`;#2131 boundedcomplete product `ef2e5e016e45f2b97be70cd7f9f37c004bdf3e95`,actual17files `40b19b2e0e9014d188dd91ea62445f0817001d47`,evidence `0c450e9df8a90c6c55324e9a2f18cf57c38be66d`. Planner independently verified17downloadhashes. Existing #2132 follows the remaining RS2/F05 reset requirement,not a newcard. Confirmed exact visible instance resets only position[0,0,0],Euler[0,0,0],uniformscale1 through existing project/history;sourcegeometry/IDs/siblings/material/shots/v7stage remain exact. Alreadyidentityincluding signedzero is no-op without snapshot normalization/redo/checkpoint change. This is source-relative placement identity,no model centering/implicitFit/camerareset. Actual matrix/pixels/picks/Cancel/UndoRedo/files/freshOpen/re-edit/remaining-sourcev6/stagedv7/checkpoint/HiDPI/guard proof is pending. Newer-dialog/stale authority and inheritedViewportWIP qualification boundaries remain. No parallelfutureleaf,codec/engine/CAD/shared adoption or releaseclaim.
 
 ## Portable single-material transfer leaf
 
-**Current ready leaf: [#2133 portable opaque material values](https://github.com/barocss/barocss/issues/2133),priority10,sole Rendering Execute.** #2132 boundedcomplete product `e36963a889d1e17b00b053f9da90e8c66ae71eb5`,actual14files `5850c5eca46cf9c7840567f58d67a86021535f4e`,evidence `ce09c8ec9689aade8cc43a7c86009ff8e7da98fc`,currentparent `eeafde3846a9d47f063923a9993f0bb0c502d985`;Planner independently verified14downloadhashes. Existing F09/RS3 explicitly leaves portable import/export;#2115/#2125 only provide Copy/Paste/built-in presets. #2133 exports one accepted color/roughness/metallic value file (strict private material-filev1,≤4KiB) and imports into another exact v6/v7 target's existing draft,with explicit Preview/Cancel/Apply. No automatic apply,shared materialidentity,library platform or scene codec change. Real cross-project file/download/freshOpen/pixel/history/HiDPI/cancel/stale/newer-modal/GPU proof is pending. Preserve inheritedViewportWIP/archivequalification and original failures;no engine/CAD/shared adoption or releaseclaim. No parallelfuturetask.
+**Current active leaf: [#2133 portable opaque material values](https://github.com/barocss/barocss/issues/2133),priority10,sole Rendering Execute.** #2132 boundedcomplete product `e36963a889d1e17b00b053f9da90e8c66ae71eb5`,actual14files `5850c5eca46cf9c7840567f58d67a86021535f4e`,evidence `ce09c8ec9689aade8cc43a7c86009ff8e7da98fc`,currentparent `eeafde3846a9d47f063923a9993f0bb0c502d985`;Planner independently verified14downloadhashes. Existing F09/RS3 explicitly leaves portable import/export;#2115/#2125 only provide Copy/Paste/built-in presets. #2133 exports one accepted color/roughness/metallic value file (strict private material-filev1,≤4KiB) and imports into another exact v6/v7 target's existing draft,with explicit Preview/Cancel/Apply. No automatic apply,shared materialidentity,library platform or scene codec change. Real cross-project file/download/freshOpen/pixel/history/HiDPI/cancel/stale/newer-modal/GPU proof is pending. Preserve inheritedViewportWIP/archivequalification and original failures;no engine/CAD/shared adoption or releaseclaim. No parallel implementation. The current delivery-order section selects #2134 next, blocked on final #2133 and its AO contract.
