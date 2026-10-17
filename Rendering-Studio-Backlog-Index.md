@@ -9,7 +9,7 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Current delivery order — authored AO complete, 2026-10-18 KST
+## Current delivery order — transparent output after AO, 2026-10-18 KST
 
 The latest human request puts the professional workspace and misplaced gizmo first. [#2136](https://github.com/barocss/barocss/issues/2136) is now native bounded complete. AO #2134 is also native bounded complete. Keep representative rendering/image review and size verification to changed behavior and actual failures.
 
@@ -18,11 +18,13 @@ The latest human request puts the professional workspace and misplaced gizmo fir
 | Completed | [#2136 centered gizmo and editing workspace](https://github.com/barocss/barocss/issues/2136#issuecomment-6236378815) | Native bounded complete. Product51935841; evidence1785be26. Actual centered edits/history,1440/1280 UI,HiDPI,full scene/PNG and recognizable spruce rendering pass. Wider product and Integration remain incomplete. |
 | Completed | [#2133 material value files](https://github.com/barocss/barocss/issues/2133) | Native bounded complete. Final owner receipt and 10 retained file hashes checked. This transfers three existing material values; it does not add a rendering technique. |
 | Completed | [#2134 authored ambient occlusion](https://github.com/barocss/barocss/issues/2134#issuecomment-6236639278) | Native bounded complete. Productb0dd74b5,evidenced97d6073. Explicit v8copy,EnvironmentAO/Apply/history,actual contact/recess/tree images,fullfiles/freshOpen/savedshotPNG/currentHiDPI pass. Wider rendering quality remains partial. |
-| Next candidate, scope audit required | Transparent PNG and shadow catcher | Audit existing public background/alpha and shadow-only material paths. Require actual transparent pixels and shadows on a transparent receiver. The current solid-background PNG and opaque ground do not complete this flow. No new implementation leaf is active. |
+| Current, priority 1 | [#2142 transparent PNG and optional shadow-only ground](https://github.com/barocss/barocss/issues/2142) | App-only output increment supplied after #2134 completion. First freeze the actual alpha/capture/compositing contract and fresh endpoint; qualify public transparent background and shadowOnly. Add transient output settings, reuse finite accepted ground, preserve scene/AO/shot and restore temporary state. Actual RGBA PNG, two-color composites, representative spruce and focused Cancel/error/Retry proof are required. No alpha-runtime completion is claimed. |
 | Following candidate | Material expression | Audit opacity/emission separately from physical glass. [#2135 local colour texture](https://github.com/barocss/barocss/issues/2135) is gated backlog: actual CAD UV or one explicit bounded mapping, plus saved image-asset ownership, must be established. It is not READY. |
 | Provider-dependent | HDRI/IBL, GI/path tracing, physical refraction and wider shadows | Required support and owner contracts are not yet verified. They remain roadmap gaps, not promised current engine capabilities. |
 
-Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is complete. The next candidate is transparent PNG/shadow catcher; its bounded contract audit has not started here. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+Responsible Execute: Rendering `01a14863-c0f3-7fc0-baca-021ff57396d3`, owning `apps/rendering-editor/**`. The #2133 flow is complete. #2136 is complete; #2134 is complete. The current task is #2142 transparent PNG/shadow-only ground; its exact contract and actual public-alpha feasibility are entry gates. Scene search and more file convenience work no longer lead this queue. Later candidates require their own finite scope review before issue supply.
+
+Recorded Modeling/Sculpting roadmap: [#2137](https://github.com/barocss/barocss/issues/2137) links original editable mesh assets [#2138](https://github.com/barocss/barocss/issues/2138), public geometry refresh [#2139](https://github.com/barocss/barocss/issues/2139), sphere component editing [#2140](https://github.com/barocss/barocss/issues/2140) and bounded head sculpting [#2141](https://github.com/barocss/barocss/issues/2141). These remain dependency work until exact shared-module/provider owners and paths are frozen. Their presence does not dispatch a new lane or authorize this app owner to change engine/CAD/shared files. No Modeling/Sculpting implementation runs in parallel with current #2142.
 
 AO is a screen-space approximation. At develop `7bd82291afe9fedaedd7b92b940623604209ec70`, the public [Environment contract](https://github.com/barocss/barocss/blob/7bd82291afe9fedaedd7b92b940623604209ec70/packages/barocss-gpu/src/viewer/lights.ts#L12-L19) exposes world-radius and strength. Studio now stores explicit AO in app-privatev8, separate from the unchanged old Environment record; the bounded actual image/file/output workflow passes above. Preserve old v1–v7 files and immutable downstream scene/views contracts. Engine/CAD ownership stays with existing owners.
 
@@ -32,6 +34,8 @@ For each next feature, start with the visible image result and relevant saved st
 
 
 ## Authored ambient occlusion — native #2134
+
+Planner verification: final receipt6236639278 and committed RESULT at `d97d6073ca49aa2e56446084cccfffca44835e18` inspected. Independently matched 8 actual fullscene downloads plus 1 native-IAB PNG by byte count/SHA-256, and viewed the actual default AO tree PNG. Current docs checkpoint `b5e7da9670fd260fabf7b00dbf49879ecc026948` has a publication-only child `faeeaf898`; the next owner must freeze its exact latest parent. This closes the bounded AO dependency, not all rendering quality or release.
 
 **[#2134](https://github.com/barocss/barocss/issues/2134#issuecomment-6236639278) is native bounded complete.** Post-UI parent `1bc10970e9960122891f9d68d787544c528fa763`; final product/driver/fixtures `b0dd74b5aab3ad8be6a548382ed16c352d2dfe5a`; evidence/docs `d97d6073`; feature inventory child `b5e7da96`. Scope amendment6236437151 preserved the pre-UI contract/input bytes and used a separate immutable52044 URL. No other leaf was started.
 
