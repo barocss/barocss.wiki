@@ -23,6 +23,9 @@ Scene Ground settings save enable,height±10m,square size0.1–20m,color and one
 Qualification uses the immutable committed app archive at52032 and existing unchanged package/dependency links. The inherited two Viewport type/cast line contents remain unstaged and excluded;mixed-tree TS2352 is not hidden. Prior4103 evidence artifacts and575 protected tracked files remain exact. First93-pixel failure and two driver failures remain. One initial old-preset Cancel failure recurred without a device-loss record;its cause remains unconfirmed,and identical final driver retry passes. No general GPU/pointer repair or physical OS-focus claim. Fixed1024 map/engine PCF/bias;4MiB logical depth texels is not measured GPU memory,and off may retain cached map. HDRI/AO/catcher/opacity/point-spot shadows/softness/bias/frustum/general quality controls remain. No engine/CAD/root/lock/workspace/other-Studio/install/product push/PR/merge/deploy/release. #2107/#2097 retain owners/gates;#2123 stays backlog. Next feature needs a fresh source/scope review;no parallel card is activated.
 
 
+Additional v7 canvas proof:unchanged final product atf856801f and exact driver retry commit Move X with accepted ground/shadow retained;Undo/Redo/full Save/PNG pass. Supplemental evidence `ea1afe490f2f80f2846dc1ea5433806bb6eb8431` (evidence/ground/SUPPLEMENT.md). First extra gesture-start timeout is preserved;cause remains unconfirmed,no pointer repair claim. Existing #2123 is now READY for the next source-report increment;this supplement does not implement that separate scope.
+
+
 ## Current product records
 
 | Record | Meaning for the new Editor |
