@@ -1,3 +1,5 @@
+[Dedicated Studio Execute chats and ownership](Studio-Execute-Operations) — owner-authorized startup on 2026-10-17; Rendering first, four separate app paths.
+
 ## Four Studio planning — 2026-10-17
 
 [Rendering / Game / World / Virtual roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap) · [First step: CAD → new Rendering Editor](https://github.com/barocss/barocss/wiki/CAD-to-Rendering-Connection-Plan).

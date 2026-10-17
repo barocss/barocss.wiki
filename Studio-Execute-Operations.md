@@ -1,0 +1,40 @@
+# Studio Execute operations
+
+Owner routing recorded on 2026-10-17 KST. The owner explicitly requested one dedicated Execute chat for each Studio. This supersedes the earlier planning-only limit for the bounded startup work below. Rendering remains the first working-product priority.
+
+The four chats were created. A bounded wait confirmed an active first turn in each chat. This is startup evidence. It is not implementation, browser, merge, release or publication acceptance.
+
+Planner stays in chat `01a1484d-4859-7f70-bb86-b28762bb1593`. Parent Issue: [#2096](https://github.com/barocss/barocss/issues/2096). [Product roadmap](Studio-Product-Roadmap).
+
+## Dedicated roles and path ownership
+
+| Dedicated chat | Stable chat ID | Issues | App-owned paths | First scope |
+|---|---|---|---|---|
+| Execute Rendering Studio | `01a14863-c0f3-7fc0-baca-021ff57396d3` | #2097 / #2098 | `apps/rendering-editor/**` | Freeze CAD connection M1, then build the first real new Rendering Editor flow. |
+| Execute World Studio | `01a14863-c46e-7003-bb13-17c6a514f2cc` | #2099 | `apps/world-studio/**` | Define World asset, instance, group, file and update contracts. Implement only independent bounded work until shared contracts exist. |
+| Execute Game Studio | `01a14863-c861-7260-a3de-fb2658351e64` | #2100 | `apps/game-studio/**` | Define bounded input, behavior, fixed clock, authored/runtime state and reset. Verify independent pure behavior first. |
+| Execute Virtual Studio | `01a14863-cdb1-7852-9df3-b72a0b73f8f9` | #2101 | `apps/virtual-studio/**` | Prepare a desktop experience with pinned World, viewpoints, camera timing and reset. Confirm the product definition before expansion. |
+
+No new CAD Studio chat is created. CAD Studio, its current Render workspace, and current engine module claims remain with their existing owners. Shared root/workspace/lock/registration/policy and serial adoption remain with Integration. The four Executes create their own managed worktrees after inspecting current origin/develop. They do not edit the shared old checkout or another chat's checkout.
+
+## Work and dependency rules
+
+1. Rendering freezes the actual CAD/import/source/revision/basis/files contract in #2097 before the first supported input profile reaches #2098 implementation. Native direct-geometry documents and CAD Studio feature models are separate routes. Missing producer support remains an explicit dependency.
+2. World, Game and Virtual work in parallel on their own product contracts and independent pure work. They do not claim integration against an unfinished provider or create duplicate shared scene formats.
+3. World consumes the actual #2097/#2098 asset/scene/file contract. Game needs that scene contract; a World is optional for its first interaction. Virtual needs a real World reference and Rendering camera/appearance. Game behavior is optional for Virtual.
+4. Shared contract proposals and progress go in existing Issues. Those Issues are authoritative. This Wiki records role boundaries and routes; it does not maintain a second live task-status table. Planner checks compact chat snapshots and the Issue receipts.
+5. Each Execute records its stable chat ID, exact baseline, own worktree, path claim, first bounded scope, tests, first failures and limits in its product Issue. Native completion, Integration adoption, actual integrated acceptance and release stay separate.
+6. The old Render Editor is not a code base for the new Rendering Editor. It is already absent at the pinned starting develop. No restoration, app-code copy, CAD Studio modification or third-party replacement renderer is allowed.
+7. No product push, routine product PR, merge into Integration, npm publication, deployment, release, model/schedule change or paused-supervisor restart follows from creating these chats. Existing release and engine authorities remain.
+
+## Preparation handoff
+
+Starting remote develop was `7bd82291afe9fedaedd7b92b940623604209ec70`. Temporary helpers in the Planner chat were stopped after the routing change. No product implementation file, test result, runtime install or source delta was transferred. Their preliminary API ideas are not a frozen contract. The unused parent preparation checkout is separate from each Execute's new worktree.
+
+## Evidence references
+
+- [CAD connection #2097](https://github.com/barocss/barocss/issues/2097)
+- [Rendering #2098](https://github.com/barocss/barocss/issues/2098)
+- [World #2099](https://github.com/barocss/barocss/issues/2099)
+- [Game #2100](https://github.com/barocss/barocss/issues/2100)
+- [Virtual #2101](https://github.com/barocss/barocss/issues/2101)
