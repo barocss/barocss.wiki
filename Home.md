@@ -1,3 +1,9 @@
+## Four Studio planning — 2026-10-17
+
+[Rendering / Game / World / Virtual roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap) · [First step: CAD → new Rendering Editor](https://github.com/barocss/barocss/wiki/CAD-to-Rendering-Connection-Plan).
+
+Planning only. New Rendering Editor replaces the legacy Render Editor direction. CAD Studio is excluded except for engine and data contracts. No implementation or deletion starts from this publication.
+
 [CAD Editor precise roadmap](CAD-Editor-Product-Roadmap) · [Render Editor precise roadmap](Render-Editor-Product-Roadmap) — new module packages and separate shadcn apps.
 
 [CAD and Render Editor architecture proposal](3D-Editor-Architecture) — source-backed roles and first workflows in #1029.
