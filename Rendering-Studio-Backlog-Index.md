@@ -48,9 +48,9 @@ Qualification uses the immutable committed app archive at52032 and existing unch
 
 World #2099/#2108/#2111, Game #2100/#2103 and Virtual #2101/#2105/#2112 are downstream work. They do not replace the new Rendering backlog or prevent independent Editor feature delivery.
 
-The human-requested [ordered work list](Rendering-Studio-Roadmap#ordered-work-list--human-request-2026-10-17) now has ordered1–6 bounded complete:Rename/copy #2121,manual checkpoint #2126,selected framing #2124,direct transforms #2127,built-in material presets #2125. Next ordered7 is ground/shadows support/scope review. No bulk future cards.
+The human-requested [ordered work list](Rendering-Studio-Roadmap#ordered-work-list--human-request-2026-10-17) now has ordered1–7 bounded complete:Rename/copy #2121,manual checkpoint #2126,selected framing #2124,direct transforms #2127,built-in material presets #2125. Ordered7 #2128 is now bounded complete. Next feature requires a fresh source/scope review. No bulk future cards.
 
-Existing #2123 stays backlog. #2125 completes ordered6 within its fixed value-catalog profile;F09/RS3 remains partial. Next ordered7 requires actual engine-support review before a bounded leaf. Do not create duplicates or parallel features.
+Existing #2123 stays backlog. #2125 completes ordered6 within its fixed value-catalog profile;F09/RS3 remains partial. Ordered7 #2128 has actual engine/file/pixel proof. Next feature requires a fresh source/scope review. Do not create duplicates or parallel features.
 
 ## Historical Issue map
 
