@@ -38,3 +38,9 @@ Starting remote develop was `7bd82291afe9fedaedd7b92b940623604209ec70`. Temporar
 - [World #2099](https://github.com/barocss/barocss/issues/2099)
 - [Game #2100](https://github.com/barocss/barocss/issues/2100)
 - [Virtual #2101](https://github.com/barocss/barocss/issues/2101)
+
+## Planner issue supply
+
+The owner asked Planner to keep supplying necessary Issues. The current-chat heartbeat `studio-planner` checks the four dedicated Executes every 10 minutes. Existing unrelated or paused automations are unchanged. It notifies only for meaningful issue supply, completion, a real failure/blocker, or a required user decision. An unchanged or non-actionable check stays quiet.
+
+Planner first checks current work, original acceptance, actual dependencies, existing open/closed Issues and path ownership. It reuses an existing task when it covers the requirement. A new bounded Issue needs a real user flow, owner/path set, priority, dependencies, measurable acceptance and reproducible checks. The next small ready task follows actual evidence. No arbitrary backlog growth or duplicate shared scene/provider work is allowed. Current #2097–#2101 remain the startup queue; no duplicate first-contract Issue is needed.
