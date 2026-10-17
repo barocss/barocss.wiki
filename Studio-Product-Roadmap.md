@@ -23,6 +23,8 @@ Proposed host paths are `apps/rendering-editor`, `apps/game-studio`, `apps/world
 | Game Studio | Build and run one small interactive scene | Input, explicit behavior rules, Play/Pause/Step/Reset, a bounded interaction | P1 / 30 | Own rules and runtime state. Do not claim general Physics, AI, multiplayer, or console export. |
 | Virtual Studio | Assemble a navigable or directed virtual experience from a World and optional Game behavior | Desktop walkthrough, viewpoints, one camera sequence, start/stop/reset, saved experience | P2 / 40 | Working product definition. XR, avatars, presence, and live production are undecided. This plan makes no WebXR or multiplayer commitment. |
 
+Priority numbers apply only to this proposed product portfolio. They do not override global engine priorities or the active Integration queue.
+
 The World/Game order is a proposed delivery order. Game can use a small saved scene after M2. It does not need World streaming or completion of all World tools. Virtual needs a stable World asset contract. It needs Game runtime only when an experience uses behavior.
 
 ## Current source evidence
@@ -124,5 +126,10 @@ For future implementation, each Issue must freeze exact paths, APIs, support lim
 ## Issue index
 
 <!-- STUDIO_ISSUE_INDEX -->
-Planning Issues will be linked here after registration. No execution state is maintained in a second manual registry.
+- [#2096 — plan(studios): roadmap for Rendering, Game, World and Virtual products](https://github.com/barocss/barocss/issues/2096)
+- [#2097 — plan(rendering): define the CAD model connection before a new Editor](https://github.com/barocss/barocss/issues/2097)
+- [#2098 — plan(rendering): build a new Rendering Editor and retire the legacy direction](https://github.com/barocss/barocss/issues/2098)
+- [#2099 — plan(world): define source-linked spatial authoring milestones](https://github.com/barocss/barocss/issues/2099)
+- [#2100 — plan(game): define bounded interactive authoring and play milestones](https://github.com/barocss/barocss/issues/2100)
+- [#2101 — plan(virtual): define desktop experience and directed-view milestones](https://github.com/barocss/barocss/issues/2101)
 <!-- /STUDIO_ISSUE_INDEX -->

@@ -68,3 +68,9 @@ git show 7bd82291afe9fedaedd7b92b940623604209ec70:packages/barocss-gpu/README.md
 ```
 
 Before any future implementation, freeze the app/package paths, fixtures, supported device/profile, numerical and resource budgets, and exact test commands. Then run affected builds and one actual user workflow that covers every completion criterion above. Do not run those workflows or create the app under this planning Issue.
+
+## Planning Issue and dependencies
+
+https://github.com/barocss/barocss/issues/2098 · Parent https://github.com/barocss/barocss/issues/2096
+
+Requires #2097 (CAD contract). Existing #1048/#1049/#1236 are historical requirements, not reusable Editor implementations.

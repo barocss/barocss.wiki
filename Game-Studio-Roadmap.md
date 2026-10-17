@@ -68,3 +68,9 @@ git show 7bd82291afe9fedaedd7b92b940623604209ec70:packages/barocss-gpu/README.md
 ```
 
 Before any future implementation, freeze the app/package paths, fixtures, supported device/profile, numerical and resource budgets, and exact test commands. Then run affected builds and one actual user workflow that covers every completion criterion above. Do not run those workflows or create the app under this planning Issue.
+
+## Planning Issue and dependencies
+
+https://github.com/barocss/barocss/issues/2100 · Parent https://github.com/barocss/barocss/issues/2096
+
+Requires the scene/file subset of #2098. #2099 is optional for the first fixture. Requires a qualified Physics profile only if the chosen interaction uses Physics.
