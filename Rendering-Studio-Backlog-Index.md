@@ -271,3 +271,7 @@ The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains i
 - [Render Editor Source Camera Navigation](Render-Editor-Source-Camera-Navigation)
 - [Render Editor Source Framing Plan](Render-Editor-Source-Framing-Plan)
 
+
+## Current leaf admission — ordered6
+
+**Current ready leaf: [#2125 built-in material presets](https://github.com/barocss/barocss/issues/2125), ordered6, priority10; sole owner Execute Rendering Studio.** #2127 final code `a2f93e75ab15f6ad1149c4af2e174ab3e1e47532`, evidence `b9ab197fe8153d9a55324b3cd8006d8ee36eeaf2` and clean parent `703198ef33a2696989a27ae8c2bffee1779a8ce1` qualify this next app-only task. Planner independently verified all five committed transform fixture hashes. Four fixed opaque value presets fill the existing exact-ID v6 material draft, then explicit Preview/Cancel/Apply; each application is a detached numeric copy. Real target-only pixels, one-command history/no-op, two-instance independence, Save/fresh Open/re-edit/PNG and existing modal/transform/GPU/HiDPI guards are required. No catalog identity in files, new codec, library platform or engine/CAD change. The Issue owns exact catalog, paths, commands, limits and acceptance. Wider F09/RS3/product,Integration/release remain separate. #2123 stays backlog;ground/shadows follows only after actual engine support review. No parallel card.
