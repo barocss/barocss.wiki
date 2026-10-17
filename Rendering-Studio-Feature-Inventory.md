@@ -11,7 +11,7 @@ last_updated: 2026-10-17
 
 **The product is incomplete.** The new app has a bounded working CAD-to-image foundation. It does not yet have a complete basic scene-authoring toolset. This inventory reorganizes existing requirements for the new `apps/rendering-editor` product. Closed legacy Issues do not mean those features exist in the new app.
 
-Canonical delivery status and the next executable leaf belong to [Rendering Studio Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap) and [#2098](https://github.com/barocss/barocss/issues/2098). This page supplies the requirement-to-feature mapping. The current execution leaf is [#2113 authored directional/point/spot lights](https://github.com/barocss/barocss/issues/2113). This supporting research does not overwrite concurrent canonical-page edits, create duplicate execution cards or transfer other owners' work.
+Canonical delivery status and the next executable leaf belong to [Rendering Studio Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap) and [#2098](https://github.com/barocss/barocss/issues/2098). The [consolidated backlog index](https://github.com/barocss/barocss/wiki/Rendering-Studio-Backlog-Index) lists all historical source records. This page supplies the requirement-to-feature mapping. The current execution leaf is [#2113 authored directional/point/spot lights](https://github.com/barocss/barocss/issues/2113). This supporting research does not overwrite concurrent canonical-page edits, create duplicate execution cards or transfer other owners' work.
 
 ## Product outcome and boundaries
 
@@ -23,7 +23,7 @@ No legacy Editor controller, renderer, file codec or UI code is adopted. Histori
 
 ## Sources and current proof
 
-The audit catalogued **103 title-matched legacy Render Editor Issues plus umbrella #1029:104 total (9 open,95 closed)** and **51 `Render-Editor-*` Wiki pages**, then compared their basic workflow requirements with the new app and current Studio receipts. This is a scoped requirements inventory, not a claim that every historical test or provider receipt was rerun.
+The audit catalogued **104 historical/umbrella Issues (103 Render Editor records plus parent #1029;9 open,95 closed)** and **51 `Render-Editor-*` Wiki pages**, then compared their basic workflow requirements with the new app and current Studio receipts. This is a scoped requirements inventory, not a claim that every historical test or provider receipt was rerun.
 
 - Historical source index: [legacy product roadmap](https://github.com/barocss/barocss/wiki/Render-Editor-Product-Roadmap), [#1029](https://github.com/barocss/barocss/issues/1029), [#1048](https://github.com/barocss/barocss/issues/1048), [#1049](https://github.com/barocss/barocss/issues/1049), and the topic pages below.
 - Current owner direction: [Studio Product Roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap), [Studio Execute Operations](https://github.com/barocss/barocss/wiki/Studio-Execute-Operations), [#2097](https://github.com/barocss/barocss/issues/2097), [#2098](https://github.com/barocss/barocss/issues/2098).
