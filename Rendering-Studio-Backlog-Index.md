@@ -9,7 +9,7 @@ last_updated: 2026-10-17
 
 # Rendering Studio — Issue and Wiki index
 
-Start at the [current product roadmap](Rendering-Studio-Roadmap). This index is a navigation and requirement map, not a second execution queue or a transfer of old implementations/claims. Product Issue [#2098](https://github.com/barocss/barocss/issues/2098) owns new Editor execution; [#2097](https://github.com/barocss/barocss/issues/2097) owns the source boundary.
+Start at the [current product roadmap](Rendering-Studio-Roadmap). Read the [18-feature implementation audit](Rendering-Studio-Feature-Inventory) for the source-grounded feature matrix. This index is a navigation and requirement map, not a second execution queue or a transfer of old implementations/claims. Product Issue [#2098](https://github.com/barocss/barocss/issues/2098) owns new Editor execution; [#2097](https://github.com/barocss/barocss/issues/2097) owns the source boundary.
 
 ## Current product records
 
@@ -29,6 +29,8 @@ World #2099/#2108/#2111, Game #2100/#2103 and Virtual #2101/#2105/#2112 are down
 ## Historical Issue map
 
 Title inventory: **103 Render Editor Issues, 8 open and 95 closed**, checked on2026-10-17. Topic grouping uses titles for navigation. Each original Issue remains authoritative for its historical source, actual scope and evidence. An old CLOSED status does not implement that capability in the new app; OPEN does not automatically authorize work or transfer its owner. Recheck the original and current code before selecting a new bounded requirement.
+
+The separate umbrella #1029 adds one OPEN requirement source: **104 catalogued legacy/umbrella Issues total (9 open/95 closed)**. It is intentionally outside the103 title-matched rows below. This reconciles the Execute source ledger with this navigation index.
 
 Eight open historical cards (#1048/#1049/#1050/#1236/#1332/#1445/#1565/#1872) retain their failures and original ownership. They are not the current Studio queue. Current public WebGPU source takes precedence over their removed renderer assumptions. CAD control-point/geometry features remain outside Rendering even when their old title contains Render Editor.
 

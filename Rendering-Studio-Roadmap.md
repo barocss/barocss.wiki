@@ -32,6 +32,8 @@ Remote develop checked: `7bd82291afe9fedaedd7b92b940623604209ec70`. It has not a
 
 The app currently has **one global directional light**, basic per-instance opaque material values and a current-view PNG dialog. These are useful partial features. They are not multiple authored lights, a reusable material workflow, a complete staging/composition tool or a full output workspace.
 
+[18 basic-feature source audit](Rendering-Studio-Feature-Inventory) supplies the detailed implemented/partial/missing matrix, current source constraints and original requirement links. Its B-stage order is a supporting proposal; the queue and exits on this page remain canonical.
+
 ## Product milestones and exit criteria
 
 The stages describe product capabilities. They are not dates, automatic task dispatch or claims of completion. Small integer priorities order ready work; lower first. Each implementation child freezes its exact scope and checks before code.

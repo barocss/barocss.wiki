@@ -23,7 +23,7 @@ No legacy Editor controller, renderer, file codec or UI code is adopted. Histori
 
 ## Sources and current proof
 
-The audit catalogued **104 title-matched legacy Render Editor Issues (9 open,95 closed)** and **51 `Render-Editor-*` Wiki pages**, then compared their basic workflow requirements with the new app and current Studio receipts. This is a scoped requirements inventory, not a claim that every historical test or provider receipt was rerun.
+The audit catalogued **103 title-matched legacy Render Editor Issues plus umbrella #1029:104 total (9 open,95 closed)** and **51 `Render-Editor-*` Wiki pages**, then compared their basic workflow requirements with the new app and current Studio receipts. This is a scoped requirements inventory, not a claim that every historical test or provider receipt was rerun.
 
 - Historical source index: [legacy product roadmap](https://github.com/barocss/barocss/wiki/Render-Editor-Product-Roadmap), [#1029](https://github.com/barocss/barocss/issues/1029), [#1048](https://github.com/barocss/barocss/issues/1048), [#1049](https://github.com/barocss/barocss/issues/1049), and the topic pages below.
 - Current owner direction: [Studio Product Roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap), [Studio Execute Operations](https://github.com/barocss/barocss/wiki/Studio-Execute-Operations), [#2097](https://github.com/barocss/barocss/issues/2097), [#2098](https://github.com/barocss/barocss/issues/2098).
