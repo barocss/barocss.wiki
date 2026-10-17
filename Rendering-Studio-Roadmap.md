@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Local XYZ canvas Scale — #2155 active, 2026-10-18
+
+[#2155](https://github.com/barocss/barocss/issues/2155) is the sole next functional leaf after closed2153. It delivers the explicit remaining F05/RS2 axis-specific canvas handles. Existing2127uniformScale/2136centeredpivot/2146numericXYZ/current13files and public affine qualification are ready. App contract `c32fde68` freezes full localRzRyRx axes, signed captured drag, positive existingfactor/effectivelimits, sharedcenter compensation, placement+factor Preview/Cancel/singlecommand, no-op and file-read refusal. ExistinguniformS and older-filemeaning remain. No newengine/CAD/shared/provider/codec or GPUstatuscampaign.
+
+Implementation is underway in the existing app geometry/panel/main/axis helpers. No software or actual newhandle browser acceptance is claimed yet. Freeze the exact newproduct/runtime/driver/sourcefixture/oracles/strict52068/freshoutput before native work. Use a real rotated source-offset mappedtree, independent matrices/bounds/pick, actualXYZdrag/Cancel/UndoRedo/SavefreshOpen/re-edit/PNG andalways-onHiDPI. Preserve foreignViewportWIP, allolderfailureevidence/hosts/tabs. Modeling/sculpting2137–2141 retain their shared-owner prerequisites. Integration/productpush/merge/deploy/release remain separate.
+
 ## Gradient PNG backdrop — #2153 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2153#issuecomment-6242539634). **Custom gradient** in Export PNG has independent Top/Bottom corrective colors, a copied/frozen pending pair and conditional native fields. The image backdrop changes; scene lighting, project files and history stay unchanged. Product `3f4ce90e922efb379e137ce20225c56c349d10db`; native `7cf15b17`; final `0edaed74`; combined public gate `a7e8fc4c`. Provider `7bd82291afe9fedaedd7b92b940623604209ec70` unchanged.302software checks/exact-source type/build pass;6361appblobs exclude both foreignViewport working lines.
