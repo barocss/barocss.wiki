@@ -15,6 +15,9 @@ last_updated: 2026-10-18
 
 Implementation is underway in the existing app geometry/panel/main/axis helpers. No software or actual newhandle browser acceptance is claimed yet. Freeze the exact newproduct/runtime/driver/sourcefixture/oracles/strict52068/freshoutput before native work. Use a real rotated source-offset mappedtree, independent matrices/bounds/pick, actualXYZdrag/Cancel/UndoRedo/SavefreshOpen/re-edit/PNG andalways-onHiDPI. Preserve foreignViewportWIP, allolderfailureevidence/hosts/tabs. Modeling/sculpting2137–2141 retain their shared-owner prerequisites. Integration/productpush/merge/deploy/release remain separate.
 
+
+[Planner P1 goal, four-item scope, exact paths and verification](https://github.com/barocss/barocss/issues/2155#issuecomment-6242666908) confirm the existing #2155 route. Reuse #2146 affine/numeric qualification and captured local-axis/pivot math; new interaction acceptance still requires the independent native driver/fixture/runtime/strictURL/freshoutput freeze. No GPU status campaign, new codec, shared modeling claim or second parallel leaf.
+
 ## Gradient PNG backdrop — #2153 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2153#issuecomment-6242539634). **Custom gradient** in Export PNG has independent Top/Bottom corrective colors, a copied/frozen pending pair and conditional native fields. The image backdrop changes; scene lighting, project files and history stay unchanged. Product `3f4ce90e922efb379e137ce20225c56c349d10db`; native `7cf15b17`; final `0edaed74`; combined public gate `a7e8fc4c`. Provider `7bd82291afe9fedaedd7b92b940623604209ec70` unchanged.302software checks/exact-source type/build pass;6361appblobs exclude both foreignViewport working lines.
@@ -28,6 +31,8 @@ F15/RS6 current rows below now include transparent/catcher, Fine and gradient op
 ![Native gradient controls](images/rendering-studio/2153-gradient-dialog.png)
 ![Actual opaque tree neutral gradient](images/rendering-studio/2153-tree-neutral.png)
 ![Actual translucent tree warm gradient](images/rendering-studio/2153-tree-translucent-warm.png)
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all101 manifest entries against actual bytes and immutable final seal `0edaed747a88293093fe06b4ace6c5a9414812ed`, all4 complete downloads and4 embedded PNG digest records. All3 published Wiki PNGs return HTTP200 and match retained bytes. Reviewed the actual opaque neutral and translucent warm tree PNGs.302software/type/build and finite native output/control/Cancel-error-Retry/file/HiDPI evidence pass; first preparation, public aggregate and consumer-admission failures remain. This closes bounded native gradient output, with Integration/physical display/release separate. Existing #2155 is the sole next interaction leaf above; no duplicate gradient work.
 
 ## Current opacity and emission repair — #2154 native bounded complete, 2026-10-18
 
