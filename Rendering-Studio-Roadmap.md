@@ -102,6 +102,12 @@ Every current and future display canvas uses actual devicePixelRatio, including 
 
 No calendar promise, offline path-tracing/video renderer, production launch, XR or unrestricted modeling scope is approved here. Animation/video/shader-graph opportunities stay later decisions, with existing historical requirements discoverable in the index.
 
+## Saved-shot PNG acceptance — human clarification
+
+Camera [#2119](https://github.com/barocss/barocss/issues/2119#issuecomment-6232223604) is **active; saved-shot PNG proof pending**. Save the actual shot project, fresh browser Open it, and verify the accepted active shot ID/camera. Export an accepted-shot baseline, deliberately change only temporary inspection to a visibly different view, then export at identical pixel dimensions. Decode the actual PNGs and compare against the saved-shot baseline with a declared same-device tolerance. A second saved shot must yield its expected distinct composition. Verify post-export inspection/latest-DPR restoration; record actual project/PNG hashes, dimensions, camera/shot IDs, image comparisons, code/evidence pins and concrete failures. DOM labels or camera JSON alone are not rendered-image proof.
+
+Supply the single Image output Issue promptly after the actual Camera result. That next flow carries accepted-shot provenance through output size/aspect/background/progress/cancel/errors and fresh project Open. Update the same RS5/RS6 rows with proved behavior and remaining limits; keep pending checks pending. Always-on display HiDPI and fixed PNG output pixels remain separate. Native proof does not imply Integration adoption or release.
+
 ## Planner upkeep and verification
 
 Issues own frozen scopes, exact code/evidence pins, checks and first failures. This page owns product goals, order, dependencies and exits. [Backlog index](Rendering-Studio-Backlog-Index) maps old Issues/pages to product areas without inheriting implementation or changing their ownership. Update this roadmap's current status when a real product increment completes; do not leave “implementation not started” as active status again.

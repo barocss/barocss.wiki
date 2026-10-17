@@ -36,6 +36,8 @@ The audit catalogued **104 historical/umbrella Issues (103 Render Editor records
 
 The reproducible metadata/source hash ledger is `apps/rendering-editor/docs/roadmap/source-index.json`. Wiki audit snapshot: `9a966c5abd9ca6f1f0681673295114e19e544654`. The ledger records each historical Issue URL/state/title/body digest and each topic page's digest/headings. Historical CLOSED state stays separate from new-app implementation status.
 
+Saved-shot PNG acceptance is explicit in [#2119](https://github.com/barocss/barocss/issues/2119#issuecomment-6232223604): actual Save/fresh Open, exact accepted shot ID/camera, decoded PNG equality against its baseline while temporary inspection differs, a distinct second-shot composition and inspection/latest-DPR restoration. **Proof is pending while Camera is active.** Actual file/image receipts will update F07 and output status; labels/JSON alone are insufficient.
+
 ## Status rules
 
 - **Native bounded**: a specific supported profile has app and actual flow evidence. Wider product scope is not complete.
