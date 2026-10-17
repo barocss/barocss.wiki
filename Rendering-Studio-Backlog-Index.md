@@ -1,0 +1,258 @@
+---
+work_id: issue-2098
+artifact_type: backlog-index
+status: ready_for_build
+owner_role: BaroCSS Planner
+source_request: https://github.com/barocss/barocss/issues/2098
+last_updated: 2026-10-17
+---
+
+# Rendering Studio — Issue and Wiki index
+
+Start at the [current product roadmap](Rendering-Studio-Roadmap). This index is a navigation and requirement map, not a second execution queue or a transfer of old implementations/claims. Product Issue [#2098](https://github.com/barocss/barocss/issues/2098) owns new Editor execution; [#2097](https://github.com/barocss/barocss/issues/2097) owns the source boundary.
+
+## Current product records
+
+| Record | Meaning for the new Editor |
+|---|---|
+| [#2097](https://github.com/barocss/barocss/issues/2097) / [CAD connection](CAD-to-Rendering-Connection-Plan) | Actual supported input profiles, source authority and remaining producer approval. |
+| [#2098](https://github.com/barocss/barocss/issues/2098) / [Roadmap](Rendering-Studio-Roadmap) | Product scope, next feature and milestone exits. |
+| [#2106](https://github.com/barocss/barocss/issues/2106) | Completed bounded two-Part v2 authoring/file increment. |
+| [#2109](https://github.com/barocss/barocss/issues/2109) | Completed two-view v1 authoring/data increment; final UI repair remains recorded. |
+| [#2113](https://github.com/barocss/barocss/issues/2113) | Next actual product feature: authored directional/point/spot light objects. |
+| [#2104](https://github.com/barocss/barocss/issues/2104) | Immutable read-only one-asset data handoff. Supporting dependency, not the whole product. |
+| [#2107](https://github.com/barocss/barocss/issues/2107) | Existing GPU owner's real rejected-construction cleanup blocker. |
+| [#2096](https://github.com/barocss/barocss/issues/2096) / [Operations](Studio-Execute-Operations) | Four-product coordination and unchanged path ownership. |
+
+World #2099/#2108/#2111, Game #2100/#2103 and Virtual #2101/#2105/#2112 are downstream work. They do not replace the new Rendering backlog or prevent independent Editor feature delivery.
+
+## Historical Issue map
+
+Title inventory: **103 Render Editor Issues, 8 open and 95 closed**, checked on2026-10-17. Topic grouping uses titles for navigation. Each original Issue remains authoritative for its historical source, actual scope and evidence. An old CLOSED status does not implement that capability in the new app; OPEN does not automatically authorize work or transfer its owner. Recheck the original and current code before selecting a new bounded requirement.
+
+Eight open historical cards (#1048/#1049/#1050/#1236/#1332/#1445/#1565/#1872) retain their failures and original ownership. They are not the current Studio queue. Current public WebGPU source takes precedence over their removed renderer assumptions. CAD control-point/geometry features remain outside Rendering even when their old title contains Render Editor.
+
+### CAD geometry authoring — outside Rendering scope
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1143](https://github.com/barocss/barocss/issues/1143) | CLOSED | feat(render-editor): inspect an applied native Surface point by its original parameters |
+| [#1180](https://github.com/barocss/barocss/issues/1180) | CLOSED | feat(render-editor): edit mixed Sphere radius position and color in the inspector |
+| [#1210](https://github.com/barocss/barocss/issues/1210) | CLOSED | feat(render-editor): author GPU scene primitives with structured object tools |
+| [#1541](https://github.com/barocss/barocss/issues/1541) | CLOSED | feat(render-editor): edit original Native Surface control points |
+| [#1546](https://github.com/barocss/barocss/issues/1546) | CLOSED | feat(render-editor): select and move original Surface control points on Canvas |
+| [#1555](https://github.com/barocss/barocss/issues/1555) | CLOSED | feat(render-editor): preview Native Surface deformation during pole drags |
+| [#1861](https://github.com/barocss/barocss/issues/1861) | CLOSED | feat(render-editor): edit selected original Surface control points in Light workbench |
+| [#1879](https://github.com/barocss/barocss/issues/1879) | CLOSED | docs(render-editor): guide original Surface control-point editing in Light workbench |
+
+### Later scope decisions — motion and behavior
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1050](https://github.com/barocss/barocss/issues/1050) | OPEN | feat(render-editor): preview authored rigid Physics with truthful edit play reset state |
+| [#1255](https://github.com/barocss/barocss/issues/1255) | CLOSED | feat(render-editor): author and play original Source translation keyframes |
+
+### RS1 / RS7 — Source and file contracts
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1047](https://github.com/barocss/barocss/issues/1047) | CLOSED | feat(render-editor): add reusable module and shadcn scene source application |
+| [#1048](https://github.com/barocss/barocss/issues/1048) | OPEN | feat(render-editor): retain native CAD assets in qualified Viewer scenes |
+| [#1092](https://github.com/barocss/barocss/issues/1092) | CLOSED | feat(render-editor): retain original sources in bounded mixed scene documents |
+
+### RS2 / RS7 — Scene authoring, workspace and files
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1058](https://github.com/barocss/barocss/issues/1058) | CLOSED | fix(render-editor-app): retain viewport dimensions when edits are refused |
+| [#1066](https://github.com/barocss/barocss/issues/1066) | CLOSED | fix(render-editor): distinguish retained preview errors from unavailable display |
+| [#1099](https://github.com/barocss/barocss/issues/1099) | CLOSED | feat(render-editor): apply and save bounded mixed scenes in the shadcn app |
+| [#1113](https://github.com/barocss/barocss/issues/1113) | CLOSED | feat(render-editor): import original native Surface sources into mixed scenes |
+| [#1122](https://github.com/barocss/barocss/issues/1122) | CLOSED | feat(render-editor): position the native Surface on all three display axes |
+| [#1130](https://github.com/barocss/barocss/issues/1130) | CLOSED | feat(render-editor): show the inspector for the selected mixed object |
+| [#1136](https://github.com/barocss/barocss/issues/1136) | CLOSED | feat(render-editor): rename mixed scene titles without changing native identity |
+| [#1153](https://github.com/barocss/barocss/issues/1153) | CLOSED | feat(render-editor): duplicate mixed workspace scenes with independent document identity |
+| [#1196](https://github.com/barocss/barocss/issues/1196) | CLOSED | feat(render-editor): arrange a professional viewport-first authoring workbench |
+| [#1205](https://github.com/barocss/barocss/issues/1205) | CLOSED | feat(render-editor): reduce workbench spacing and expand the canvas |
+| [#1236](https://github.com/barocss/barocss/issues/1236) | OPEN | spec(render-editor): prepare authored-mesh EngineScene viewport adoption |
+| [#1242](https://github.com/barocss/barocss/issues/1242) | CLOSED | feat(render-editor): manipulate scene objects with real transform gizmos |
+| [#1276](https://github.com/barocss/barocss/issues/1276) | CLOSED | fix(render-editor): select rotation axes and scale local box dimensions independently |
+| [#1306](https://github.com/barocss/barocss/issues/1306) | CLOSED | fix(render-editor): use direct gizmo handles without axis selection toolbar |
+| [#1315](https://github.com/barocss/barocss/issues/1315) | CLOSED | feat(render-editor): duplicate selected Source1 objects with independent identity |
+| [#1332](https://github.com/barocss/barocss/issues/1332) | OPEN | fix(render-editor): select applied Source1 objects with a Canvas click |
+| [#1380](https://github.com/barocss/barocss/issues/1380) | CLOSED | feat(render-editor): prepare complete authored native scene document files |
+| [#1465](https://github.com/barocss/barocss/issues/1465) | CLOSED | fix(render-editor): select native Surface bodies from Canvas clicks |
+| [#1471](https://github.com/barocss/barocss/issues/1471) | CLOSED | feat(render-editor): edit native body position and scale in Inspector |
+| [#1481](https://github.com/barocss/barocss/issues/1481) | CLOSED | feat(render-editor): duplicate selected native Surface bodies |
+| [#1484](https://github.com/barocss/barocss/issues/1484) | CLOSED | feat(render-editor): remove native Surface bodies with scene history |
+| [#1495](https://github.com/barocss/barocss/issues/1495) | CLOSED | feat(render-editor): add native Surfaces from original CAD source |
+| [#1501](https://github.com/barocss/barocss/issues/1501) | CLOSED | feat(render-editor): make native Canvas the primary workbench |
+| [#1506](https://github.com/barocss/barocss/issues/1506) | CLOSED | feat(render-editor): add focused Native viewport W E R and F shortcuts |
+| [#1535](https://github.com/barocss/barocss/issues/1535) | CLOSED | feat(render-editor): choose Native origin or bounds-center transform pivot |
+| [#1573](https://github.com/barocss/barocss/issues/1573) | CLOSED | fix(render-editor): qualify reliable arrow control and core editing workflow |
+| [#1723](https://github.com/barocss/barocss/issues/1723) | CLOSED | fix(render-editor): hide projected axis handles that cannot be picked |
+| [#1739](https://github.com/barocss/barocss/issues/1739) | CLOSED | fix(render-editor): show hovered gizmo axis over generic profile status |
+| [#1893](https://github.com/barocss/barocss/issues/1893) | CLOSED | docs(render-editor): explain staged selected-body transform reset |
+| [#1908](https://github.com/barocss/barocss/issues/1908) | CLOSED | docs(render-editor): explain accepted whole-asset CAD source export |
+| [#1947](https://github.com/barocss/barocss/issues/1947) | CLOSED | feat(render-editor): focus selected Body editing through task commands |
+| [#1950](https://github.com/barocss/barocss/issues/1950) | CLOSED | docs(render-editor): explain selected Body task editing and correction routes |
+| [#1961](https://github.com/barocss/barocss/issues/1961) | CLOSED | fix(render-editor): recover when delayed Open confirmation blocks the file chooser |
+
+### RS3 — Materials
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1049](https://github.com/barocss/barocss/issues/1049) | OPEN | feat(render-editor): edit qualified opaque materials uniforms light and camera |
+| [#1402](https://github.com/barocss/barocss/issues/1402) | CLOSED | feat(render-editor): preflight authored native scene appearance through Viewer |
+| [#1565](https://github.com/barocss/barocss/issues/1565) | OPEN | feat(render-editor): preview and cancel qualified Native material drafts |
+| [#1577](https://github.com/barocss/barocss/issues/1577) | CLOSED | feat(render-editor): import and export selected Native Surface materials |
+| [#1636](https://github.com/barocss/barocss/issues/1636) | CLOSED | feat(render-editor): edit body-bound scalar uniforms in the light workbench |
+| [#1638](https://github.com/barocss/barocss/issues/1638) | CLOSED | docs(render-editor): explain body-bound scalar uniform authoring |
+| [#1676](https://github.com/barocss/barocss/issues/1676) | CLOSED | feat(render-editor): import and export body materials in the Light workbench |
+| [#1681](https://github.com/barocss/barocss/issues/1681) | CLOSED | docs(render-editor): explain Light workbench material Import and Export |
+| [#1819](https://github.com/barocss/barocss/issues/1819) | CLOSED | test(render-editor): gate Native material Preview Cancel Apply on owned Host |
+| [#1836](https://github.com/barocss/barocss/issues/1836) | CLOSED | test(render-editor): cover material preview atomic restore refusal and Cancel retry |
+| [#1850](https://github.com/barocss/barocss/issues/1850) | CLOSED | test(render-editor): fence Material Preview after foreign owner or camera drift |
+| [#1917](https://github.com/barocss/barocss/issues/1917) | CLOSED | feat(render-editor): copy accepted material between Light bodies |
+| [#1920](https://github.com/barocss/barocss/issues/1920) | CLOSED | docs(render-editor): guide accepted material copies between bodies |
+
+### RS4 — Lighting and staging
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1443](https://github.com/barocss/barocss/issues/1443) | CLOSED | feat(render-editor): connect native body gizmos to existing light and file flow |
+| [#1445](https://github.com/barocss/barocss/issues/1445) | OPEN | feat(render-editor): add editable authored scene light objects |
+| [#1582](https://github.com/barocss/barocss/issues/1582) | CLOSED | feat(render-editor): persist versioned native directional light scenes |
+| [#1585](https://github.com/barocss/barocss/issues/1585) | CLOSED | feat(render-editor): add async directional-light transaction history |
+| [#1616](https://github.com/barocss/barocss/issues/1616) | CLOSED | feat(render-editor): expose directional light authoring workbench |
+| [#1618](https://github.com/barocss/barocss/issues/1618) | CLOSED | feat(render-editor): explicitly import legacy scenes into light workbench |
+| [#1624](https://github.com/barocss/barocss/issues/1624) | CLOSED | feat(render-editor): author directional or point lights in one workbench |
+| [#1628](https://github.com/barocss/barocss/issues/1628) | CLOSED | feat(render-editor): author scene camera in the light workbench |
+| [#1630](https://github.com/barocss/barocss/issues/1630) | CLOSED | feat(render-editor): edit body position and scale in light workbench |
+| [#1633](https://github.com/barocss/barocss/issues/1633) | CLOSED | docs(render-editor): document the native light authoring workbench |
+| [#1646](https://github.com/barocss/barocss/issues/1646) | CLOSED | feat(render-editor): navigate the light workbench without editing scene camera |
+| [#1648](https://github.com/barocss/barocss/issues/1648) | CLOSED | docs(render-editor): explain local Light workbench navigation |
+| [#1650](https://github.com/barocss/barocss/issues/1650) | CLOSED | feat(render-editor): frame accepted Light workbench bodies |
+| [#1654](https://github.com/barocss/barocss/issues/1654) | CLOSED | feat(render-editor): select Light workbench bodies from Canvas clicks |
+| [#1672](https://github.com/barocss/barocss/issues/1672) | CLOSED | docs(render-editor): explain qualified Canvas selection and owned light APIs |
+| [#1693](https://github.com/barocss/barocss/issues/1693) | CLOSED | feat(render-editor): rotate Light scene bodies with degree controls |
+| [#1705](https://github.com/barocss/barocss/issues/1705) | CLOSED | docs(render-editor): document Light body rotation controls |
+| [#1734](https://github.com/barocss/barocss/issues/1734) | CLOSED | feat(render-editor): duplicate and remove bodies in Light workbench |
+| [#1780](https://github.com/barocss/barocss/issues/1780) | CLOSED | feat(render-editor): qualify Native body duplicate/remove in Light document bridge |
+| [#1789](https://github.com/barocss/barocss/issues/1789) | CLOSED | docs(render-editor): explain Light body Duplicate and Remove |
+| [#1797](https://github.com/barocss/barocss/issues/1797) | CLOSED | test(render-editor): run existing Light workbench React flow in CI |
+| [#1809](https://github.com/barocss/barocss/issues/1809) | CLOSED | feat(render-editor): add original Surface files to Light workbench |
+| [#1852](https://github.com/barocss/barocss/issues/1852) | CLOSED | docs(render-editor): guide Light original-Surface file addition |
+| [#1868](https://github.com/barocss/barocss/issues/1868) | CLOSED | feat(render-editor): duplicate selected authored light in Light workbench |
+| [#1881](https://github.com/barocss/barocss/issues/1881) | CLOSED | feat(render-editor): stage selected body transform reset in Light workbench |
+| [#1882](https://github.com/barocss/barocss/issues/1882) | CLOSED | feat(render-editor): toggle selected authored light enabled state |
+| [#1901](https://github.com/barocss/barocss/issues/1901) | CLOSED | feat(render-editor): export selected original asset source from Light workbench |
+| [#1927](https://github.com/barocss/barocss/issues/1927) | CLOSED | feat(render-editor): edit and save Light scene titles |
+| [#1944](https://github.com/barocss/barocss/issues/1944) | CLOSED | feat(render-editor): focus the Light workspace on the active scene target |
+
+### RS5 — Camera and composition
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1163](https://github.com/barocss/barocss/issues/1163) | CLOSED | fix(render-editor): protect applied unsaved scenes before navigation |
+| [#1169](https://github.com/barocss/barocss/issues/1169) | CLOSED | feat(render-editor): orbit pan and zoom the applied mixed camera |
+| [#1228](https://github.com/barocss/barocss/issues/1228) | CLOSED | feat(render-editor): navigate GPU scene cameras by drag pan and zoom |
+| [#1290](https://github.com/barocss/barocss/issues/1290) | CLOSED | feat(render-editor): adopt a studio layout and local viewport camera workflow |
+| [#1323](https://github.com/barocss/barocss/issues/1323) | CLOSED | feat(render-editor): frame all and selected Source1 objects in the local viewport |
+| [#1477](https://github.com/barocss/barocss/issues/1477) | CLOSED | fix(render-editor): keep native viewport navigation separate from scene camera |
+| [#1531](https://github.com/barocss/barocss/issues/1531) | CLOSED | feat(render-editor): frame selected Native bodies and clarify gizmo pivot |
+| [#1651](https://github.com/barocss/barocss/issues/1651) | CLOSED | docs(render-editor): explain accepted-body framing controls |
+| [#1915](https://github.com/barocss/barocss/issues/1915) | CLOSED | feat(render-editor): focused viewport front/right/top camera shortcuts |
+
+### RS8 — Reliability and historical test evidence
+
+| Issue | Snapshot state | Historical requirement/evidence |
+|---|---|---|
+| [#1060](https://github.com/barocss/barocss/issues/1060) | CLOSED | fix(render-editor): dispose the lost viewport before context restoration |
+| [#1747](https://github.com/barocss/barocss/issues/1747) | CLOSED | test(render-editor): run Native gizmo React flow in normal CI |
+| [#1769](https://github.com/barocss/barocss/issues/1769) | CLOSED | test(render-editor): gate Native gizmo authored Save/Open/re-edit CPU flow |
+| [#1872](https://github.com/barocss/barocss/issues/1872) | OPEN | ci: render-editor test run repeatedly terminated by GitHub runner |
+| [#1924](https://github.com/barocss/barocss/issues/1924) | CLOSED | ci: diagnose recurring runner cancellation during Render Editor suite |
+| [#1985](https://github.com/barocss/barocss/issues/1985) | CLOSED | fix(render-editor): clear tracked app lint blockers for required full CI |
+
+## Wiki reading order and historical pages
+
+1. [Rendering Studio roadmap](Rendering-Studio-Roadmap): current product sequence and exits.
+2. [CAD connection plan](CAD-to-Rendering-Connection-Plan): actual input/source contract and blockers.
+3. [Studio Execute operations](Studio-Execute-Operations): ownership and routing.
+4. The topical pages below: historical requirement/evidence references. They are not new-app implementation guides. Preserve source/first-failure receipts and follow current product Issues for execution.
+
+The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains intact as history and links back here. No historical page, Issue evidence, CAD module or current CAD Studio workspace is deleted or reassigned.
+
+### CAD geometry authoring — outside Rendering scope
+
+- [Render Editor Applied Surface Point](Render-Editor-Applied-Surface-Point)
+- [Render Editor Native Control Point Handles Plan](Render-Editor-Native-Control-Point-Handles-Plan)
+- [Render Editor Native Control Point Plan](Render-Editor-Native-Control-Point-Plan)
+- [Render Editor Native Pole Live Preview Plan](Render-Editor-Native-Pole-Live-Preview-Plan)
+- [Render Editor Parametric Primitives V3](Render-Editor-Parametric-Primitives-V3)
+
+### Later scope decisions — motion and behavior
+
+- [Render Editor Source Animation](Render-Editor-Source-Animation)
+
+### RS1 / RS7 — Source and file contracts
+
+- [Render Editor Native Source Import](Render-Editor-Native-Source-Import)
+
+### RS2 / RS7 — Scene authoring, workspace and files
+
+- [Render Editor Applied Unsaved Scene](Render-Editor-Applied-Unsaved-Scene)
+- [Render Editor Authored Mesh Consumer](Render-Editor-Authored-Mesh-Consumer)
+- [Render Editor Axis Interaction](Render-Editor-Axis-Interaction)
+- [Render Editor Canvas Selection](Render-Editor-Canvas-Selection)
+- [Render Editor Direct Gizmos](Render-Editor-Direct-Gizmos)
+- [Render Editor Interaction Composition Audit](Render-Editor-Interaction-Composition-Audit)
+- [Render Editor Mixed Object Inspector](Render-Editor-Mixed-Object-Inspector)
+- [Render Editor Mixed Scene Duplicate](Render-Editor-Mixed-Scene-Duplicate)
+- [Render Editor Mixed Scene Title](Render-Editor-Mixed-Scene-Title)
+- [Render Editor Native Body Duplicate Plan](Render-Editor-Native-Body-Duplicate-Plan)
+- [Render Editor Native Body Gizmos 1443](Render-Editor-Native-Body-Gizmos-1443)
+- [Render Editor Native Body Remove Plan](Render-Editor-Native-Body-Remove-Plan)
+- [Render Editor Native Body Selection Plan](Render-Editor-Native-Body-Selection-Plan)
+- [Render Editor Native Canvas Scene](Render-Editor-Native-Canvas-Scene)
+- [Render Editor Native Local Viewport Plan](Render-Editor-Native-Local-Viewport-Plan)
+- [Render Editor Native Pivot Choice Plan](Render-Editor-Native-Pivot-Choice-Plan)
+- [Render Editor Native Scene Document](Render-Editor-Native-Scene-Document)
+- [Render Editor Native Surface Add Plan](Render-Editor-Native-Surface-Add-Plan)
+- [Render Editor Native Transform Inspector Plan](Render-Editor-Native-Transform-Inspector-Plan)
+- [Render Editor Native Workbench Plan](Render-Editor-Native-Workbench-Plan)
+- [Render Editor Object Duplicate Plan](Render-Editor-Object-Duplicate-Plan)
+- [Render Editor Object Duplicate](Render-Editor-Object-Duplicate)
+- [Render Editor Parametric Object Commands](Render-Editor-Parametric-Object-Commands)
+- [Render Editor Parametric Scene Document](Render-Editor-Parametric-Scene-Document)
+- [Render Editor Primitive Scene V1](Render-Editor-Primitive-Scene-V1)
+- [Render Editor Primitive Scene V2](Render-Editor-Primitive-Scene-V2)
+- [Render Editor Product Roadmap](Render-Editor-Product-Roadmap)
+- [Render Editor Professional Workbench](Render-Editor-Professional-Workbench)
+- [Render Editor Scene Object Tools](Render-Editor-Scene-Object-Tools)
+- [Render Editor Scene Transform Gizmos](Render-Editor-Scene-Transform-Gizmos)
+- [Render Editor Source Studio](Render-Editor-Source-Studio)
+- [Render Editor Sphere Properties](Render-Editor-Sphere-Properties)
+- [Render Editor Surface Display Position](Render-Editor-Surface-Display-Position)
+
+### RS3 — Materials
+
+- [Render Editor Material Authoring](Render-Editor-Material-Authoring)
+- [Render Editor Material Language Consumer Plan](Render-Editor-Material-Language-Consumer-Plan)
+- [Render Editor Native Appearance Preflight](Render-Editor-Native-Appearance-Preflight)
+- [Render Editor Native Material Preview Plan](Render-Editor-Native-Material-Preview-Plan)
+- [Render Editor Native Material Transfer Closure 2026 10 14](Render-Editor-Native-Material-Transfer-Closure-2026-10-14)
+
+### RS4 — Lighting and staging
+
+- [Render Editor Authored Light Objects Plan](Render-Editor-Authored-Light-Objects-Plan)
+
+### RS5 — Camera and composition
+
+- [Render Editor Mixed Camera Navigation](Render-Editor-Mixed-Camera-Navigation)
+- [Render Editor Native Selected Framing Plan](Render-Editor-Native-Selected-Framing-Plan)
+- [Render Editor Native Viewport Shortcuts Plan](Render-Editor-Native-Viewport-Shortcuts-Plan)
+- [Render Editor Source Camera Navigation](Render-Editor-Source-Camera-Navigation)
+- [Render Editor Source Framing Plan](Render-Editor-Source-Framing-Plan)
+

@@ -1,3 +1,97 @@
+---
+work_id: issue-2098
+artifact_type: product-roadmap
+status: ready_for_build
+owner_role: BaroCSS Planner
+source_request: https://github.com/barocss/barocss/issues/2098
+last_updated: 2026-10-17
+---
+
+# Rendering Studio roadmap
+
+**Product implementation has started. The product is incomplete.** Rendering Studio is the first product priority. Its next work must improve the Editor's actual authoring flow. World/Game/Virtual handoffs consume completed Rendering contracts; they do not replace Rendering feature delivery or block independent Editor work.
+
+Canonical product Issue: [#2098](https://github.com/barocss/barocss/issues/2098). Input/source contract: [#2097](https://github.com/barocss/barocss/issues/2097). [Issue and Wiki index](Rendering-Studio-Backlog-Index). [Role/path rules](Studio-Execute-Operations). The earlier planning record is retained below, not current status.
+
+## Product outcome and user flow
+
+A CAD user can prepare a reusable visual scene and export a still image: **Open CAD → arrange objects → assign materials → set lights and environment → compose a camera view → render/export → Save/fresh Open/re-edit**. CAD source, scene appearance, preview geometry and output files have distinct ownership. Rendering does not edit CAD geometry.
+
+The new Rendering Editor owns `apps/rendering-editor/**`. CAD Studio and its current Render workspace remain with their owner. Build from scratch; no legacy app/controller/viewport/history/codec copying. Use existing public engines. Shared root/lock/registration and local adoption belong to Integration.
+
+## Verified starting point
+
+Remote develop checked: `7bd82291afe9fedaedd7b92b940623604209ec70`. It has not adopted the new app. The separate Rendering worktree has local native code and scoped browser evidence. Do not confuse develop availability, native completion, actual browser checks and release.
+
+| Existing increment | Actual result | Evidence and limits |
+|---|---|---|
+| First Editor | CAD import, picking, numeric transform, visibility, basic color/roughness/metallic, one directional setting, camera, history, Save/Open/refresh and PNG | [#2098 native receipt](https://github.com/barocss/barocss/issues/2098#issuecomment-6230511206), head `2fd2798a`. Narrow Part/Studio/native Surface profiles, not full CAD producer approval. |
+| Two Part assets | Explicit v2 copy; independent source/asset/instance identity, edits/files/refresh | [#2106](https://github.com/barocss/barocss/issues/2106#issuecomment-6230754522), code `d23a5208`, evidence `8b30f15e`; at most2 Part assets/8 instances. |
+| Named views | Two real captured cameras, separate exact-base view-set Save/Open and read-only data entry | [#2109 final result](https://github.com/barocss/barocss/issues/2109#issuecomment-6230966110), code `eac8b8f2`, evidence `394ebbe0`; view-set profile is v1 Part only. Final pending-file failure and repair preserved. |
+| Consumer data | Immutable one-asset scene-v1 and views-v1 entries | [#2104](https://github.com/barocss/barocss/issues/2104), [#2109](https://github.com/barocss/barocss/issues/2109). No v2/multi-asset consumer API is qualified. |
+
+The app currently has **one global directional light**, basic per-instance opaque material values and a current-view PNG dialog. These are useful partial features. They are not multiple authored lights, a reusable material workflow, a complete staging/composition tool or a full output workspace.
+
+## Product milestones and exit criteria
+
+The stages describe product capabilities. They are not dates, automatic task dispatch or claims of completion. Small integer priorities order ready work; lower first. Each implementation child freezes its exact scope and checks before code.
+
+| Stage | User goal and deliverable | Completion criterion | Current state / prerequisite |
+|---|---|---|---|
+| RS1 — CAD connection | Open supported CAD with exact source, IDs/revision, units/basis and explicit refresh | Fresh Open retains original sources; asymmetric size/orientation oracle; matched/removed/incompatible refresh diagnostics; invalid candidate retains accepted scene | **Partial native.** [#2097](https://github.com/barocss/barocss/issues/2097). Part and separate native Surface leaves exist. Wider Studio producer approval/persistent IDs remain blocked on source owner. |
+| RS2 — Scene authoring | Object tree, rename, duplicate/remove, select/frame, Move/Rotate/Scale and visibility; numerical controls and usable canvas interactions | Two repeated parts retain independent instance IDs, source binding, material/pose and one-command Undo/Redo through Save/fresh Open. Last-instance/asset-removal semantics are explicit. Drag/cancel/focus checks follow actual changed controls | **Partial.** Pick/numeric pose/hide exist. Object lifecycle, multi-selection/grouping and direct manipulation are separate missing increments; do not claim legacy closed Issues implemented them here. |
+| RS3 — Material workflow | Existing PBR scalar values plus named material copies/assignment and Preview/Cancel/Apply; later shared-vs-copy identity and qualified textures | Change selected target only, Cancel restores exact accepted state, Apply is one history command, material identity survives fresh file Open | **Basic values only.** No current named library or draft workflow. Texture import waits for an actual UV/source/color/lifecycle contract; current core `map` type alone is insufficient. No shader graph commitment. |
+| RS4 — Lighting and staging | Authored directional/point/spot objects, then environment/exposure and a separately qualified ground/shadow setup | Add/select/edit/disable/remove real lights; visible contribution; full file/history restoration. Later stage/background/shadow settings reproduce their image after fresh Open | **NEXT: [#2113](https://github.com/barocss/barocss/issues/2113), priority10**, lights only. Public core has the three light types; actual new-app acceptance is still required. Environment/ground/shadows are subsequent tasks, not included silently. |
+| RS5 — Camera and composition | Named shots tied to the authored scene, lens/projection controls and frame guides; navigation distinct from saved camera | Choose a named shot, adjust lens/composition, return to a saved shot without changing source; shot/camera IDs survive file Open; actual image matches selected shot | **Partial.** Current camera and two-view v1 sidecar exist. v2/new lighting-project shot persistence and final composition workflow remain planned. Existing pinned sidecars remain valid. |
+| RS6 — Still-image output | Chosen shot, explicit image dimensions/aspect/background, progress/cancel/errors and actual PNG output | Download exact chosen dimensions from the chosen shot; retained scene after export/cancel/error; reopen project and reproduce the named settings/image within frozen tolerance | **Basic current-view PNG exists.** Next bounded output increment follows authored shot/stage contracts. No claim that a viewport screenshot proves all output settings. |
+| RS7 — Production project and exchange | One normal authored project flow, explicit format upgrades, source refresh diagnostics and narrowly admitted downstream contracts | Fresh Open/re-edit of the supported multi-asset material/light/camera scene; exact dependency manifest; no silent conversion, data loss or name matching | **Partial.** v1/v2 and named-view sidecar are qualified separately. Keep immutable consumer pins; new formats require explicit copies/readers. World3/10 and broader native/Studio mixtures need new profiles. |
+| RS8 — Composed acceptance | Actual complete RS1–RS7 user flow on an adopted head, supported device and real files | Named draw/pick/focus/cancel/resize/recovery/disposal checks, no orphan allocations, first failures retained, exact adoption/clean-install/manual limits reported | **Not complete.** [#2107](https://github.com/barocss/barocss/issues/2107) construction leak is open. Integration/registration, full supported-profile acceptance and release decisions remain separate. |
+
+## Requirement traceability from existing work
+
+These links retain historical requirements/evidence. No old implementation is adopted by listing it.
+
+| Current area | Historical requirement sources | New-app decision |
+|---|---|---|
+| CAD/source files | #1048, #1092, #1380; Native Scene Document/Source Import pages | Use current public Part/Interop routes and explicit profiles; broader source ownership stays #2097. |
+| Scene lifecycle and manipulation | #1315, #1481, #1484, #1734; #1242/#1443/#1535 | Rebuild source-safe instance commands and interactions in the new app; no old controllers/gizmos copied. |
+| Materials | #1049, #1565, #1577, #1676, #1917 | Basic PBR scalars are partial; named copy/assignment and true draft Preview/Cancel/Apply remain product work. |
+| Lights | #1445, #1624, #1868, #1882 | #2113 rebuilds real authored objects over the current public core; old separate directional/point workspaces are not restored. |
+| Camera/shot workflow | #1477, #1628, #1646, #1915 | Separate navigation and saved-shot authority; build on current #2109 limits explicitly. |
+| Files/output/reliability | #1163, #1380, #1872, #1961; current #2098/#2107 | Complete real authored project/output, actual candidate failures and cleanup; historical CI/screen checks stay pinned to their original sources. |
+| CAD control-point/shape tools | #1541, #1546, #1555, #1861 | CAD owner scope; not transferred into Rendering. |
+| Motion/Physics | #1050, #1255 | Later requirement decisions; not a prerequisite for a still-image product. |
+
+## Execution order and small queue
+
+1. **Current next feature: #2113, authored light objects.** Existing core supports the data; the app lacks the UI/document workflow. Preserve the already started #2098 recovery WIP/checkpoint and direct human instructions. Do not expand test-only work into another campaign. This feature does not wait on World/Game/Virtual.
+2. **Next candidate: object duplicate/remove and identity-safe history/files (RS2).** Freeze only after checking #2113's actual resulting project schema and existing issue claims. Include source-retention and last-instance semantics. No new broad scene-management epic now.
+3. **Then material workflow (RS3):** named copy/assignment plus bounded Preview/Cancel/Apply against the actual current scene schema. Texture/shader scope waits for qualified providers.
+4. **Then staging, shots and output (RS4–RS6):** environment/background, separately bounded ground/shadow; named-shot composition; output settings. Each user flow gets one finite task when its real predecessor is ready.
+5. **Finally composed handoff/acceptance (RS7–RS8).** Record ready engine/native results as they arrive; do not postpone all feature work until unrelated release or wider CAD gates close.
+
+The queue contains one ready product child and one next candidate. The milestone table holds the remaining product scope. Planner must inspect real completion and remaining feature gaps on every supply pass, not merely poll existing jobs or create downstream adapters. User-reported editing defects can take precedence with a concrete reproduction. Repeated verification is selected only for an unresolved blocker of the chosen feature or its acceptance.
+
+## Dependencies and completion boundaries
+
+- **CAD owner:** supported wider producer/profile and stable identity approval. CAD Studio source edits remain excluded. Existing admitted Part/native leaves can progress independently.
+- **GPU owner:** #2107 rejected-construction cleanup. Current light types/material/environment APIs are source-available, but each app flow must qualify its actual use. No old mount/renderer-family assumption.
+- **Rendering Execute:** source consumption, authored scene/history/material/light/camera/output UI, own tests and local native commits.
+- **Integration:** root/workspace/lock, serial source adoption and composed checks. Native results are not an integrated product or clean-install proof.
+- **World/Game/Virtual:** consumers of explicitly admitted Rendering data. Their completion is not an entry gate for Editor features. No general Physics dependency for still-image authoring.
+
+No calendar promise, offline path-tracing/video renderer, production launch, XR or unrestricted modeling scope is approved here. Animation/video/shader-graph opportunities stay later decisions, with existing historical requirements discoverable in the index.
+
+## Planner upkeep and verification
+
+Issues own frozen scopes, exact code/evidence pins, checks and first failures. This page owns product goals, order, dependencies and exits. [Backlog index](Rendering-Studio-Backlog-Index) maps old Issues/pages to product areas without inheriting implementation or changing their ownership. Update this roadmap's current status when a real product increment completes; do not leave “implementation not started” as active status again.
+
+Documentation verification: inspect current develop and native objects; compare actual app fields/public exports with claims; check linked Issues/pages and new task delivery; confirm no product-source diff. Actual app verification commands live in each frozen child. Release remains a separate decision.
+
+
+<details>
+<summary>Original planning baseline — retained history, not current product status</summary>
+
 > **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
 
 # Rendering Studio roadmap
@@ -76,3 +170,5 @@ Before any future implementation, freeze the app/package paths, fixtures, suppor
 https://github.com/barocss/barocss/issues/2098 · Parent https://github.com/barocss/barocss/issues/2096
 
 Requires #2097 (CAD contract). Existing #1048/#1049/#1236 are historical requirements, not reusable Editor implementations.
+
+</details>

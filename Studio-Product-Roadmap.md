@@ -1,3 +1,5 @@
+> **2026-10-17 Rendering priority correction:** [Rendering Studio roadmap](Rendering-Studio-Roadmap) is the current product sequence. [Its Issue/Wiki index](Rendering-Studio-Backlog-Index) separates new Editor work from103 historical Render Editor Issues. Rendering feature delivery leads the Studio queue; completed data handoffs do not complete the Editor. Current next feature: [#2113 authored lights](https://github.com/barocss/barocss/issues/2113). Earlier planning status below is historical where superseded by current routing and receipts.
+
 > **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
 
 # Four Studio product roadmap

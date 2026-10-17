@@ -1,3 +1,5 @@
+> **Current new Editor navigation:** [Rendering Studio roadmap](Rendering-Studio-Roadmap) · [Issue/Wiki index](Rendering-Studio-Backlog-Index). The new app is implemented in bounded native increments and remains incomplete. This page retains historical requirements and receipts; its old implementation and completion labels are not the new Studio queue. Existing CAD/module ownership is unchanged.
+
 > **2026-10-17 owner direction — legacy Rendering plan superseded.** Build a completely new **Rendering Editor**. Do not extend or copy the old Render Editor. The old app/package are already absent at develop `7bd82291`; CAD Studio's current Render workspace remains outside this plan. Current planning: [Studio-Product-Roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap) and [Rendering-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap). This notice changes planning direction only. No deletion, implementation, lane restart, or assignment is performed. The historical text and receipts below remain intact.
 
 ## Execute Tester Native material preview checkpoint — 2026-10-14 KST
