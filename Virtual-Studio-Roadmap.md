@@ -1,3 +1,28 @@
+---
+work_id: issue-2101
+artifact_type: product-roadmap-status
+status: blocked
+owner_role: BaroCSS Planner
+source_request: https://github.com/barocss/barocss/issues/2101
+last_updated: 2026-10-17
+---
+
+# Virtual Studio — current product boundary
+
+**The bounded desktop positive flow is implemented locally. Full lifecycle/product acceptance remains incomplete.** [#2112 actual receipt](https://github.com/barocss/barocss/issues/2112#issuecomment-6231280074) · [Parent #2101](https://github.com/barocss/barocss/issues/2101) · [Studio operations](Studio-Execute-Operations).
+
+- Native code/real experience fixture: `6d3713d0586eebd43897944bae6f06dd17acf144`; evidence-only `f36c823a9cf3f6e8028eb160fb73f8ee8524660c`.
+- Actual immutable World views-v1 `2cdbb8e394aa9d909d2b39fe2e880ad4cdb3ee3f` with Rendering81bff1af. Real source/geometry and two camera IDs are consumed through the public Node/file provider and bounded loopback transport. No placeholder scene or camera.
+- Actual World Open/Accept, two view selection, ordinary6s directed Start/Stop-resume/Reset, authored experience download/fresh chooser Open and idle entry restore are reported passing. Exact graph/fixture/853-byte experience SHA,51 software/6 provider/9 browser phases and normal-path10 cleanup cycles remain in the Issue.
+- **BLOCKED #2107:** real device allocation followed by injected no-context leaves1 orphan device after full app dispose. The preserved failure is exit1/FAILED_BLOCKED. Harness destruction is not product cleanup. A compatible immutable GPU-owner fix and actual consumer retake are required; #2112 stays open.
+- Local positive/browser proof is not Integration adoption, complete failure acceptance or release. Manual OS-dialog operation, other browsers/devices and broader scene/pose profiles are unqualified. Game/Physics are not used by this leaf.
+
+Rendering remains the first product priority with its [current feature roadmap](Rendering-Studio-Roadmap) and #2113 lights. No additional Virtual task is invented while this known failure gate awaits the existing owner. The original product goals/exits below remain as historical planning requirements; their planning-only wording is superseded by this current status.
+
+
+<details>
+<summary>Original Virtual product planning specification</summary>
+
 > **2026-10-17 startup routing:** The owner has now authorized dedicated Studio Execute chats. Rendering starts the first working-product increment; other products start their independent contracts and bounded work. [Dedicated roles, IDs, ownership and dependency rules](Studio-Execute-Operations). Current execution scope and receipts are in the linked Issues. The earlier planning baseline below is retained.
 
 # Virtual Studio roadmap
@@ -76,3 +101,5 @@ Before any future implementation, freeze the app/package paths, fixtures, suppor
 https://github.com/barocss/barocss/issues/2101 · Parent https://github.com/barocss/barocss/issues/2096
 
 Requires #2099 and Rendering camera/appearance from #2098. Requires #2100 only for behavior-enabled experiences. Confirm Virtual product definition first.
+
+</details>
