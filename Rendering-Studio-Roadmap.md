@@ -9,7 +9,15 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Current bounded next task — multi-selection Move, #2147
+
+[#2147](https://github.com/barocss/barocss/issues/2147) is READY for Rendering Execute, priority1, after native #2146. It covers the explicit remaining RS2/F05 multi-selection gap: select several visible placements and move them by one world XYZ delta with one Undo/Redo, retaining their relative arrangement. Existing complete v12 source/image/axis-scale data is preserved; selection is transient and adds no saved groups or file version.
+
+Freeze exact selected-ID/anchor/toggle/keyboard rules, public per-mesh outlines, union-bounds Move gizmo/Fit, full-set candidate validation and rollback before code. Multiple selected targets must not send single-object material/Rotate/Scale/Rename/Delete actions to an arbitrary anchor. Prove actual native selection/Move/Cancel/Apply/history, one-target-invalid whole-set refusal, untouched same-source sibling, full Save/fresh Open/re-edit/PNG and currentDPR1.25/3. Only Move is admitted; no persistent grouping, bulk delete/duplicate, multi-rotate/scale, new scene graph or provider/CAD/shared edits. One current leaf; #2144 and modeling/shared mesh items retain their owners.
+
 ## Local XYZ resize — #2146 native bounded complete, 2026-10-18
+
+Planner independently matched all 103 retained artifact byte counts/SHA-256 values, all six complete v12 downloads and all six embedded PNG digest/ID occurrences. All retained provider/authored/UI image records match their files. Planner reviewed the complete resized arrow PNG and final axis-field/gizmo workspace. The four published PNG/workspace URLs return HTTP 200 and exactly match native bytes. [Final owner receipt](https://github.com/barocss/barocss/issues/2146#issuecomment-6239839475). This confirms bounded local file/image/UI evidence; Integration and release remain separate.
 
 [#2146](https://github.com/barocss/barocss/issues/2146) now lets one selected placement change its local X/Y/Z factors in the existing object inspector. A confirmed independent completev12 copy preserves the entire CAD/image/material/scene/shot state. Centered Preview/Cancel/Apply and one-command history, existing uniform gizmo, Duplicate inheritance, deliberate identity Reset, source membership, checkpoint and full Save/fresh Open/re-edit/PNG are verified. CAD bytes/geometry/UV identities stay unchanged. This supersedes the earlier #2146 READY statement.
 
