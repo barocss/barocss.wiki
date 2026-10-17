@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Current bounded next task — local XYZ resize, #2146
+
+[#2146](https://github.com/barocss/barocss/issues/2146) is the next READY Rendering leaf, priority1, after native #2145. It implements the explicit remaining RS2/F05 nonuniform-scale gap: widen one selected plaque without changing its height/thickness, preserve the CAD original, then full Save/fresh Open/re-edit and PNG. #2127 uniform canvas scale and #2136 centered pivot remain the predecessor behavior; this slice adds numeric independent local-axis factors, not another transform editor or new canvas handles.
+
+Before edits, freeze finite positive factors/composition, center behavior, strict independent complete-file extension, exact paths and public matrix/normal/bounds/pick qualification. Old codecs1–11 and scalar scale keep their meaning. Preserve existing geometry/source/texture identities and caller-owned resource ownership. Verify textured plaque plus rotated lit asymmetric subject with independent transformed landmarks/normal reference, one-command history/reset/inheritance, actual files/output and currentDPR1.25/3. No negative/sheared/CAD-native resize, shared engine/CAD/root edits or broad GPU campaign. Only one leaf is selected. #2144 and modeling/shared-mesh dependencies retain their existing owners.
+
 ## Imported flat Part mapping — #2145 native bounded complete, 2026-10-18
 
 Planner independently verified all 114 retained artifact byte counts/SHA-256 values, all nine downloaded complete project files, and all nine embedded PNG digest/ID occurrences. The canonical and continuation image records match their retained files; the original failed run remains failed. Planner reviewed the complete lit plaque/arrow outputs. Both published Wiki PNGs return HTTP 200 and exactly match the retained native images. [Final owner receipt](https://github.com/barocss/barocss/issues/2145). Native file/image proof is separate from Integration and release.
