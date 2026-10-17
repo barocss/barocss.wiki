@@ -343,3 +343,7 @@ The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains i
 ## Current horizontal inspection leaf
 
 **Current completed leaf: [#2130 horizontal inspection](https://github.com/barocss/barocss/issues/2130).** Exact native proof is above. The next feature requires a fresh existing-Issue/source/scope review;no parallel feature is active.
+
+## Retained-source removal leaf
+
+**Current ready leaf: [#2131 remove one retained CAD asset](https://github.com/barocss/barocss/issues/2131),priority10,sole Rendering Execute.** #2130 is bounded complete:product `024cb64cef05037ec48da708a45c2abd39de76fc`,actual19files `21844df5a816d9870aab1825e74598ecc9b25a3d`,evidence `08366503e0cf8cae16520f4ce298e860d89ab090`,currentparent `d1ed812bca502915418ad878e4475b8426a52454`;Planner independently verified19downloadhashes. RS2/F03 explicitly leaves source-asset removal;#2114 only removes placements. New bounded #2131 confirms exact asset/source and affected placements,removes2→1 retained assets through a coherent snapshot,one-commandUndo/Redo,and permits existing AddCAD to reuse the freed slot. Last-source removal/zero-source schema are excluded;remaining original bytes,IDs,materials,shots,environment,v7stage and manual checkpoint must remain. Actual Cancel/stale/guard/image/file/freshOpen/recovery/HiDPI proof is pending. No new importer/profile/codec/engine/CAD/shared ownership,legacyreuse or Integration/release claim. No parallel latercard.
