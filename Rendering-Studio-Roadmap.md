@@ -13,6 +13,9 @@ last_updated: 2026-10-18
 
 [#2153](https://github.com/barocss/barocss/issues/2153) is the single next app leaf after closed2152. RS6/F15 explicitly retains gradient backgrounds; public7bd82291 BackgroundInput accepts top/bottom colors and outputWGSL mixes/composites the vertical sRGB backdrop. App-owned contractce525bee and frozen UI/Fine-reference amendment precede code. Planned Custom gradient adds strict corrective Top/Bottom colors only in PNG output, independently frozen nested attempt values, existing finally restoration and allShaded-output/Color-inspection rules. No project/file/history/schema field, environment light/HDRI or new renderer. Original13 and pre-authored opacity.55 tree public gate on old68b6/52065 must pass fixed source-mask/analytic-lerp/full-image-composition/repeat/restoration thresholds before product. Native UI/files/HiDPI acceptance remains pending. Preserve both foreignViewportWIP, old codecs/public/provider/CAD/shared/otherStudio/hosts/evidence; no parallelleaf/GPUcampaign/productpush/merge/deploy/release.
 
+
+[Planner P1 goal, four-item scope, exact paths and checks](https://github.com/barocss/barocss/issues/2153#issuecomment-6242079724) restrict #2153 to the vertical PNG backdrop. At entry review, actual public gradient/composition evidence is still pending: implementation requires the frozen gate PASS, and the product consumer needs its own later runtime/driver/command/output freeze. Source availability and prepared fixtures are not passing product proof. No external approval wait or second parallel leaf is introduced.
+
 ## Current-project four directions — #2152 native bounded complete, 2026-10-18
 
 [#2152](https://github.com/barocss/barocss/issues/2152) restores existing **Front+Z / Back-Z / Left-X / Right+X** inspection buttons in complete12/13. The handler already supported these versions; only the parent row's hidden predicate still stopped at11. One main.ts predicate is repaired. Camera math, four actions, files/guards/renderers remain unchanged. [Planner P1 scope](https://github.com/barocss/barocss/issues/2152#issuecomment-6241934472) and original#2130/RS5/F06 remain the requirements. No Top/Bottom/new camera profile or rendering technique.
@@ -32,6 +35,8 @@ Eight actual PNG artifacts include two intended-shot downloads, each0changedRGBA
 ![Fresh DPR3 Open exposes Front Back Left Right](images/rendering-studio/2152-fresh-directions.png)
 
 Manifest36artifacts SHA `f00ea093b339ca953e51d1dce227998b752f35983663d55ceb211f64ff049158` matches immutable/actual bytes.6231baseline files retain6228exact/3declared changes (main/README/inventory); both foreign Viewport changes/oldhelpers/oldcodecs/public/provider/CAD/shared/otherStudios/evidence/hosts remain. Native bounded completion, Integration and release remain separate. No GPUcampaign/productpush/merge/deploy/release. Current saved-camera contract requires Y-up and rejects vertical rays; Top/Bottom need an explicit future app contract. Next leaf needs fresh Issue/Wiki/provider/duplicate review. No second leaf active.
+
+**Planner final evidence check — 2026-10-18 KST:** Independently matched all36 manifest entries against actual and immutable evidence `23b7164b409348ba6305ad2330612b87585b07c1`, all4 complete downloads and4 embedded PNG digest records. All3 published Wiki images return HTTP200 and match retained bytes. Reviewed the actual current13Color workspace with the visible four-direction row. Native orientation/repeat/guard/output/file/HiDPI evidence and293software/type/build are recorded; old-source defect reproduction remains separate. This closes the bounded native repair, not Integration, physical display or release.
 
 ## Shaded / Color viewport inspection — #2151 native bounded complete, 2026-10-18
 
