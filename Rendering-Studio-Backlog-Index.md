@@ -328,3 +328,7 @@ The old [Render Editor product roadmap](Render-Editor-Product-Roadmap) remains i
 ## Next admitted output leaf
 
 **Current completed leaf: [#2129 PNG presets/aspect lock](https://github.com/barocss/barocss/issues/2129).** Native proof and exact pins are above. Next candidate#2130 remains backlog;freeze its actual source/scope before implementation.
+
+## Current horizontal inspection leaf
+
+**Current active leaf: [#2130 Front/Back/Left/Right inspection](https://github.com/barocss/barocss/issues/2130),priority10,sole Rendering Execute.** Human continuation already activated this existing task after #2129;no duplicate or routine redispatch. Parent `a3e903f298ae0a59200d3478baac5058ca4436fe`. Completed #2129 product `b3efb024e272edb7f2e5b7a458212d94c1714c1d`,actual9files `4cf299cb956fa6f78d3edd154650f43dfef0300a`,evidence `d23ca85fbc1b5c6f6e5696ea9c28daa67377470b`;Planner independently verified9fixturehashes. Existing validated public-camera/Viewport inspection supports scene-axis eye+Z/-Z/-X/+X about unchanged target,up+Y. Retain distance/projection/fovY;no implicitFit/modelrotation/top-bottom/roll. Actual four-direction pixels,independent vector/projection/pick oracles,both projections,v6/v7 saved-shot PNG retention,explicit Set/Add/Restore/files,HiDPI/guards and preserved first failures must qualify the flow. Native orientation proof pending. Preserve inherited Viewport WIP outside commits and immutable archive qualification. #2097/#2107/Integration/release remain separate;no parallel later task.
