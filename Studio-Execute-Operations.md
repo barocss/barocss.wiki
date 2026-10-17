@@ -62,3 +62,9 @@ Rendering has a first local implementation/evidence head `2fd2798a`. [Its native
 [Read-only Rendering v1 consumer handoff #2104](https://github.com/barocss/barocss/issues/2104) freezes the next named data entry, immutable project fixture and cold consumer receipt. [Game #2103](https://github.com/barocss/barocss/issues/2103) now carries that precise prerequisite. Do not import a moving Editor UI/viewport/controller or duplicate its codec in another Studio. World keeps #2102 for the metadata file provider, and Virtual waits for actual World plus Rendering data/camera contracts.
 
 The pinned CAD source defines `CadDocumentV1` with document file version1. Embedded source language sourceVersion0 and report version0 are different fields. The connection planning page is corrected accordingly.
+
+## World metadata artifact available to Virtual — 2026-10-17
+
+[World file/integrity receipt #2102](https://github.com/barocss/barocss/issues/2102#issuecomment-6230526800) now fixes native commit `3ee68ef7`, two original metadata artifacts and their exact pins. Planner independently read the committed files and verified their SHA-256 values. Their `fixture-only:common-scene-r1` reference remains unresolved.
+
+[Virtual experience metadata Save/Open #2105](https://github.com/barocss/barocss/issues/2105) consumes this real metadata/provider seam. It keeps visual scene/camera readiness separate and does not redefine World or Rendering schemas. Rendering's named data handoff remains #2104; Game's visible scene/HUD waits in #2103. Full World/Virtual, browser/scene, Integration and release gates are unchanged.
