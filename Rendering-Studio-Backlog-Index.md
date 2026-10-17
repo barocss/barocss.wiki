@@ -9,9 +9,19 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Gradient PNG backdrop — #2153 active after repaired gate PASS, 2026-10-18
+## Gradient PNG backdrop — #2153 native bounded complete, 2026-10-18
 
-[#2153](https://github.com/barocss/barocss/issues/2153) is the sole active implementation after #2154 native completion. [Existing P1 scope](https://github.com/barocss/barocss/issues/2153#issuecomment-6242079724) and contractce525bee/UI amendment remain. The [combined public gate](https://github.com/barocss/barocss/issues/2153#issuecomment-6242392626) passes at `a7e8fc4c1a6811a204a167a649732ae62654efb5`, after pre-pixel repaired freeze `795ef4504b24d6bbd86902ca648bbf27841f6f1a` on exacte6883b05/52066. All-seven.55 source fixture/masks/endpoints/thresholds remain:11864partial source interiors,1024000pixel full-image composition max1.1537/1.2366 within2/255,484590analytic background controls max.5, exact repeat/restored solid/state/DPR. Originalopaque/Fine successes are reused only with #2154’s actual neutral-default PNG equality; both old aggregate FAILs remain FAIL. Planner read COMBINED-GATE.json and matched7repaired image records. This admits transient Top/Bottom PNG backdrop implementation, not its later UI/output/file/HiDPI consumer. Freeze that consumer’s exact new runtime/driver/command/URL/freshoutput separately. No new schema/history/environment-lighting/provider or parallel leaf; Integration/release remain separate.
+[Completion receipt](https://github.com/barocss/barocss/issues/2153#issuecomment-6242539634). **Custom gradient** in Export PNG has independent Top/Bottom corrective colors, a copied/frozen pending pair and conditional native fields. The image backdrop changes; scene lighting, project files and history stay unchanged. Product `3f4ce90e922efb379e137ce20225c56c349d10db`; native `7cf15b17`; final `0edaed74`; combined public gate `a7e8fc4c`. Provider `7bd82291afe9fedaedd7b92b940623604209ec70` unchanged.302software checks/exact-source type/build pass;6361appblobs exclude both foreignViewport working lines.
+
+Successful consumer on52067/freshnative-retry-sample-admission records20PNGs/13exact full-RGBA comparisons and four byte-exact complete13Save/freshOpen files. Actual opaque/all.55 neutral/warm, originalFine neutral and freshDPR3 outputs match independent public references. Raw correction, keyboard Top-to-Bottom, conditional controls, pending nestedpair/synthetic sync, real fulfilled capture Cancel/drain/Retry, labeled nullencoder failure/nativeRetry, visibleColor/inspection restoration, manualcheckpoint and actualNew/native sample admission/default reset pass. Initialfilepairs49dd/43ef remain byteexact; root independent fullJSON/source+imageSHA/PNGCRCinflate checks pass. CurrentHiDPI1.25/fresh3 verified; browserexit0/noerrors. Root reviewed actual dialog, tree outputs and freshworkspace.
+
+Manifest101files SHA `89e6afd54659d29a951f4ab7ad5766b0411b06a55a9ce8cdbcdf8ed0a5e1d142`; immutable Git blobs verified. First consumer `f31f24f4` remains FAIL because its driver omitted sample candidate approval. Minimal admission repair5b63b67f passes without product/reference/oracle/threshold changes. Both prior public aggregate FAILs and first source-preparation failure remain. Originalopaque/Fine references are reused only after #2154 neutraldefault actualPNG equality. See local GRADIENT-OUTPUT.md and evidence/gradient-output/RESULT.md.
+
+F15/RS6 current rows below now include transparent/catcher, Fine and gradient options; HDRI, additional formats, batch/video and path tracing remain separate. Next: refresh existing Issues/Wiki and actual engine capabilities, then select one ready functional leaf. No duplicate gradient Issue or parallel implementation. Native completion does not imply Integration, productpush,merge,deployment or release.
+
+![Native gradient controls](images/rendering-studio/2153-gradient-dialog.png)
+![Actual opaque tree neutral gradient](images/rendering-studio/2153-tree-neutral.png)
+![Actual translucent tree warm gradient](images/rendering-studio/2153-tree-translucent-warm.png)
 
 ## Current opacity and emission repair — #2154 native bounded complete, 2026-10-18
 
