@@ -68,3 +68,9 @@ The pinned CAD source defines `CadDocumentV1` with document file version1. Embed
 [World file/integrity receipt #2102](https://github.com/barocss/barocss/issues/2102#issuecomment-6230526800) now fixes native commit `3ee68ef7`, two original metadata artifacts and their exact pins. Planner independently read the committed files and verified their SHA-256 values. Their `fixture-only:common-scene-r1` reference remains unresolved.
 
 [Virtual experience metadata Save/Open #2105](https://github.com/barocss/barocss/issues/2105) consumes this real metadata/provider seam. It keeps visual scene/camera readiness separate and does not redefine World or Rendering schemas. Rendering's named data handoff remains #2104; Game's visible scene/HUD waits in #2103. Full World/Virtual, browser/scene, Integration and release gates are unchanged.
+
+## Game v1 handoff and next Rendering scope — 2026-10-17
+
+[Rendering scene-v1 receipt #2104](https://github.com/barocss/barocss/issues/2104#issuecomment-6230612220) fixes provider/code/fixture at `44d3c7e4` and evidence-only child `7a65a600`. Its13 cold consumer checks are data-only proof. Planner inspected the private package export and independently verified the tracked3864-byte fixture hash.
+
+[Game #2103](https://github.com/barocss/barocss/issues/2103) now admits that bounded native data dependency and is handed to its Execute for the actual scene/HUD/browser/runtime/file flow. It stays on the immutable one-asset v1 provider. [Rendering two-asset #2106](https://github.com/barocss/barocss/issues/2106) is a separate explicit newv2 scope; it must preserve v1 files/consumer semantics and does not qualify World3-assets/10-instances. [Virtual #2105](https://github.com/barocss/barocss/issues/2105) uses the verified World metadata/file seam with scene/camera still unresolved. Full M1, Integration and release remain separate.
