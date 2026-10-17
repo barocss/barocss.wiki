@@ -9,6 +9,10 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Shaded / Color viewport inspection — #2151 active, 2026-10-18
+
+[#2151](https://github.com/barocss/barocss/issues/2151) is the single active next app leaf after closed #2150. Contractf26b4917 freezes transient Shaded/Color view shading, model/ground unlit plus AO suppression, explicit display note, unchanged project/history/files and PNG always Shaded with exact Color restoration. No new file format. Fresh provider7bd82291 remains. Public actual-tree gate3d0d209e passes before product code:AOoff/on Color each changes427400pixels/all21514model interiors, background484590/outsideROI0, repeats/Shaded restores/cross-case Color exact; source-authored Shaded AO differs100010pixels. [Public gate receipt](https://github.com/barocss/barocss/issues/2151#issuecomment-6241724319). Product/UI/file consumer verification is pending. Preserve old1–13codecs/public entries/foreignViewportWIP/providers/CAD/shared/other Studios. No parallel leaf or product push/merge/deploy/release.
+
 ## Per-object directional shadow controls — #2150 native bounded complete, 2026-10-18
 
 [#2150](https://github.com/barocss/barocss/issues/2150) adds **Object → Object shadows → Cast shadow / Receive shadow**. Preview is temporary; Cancel/Escape restores accepted flags and focus. Apply adds one whole-project history command. The common **File → Create editing copy…** now admits complete6–12 directly to strict13, with one final UUID and neutral defaults. Original CAD/images, axis factors and authored appearance remain. Current13 is already editable. Duplicate inherits flags; new placements use true/true. Refresh, remove, material/map edits, history, files and manual recovery retain ordered per-instance flags. Active mapped and hidden base flags stay coherent through map reuse/replacement/removal.
