@@ -9,11 +9,23 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
-## Current serial task — #2157 relative Move/Rotate snapping, 2026-10-18
+## Relative Move/Rotate snapping — #2157 native bounded complete, 2026-10-18
 
-[#2157](https://github.com/barocss/barocss/issues/2157) is the sole current Rendering task. [Planner P1 scope](https://github.com/barocss/barocss/issues/2157#issuecomment-6243075567) fixes transient 1 cm Move and 15 degree Rotate steps, relative to the captured start. This fills the remaining F05/RS2 snapping requirement. Existing transforms, pivots, factors and one-command history remain the authority. Snap is off by default; no snap setting enters project files. Scale stays continuous. Actual tree edits, independent pointer math, Cancel/no-op/Undo, exact Save/fresh Open and DPR1.25/3 proof are required. Native acceptance is pending.
+[Completion receipt](https://github.com/barocss/barocss/issues/2157#issuecomment-6243257063). Current complete12/13 **Snap 1 cm /15°** applies relative world-Move/local-Euler-Rotate steps from the captured drag start. Off-grid originals retain their offset. Center/source-origin, common multi-Move, literal zero/no-op redo and one-command history remain coherent. Native Space, frozen active preference, guarded/synthetic refusal and actual Open/New reset pass. Scale and Snap-off stay continuous. No setting enters files/history/checkpoints. [P1 scope](https://github.com/barocss/barocss/issues/2157#issuecomment-6243075567).
 
-Owner: Rendering Studio Execute; exact app paths and helper leases are in the Issue. Parent checkpoint `e24266d517b143a240e6efbf2c99d66255b687ef`; provider `7bd82291afe9fedaedd7b92b940623604209ec70`. No second task is activated. Grid/surface/vertex/custom-step snapping and shared modeling remain separate. #2137–2141 retain their unresolved shared ownership/provider dependencies; GPU #2107/#2144 retain their owners. Integration and release are separate.
+Product `65d337b2dcc5961c97f3af113c89ec81541fd2d5`; native19b7c084; resultdocs7fc05601/currentroadmap72a2e7f3/finalbf2131f8. Provider stays `7bd82291afe9fedaedd7b92b940623604209ec70`.319software tests and exact type/build PASS;6543 committed app blobs exclude foreign ViewportWIP. Eight new pure groups cover both projections/signed decimal-half band/adjacent steps/off-grid/no accumulation/center/q/origin/range/recovery/Scale/off/multi. No main/Viewport/CSS/codec/provider/CAD/shared/dependency change.
+
+Four finite native groups pass:16pointer transactions,196matrix observations,two actual CPU/GPU source witnesses,8PNGs/four comparisons. Six signed XYZMove/Rotate change72843actual pixels. Undo/zero/Redo and freshOpen/re-editUndo give three full-RGBA exact comparisons. Actual raw/modal/waiting-file/candidateCancel and pending/draining fulfilled encoder Cancel refuse checkbox changes and preserve preference, scene and checkpoint. Native fractionalDPR1.25 CSS932×822→1165×1028 and fresh3 CSS808×822→2424×2466 pass; PNG1280×800. Browser155/nonfallback/exit0/noerrors. Root reviewed actual modified mapped bough, Move/Snap UI and fresh workspace.
+
+Two actual16974-byte complete13 files are exact pair SHA152164f3bb1f069ca4e268b4ce834d4faa68519a4b1223d70ea05f93c87366d4. Root independent scalar Python recomputes all16 delivered-pointer camera/ray/plane/ring/step/center cases and reachable prior poses without product/helper expected fields; full unchanged JSON/source/image/factor/flag data and PNG SHA/CRC/inflate pass. Actual freshOpen starts Snap off, native re-editUndo/Save/PNG, same-ID Open and New resets pass.
+
+First native66d88ee1 FAIL remains: source-origin max-separation ring point hit actual #fit. Retryba905a36 only chooses an exposed intended-SVG midpoint from the same64 source candidates, keeping >7CSSpx ring separation; rejected/chosen hit targets and pointerdown are recorded. Same product/inputs/oracles/thresholds; no force/hide/reframe/product fix. Final driver1faa0bdb, strict52071/session30195/fresh native-retry-actionable-ring. First independent checker variable shadowing also remains with original code/empty stdout/stderr; variable rename only, identical16traces/files then PASS. Manifest43 SHA232b8622c634ef0154e26c6fab6ac5cd16dd8b174c6e70f0def3aa403bb914eb matches immutable blobs.243 prior artifacts/foreignWIP/hosts remain.
+
+This completes fixed relative Move/Rotate steps only. Grid/surface/vertex/custom/Scale snapping, groups/arbitrarypivot/multiScale and wider F05/RS2/render quality remain partial. This geometric bough-rotation exercise is functional proof, not an artistic/photorealistic result or physical-display certification. #2137–2141 and GPU2107/2144 retain owners/dependencies. Integration/adoption/merge/deploy/release remain separate. No next task is activated; refresh current Issues/Wiki/actual provider before another serial functional selection.
+
+![Native Move with relative step control and modified mapped bough](images/rendering-studio/2157-snap-workspace.png)
+![Actual saved-shot result after pointer edits](images/rendering-studio/2157-snapped-tree-result.png)
+![Fresh DPR3 Open and snapping re-edit](images/rendering-studio/2157-fresh-snap.png)
 
 ## Selected-object local isolation — #2156 native bounded complete, 2026-10-18
 
