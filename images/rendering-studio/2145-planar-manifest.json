@@ -1,0 +1,20 @@
+{
+  "issue": 2145,
+  "product": "8b766f09",
+  "evidence": "73ed4144",
+  "served": "de42e72bdc26a62e2a36d96065d150af90dcdca0",
+  "files": [
+    {
+      "path": "images/rendering-studio/2145-planar-arrow.png",
+      "bytes": 27082,
+      "sha256": "cebcb014ab7c9cb4c93b53eb5d91c35994f65ea0ece5442a23848616778e0a45",
+      "source": "evidence/planar-texture/native-continuation/arrow-lit-authored.png"
+    },
+    {
+      "path": "images/rendering-studio/2145-planar-plaque.png",
+      "bytes": 23356,
+      "sha256": "89f1f259d1ea487cb47ea6d97b508050a613ffa026b2acb63aa377a5e62dbcb9",
+      "source": "evidence/planar-texture/native-continuation/plaque-lit-authored.png"
+    }
+  ]
+}
