@@ -54,3 +54,11 @@ World W0 (`04390c0e`), Game G0 (`234eeed8`) and Virtual V0 (`2e7c828e`) have loc
 - Virtual's existing #2101 needs the real World artifact/reference and Rendering camera/appearance contract. A duplicate adapter task is not needed while those prerequisites are missing.
 
 The linked Issues own readiness, path leases, exact checks and current progress. The software receipts remain distinct from future composed acceptance. Planner's first World handoff was delivered once through the dedicated chat tool; delivery acceptance is not recipient completion.
+
+## First Rendering native handoff and consumer boundary — 2026-10-17
+
+Rendering has a first local implementation/evidence head `2fd2798a`. [Its native receipt](https://github.com/barocss/barocss/issues/2098#issuecomment-6230511206) reports the real CAD edit/file/PNG,20 browser groups and named device-recovery checks. Planner checked the commit and actual A100 artifact hash; no new browser run was performed by Planner. Full M1, producer approval, Integration adoption and release remain separate.
+
+[Read-only Rendering v1 consumer handoff #2104](https://github.com/barocss/barocss/issues/2104) freezes the next named data entry, immutable project fixture and cold consumer receipt. [Game #2103](https://github.com/barocss/barocss/issues/2103) now carries that precise prerequisite. Do not import a moving Editor UI/viewport/controller or duplicate its codec in another Studio. World keeps #2102 for the metadata file provider, and Virtual waits for actual World plus Rendering data/camera contracts.
+
+The pinned CAD source defines `CadDocumentV1` with document file version1. Embedded source language sourceVersion0 and report version0 are different fields. The connection planning page is corrected accordingly.
