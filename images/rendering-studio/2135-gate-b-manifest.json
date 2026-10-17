@@ -1,0 +1,18 @@
+{
+  "product": "27da211cc8a5ae22bedabdc858a3676838f102c1",
+  "evidence": "5b175747790b041bf14cacfb6291347a5d5133dd",
+  "images": [
+    {
+      "file": "2135-gate-b-lit.png",
+      "bytes": 73671,
+      "sha256": "677c2e9012c53151974c9fb63459b68b653fd9c7f5a3599290e9b8ca0c8a4c5a",
+      "localSource": "apps/rendering-editor/evidence/color-texture-authored/iab/iab-lit.png"
+    },
+    {
+      "file": "2135-gate-b-adjusted.png",
+      "bytes": 32061,
+      "sha256": "91d7b3da1329ee0d74143f4b1fcb7b4d6b9a631fd4fdb2d04a37948f4692b212",
+      "localSource": "apps/rendering-editor/evidence/color-texture-authored/native-child/neutral-adjusted.png"
+    }
+  ]
+}
