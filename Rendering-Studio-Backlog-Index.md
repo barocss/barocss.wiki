@@ -25,11 +25,14 @@ Start at the [current product roadmap](Rendering-Studio-Roadmap). Read the [18-f
 | [#2116](https://github.com/barocss/barocss/issues/2116) | Native bounded complete: explicit full v5 saved environment, corrective Apply/Cancel/history, real six-control image/file/empty/recovery/HiDPI proof. Code `5a99864a5ba8972f4a62a8856ca28786bf8b0fc3`, evidence `a5c9cfde25164068229127eb97d444920a2417d9`. Ground/shadows/HDRI/AO remain; Camera and Image output are also bounded native complete. |
 | [#2119](https://github.com/barocss/barocss/issues/2119) | Native bounded complete: full v6 named render shots/local inspection, explicit capture/return/commands/files, actual saved-shot PNG equality despite different inspection, pick/HiDPI/recovery. Code `d12ca0180cf625e5c1521f9b8cf91916598a861d`, evidence `7427c760bd087f087db1bf8357224a3353df6a55`. Broader composition remains; Image output #2120 is also bounded native complete. |
 | [#2120](https://github.com/barocss/barocss/issues/2120) | Native bounded complete: accepted-shot PNG size/aspect,scene/custom-solid background,real progress,Cancel/drain/Retry,stale-result/refusal and latest HiDPI. Code/actual fixtures `d86749f20aaaaddaebed3964b7692e814108a449`, final evidence `5f1b2f2234216f2043458f15129b0987569634b2` (includes the correction to first evidence `ad55e5ee2a291fa6e1cc4456e4bd7df02c309686`). Actual8 output groups/65 software tests,old readers/fixtures preserved. Transient settings; wider output/basic-project features and full acceptance remain. |
+| [#2121](https://github.com/barocss/barocss/issues/2121) | Native bounded complete: v6 name-only history and independent named new-root-ID copy download/fresh Open/re-edit/PNG,original history/checkpoint/view/settings retained. Code/actual downloaded fixtures `f26324f38ace665d6b236df16803f5af2ef43f8a`, evidence `83ed4065509fb55902a33c0e058aa42b385bdb7c`. First two ordered basic actions complete; remaining save-state/recovery scope stays separate. |
 | [#2104](https://github.com/barocss/barocss/issues/2104) | Immutable read-only one-asset data handoff. Supporting dependency, not the whole product. |
 | [#2107](https://github.com/barocss/barocss/issues/2107) | Existing GPU owner's real rejected-construction cleanup blocker. |
 | [#2096](https://github.com/barocss/barocss/issues/2096) / [Operations](Studio-Execute-Operations) | Four-product coordination and unchanged path ownership. |
 
 World #2099/#2108/#2111, Game #2100/#2103 and Virtual #2101/#2105/#2112 are downstream work. They do not replace the new Rendering backlog or prevent independent Editor feature delivery.
+
+The human-requested [ordered work list](Rendering-Studio-Roadmap#ordered-work-list--human-request-2026-10-17) is the current navigation: Rename → Save a copy → save-state/recovery scope → selected framing → direct transforms → material reuse → ground/shadows. Later rows require independent API/scope checks; no bulk future cards.
 
 ## Historical Issue map
 
