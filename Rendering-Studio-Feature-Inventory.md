@@ -9,6 +9,17 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Direct owner priority — Modeling and Sculpting, 2026-10-18
+
+[Priority correction and actual next milestones](https://github.com/barocss/barocss/issues/2137#issuecomment-6244657335). The human returned and asked why Modeling/Sculpting had still not started. Stop auxiliary feature selection. [Unfinished #2169 is paused with untested WIP retained](https://github.com/barocss/barocss/issues/2169#issuecomment-6244657149); overnight automation is PAUSED. Existing native feature receipts remain valid, but are not Modeling/Sculpting progress.
+
+Current verified state: #2138 editable-mesh originals, #2139 public geometry refresh, #2140 Modeling and #2141 Sculpting are OPEN without accepted implementation receipts. The app has not implemented these modes. The queue repeatedly chose ready auxiliary work rather than driving these dependencies; this priority error must not continue.
+
+Next work is #2138 actual existing shared owner/path and bounded sphere original-data contract, then #2139 qualification of the existing public create/add/remove/dispose update route (minimal GPU-owner addition only if needed). The first visible milestone is #2140: create one sphere, select vertices/edges/faces, transform their vertices, Cancel/Undo and complete Save/fresh Open/re-edit. Then #2141 adds bounded Grab/Inflate/Smooth, radius/strength/symmetry and a recognizable head, with material/light/full files/accepted-shot PNG.
+
+Do not use unready prerequisites as a reason to start another auxiliary Issue. Preserve current engine/CAD/shared/Integration ownership; no duplicated mesh kernel or renderer. Exact provider pins, original-data ownership and always-on HiDPI remain required. No completion date is inferred from open Issues, software-only proof or UI placeholders. Product push/merge/deploy/release remains separate.
+
+
 ## Current serial task — #2169 selected-set removal (P1)
 
 [#2169 scope and verification contract](https://github.com/barocss/barocss/issues/2169#issuecomment-6244656217) is the sole current Rendering task. Owner: Execute Rendering Studio; only the app-local paths in that Issue. Before-code9b1a98a7, prior checkpoint8a7dfdae4, actual provider7bd82291. F03/RS2 and #2147 retain this finite gap: select2–8 visible current12/13 placements, confirm named removal, accept one command, Undo restores all authored data. Cancel/Escape and stale/modal refusals write nothing. Existing codecs prune unused image assets after the last reference is removed; confirmation must state this, and Undo must restore exact bytes. Native retained-image and last-image-use branches require five actual full files, literal independent checks, PNG and fresh Open/HiDPI. Implementation is active; native completion is not yet claimed. No duplicate Issue or second active leaf. Shared/GPU/CAD/Integration ownership stays unchanged.
