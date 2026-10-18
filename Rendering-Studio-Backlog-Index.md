@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+## Current serial task — #2163 directional light from inspection view, 2026-10-18
+
+[#2163](https://github.com/barocss/barocss/issues/2163), [Planner P1 scope](https://github.com/barocss/barocss/issues/2163#issuecomment-6244044365), adds **Use view direction** for current12/13 directional lights. Copy normalized local camera target-minus-position into direction draft only; leave other raw corrections and effective/accepted scene unchanged until existing Preview/Apply. Current shader uses negative authored direction for surface-to-light, so incoming-ray sign is explicit; older proposed Wiki sign is not adopted. Keep Preview/Cancel/Solo/no-op/history/saved camera authority, exact fullfiles and intended-shot outputs.
+
+Owner Rendering Studio Execute; exact app paths/helper lease in the Issue. Before-code contract8bda1690; prior2162checkpointa0a4a1d5; provider7bd82291 unchanged. Freeze exact product/driver/input/command/strict new host/output before pixels. Actual tree/independent literal vectors/wholeframe contrast/CancelUndoRedo/freshOpen/HiDPI acceptance is pending. No Viewport/style/provider/CAD/shared/schema/dependency/GPU campaign or second task. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Integration and release remain separate.
+
 ## Intended PNG preview — #2162 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2162#issuecomment-6243985248). [Planner P1 scope](https://github.com/barocss/barocss/issues/2162#issuecomment-6243961420). In current complete12/13, **Export PNG → Render preview** displays the actual encoded/decoded accepted-shot PNG before download, with actual dimensions. It uses current output settings/full scene/full rig and downloads nothing. **Export PNG** independently renders current settings and downloads as before. Settings/start/Close/Escape/invalidate/pagehide/projectclear remove/revoke the one Preview URL. CSScheckerboard displays transparent pixels only, never encoded.
@@ -22,6 +28,8 @@ Native keyboardfocus/repeat/settings/rawinvalid/Escape/Close/reopen, actual fulf
 ![Actual accepted full-rig PNG Preview with native keyboard focus](images/rendering-studio/2162-scene-preview.png)
 ![Actual transparent PNG displayed on a display-only checkerboard](images/rendering-studio/2162-transparent-preview.png)
 ![Actual custom-gradient preview PNG, exact separate Export pixels](images/rendering-studio/2162-gradient-output.png)
+
+**Planner final evidence check — 2026-10-18 KST:** Matched all 39 manifest entries against immutable seal `0f238872fe08343035af74da307c043da25c3738` and current bytes. All three actual complete downloads retain original49dda bytes and source/embedded PNG digests. All three public Wiki PNGs return HTTP200 and match retained bytes. Reviewed scene and transparent Preview dialogs: actual dimensions/result caption and display-only checkerboard are visible. Owner records 332software/type/build, three native groups, eight successful Preview blobs, 11URL lifetimes/zero remaining, 11RGBAcomparisons and current1.25/fresh3 proof. First software/native passed; defensive null-error/stale controls remain labeled. Planner ran no new browser campaign. Bounded native #2162 is complete; #2163 is the sole current task. Integration/physical-display/release remain separate.
 
 Current12/13 admission has native13 proof; old1–11 Preview hidden/refused and oldexports source-preserved. No wider old-format/native, physical-display, capacity, photometric/photorealism/artistic-final or fullproUI claim. F15/RS6 wider formats/batch/video/pathtracing/HDRI/IBL/GI remain partial. Shared2137–2141/GPU2107/2144 retain owners. Native, Integration and release separate; no productpush/merge/deploy/release, main/Viewport/engine/CAD/provider/schema/codec/dependency changes or second leaf. Fresh next readiness review required.
 
@@ -43,7 +51,7 @@ Three actual full13Save files before/duringSolo/freshOpen stay original49dda152 
 
 First TS2315 alias failure is retained: new cache pointed at root TypeScript5.6.2 instead of existing app5.9.2; only that new alias was corrected, no install/source change. Before-native render-path relocationca7bcee→242a608e and initial332pass remain. First native run passed; no native failure/retry inferred.
 
-Point/spot filtering has pure tests; this native fixture uses two directional lights. Current12/13 admission has native13 proof; old1–11 controls are source preserved. This is not dark-room/photometry, physical-display/capacity/photorealism/artistic acceptance. Wider rigs/lightgizmos/HDRI/IBL/area/IES/shadows/physicalGI and broader F17 remain partial. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Native, Integration and release remain separate; no productpush/merge/deploy/release or second leaf. The next task is now #2162 intended PNG preview above; actual native acceptance is pending.
+Point/spot filtering has pure tests; this native fixture uses two directional lights. Current12/13 admission has native13 proof; old1–11 controls are source preserved. This is not dark-room/photometry, physical-display/capacity/photorealism/artistic acceptance. Wider rigs/lightgizmos/HDRI/IBL/area/IES/shadows/physicalGI and broader F17 remain partial. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Native, Integration and release remain separate; no productpush/merge/deploy/release or second leaf. Subsequent #2162 intended PNG preview is native bounded complete above; #2163 is now the sole current task.
 
 ## Contextual Inspector — #2160 native bounded complete, 2026-10-18
 
