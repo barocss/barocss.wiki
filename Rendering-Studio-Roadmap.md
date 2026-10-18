@@ -9,6 +9,8 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+**Current serial work — #2141 Sculpt (P1):** [Frozen Planner outcome and entry](https://github.com/barocss/barocss/issues/2141#issuecomment-6245269093) supplied to the existing Rendering Execute after Modeling verification. One sphere → real Grab/Inflate/Smooth strokes → recognizable head in front/profile views → material/light → full Save/fresh Open/further sculpt → accepted PNG. Before-code algorithm/profile/paths/budgets and before-native immutable source/driver pins are required. App reference reuse is authorized by the latest direct continuation; shared adoption remains OPEN. Implementation and head acceptance are pending. #2169 stays paused.
+
 ## Sphere Modeling — app native milestone qualified, shared adoption pending
 
 [Actual implementation and full native receipt](https://github.com/barocss/barocss/issues/2140#issuecomment-6245202782). Product `b5fb719a99874b5c1dcf2611888d3122b69f191b`, provider `7bd82291afe9fedaedd7b92b940623604209ec70`. The human-requested sphere is now editable in the same Studio shell/canvas: native vertex/edge/face selection, Shift additive selection, local Move/Rotate/Scale, selected-original pivot, Preview/Apply/Cancel/Escape, Undo/Redo, linked and independent copies. Modeling and Rendering share the complete14 original-mesh document; name/material/key/exposure, whole Save/fresh Open/re-edit and accepted PNG are implemented. Display and component overlay both use HiDPI, verified at1.25/3 and resize. CAD1–13 and paused2169 source remain retained.
