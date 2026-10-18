@@ -9,6 +9,20 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+## Contextual Inspector — #2160 native bounded complete, 2026-10-18
+
+[Completion receipt](https://github.com/barocss/barocss/issues/2160#issuecomment-6243776578). Selected Light shows its own fields/actions. Complete12/13 no-selection shows **Nothing selected** and one Scene-list instruction. Single-object placement/reset/material/shadow commands, noncontiguous multi-selection Move and Scene controls keep their existing contexts. Pending LightPreview survives a Scene/Light tab roundtrip and nativeCancel restores accepted lighting. Existing material-draft tab guards remain. Older1–11 no-item upgrade affordances are preserved by source review.
+
+Product `d33175d1d4c319c668bb6b4392ace5f826c6acd6`; provider `7bd82291afe9fedaedd7b92b940623604209ec70`. Native/files/independent check `0942e6aa518d301587f2dad1ed08f3a46bda47ed`; result/F17 docs `8676336091419dd12299948547265ae24d855f38`; seal `b46b7485c2ade71fab972059f8e8554152f2bf8a`,31-entry manifest SHA256 `f075605bee32c72505293478696c2298026bbedc1e666321125d7a8e7a1283e1`. Existing329tests/type/build pass on563committed app files/2897actual pinned provider blobs.
+
+First headed Chrome155/Playwright1.62.1 mapped-tree flow passes4groups/13contexts: relevant-only commands, native keyboard tab/input focus, Preview0.35/raw/effective rig→Scene→Light→Cancel, Shift-selected pair, native blank-canvas empty state, exact reselect, material-draft disabled-Scene guard/Cancel. One labeled synthetic click tests only the disabled guard. Three actual complete13 Save files remain original49dda152 byte-exact; every project/source/image field and manual checkpoint retained. Four actual1280×800outputPNGs remain exact intended999d full-RGBA. One public Preview observation changes386524pixels then nativeCancel returns exactly. Eleven actualPNGs include six reviewed workspace screenshots. Current1.25 CSS932×822→1165×1028; fresh3 CSS808×822→2424×2466. Fresh Open selects normal Trunk. Independent artifact recheck passes; no page/console errors; owned Chrome exits0. First native run passed, no retry/failure inferred.
+
+![Selected Light with only light fields and actions](images/rendering-studio/2160-light-inspector.png)
+![Clean empty Inspector after native blank-canvas selection clear](images/rendering-studio/2160-empty-inspector.png)
+![Noncontiguous pair retains the common Move Inspector](images/rendering-studio/2160-multi-inspector.png)
+
+F17 remains partial: broader help/shortcuts/recovery/accessibility/professional UI are not closed by this bounded cleanup. Native current13 proof is not a wider older-format/physical-display/capacity/photorealism/artistic-quality claim. Engine/CAD/shared dependencies retain owners. Integration adoption/product publication/release remain separate. Foreign Viewport WIP/old servers/evidence/other authors preserved. No second leaf activated; inspect fresh Issues/roadmap/provider support before the next task.
+
 ## Authored-light Preview — #2159 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2159#issuecomment-6243661328). [Planner P1 scope](https://github.com/barocss/barocss/issues/2159#issuecomment-6243622841). Complete12/13 Light Inspector now has explicit **Preview light**. Whole candidate validation precedes temporary public light replacement. Raw edits do not render; repeated Preview evaluates new values. Invalid raw/error keeps the last valid preview. **Cancel edits** restores accepted lights; **Apply light** keeps one history command; no-op Apply retains redo. Color view disables Preview with Shaded guidance. Stable rig IDs/order/kinds/enabled meaning and accepted directional-shadow identity stay fixed. No source, image, mesh, material, placement, visibility, camera, history, file or checkpoint changes during Preview/Cancel.
