@@ -9,6 +9,26 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+**Current creation outcome — connected shoulders, pelvis and wrists:** the direct human joint request under [#2137](https://github.com/barocss/barocss/issues/2137), following the [contract](https://github.com/barocss/barocss/issues/2137#issuecomment-6247218687), is complete locally. Shirt body+short sleeves, pants pelvis+both legs, and each arm+wrist+palm now have actual connected surfaces. Root viewed real front/quarter and shoulder/pelvis/wrist close views. The final fitting removes the exposed upper-arm cap and pointed shirt protrusion seen in the rejected first result. Rounded styling remains simple; clothing/skin interfaces and five digits per hand remain separate surfaces, not one fully watertight or rigged character.
+
+**[Get the connected editable project (.rendering-v14)](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-joints.rendering-v14)** — actual native Save,3179357bytes, SHA256 `6f933448217988a0ec2d153f65de0e2ab1ab9c561d506f42c6bad98eea84b1c6`. Save the raw link as `character-joints.rendering-v14`, then Studio **Open**. JSON can display inline; automatic attachment download is not claimed. Prior projects/images remain below.
+
+| Actual connected front | Actual connected quarter |
+|---|---|
+| ![Connected Scout front](images/rendering-studio/character-joints-front.png) | ![Connected Scout quarter](images/rendering-studio/character-joints-quarter.png) |
+
+| Actual shirt shoulder | Actual connected pelvis | Actual connected wrist |
+|---|---|---|
+| ![Connected shirt sleeve](images/rendering-studio/character-joints-shoulder.png) | ![Connected pants pelvis](images/rendering-studio/character-joints-pelvis.png) | ![Connected arm wrist palm](images/rendering-studio/character-joints-wrist.png) |
+
+![Native wrist edit after Save and another fresh Open](images/rendering-studio/character-joints-edited-wrist.png)
+![Actual fresh Open workspace DPR3](images/rendering-studio/character-joints-ui.png)
+
+This is directly authored model data through pinned public mesh/codec APIs, followed by normal actual Studio Open/render/edit/Save. The admitted engine has no arbitrary character weld/remesh/union command; this is not a new generic Join UI, renderer, CADkernel or nativebrushcreation claim. Source-connected patches replace overlapping target joints.6representative assets/instances replace8, with explicit maps;13841logical/17179render vertices,27590triangles. Shirt/pants each one closed genus0surface; arms each one626vertex arm/palm plus5separate178vertex digits. All edges have2opposite incidentfaces. Original head/face assets,161foot vertices per side and890digit vertices per side remain exact in independent world-coordinate checks.3lights/materials/environment and5.5head proportions remain. New patch UVs are basic charts, not a finished unwrap.
+
+App `f1c199123115305ff08b07d30d6a55d6a569896b`, provider `36ab1266fb842cb8a2a2e94dd0885a23e9a3ff46`, host52089 unchanged. Final source/nativefreeze87fb4e2a and rawproof **d60dc5ea**. All3final browser groups PASS: actual6mesh/source agreement, actual target/whole views/nativeSave, fresh Open/resave and quarterpixels exact; nativeSmooth changes29vertices across original arm/palm witnesses, then Save/another fresh Open/editedfile and wristpixels exact.15image hashes and11currentDPR1.25/3 canvas/visible-overlay records pass. No browser/console/cleanup errors; ownedChromeexit0. Prior software/kernel/recovery evidence reused. Retained failed shirt/hip/crotch candidates, unrunv5 and numeric-pass/art-rejectedv12 remain clearly separated from finalv13. Final garment-fit CPU13 passes first candidate; all public validators remain unchanged. Product/shared/CAD/root/lock sources, foreignviewportWIP, prior proof/hosts and paused#2169/overnight remain preserved. No next feature, productpush/merge/deploy/release.
+
+
 **Active direct-user creation — shoulder, pelvis and wrist joins:** [Bounded authored-joint contract](https://github.com/barocss/barocss/issues/2137#issuecomment-6247218687). The same Rendering Execute starts from the actual proportioned project b9d6b399. It will author this model’s connected shirt/shoulder, pants/pelvis/leg and arm/wrist/palm surfaces through pinned public triangle/mesh validation. The current app has no generic Join/weld/remesh tool; this creates explicit model input and does not add or imply that UI/engine feature. Coalesced records target six representative assets with an explicit old-to-new ID mapping. Head/face and distal shapes are preserved where declared. Garment/material boundaries and any separate finger components remain explicit; a single watertight whole character is not assumed.
 
 Current geometry authorship, independent connected-component/edge/bridge checks, actual front/quarter/joint views, native Save/fresh Open/further joint edit and DPR1.25/3 acceptance are pending. New evidence stays in character-joints; prior proportioned/refined files remain intact. Existing source/ownership/caps, #2169 and overnight pause remain unchanged. No extra next task is assigned.
