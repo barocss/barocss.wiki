@@ -9,8 +9,27 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+<!-- character-hero-corrected-guard -->
+**Current local character study — anatomical side guard (2026-10-18):** the human rejected reversed-looking joints and the overhead grip. Both knees now flex around the source local +X hinge (100/75 degrees). Elbows use the same source hinge (50.13/120.79 degrees); wrist bend is23.38/0.35 degrees. Both hands grasp one hilt beside the character right cheek, with the blade angled back. The left elbow crosses the upper chest below the face. Original Quaternius face shape is preserved. This is a static airborne pre-strike study, with no dragon mesh, exported rig or animation.
+
+[Editable Studio project](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-hero-guard.rendering-v14): 3167610 bytes, SHA256 `57cb85c36c712ffb4732499a97f1c3b5f86bcbe371b50903e54dbcf73719c115`. [Static GLB](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-hero-guard.glb): 921276 bytes, SHA256 `57c24e12a29436444fcae0b68f60694a704dcd82b410b9ec0a541c44b50e686e`. The native project remains editable through normal Studio Open. GLB reimport checks8mesh geometry/UV/material identities, position error<=1micrometre.
+
+| Front | Character right quarter | Profile |
+|---|---|---|
+| ![Front](images/rendering-studio/character-hero-guard-front.png) | ![Right quarter](images/rendering-studio/character-hero-guard-quarter.png) | ![Profile](images/rendering-studio/character-hero-guard-profile.png) |
+
+![Preserved face](images/rendering-studio/character-hero-guard-face.png)
+![Actual fresh Open workspace](images/rendering-studio/character-hero-guard-ui.png)
+
+Root inspected actual whole/front/profile/right-quarter/face/armor captures before Save. Face and positive hinge bends are visible. Armor remains faceted; shoulder/bracer intersections and floating shoulder trim/gems need further tailoring. This is bounded pose correction, not final game-asset quality or full anatomical shoulder/collision certification. Root acceptance does not substitute for human art review. Earlier overhead file checks remain historical; its visual acceptance stays superseded.
+
+Three native browser groups, 17 image hashes and4native files pass. Save/fresh Open/resave bytes and right-quarter RGBA match exactly. A further real cheek Smooth changes 68 skin vertices, preserving other7assets/topology/UV, then edited Save/fresh Open/resave bytes/RGBA match. Current canvas/visible-overlay DPR1.25/3 records match backing sizes; owned browser exits0with no page/console errors. Source admission retains8assets, 19680 logical/render vertices and 23453 triangles within unchanged caps. Source triangle coordinates/UV remain exact through explicit hard-normal crease authoring; logical watertightness is not claimed.
+
+Source credit: officially free [Quaternius Universal Base Characters](https://quaternius.itch.io/universal-base-characters) body/face/hands/hair, [CC0 license](files/rendering-studio/character-hero-CC0.txt). Our work adds static source-weight pose, authored plate/cape/weapon and8flat materials. No paid knight model or source texture equivalence. App `f1c199123115305ff08b07d30d6a55d6a569896b`, provider `36ab1266fb842cb8a2a2e94dd0885a23e9a3ff46` unchanged. Refused guard candidates and signed camera correction remain recorded. Broad #2137/#2096 remain OPEN; #2169/overnight stay PAUSED. No product/provider/CAD/root/lock/dependency change, product push, merge, deploy or release.
+
+
 <!-- human-hero-pose-correction -->
-**Current human review — previous aerial pose rejected (2026-10-18):** the human reports reversed-looking elbows/knees and requests both hands beside the character right cheek rather than overhead. Previous native/file/HiDPI/GLB checks remain observed software evidence, but previous root visual acceptance is superseded. Rendering Execute is correcting source-local anatomical hinge directions and right-cheek grip, retaining the approved face. Front/profile/right-quarter inspection is required before another final pose claim. Existing files remain historical; no Issue closure, product integration or release follows.
+**Historical human review — previous aerial pose rejected (2026-10-18):** the human reports reversed-looking elbows/knees and requests both hands beside the character right cheek rather than overhead. Previous native/file/HiDPI/GLB checks remain observed software evidence, but previous root visual acceptance is superseded. Rendering Execute is correcting source-local anatomical hinge directions and right-cheek grip, retaining the approved face. Front/profile/right-quarter inspection is required before another final pose claim. Existing files remain historical; no Issue closure, product integration or release follows.
 
 <!-- character-hero-aerial-native-result -->
 **Previous software-qualified pose — now visually rejected by the human (2026-10-18):** the human rejected the thin elf as not a hero, then accepted the improved adult face and requested a two-handed airborne wind-up toward a dragon. [Existing #2137 contract](https://github.com/barocss/barocss/issues/2137#issuecomment-6250400395). The current character raises both hands around one overhead sword grip, pitches forward, tucks one knee, trails the other leg and streams a navy cape backward. Heavier segmented steel plate, gauntlets/greaves, gold trim and blue gems replace the simple elf outfit. The dragon target is outside this character-only scene; no dragon mesh or flight/attack animation is implemented.
