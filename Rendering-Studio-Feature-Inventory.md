@@ -9,8 +9,11 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+<!-- human-hero-pose-correction -->
+**Current human review — previous aerial pose rejected (2026-10-18):** the human reports reversed-looking elbows/knees and requests both hands beside the character right cheek rather than overhead. Previous native/file/HiDPI/GLB checks remain observed software evidence, but previous root visual acceptance is superseded. Rendering Execute is correcting source-local anatomical hinge directions and right-cheek grip, retaining the approved face. Front/profile/right-quarter inspection is required before another final pose claim. Existing files remain historical; no Issue closure, product integration or release follows.
+
 <!-- character-hero-aerial-native-result -->
-**Latest human-directed result — two-hand aerial pre-strike (2026-10-18):** the human rejected the thin elf as not a hero, then accepted the improved adult face and requested a two-handed airborne wind-up toward a dragon. [Existing #2137 contract](https://github.com/barocss/barocss/issues/2137#issuecomment-6250400395). The current character raises both hands around one overhead sword grip, pitches forward, tucks one knee, trails the other leg and streams a navy cape backward. Heavier segmented steel plate, gauntlets/greaves, gold trim and blue gems replace the simple elf outfit. The dragon target is outside this character-only scene; no dragon mesh or flight/attack animation is implemented.
+**Previous software-qualified pose — now visually rejected by the human (2026-10-18):** the human rejected the thin elf as not a hero, then accepted the improved adult face and requested a two-handed airborne wind-up toward a dragon. [Existing #2137 contract](https://github.com/barocss/barocss/issues/2137#issuecomment-6250400395). The current character raises both hands around one overhead sword grip, pitches forward, tucks one knee, trails the other leg and streams a navy cape backward. Heavier segmented steel plate, gauntlets/greaves, gold trim and blue gems replace the simple elf outfit. The dragon target is outside this character-only scene; no dragon mesh or flight/attack animation is implemented.
 
 **[Editable Studio project](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-hero-aerial.rendering-v14)** — actual native Save, 3139935 bytes, SHA256 `d07d8c7cabe9c55f7f0cc3154208c78ef93ee69f3f61cff550b82125f789194d`. Save as `.rendering-v14`, then Studio **Open**.
 
