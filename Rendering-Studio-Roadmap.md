@@ -9,11 +9,17 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+## Current Modeling implementation — P1, evidence pending
+
+Direct human message `01a14cf8-c049-76d2-88db-569e24a12818` requests actual sphere Modeling now, including #2138/#2139 prerequisites, vertex/edge/face edits and always-on HiDPI. [Bounded entry and proof contract](https://github.com/barocss/barocss/issues/2140#issuecomment-6245109296). Execute Rendering Studio owns the listed app paths only. Current implementation is uncommitted WIP; owner reports25 new +358 existing tests passing and has begun exploratory browser captures. These are not final native/file/resource acceptance.
+
+The fixed16×12 sphere uses known logical seam/pole identities and public pinned GPU builders. `mesh-original.ts` is a reusable app reference, not an adopted shared module. The editable-mesh display route proposes public whole-batch clear/rebuild; accepted CPU originals remain authoritative and failed display replacement must be unavailable truthfully. Exact final source/contract/provider/input/driver pins, independent complete-file/numeric/PNG checks, count/pick/bounds/recreation and declared host budgets still need receipts. #2138/#2139 remain OPEN; shared-provider adoption is unresolved. #2141 Sculpting depends on usable accepted prerequisites. #2169 remains paused. No engine/CAD/shared ownership transfer, new renderer, Integration or release claim.
+
 ## Direct owner priority — Modeling and Sculpting, 2026-10-18
 
 [Priority correction and actual next milestones](https://github.com/barocss/barocss/issues/2137#issuecomment-6244657335). The human returned and asked why Modeling/Sculpting had still not started. Stop auxiliary feature selection. [Unfinished #2169 is paused with untested WIP retained](https://github.com/barocss/barocss/issues/2169#issuecomment-6244657149); overnight automation is PAUSED. Existing native feature receipts remain valid, but are not Modeling/Sculpting progress.
 
-Current verified state: #2138 editable-mesh originals, #2139 public geometry refresh, #2140 Modeling and #2141 Sculpting are OPEN without accepted implementation receipts. The app has not implemented these modes. The queue repeatedly chose ready auxiliary work rather than driving these dependencies; this priority error must not continue.
+At the priority correction, #2138 editable-mesh originals, #2139 public geometry refresh, #2140 Modeling and #2141 Sculpting were OPEN without accepted implementation receipts. The later human implementation instruction has started the unverified app work recorded above; these modes are not yet accepted as complete. The queue repeatedly chose ready auxiliary work rather than driving these dependencies; this priority error must not continue.
 
 Next work is #2138 actual existing shared owner/path and bounded sphere original-data contract, then #2139 qualification of the existing public create/add/remove/dispose update route (minimal GPU-owner addition only if needed). The first visible milestone is #2140: create one sphere, select vertices/edges/faces, transform their vertices, Cancel/Undo and complete Save/fresh Open/re-edit. Then #2141 adds bounded Grab/Inflate/Smooth, radius/strength/symmetry and a recognizable head, with material/light/full files/accepted-shot PNG.
 
