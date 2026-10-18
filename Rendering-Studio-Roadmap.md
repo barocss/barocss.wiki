@@ -9,6 +9,21 @@ last_updated: 2026-10-18
 
 # Rendering Studio roadmap
 
+**Current creation outcome — torso and limb proportions refined:** the human requested direct reference-guided body work under [#2137](https://github.com/barocss/barocss/issues/2137), following the [frozen scope](https://github.com/barocss/barocss/issues/2137#issuecomment-6246939700). **Scout** now has about5.5head heights, shaped shoulders/chest/waist/hips, tapered upper/lower arms with elbow/wrist transitions and thighs/knees/calves/ankles. Root reviewed actual Studio front/quarter and fresh Open/hand images. This is a simple stylized component study; part boundaries and separate topology remain.
+
+**[Get the proportioned editable project (.rendering-v14)](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-proportions.rendering-v14)** — actual native Save,2677306bytes, SHA256 `b9d6b3994d786f46b9453ca0249d351271cfdcca95afb04410b6657af8a930d1`. Save the raw link as `character-proportions.rendering-v14`, then Studio **Open**. It can show JSON inline; automatic attachment download is not claimed. All previous files/images remain below.
+
+| Actual proportioned front | Actual proportioned quarter |
+|---|---|
+| ![Proportioned Scout front](images/rendering-studio/character-proportions-front.png) | ![Proportioned Scout quarter](images/rendering-studio/character-proportions-quarter.png) |
+
+![Further native hand edit after fresh Open](images/rendering-studio/character-proportions-hand.png)
+![Actual fresh Open workspace at DPR3](images/rendering-studio/character-proportions-ui.png)
+
+[Quaternius Universal Base Characters](https://quaternius.com/packs/universalbasecharacters.html) informs regular/stylized proportions only; no external mesh/texture/rig is copied. Direct authored file data uses pinned public mesh/codec APIs, followed by normal actual Studio Open/render/Save; it is not claimed as UI brush creation or a new engine/UI feature. Original head/ear coordinates and the Face details asset remain exact; a skin neck is added. Each hand moves coherently and the accepted foot contour is translated intact.8instances/IDs/materials/placements/3lights/environment remain exact;7explicit mesh revisions,11876logical/13424render vertices,23648triangles.
+
+App `f1c199123115305ff08b07d30d6a55d6a569896b`, provider `36ab1266fb842cb8a2a2e94dd0885a23e9a3ff46`, unchanged host52089. Source/bundle freeze41ef1f8f, native input/producer freeze5be5352f, actual proof1a2bd456. All3focused browser groups PASS:8public mesh/source agreement, actual front/quarter/nativeSave, fresh main Open/resave exact bytes and quarter pixels, one further native palm Smooth and actual DPR1.25/3 canvas/visible-overlay backing.13hand vertices change/revision+1; other data apart from native inspectioncamera remain exact.8image hashes agree; no browser/console/cleanup error; ownedChromeexit0. Prior software/kernel/recovery proof is reused. No new failure occurred in this bounded body task. Existing provider/CAD/root/lock sources, viewportWIP, prior proof/servers, and paused #2169/overnight automation remain preserved. No rig, connected watertight anatomy, animation, new feature, product push/merge/deploy/release or automatic next task is claimed.
+
 **Current creation outcome — face, hands and feet refined:** [Actual model, native file and HiDPI receipt](https://github.com/barocss/barocss/issues/2137#issuecomment-6246837551). The human asked for faster reference-guided direct modeling. The refined **Scout** now has paired eyes/brows, a rounded nose/jaw/ears and mouth line; palms with four length-varied fingers and a thumb on each hand; ankles, heels, forward toes and rounded soles. Root reviewed real Studio front/quarter and local views. This is a simple stylized mannequin/toy, not finished realistic anatomy or an animation-ready asset.
 
 **[Get the refined editable project (.rendering-v14)](https://raw.githubusercontent.com/wiki/barocss/barocss/files/rendering-studio/character-refinement.rendering-v14)** — actual native complete Save, 2263392bytes, SHA256 `e3707485c61984dda651c5c92e5dc2064e5b2dd242ad965a6ab6ddf5397ca4d6`. Save the raw link as `character-refinement.rendering-v14`, then use Studio **Open**. The raw endpoint may show JSON inline; automatic attachment download is not claimed. Earlier assembly files/images below remain available.
