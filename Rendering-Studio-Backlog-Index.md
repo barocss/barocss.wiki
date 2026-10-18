@@ -9,6 +9,8 @@ last_updated: 2026-10-18
 
 # Rendering Studio — Issue and Wiki index
 
+**Updated human sequence:** Original message `01a14d15-22ad-7602-8c21-d7159d589319` in Rendering requests finishing #2138/#2139 shared-module adoption first, then actual #2141 head Sculpt and Save/fresh Open/HiDPI. This supersedes the earlier app-reference-only order. Record narrow actual source/export/consumer paths and check existing owner claims before adoption; preserve GPU/CAD/Integration ownership and root/lock policy. Qualified Modeling remains valid; shared adoption is not yet accepted. [Current contract](https://github.com/barocss/barocss/issues/2141#issuecomment-6245269093).
+
 **Current serial work — #2141 Sculpt (P1):** [Frozen Planner outcome and entry](https://github.com/barocss/barocss/issues/2141#issuecomment-6245269093) supplied to the existing Rendering Execute after Modeling verification. One sphere → real Grab/Inflate/Smooth strokes → recognizable head in front/profile views → material/light → full Save/fresh Open/further sculpt → accepted PNG. Before-code algorithm/profile/paths/budgets and before-native immutable source/driver pins are required. App reference reuse is authorized by the latest direct continuation; shared adoption remains OPEN. Implementation and head acceptance are pending. #2169 stays paused.
 
 ## Sphere Modeling — app native milestone qualified, shared adoption pending
