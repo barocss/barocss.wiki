@@ -9,6 +9,12 @@ last_updated: 2026-10-18
 
 # Rendering Studio basic feature inventory
 
+## Current serial task — #2162 intended PNG preview, 2026-10-18
+
+[#2162](https://github.com/barocss/barocss/issues/2162), [Planner P1 scope](https://github.com/barocss/barocss/issues/2162#issuecomment-6243961420), adds actual PNG inspection before download in current12/13 Export PNG. Render preview uses the existing accepted-shot/full-scene/full-rig capture. Export still captures current settings independently. Show actual dimensions and decoded image; transparent checkerboard stays display-only. One preview URL and the existing attempt gate must handle replacement/settings/close/Cancel/error/stale cleanup without publishing a late result. Solo/Color/isolation and HiDPI restore through the current capture path.
+
+Owner Rendering Studio Execute; exact output-panel/style/driver/evidence/docs paths are in the Issue. Contract46395861/product000a22f3/softwareb44bae00; prior2161checkpoint6d4c0313; provider7bd82291 unchanged.332software/type/build pass reported on567app/2897providerfiles. Actual native/URL/file/image/freshOpen/HiDPI acceptance is pending. Freeze exact driver/input/command/strict new host/output before pixels. No new main/Viewport/provider/CAD/shared/schema/dependency/GPU campaign or second task. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Integration and release remain separate.
+
 ## Local light Solo — #2161 native bounded complete, 2026-10-18
 
 [Completion receipt](https://github.com/barocss/barocss/issues/2161#issuecomment-6243883262). [Planner P1 scope](https://github.com/barocss/barocss/issues/2161#issuecomment-6243876075). Complete12/13 **Shaded** selected enabled light has **Solo light / Show all lights**. The local viewport filters one exact direct-light ID; ambient/AO/environment remain and accepted enabled flags/history/files stay unchanged. A named canvas note states **PNG uses full rig**. Existing light Preview/Cancel works within Solo; selection/Color/acceptedApply/history/Open clears it. Scene tab retains it. PNG uses the whole accepted rig/saved shot and restores the same local Solo after success/Cancel/error Retry.
@@ -23,9 +29,11 @@ Three actual full13Save files before/duringSolo/freshOpen stay original49dda152 
 ![Fill Solo without the nonselected sun shadow](images/rendering-studio/2161-fill-solo.png)
 ![Actual PNG during Solo still uses accepted full lighting](images/rendering-studio/2161-full-rig-output.png)
 
+**Planner final evidence check — 2026-10-18 KST:** Matched all 46 manifest entries against immutable seal `65d628abeefad448c8824021bd07355246c7b64e` and current bytes. All three actual complete downloads retain original49dda bytes and original source/embedded PNG digests. All three public Wiki PNGs return HTTP200 and match retained bytes. Reviewed actual sun-Solo and fill-Solo workspaces; the contribution difference, omitted sun shadow and full-rig-PNG guidance are visible. Owner records six native groups/14 rigs, 332software/type/build, 15wholeRGBAcomparisons and current1.25/fresh3 proof. The first TS2315 alias failure and before-native source relocation remain; first native passed. Planner ran no new browser campaign. Bounded native #2161 is complete; #2162 is the sole current task. Integration/physical-display/release remain separate.
+
 First TS2315 alias failure is retained: new cache pointed at root TypeScript5.6.2 instead of existing app5.9.2; only that new alias was corrected, no install/source change. Before-native render-path relocationca7bcee→242a608e and initial332pass remain. First native run passed; no native failure/retry inferred.
 
-Point/spot filtering has pure tests; this native fixture uses two directional lights. Current12/13 admission has native13 proof; old1–11 controls are source preserved. This is not dark-room/photometry, physical-display/capacity/photorealism/artistic acceptance. Wider rigs/lightgizmos/HDRI/IBL/area/IES/shadows/physicalGI and broader F17 remain partial. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Native, Integration and release remain separate; no productpush/merge/deploy/release or second leaf. Fresh next readiness review remains required.
+Point/spot filtering has pure tests; this native fixture uses two directional lights. Current12/13 admission has native13 proof; old1–11 controls are source preserved. This is not dark-room/photometry, physical-display/capacity/photorealism/artistic acceptance. Wider rigs/lightgizmos/HDRI/IBL/area/IES/shadows/physicalGI and broader F17 remain partial. Shared2137–2141/GPU2107/2144 retain owners/dependencies. Native, Integration and release remain separate; no productpush/merge/deploy/release or second leaf. The next task is now #2162 intended PNG preview above; actual native acceptance is pending.
 
 ## Contextual Inspector — #2160 native bounded complete, 2026-10-18
 
