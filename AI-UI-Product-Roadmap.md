@@ -1154,7 +1154,7 @@ full product objective or establish real-time suitability.
 
 The owner's 2026-10-06 decision adds two independent CSS-syntax engines.
 [Goal tracker #503](https://github.com/barocss/barocss/issues/503) and
-[engine roadmap](CSS-GPU-and-CAD-Engines) define the final direction and evidence gates.
+[engine roadmap](https://github.com/barocss/cad/wiki/CSS-GPU-and-CAD-Engines) define the final direction and evidence gates.
 First GPU #499 and CAD #500 are closed after exact-head postchecks at local merge `6e0dd51e`.
 GPU #501 and CAD #502 also passed exact-head postchecks at `61853961`. Current active tasks are
 [#504 actual joint consumer](https://github.com/barocss/barocss/issues/504) in GPU Execute and
@@ -1264,7 +1264,7 @@ No new dependencies, model calls, product integration or release changes occurre
 
 ## Exact fast-adoption checkpoint — 2026-10-10
 
-Actual1171usageobservation-onlypacketreport code adopted; acceptance/stop/publicstatus unchanged,no calculatedcost/aggregatetokens. Nativeinjectedmodelcalls0,currentreportflowpending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/barocss/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
+Actual1171usageobservation-onlypacketreport code adopted; acceptance/stop/publicstatus unchanged,no calculatedcost/aggregatetokens. Nativeinjectedmodelcalls0,currentreportflowpending. Root `405997eb6ac55644139646af26ffd0e0c32ad8da`. [Exact commits and pending scopes](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap). Merge availability and unrun current acceptance remain separate.
 
 
 ## Immediate local adoption — #1175, 2026-10-10

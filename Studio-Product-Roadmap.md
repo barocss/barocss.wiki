@@ -108,7 +108,7 @@ These are ordered gates, not calendar promises. No staffing or duration has been
 4. Place both asset types in a new Rendering project. Show their source revision, import profile, and conversion. Preserve original source bytes or an explicit immutable source reference.
 5. Edit appearance and camera. Save and open a new file. Update the CAD source through explicit refresh and inspect matched, changed, missing, and rejected bindings.
 
-The detailed contract is in [CAD-to-Rendering-Connection-Plan](https://github.com/barocss/barocss/wiki/CAD-to-Rendering-Connection-Plan). Product plans: [Rendering-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap), [World-Studio-Roadmap](https://github.com/barocss/barocss/wiki/World-Studio-Roadmap), [Game-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Game-Studio-Roadmap), [Virtual-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Virtual-Studio-Roadmap).
+The detailed contract is in [CAD-to-Rendering-Connection-Plan](https://github.com/barocss/cad/wiki/CAD-to-Rendering-Connection-Plan). Product plans: [Rendering-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Rendering-Studio-Roadmap), [World-Studio-Roadmap](https://github.com/barocss/barocss/wiki/World-Studio-Roadmap), [Game-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Game-Studio-Roadmap), [Virtual-Studio-Roadmap](https://github.com/barocss/barocss/wiki/Virtual-Studio-Roadmap).
 
 ## Risks and required decisions
 

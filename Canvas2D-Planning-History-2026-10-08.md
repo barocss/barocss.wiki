@@ -1,6 +1,6 @@
 # Canvas2D product specification and execution roadmap
 
-Owner request: a reusable own GPU-backed2D canvas suitable for design-tool consumers, with an executable next Issue and coherent later roadmap. This is implementation guidance, not a claim that a Figma-class editor is complete. [Family660](https://github.com/barocss/barocss/issues/660), [execution queues](3D-Library-Execution-Queues).
+Owner request: a reusable own GPU-backed2D canvas suitable for design-tool consumers, with an executable next Issue and coherent later roadmap. This is implementation guidance, not a claim that a Figma-class editor is complete. [Family660](https://github.com/barocss/barocss/issues/660), [execution queues](https://github.com/barocss/cad/wiki/3D-Library-Execution-Queues).
 
 ## 1. Current evidence and boundaries
 

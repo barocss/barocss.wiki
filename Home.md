@@ -1,33 +1,37 @@
+# BaroCSS
+
+CAD documentation and development have moved to the [BaroCSS CAD wiki](https://github.com/barocss/cad/wiki).
+
 [Dedicated Studio Execute chats and ownership](Studio-Execute-Operations) — owner-authorized startup on 2026-10-17; Rendering first, four separate app paths.
 
 ## Four Studio planning — 2026-10-17
 
-[Rendering / Game / World / Virtual roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap) · [First step: CAD → new Rendering Editor](https://github.com/barocss/barocss/wiki/CAD-to-Rendering-Connection-Plan).
+[Rendering / Game / World / Virtual roadmap](https://github.com/barocss/barocss/wiki/Studio-Product-Roadmap) · [First step: CAD → new Rendering Editor](https://github.com/barocss/cad/wiki/CAD-to-Rendering-Connection-Plan).
 
 Planning only. New Rendering Editor replaces the legacy Render Editor direction. CAD Studio is excluded except for engine and data contracts. No implementation or deletion starts from this publication.
 
-[CAD Editor precise roadmap](CAD-Editor-Product-Roadmap) · [Render Editor precise roadmap](Render-Editor-Product-Roadmap) — new module packages and separate shadcn apps.
+[CAD Editor precise roadmap](https://github.com/barocss/cad/wiki/CAD-Editor-Product-Roadmap) · [Render Editor precise roadmap](Render-Editor-Product-Roadmap) — new module packages and separate shadcn apps.
 
-[CAD and Render Editor architecture proposal](3D-Editor-Architecture) — source-backed roles and first workflows in #1029.
+[CAD and Render Editor architecture proposal](https://github.com/barocss/cad/wiki/3D-Editor-Architecture) — source-backed roles and first workflows in #1029.
 
-[Development source and published entry conventions](3D-Library-Development-Conventions) — owner-approved #1010 conversion, implementation pending.
+[Development source and published entry conventions](https://github.com/barocss/cad/wiki/3D-Library-Development-Conventions) — owner-approved #1010 conversion, implementation pending.
 
-[Module-owned Issue selection](3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification) · [Canvas2D product roadmap](Canvas2D-Product-Roadmap)
+[Module-owned Issue selection](https://github.com/barocss/cad/wiki/3D-Library-Execution-Queues) · [Canvas2D detailed product specification](Canvas2D-Product-Specification) · [Canvas2D product roadmap](Canvas2D-Product-Roadmap)
 
-[Current Integration roadmap and continuous delivery](3D-Library-Integration-Roadmap) · [Current integration operating proposal](3D-Library-Integration-Proposal) · [Six-module progress](3D-Library-Progress)
+[Current Integration roadmap and continuous delivery](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap) · [Current integration operating proposal](https://github.com/barocss/cad/wiki/3D-Library-Integration-Proposal) · [Six-module progress](https://github.com/barocss/cad/wiki/3D-Library-Progress)
 
 # BaroCSS
 
-[Current cross-Execute progress and exact dependencies](3D-Library-Progress)
+[Current cross-Execute progress and exact dependencies](https://github.com/barocss/cad/wiki/3D-Library-Progress)
 
 ## Own public 3D library family — current direction
 
-[Product vision and goal #660](3D-Library-Product-Vision) · [Living API/status specification](3D-Library-Specification) · [Implementation backlog](3D-Library-Backlog) · [Physics product roadmap](Physics-Product-Roadmap). Editor, gallery and demo apps verify independent libraries. Commercial CAD #503 remains the deeper CAD work.
+[Product vision and goal #660](https://github.com/barocss/cad/wiki/3D-Library-Product-Vision) · [Living API/status specification](https://github.com/barocss/cad/wiki/3D-Library-Specification) · [Implementation backlog](https://github.com/barocss/cad/wiki/3D-Library-Backlog) · [Physics product roadmap](https://github.com/barocss/cad/wiki/Physics-Product-Roadmap). Editor, gallery and demo apps verify independent libraries. Commercial CAD #503 remains the deeper CAD work.
 
-- [CAD manual](CAD-Manual) and [GPU manual](GPU-Manual).
-- [Native Loader and interop manual](Loader-Manual) · [Detailed Loader product roadmap](Loader-Product-Roadmap).
-- [Physics manual](Physics-Manual). The [Motion manual](Motion-Manual) is retained as history.
-- [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](Viewer-Module-Plan), explicitly owner-assigned664/665.
+- [CAD manual](https://github.com/barocss/cad/wiki/CAD-Manual) and [GPU manual](https://github.com/barocss/cad/wiki/GPU-Manual).
+- [Native Loader and interop manual](https://github.com/barocss/cad/wiki/Loader-Manual) · [Detailed Loader product roadmap](https://github.com/barocss/cad/wiki/Loader-Product-Roadmap).
+- [Physics manual](https://github.com/barocss/cad/wiki/Physics-Manual). The [Motion manual](https://github.com/barocss/cad/wiki/Motion-Manual) is retained as history.
+- [Canvas2D module plan](Canvas2D-Module-Plan) and [Viewer module plan](https://github.com/barocss/cad/wiki/Viewer-Module-Plan), explicitly owner-assigned664/665.
 
 Viewer pose migration [#749](https://github.com/barocss/barocss/issues/749), independent Motion retirement [#750](https://github.com/barocss/barocss/issues/750), and Physics v0 [#751](https://github.com/barocss/barocss/issues/751) are locally integrated. The next Physics work follows the ordered roadmap. No Physics npm publication or professional simulation validation is reported. New functionality, validation work and consumer adoption use GitHub Issues.
 
@@ -45,13 +49,13 @@ Direction: [Vision](Vision) · [Human directives](Human-Directives).
 
 ## CAD and GPU manuals
 
-- [CAD feature manual](CAD-Manual): source/parameters, geometry/D1, profiles/arcs, extrusion, topology/solids, preview/workspace, projects/history, editable feature documents, IGES/STEP and sketch constraints.
-- [GPU feature manual](GPU-Manual): scene language/styles, compiler/diagnostics, mesh packets, cameras/orbit and renderer lifecycle.
-- [CAD → GPU transfer manual](CAD-GPU-Manual-Transfer): actual geometry/packet/units/indices/normals/bounds and resource lifetime.
+- [CAD feature manual](https://github.com/barocss/cad/wiki/CAD-Manual): source/parameters, geometry/D1, profiles/arcs, extrusion, topology/solids, preview/workspace, projects/history, editable feature documents, IGES/STEP and sketch constraints.
+- [GPU feature manual](https://github.com/barocss/cad/wiki/GPU-Manual): scene language/styles, compiler/diagnostics, mesh packets, cameras/orbit and renderer lifecycle.
+- [CAD → GPU transfer manual](https://github.com/barocss/cad/wiki/CAD-GPU-Manual-Transfer): actual geometry/packet/units/indices/normals/bounds and resource lifetime.
 
 Each page records usage, executable examples, expected output, input/errors, limits and evidence. Availability distinguishes planned, active, native verified and fully integrated features. Both packages remain private experimental.
 
-Current engine direction: [CSS GPU and CAD engines](CSS-GPU-and-CAD-Engines), [native modelling specification](CAD-Native-Model-Spec), [agreed feature inventory](CAD-Feature-Backlog) and [goal #503](https://github.com/barocss/barocss/issues/503). The current verified gallery/camera checkpoint is #556 at `1e887191`; local root has canvas + Example, with existing authoring tools at `/workspace.html`. GPU is serially integrating native #553/#554/#555/#557/#558; CAD implements bounded driving axis dimensions #559. These active tasks are not completed application features. Render/kiosk/release and #495's live-model boundary remain separate.
+Current engine direction: [CSS GPU and CAD engines](https://github.com/barocss/cad/wiki/CSS-GPU-and-CAD-Engines), [native modelling specification](https://github.com/barocss/cad/wiki/CAD-Native-Model-Spec), [agreed feature inventory](https://github.com/barocss/cad/wiki/CAD-Feature-Backlog) and [goal #503](https://github.com/barocss/barocss/issues/503). The current verified gallery/camera checkpoint is #556 at `1e887191`; local root has canvas + Example, with existing authoring tools at `/workspace.html`. GPU is serially integrating native #553/#554/#555/#557/#558; CAD implements bounded driving axis dimensions #559. These active tasks are not completed application features. Render/kiosk/release and #495's live-model boundary remain separate.
 
 Transport research: [AG-UI and the current AI UI host](AG-UI-Research) — completed source audit
 ([#497](https://github.com/barocss/barocss/issues/497)). Owner ended this research; follow-up is deferred.

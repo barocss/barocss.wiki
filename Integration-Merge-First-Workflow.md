@@ -42,4 +42,4 @@ No new product push/PR/npm/deploy/release, model, permanent Work, scheduler or b
 | #1072 independent Face source display | `711aa374354d0fd98521a19490f67efb9949e5a9` | Merged; integrated validation pending. No global closure builder invocation. |
 | #1082 world Curve4 and dual UV example | `f5ebc2a0db1951d448f5621ade4f52851a400200` | Merged; integrated validation pending. UV sidecars are dimensionless context. |
 
-This ledger is a fixed observation, not the current full queue. Use the module Issues and [Integration roadmap](3D-Library-Integration-Roadmap) for later exact receipts. Source0 native Model0 schema and3/5-object shorthand are distinct; object count is not a schema version.
+This ledger is a fixed observation, not the current full queue. Use the module Issues and [Integration roadmap](https://github.com/barocss/cad/wiki/3D-Library-Integration-Roadmap) for later exact receipts. Source0 native Model0 schema and3/5-object shorthand are distinct; object count is not a schema version.

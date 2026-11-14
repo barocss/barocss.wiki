@@ -1,6 +1,6 @@
 # Owner-reviewed execution direction
 
-[Detailed product specification and phase acceptance](Canvas2D-Product-Specification). Currentownv0/v1 and source/API/browser proof remain distinct from plannedfeatures. Available candidates [#678filledpaths](https://github.com/barocss/barocss/issues/678), and [#684imageassets](https://github.com/barocss/barocss/issues/684). [Auto-continuequeue](3D-Library-Execution-Queues). NativeCAD identity is never inferred from Canvasdisplaynodes. Latertext/SVG/interaction/Boolean/accessibility/performance work is tracked in660 and frozenchildIssues beforecode.
+[Detailed product specification and phase acceptance](Canvas2D-Product-Specification). Currentownv0/v1 and source/API/browser proof remain distinct from plannedfeatures. Available candidates [#678filledpaths](https://github.com/barocss/barocss/issues/678), and [#684imageassets](https://github.com/barocss/barocss/issues/684). [Auto-continuequeue](https://github.com/barocss/cad/wiki/3D-Library-Execution-Queues). NativeCAD identity is never inferred from Canvasdisplaynodes. Latertext/SVG/interaction/Boolean/accessibility/performance work is tracked in660 and frozenchildIssues beforecode.
 
 ---
 
@@ -32,6 +32,6 @@ Initialbounds256nodes/depth16/16384geometryvertices, finitecoords±1e6logical pi
 
 ## Tracked extensions
 
-Text shaping/editing/fonts, arbitraryvectorcurves/clipmasks, images, color-managedoutput/effects, editor-core/UndoRedo/snap/design-document/component/collaboration remainplanned664linkedchildren. A basiccanvasprototype doesnotproveFigma/Pixi/hardwareparity. [Familybacklog](3D-Library-Backlog) · [Specification](3D-Library-Specification).
+Text shaping/editing/fonts, arbitraryvectorcurves/clipmasks, images, color-managedoutput/effects, editor-core/UndoRedo/snap/design-document/component/collaboration remainplanned664linkedchildren. A basiccanvasprototype doesnotproveFigma/Pixi/hardwareparity. [Familybacklog](https://github.com/barocss/cad/wiki/3D-Library-Backlog) · [Specification](https://github.com/barocss/cad/wiki/3D-Library-Specification).
 
 Allwork actual GitHub Issues; nativeimplementation/integration/npmpublication separate. Broadercampaignsdeferred; noactual registry/publication/releasechange.

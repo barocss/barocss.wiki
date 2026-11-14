@@ -1086,7 +1086,7 @@ Additional v7 canvas proof:unchanged final product atf856801f and exact driver r
 
 | Record | Meaning for the new Editor |
 |---|---|
-| [#2097](https://github.com/barocss/barocss/issues/2097) / [CAD connection](CAD-to-Rendering-Connection-Plan) | Actual supported input profiles, source authority and remaining producer approval. |
+| [#2097](https://github.com/barocss/barocss/issues/2097) / [CAD connection](https://github.com/barocss/cad/wiki/CAD-to-Rendering-Connection-Plan) | Actual supported input profiles, source authority and remaining producer approval. |
 | [#2098](https://github.com/barocss/barocss/issues/2098) / [Roadmap](Rendering-Studio-Roadmap) | Product scope, next feature and milestone exits. |
 | [#2106](https://github.com/barocss/barocss/issues/2106) | Completed bounded two-Part v2 authoring/file increment. |
 | [#2109](https://github.com/barocss/barocss/issues/2109) | Completed two-view v1 authoring/data increment; final UI repair remains recorded. |
@@ -1265,7 +1265,7 @@ Eight open historical cards (#1048/#1049/#1050/#1236/#1332/#1445/#1565/#1872) re
 ## Wiki reading order and historical pages
 
 1. [Rendering Studio roadmap](Rendering-Studio-Roadmap): current product sequence and exits.
-2. [CAD connection plan](CAD-to-Rendering-Connection-Plan): actual input/source contract and blockers.
+2. [CAD connection plan](https://github.com/barocss/cad/wiki/CAD-to-Rendering-Connection-Plan): actual input/source contract and blockers.
 3. [Studio Execute operations](Studio-Execute-Operations): ownership and routing.
 4. The topical pages below: historical requirement/evidence references. They are not new-app implementation guides. Preserve source/first-failure receipts and follow current product Issues for execution.
 

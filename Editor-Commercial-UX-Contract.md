@@ -80,7 +80,7 @@ During the already-required short actual workflow, inspect the screen and keyboa
 
 The two precise roadmaps remain authoritative for feature details:
 
-- [CAD Editor Product Roadmap](CAD-Editor-Product-Roadmap)
+- [CAD Editor Product Roadmap](https://github.com/barocss/cad/wiki/CAD-Editor-Product-Roadmap)
 - [Render Editor Product Roadmap](Render-Editor-Product-Roadmap)
 
 ## Official reference patterns
